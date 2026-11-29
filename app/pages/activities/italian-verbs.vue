@@ -698,7 +698,7 @@ function highlightText(text: string): string {
       result += escapeHtml(token)
     }
   }
-  return result
+  return `<span>${result}</span>`
 }
 
 function verbMatchesSearch(v: ItalianVerb, normQuery: string): boolean {
@@ -3267,7 +3267,7 @@ onUnmounted(() => {
               class="text-sm sm:text-base font-medium cursor-pointer select-none text-left rounded px-1.5"
               :class="isEnglishRevealed(currentRandomTarget.verb.verb)
                 ? 'text-gray-500 dark:text-gray-400'
-                : 'bg-gray-900/15 dark:bg-white/15 hover:bg-gray-900/20 dark:hover:bg-white/20 text-transparent'"
+                : 'bg-gray-900/8 dark:bg-white/8 hover:bg-gray-900/12 dark:hover:bg-white/12 text-transparent'"
               :title="isEnglishRevealed(currentRandomTarget.verb.verb) ? 'Click to hide English translation' : 'Click to reveal English translation'"
             >
               {{ currentRandomTarget.verb.english }}
@@ -3922,7 +3922,7 @@ onUnmounted(() => {
               class="text-sm sm:text-base font-medium cursor-pointer select-none text-left rounded px-1.5"
               :class="isEnglishRevealed(verb.verb)
                 ? 'text-gray-500 dark:text-gray-400'
-                : 'bg-gray-900/15 dark:bg-white/15 hover:bg-gray-900/20 dark:hover:bg-white/20 text-transparent'"
+                : 'bg-gray-900/8 dark:bg-white/8 hover:bg-gray-900/12 dark:hover:bg-white/12 text-transparent'"
               :title="isEnglishRevealed(verb.verb) ? 'Click to hide English translation' : 'Click to reveal English translation'"
             >
               {{ verb.english }}

@@ -14,7 +14,7 @@
  
  
 - %%langlearn
-	- .. langlearn002
+	- x langlearn002
 		----------------------------------
 		## Flashcards 
 		
@@ -52,17 +52,17 @@
 			
 		## Tags page
 		
-		- remove completely the extra line "#class 32 phrases"
-		- make the menu such that when a choice is clicked, that is all you see, please a subtle icon to go back to the menu where all are shown again
-		- if there is a pronunciation, then show it under the text in yellow and []
-		- replace the accordion-looking up/down arrow with solid up/down areas that are place to the right OUTSIDE the panel and without buttons, just the arrows to click, stacked on top of each other
-		- change the curvy color on the left side to a bar of the language color
+		- x remove completely the extra line "#class 32 phrases"
+		- x make the menu such that when a choice is clicked, that is all you see, please a subtle icon to go back to the menu where all are shown again
+		- x if there is a pronunciation, then show it under the text in yellow and []
+		- x replace the accordion-looking up/down arrow with solid up/down areas that are place to the right OUTSIDE the panel and without buttons, just the arrows to click, stacked on top of each other
+		- x change the curvy color on the left side to a bar of the language color
 			- the bar is bright language color, the background is dark language color
-		- in text mode
+		- x in text mode
 			- change it from blur to something else like just a light opacity bar, since the blur is hard to look at after awhile
 			- change on toggle, make it quick, no long fade, etc.
-		- remove "Click the blurred side to reveal or hide "
-		- where "#class 32 phrases" was, put a subtle menu of all languages that have cards
+		- x remove "Click the blurred side to reveal or hide "
+		- x where "#class 32 phrases" was, put a subtle menu of all languages that have cards
 			- clicking a language shows only those
 			- clicking the language again shows all
 			- if there is only one language, don't show it at all of course
@@ -72,53 +72,72 @@
 		- when showing verbs for buttons Regular 1, Regular 2, Regular 3
 			- always list in this order -are, -ere, -ire
 		----------------------------------
-	- .. langlearn002
+	- x langlearn003
 		----------------------------------
 		## Flashcards
 		
 		- on manage page
-			- clicking edit should automatically go into the "edit" mode as if when looking at the back, the user had clicked "edit"
+			- x clicking edit should automatically go into the "edit" mode as if when looking at the back, the user had clicked "edit"
 				- then save goes back to the manage page
-			- when showing the edit form, under that only show
+			-x  when showing the edit form, under that only show
 				- rank bar
 				- [Park] [Delete]
 				- all the tags
-			- at top remove everything on the line above the card except the "X" button on the top right
-			- delete the whole bottom line "Delete flashcard" on left and "close" on right
-			- both the "cancel" and the top-right "X" go back to the manage page
-			- make the left side bar the dark langauge color, and the background color of the row the dark language color
-		- add a dropdown option to the right dropdown: "All"
+			- x at top remove everything on the line above the card except the "X" button on the top right
+			- x delete the whole bottom line "Delete flashcard" on left and "close" on right
+			- x both the "cancel" and the top-right "X" go back to the manage page
+			- x make the left side bar the dark langauge color, and the background color of the row the dark language color
+		- x add a dropdown option to the right dropdown: "All"
 			- so if "All langauges" is listed left and "All" right, then absolutely all flashcards are available
-		- don't show the stars in the text on the right
-		- also show all the text for each side
-		- change the "[edit]" to an edit icon and put it outside the cell to the right
-		- when searching, highlight the found text
+		- x don't show the stars in the text on the right
+		- x also show all the text for each side
+		- x change the "[edit]" to an edit icon and put it outside the cell to the right
+		- x when searching, highlight the found text
 				
 		## Correction Journal
 		
-		- change "Unlearned" in menu switch to white
-		- remove the stats button for now
-		- in the dropdown
-			- change the Spanish color from pink to the standard red
+		- x change "Unlearned" in menu switch to white
+		- x remove the stats button for now
+		- x in the dropdown
+			- x change the Spanish color from pink to the standard red
 	
 		## Verb pages
 		
-		- make the blank area next to the infinite a bit dimmer
-		- on search now, the verb cells show words run together without spaces, e.g. "abbiamoavuto", make sure spaces are shown even when searching
+		- x make the blank area next to the infinite a bit dimmer
+		- x on search now, the verb cells show words run together without spaces, e.g. "abbiamoavuto", make sure spaces are shown even when searching
 
 		## Tags page
 		
-		- for the arrows on the right to move the items up and down, give them more "space to click" so they are easier to click
-		- you can take the "<" out from the left side of the selected tag
-		- also remove the outline at top
-		- when a tag is selected, keep the subtitle above under "Tags"
-		- also put an edit button on the side that works exactly like the edit button in "Flashcard Manage" so that users here can edit the flashcards, e.g. change tags, edit any mistakes in the text, etc.
-		- don't show the stars in the right column
-		- if there is a pronunciation note, don't show that as a dimmed bar when hiding the text, only show the bar for the text
+		- x for the arrows on the right to move the items up and down, give them more "space to click" so they are easier to click
+		- x you can take the "<" out from the left side of the selected tag
+		- x also remove the outline at top
+		- x when a tag is selected, keep the subtitle above under "Tags"
+		- x also put an edit button on the side that works exactly like the edit button in "Flashcard Manage" so that users here can edit the flashcards, e.g. change tags, edit any mistakes in the text, etc.
+		- x don't show the stars in the right column
+		- x if there is a pronunciation note, don't show that as a dimmed bar when hiding the text, only show the bar for the text
 			- but when flipped, of course show the pronunciation note
-		- save selection as in localstorage
-		- also, reflect the state of the selectiosn (tag and language) in the URL so we can permalink here
+		- x save selection as in localstorage
+		- x also, reflect the state of the selectiosn (tag and language) in the URL so we can permalink here
 		- add a link icon and "permalink" in upper right to copy the permalink here
 		
 		----------------------------------
 		
+	- ,, langlearn004
+		----------------------------------
+		## flashcard page
+		
+		- manage section
+			- if user has selected a tag group that only has one item, and then edits that card removing it from the tag group, then reload the page and go to another tag group since that tag group no longer exists
+			- when searching and showing resolves with highlight, make the highlight such that it does not create any false spacing between the letters, just highlight the letters in the word and keep all the letters with normal spacing
+		- put manage/learn in localstorage
+		
+		## Tags page
+		
+		- when user clicks on a language at the top, the screen redraws
+			- just switch the language as before
+		- the same happens when clicking on a tag
+		- after moving the item up or down with the arrow keys, give that item a slight pulse to show the user which one was moved
+		- if user edits flashcard and removes it from a tag group that then no longer has any items, then refresh the page back to the menu NOT showing that tag group anymore since it no longer exists
+		- in test mode
+			- regardless of how long the text is, when hidden, show only one bar, then when expanded show the hold text, but toggling again, show only one dim bar
+		----------------------------------

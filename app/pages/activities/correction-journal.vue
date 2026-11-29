@@ -459,7 +459,7 @@ function formatDropdownDate(dateStr: string): string {
 // Standard language text colors per AGENTS.md with dark-mode contrast adaptations
 const languageTextColors: Record<string, string> = {
   fr: 'text-[#333388] dark:text-blue-400',
-  es: 'text-[#be185d] dark:text-pink-400',
+  es: 'text-[#e11d48] dark:text-red-500',
   it: 'text-[#194d19] dark:text-emerald-400',
   nl: 'text-[#d97706] dark:text-amber-400',
   pl: 'text-gray-600 dark:text-gray-300',
@@ -641,28 +641,16 @@ onMounted(() => {
         </p>
       </div>
 
-      <!-- Action buttons in header: on mobile, Stats on left and Unlearned/All on right -->
-      <div class="flex items-center justify-between w-full sm:w-auto sm:justify-start gap-2 self-start sm:self-auto">
-        <!-- Stats Toggle Button -->
-        <button
-          @click="showStats = !showStats"
-          class="px-3.5 py-2 rounded-xl border text-xs font-semibold flex items-center gap-1.5 transition-all shadow-xs cursor-pointer"
-          :class="showStats 
-            ? 'bg-amber-50 dark:bg-amber-950/60 border-amber-300 dark:border-amber-700 text-amber-700 dark:text-amber-300' 
-            : 'bg-white dark:bg-gray-800 border-gray-200 dark:border-gray-700 text-gray-700 dark:text-gray-300 hover:bg-gray-50 dark:hover:bg-gray-750'"
-        >
-          <ChartBarIcon class="w-4 h-4" />
-          <span>{{ showStats ? 'Hide Stats' : 'Stats' }}</span>
-        </button>
-
+      <!-- Action buttons in header -->
+      <div class="flex items-center justify-end w-full sm:w-auto gap-2 self-start sm:self-auto">
         <!-- Filter toggle -->
         <div class="inline-flex rounded-xl p-0.5 bg-gray-100 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 text-xs">
           <button
             @click="setFilter('unlearned')"
-            class="px-2.5 py-1.5 rounded-lg transition-all cursor-pointer"
+            class="px-2.5 py-1.5 rounded-lg font-medium transition-all cursor-pointer"
             :class="selectedFilter === 'unlearned' 
-              ? 'bg-white dark:bg-gray-700 text-red-600 dark:text-red-400 shadow-xs font-bold' 
-              : 'text-red-400/80 dark:text-red-400/70 hover:text-red-600 dark:hover:text-red-300 font-medium'"
+              ? 'bg-white dark:bg-gray-700 text-gray-900 dark:text-white shadow-xs font-bold' 
+              : 'text-gray-500 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white'"
           >
             Unlearned
           </button>

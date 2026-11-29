@@ -1,6 +1,7 @@
 <script setup lang="ts">
-import { ref, computed, onMounted } from 'vue'
+import { ref, computed, onMounted, onBeforeUnmount } from 'vue'
 import { getLanguageColor } from '~/utils/languageColors'
+import type { EditModalFlashcard } from '~/components/FlashcardEditModal.vue'
 
 useHead({
   title: 'LangLearn - Tags',
@@ -8,6 +9,9 @@ useHead({
     { name: 'description', content: 'Browse and test your flashcards grouped by tag.' }
   ]
 })
+
+const route = useRoute()
+const router = useRouter()
 
 const config = useRuntimeConfig()
 const isBypass = config.public.bypassAuth
@@ -23,6 +27,14 @@ interface TagSummary {
   }
 }
 
+interface FlashcardTag {
+  tag: {
+    id: string
+    abbreviation: string
+    description?: string | null
+  }
+}
+
 interface Flashcard {
   id: string
   front: string
@@ -30,10 +42,13 @@ interface Flashcard {
   frontLanguage: string
   backLanguage: string
   pronunciation?: string | null
+  memoryHook?: string | null
   status: string
   rank: number
+  tags?: FlashcardTag[]
 }
 
+const STORAGE_KEY = 'langlearn_tags_state'
 const LANGUAGE_ORDER = ['fr', 'es', 'de', 'nl', 'it', 'en', 'pl', 'ru', 'el', 'is', 'da']
 const LANGUAGE_LABELS: Record<string, string> = {
   en: 'English',
@@ -62,8 +77,16 @@ const errorMessage = ref<string | null>(null)
 const viewMode = ref<'show' | 'test'>('show')
 const revealedIds = ref<Set<string>>(new Set())
 
-// Track cards currently saving rank swap
+// Permalink copy feedback
+const permalinkCopied = ref(false)
+let permalinkCopyTimer: ReturnType<typeof setTimeout> | null = null
+
+// Track cards currently saving rank swap or modal edits
 const movingCardIds = ref<Record<string, boolean>>({})
+const savingCardIds = ref<Record<string, boolean>>({})
+
+// Shared Edit Modal state
+const activeModalCard = ref<Flashcard | null>(null)
 
 const sortedTags = computed(() =>
   tags.value
@@ -107,24 +130,75 @@ const filteredTagCards = computed(() => {
 
 let loadCardsReqId = 0
 
-async function fetchTags() {
-  isLoadingTags.value = true
-  errorMessage.value = null
+function persistSelection() {
+  if (import.meta.client) {
+    try {
+      localStorage.setItem(
+        STORAGE_KEY,
+        JSON.stringify({
+          tag: selectedTag.value,
+          lang: selectedLanguageFilter.value,
+          viewMode: viewMode.value
+        })
+      )
+    } catch (err) {
+      console.error('Failed to persist tags selection:', err)
+    }
+  }
+}
+
+function syncUrlQuery() {
+  const query: Record<string, string> = {}
+  if (selectedTag.value) {
+    query.tag = selectedTag.value
+    if (selectedLanguageFilter.value) {
+      query.lang = selectedLanguageFilter.value
+    }
+  }
+  router.replace({ query })
+}
+
+async function copyPermalink() {
+  if (!import.meta.client) return
+  try {
+    await navigator.clipboard.writeText(window.location.href)
+    permalinkCopied.value = true
+    if (permalinkCopyTimer) clearTimeout(permalinkCopyTimer)
+    permalinkCopyTimer = setTimeout(() => {
+      permalinkCopied.value = false
+    }, 2000)
+  } catch (err) {
+    console.error('Failed to copy permalink:', err)
+  }
+}
+
+async function fetchTags(silent = false) {
+  if (!silent) {
+    isLoadingTags.value = true
+    errorMessage.value = null
+  }
   try {
     const res = await $fetch<TagSummary[]>('/api/tags')
     tags.value = (res || []).filter(t => (t._count?.flashcards ?? 0) > 0)
   } catch (err) {
-    console.error('Failed to load tags:', err)
-    errorMessage.value = 'Failed to load tags.'
+    if (!silent) {
+      console.error('Failed to load tags:', err)
+      errorMessage.value = 'Failed to load tags.'
+    }
   } finally {
-    isLoadingTags.value = false
+    if (!silent) {
+      isLoadingTags.value = false
+    }
   }
 }
 
-async function selectTag(abbreviation: string) {
+async function selectTag(abbreviation: string, initialLang: string | null = null) {
   selectedTag.value = abbreviation
-  selectedLanguageFilter.value = null
+  selectedLanguageFilter.value = initialLang ? initialLang.toLowerCase() : null
   revealedIds.value = new Set()
+  persistSelection()
+  syncUrlQuery()
+
   const reqId = ++loadCardsReqId
   isLoadingCards.value = true
   errorMessage.value = null
@@ -132,6 +206,16 @@ async function selectTag(abbreviation: string) {
     const res = await $fetch<Flashcard[]>(`/api/flashcards?all=true&tag=${encodeURIComponent(abbreviation)}`)
     if (reqId !== loadCardsReqId) return
     tagCards.value = (res || []).filter(c => c.status !== 'DELETED')
+
+    // If a language filter was restored/provided but doesn't exist in this tag's cards, clear it
+    if (
+      selectedLanguageFilter.value &&
+      !tagCards.value.some(c => (c.backLanguage || '').toLowerCase() === selectedLanguageFilter.value)
+    ) {
+      selectedLanguageFilter.value = null
+      persistSelection()
+      syncUrlQuery()
+    }
   } catch (err) {
     if (reqId === loadCardsReqId) {
       console.error('Failed to load cards for tag:', err)
@@ -148,15 +232,20 @@ function clearSelectedTag() {
   selectedTag.value = null
   selectedLanguageFilter.value = null
   revealedIds.value = new Set()
+  persistSelection()
+  syncUrlQuery()
 }
 
 function toggleLanguageFilter(langCode: string) {
   selectedLanguageFilter.value = selectedLanguageFilter.value === langCode ? null : langCode
+  persistSelection()
+  syncUrlQuery()
 }
 
 function setViewMode(mode: 'show' | 'test') {
   viewMode.value = mode
   revealedIds.value = new Set()
+  persistSelection()
 }
 
 function isCardRevealed(cardId: string): boolean {
@@ -172,6 +261,60 @@ function toggleReveal(cardId: string) {
     next.add(cardId)
   }
   revealedIds.value = next
+}
+
+function stripStars(text: string): string {
+  return (text || '').replace(/\*/g, '')
+}
+
+function openEditModal(card: Flashcard) {
+  errorMessage.value = null
+  activeModalCard.value = card
+}
+
+function closeEditModal() {
+  activeModalCard.value = null
+}
+
+function handleModalCardUpdated(updated: EditModalFlashcard) {
+  const idx = tagCards.value.findIndex(c => c.id === updated.id)
+  const stillHasCurrentTag =
+    !selectedTag.value ||
+    !updated.tags ||
+    updated.tags.some(t => t.tag.abbreviation === selectedTag.value)
+
+  if (!stillHasCurrentTag) {
+    if (idx !== -1) {
+      tagCards.value = tagCards.value.filter(c => c.id !== updated.id)
+    }
+  } else if (idx !== -1) {
+    tagCards.value[idx] = { ...tagCards.value[idx]!, ...(updated as Flashcard) }
+  } else if (selectedTag.value) {
+    // Re-added the current tag while modal stayed open
+    tagCards.value = [updated as Flashcard, ...tagCards.value]
+  }
+}
+
+function handleModalCardParked(parked: EditModalFlashcard) {
+  handleModalCardUpdated(parked)
+}
+
+function handleModalCardDeleted(cardId: string) {
+  tagCards.value = tagCards.value.filter(c => c.id !== cardId)
+}
+
+function handleModalCardDeleteReverted(card: EditModalFlashcard) {
+  if (!tagCards.value.some(c => c.id === card.id)) {
+    tagCards.value = [card as Flashcard, ...tagCards.value]
+  }
+}
+
+function handleModalSavingChange({ cardId, saving }: { cardId: string; saving: boolean }) {
+  if (saving) {
+    savingCardIds.value[cardId] = true
+  } else {
+    delete savingCardIds.value[cardId]
+  }
 }
 
 async function moveCard(visibleIndex: number, direction: 'up' | 'down') {
@@ -236,11 +379,47 @@ async function moveCard(visibleIndex: number, direction: 'up' | 'down') {
 }
 
 onMounted(async () => {
-  if (loggedIn.value) {
-    await fetchTags()
-  } else {
+  if (!loggedIn.value) {
     isLoadingTags.value = false
+    return
   }
+
+  // Restore saved state from URL (takes precedence) or localStorage
+  let savedTag: string | null = null
+  let savedLang: string | null = null
+  let savedMode: 'show' | 'test' = 'show'
+
+  if (import.meta.client) {
+    try {
+      const raw = localStorage.getItem(STORAGE_KEY)
+      if (raw) {
+        const parsed = JSON.parse(raw)
+        if (typeof parsed.tag === 'string' && parsed.tag.trim()) savedTag = parsed.tag.trim()
+        if (typeof parsed.lang === 'string' && parsed.lang.trim()) savedLang = parsed.lang.trim().toLowerCase()
+        if (parsed.viewMode === 'test' || parsed.viewMode === 'show') savedMode = parsed.viewMode
+      }
+    } catch {
+      // Ignore malformed storage
+    }
+  }
+
+  viewMode.value = savedMode
+
+  const urlTag = typeof route.query.tag === 'string' && route.query.tag.trim() ? route.query.tag.trim() : null
+  const urlLang = typeof route.query.lang === 'string' && route.query.lang.trim() ? route.query.lang.trim().toLowerCase() : null
+
+  const initialTag = urlTag || savedTag
+  const initialLang = urlTag ? urlLang : savedLang
+
+  await fetchTags()
+
+  if (initialTag) {
+    await selectTag(initialTag, initialLang)
+  }
+})
+
+onBeforeUnmount(() => {
+  if (permalinkCopyTimer) clearTimeout(permalinkCopyTimer)
 })
 </script>
 
@@ -252,36 +431,52 @@ onMounted(async () => {
         <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
           <div>
             <h1 class="text-2xl font-bold text-gray-900 dark:text-white">Tags</h1>
-            <p v-if="!selectedTag" class="text-xs text-gray-500 dark:text-gray-400 mt-0.5">
+            <p class="text-xs text-gray-500 dark:text-gray-400 mt-0.5">
               Click a tag to view or test all matching phrases.
             </p>
           </div>
 
-          <!-- Show / Test Switch (visible when a tag is selected) -->
+          <!-- Upper right controls (visible when a tag is selected): Permalink + Show / Test Switch -->
           <div
             v-if="selectedTag"
-            class="inline-flex items-center self-start sm:self-auto rounded-lg bg-gray-100 dark:bg-gray-800/80 border border-gray-200 dark:border-gray-700/80 p-0.5 gap-0.5"
+            class="flex items-center gap-2 self-start sm:self-auto"
           >
             <button
               type="button"
-              @click="setViewMode('show')"
-              class="px-3.5 py-1 text-xs font-semibold rounded-md transition-colors cursor-pointer"
-              :class="viewMode === 'show'
-                ? 'bg-white dark:bg-gray-900 text-gray-900 dark:text-white shadow-xs'
-                : 'text-gray-500 dark:text-gray-400 hover:text-gray-800 dark:hover:text-gray-200'"
+              @click="copyPermalink"
+              class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-medium text-gray-500 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white hover:bg-gray-100 dark:hover:bg-gray-800/80 border border-transparent hover:border-gray-200 dark:hover:border-gray-700/80 transition-colors cursor-pointer"
+              title="Copy permalink to this view"
             >
-              Show
+              <svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13.19 8.688a4.5 4.5 0 011.242 7.244l-4.5 4.5a4.5 4.5 0 01-6.364-6.364l1.757-1.757m13.35-.622l1.757-1.757a4.5 4.5 0 00-6.364-6.364l-4.5 4.5a4.5 4.5 0 001.242 7.244" />
+              </svg>
+              <span>{{ permalinkCopied ? 'Copied!' : 'permalink' }}</span>
             </button>
-            <button
-              type="button"
-              @click="setViewMode('test')"
-              class="px-3.5 py-1 text-xs font-semibold rounded-md transition-colors cursor-pointer"
-              :class="viewMode === 'test'
-                ? 'bg-white dark:bg-gray-900 text-gray-900 dark:text-white shadow-xs'
-                : 'text-gray-500 dark:text-gray-400 hover:text-gray-800 dark:hover:text-gray-200'"
+
+            <div
+              class="inline-flex items-center rounded-lg bg-gray-100 dark:bg-gray-800/80 border border-gray-200 dark:border-gray-700/80 p-0.5 gap-0.5"
             >
-              Test
-            </button>
+              <button
+                type="button"
+                @click="setViewMode('show')"
+                class="px-3.5 py-1 text-xs font-semibold rounded-md transition-colors cursor-pointer"
+                :class="viewMode === 'show'
+                  ? 'bg-white dark:bg-gray-900 text-gray-900 dark:text-white shadow-xs'
+                  : 'text-gray-500 dark:text-gray-400 hover:text-gray-800 dark:hover:text-gray-200'"
+              >
+                Show
+              </button>
+              <button
+                type="button"
+                @click="setViewMode('test')"
+                class="px-3.5 py-1 text-xs font-semibold rounded-md transition-colors cursor-pointer"
+                :class="viewMode === 'test'
+                  ? 'bg-white dark:bg-gray-900 text-gray-900 dark:text-white shadow-xs'
+                  : 'text-gray-500 dark:text-gray-400 hover:text-gray-800 dark:hover:text-gray-200'"
+              >
+                Test
+              </button>
+            </div>
           </div>
         </div>
 
@@ -293,8 +488,24 @@ onMounted(async () => {
           {{ errorMessage }}
         </div>
 
-        <!-- Tag Picker (collapses to selected tag + subtle back icon once a tag is chosen) -->
-        <div class="bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-800 rounded-2xl p-3 sm:p-4">
+        <!-- Tag Picker: no outline/box when a tag is selected -->
+        <div v-if="selectedTag && !isLoadingTags" class="flex items-center gap-2">
+          <button
+            type="button"
+            @click="clearSelectedTag"
+            class="px-3 py-1 rounded-xl text-xs font-semibold bg-gray-900 dark:bg-white text-white dark:text-gray-900 border border-gray-900 dark:border-white shadow-xs flex items-center gap-1.5 cursor-pointer"
+            title="Show all tags"
+          >
+            <span>#{{ selectedTag }}</span>
+            <span v-if="selectedTagObj" class="opacity-70 font-mono text-[11px]">({{ selectedTagObj._count?.flashcards ?? tagCards.length }})</span>
+          </button>
+        </div>
+
+        <!-- Full Tag Menu / Loading / Empty (with box) -->
+        <div
+          v-else
+          class="bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-800 rounded-2xl p-3 sm:p-4"
+        >
           <div v-if="isLoadingTags" class="flex items-center gap-2 text-xs text-gray-500 dark:text-gray-400 py-2">
             <span class="w-4 h-4 border-2 border-gray-400 border-t-transparent rounded-full animate-spin"></span>
             <span>Loading tags...</span>
@@ -304,31 +515,6 @@ onMounted(async () => {
             No tags found on your flashcards yet.
           </div>
 
-          <!-- Collapsed Tag View -->
-          <div v-else-if="selectedTag" class="flex items-center gap-2">
-            <button
-              type="button"
-              @click="clearSelectedTag"
-              class="inline-flex items-center justify-center w-7 h-7 rounded-lg text-gray-400 hover:text-gray-900 dark:hover:text-white hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors cursor-pointer"
-              title="Back to all tags"
-              aria-label="Back to all tags"
-            >
-              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
-              </svg>
-            </button>
-            <button
-              type="button"
-              @click="clearSelectedTag"
-              class="px-3 py-1 rounded-xl text-xs font-semibold bg-gray-900 dark:bg-white text-white dark:text-gray-900 border border-gray-900 dark:border-white shadow-xs flex items-center gap-1.5 cursor-pointer"
-              title="Show all tags"
-            >
-              <span>#{{ selectedTag }}</span>
-              <span v-if="selectedTagObj" class="opacity-70 font-mono text-[11px]">({{ selectedTagObj._count?.flashcards ?? tagCards.length }})</span>
-            </button>
-          </div>
-
-          <!-- Full Tag Menu -->
           <div v-else class="flex flex-wrap gap-2">
             <button
               v-for="tag in sortedTags"
@@ -394,7 +580,7 @@ onMounted(async () => {
             <div
               v-for="(card, index) in filteredTagCards"
               :key="card.id"
-              class="flex items-center gap-2"
+              class="flex items-center gap-1.5"
             >
               <!-- Card Panel with Straight Vertical Language Bar & Dark Language Background -->
               <div
@@ -414,9 +600,9 @@ onMounted(async () => {
                   <div class="text-sm text-gray-100 font-medium break-words flex items-center gap-1.5">
                     <span>{{ card.front }}</span>
                     <span
-                      v-if="movingCardIds[card.id]"
+                      v-if="movingCardIds[card.id] || savingCardIds[card.id]"
                       class="w-3 h-3 border-2 border-white/50 border-t-transparent rounded-full animate-spin shrink-0"
-                      title="Saving order..."
+                      title="Saving..."
                     ></span>
                   </div>
 
@@ -429,7 +615,7 @@ onMounted(async () => {
                     <span
                       :class="!isCardRevealed(card.id) ? 'bg-white/15 text-transparent select-none rounded px-1.5 py-0.5 box-decoration-clone' : ''"
                     >
-                      {{ card.back }}
+                      {{ stripStars(card.back) }}
                     </span>
                     <div
                       v-if="card.pronunciation && card.pronunciation.trim() && isCardRevealed(card.id)"
@@ -441,13 +627,13 @@ onMounted(async () => {
                 </div>
               </div>
 
-              <!-- Reorder Up / Down Solid Triangles (OUTSIDE the card panel, stacked vertically, no box/border) -->
-              <div class="flex flex-col items-center justify-center gap-0.5 shrink-0">
+              <!-- Reorder Up / Down Solid Triangles (generous click targets) -->
+              <div class="flex flex-col items-center justify-center shrink-0">
                 <button
                   type="button"
                   @click="moveCard(index, 'up')"
                   :disabled="index === 0 || Boolean(movingCardIds[card.id])"
-                  class="p-0.5 bg-transparent border-0 text-gray-400 hover:text-white cursor-pointer disabled:opacity-20 disabled:cursor-not-allowed leading-none"
+                  class="w-7 h-6 flex items-center justify-center rounded-md bg-transparent border-0 text-gray-400 hover:text-white hover:bg-white/10 cursor-pointer disabled:opacity-20 disabled:hover:bg-transparent disabled:cursor-not-allowed transition-colors"
                   title="Move up"
                   aria-label="Move card up"
                 >
@@ -459,7 +645,7 @@ onMounted(async () => {
                   type="button"
                   @click="moveCard(index, 'down')"
                   :disabled="index === filteredTagCards.length - 1 || Boolean(movingCardIds[card.id])"
-                  class="p-0.5 bg-transparent border-0 text-gray-400 hover:text-white cursor-pointer disabled:opacity-20 disabled:cursor-not-allowed leading-none"
+                  class="w-7 h-6 flex items-center justify-center rounded-md bg-transparent border-0 text-gray-400 hover:text-white hover:bg-white/10 cursor-pointer disabled:opacity-20 disabled:hover:bg-transparent disabled:cursor-not-allowed transition-colors"
                   title="Move down"
                   aria-label="Move card down"
                 >
@@ -468,12 +654,39 @@ onMounted(async () => {
                   </svg>
                 </button>
               </div>
+
+              <!-- Edit Icon Button (outermost right) -->
+              <button
+                type="button"
+                @click="openEditModal(card)"
+                class="shrink-0 p-2 rounded-lg text-gray-400 hover:text-white hover:bg-white/10 transition-colors cursor-pointer"
+                title="Edit flashcard"
+                aria-label="Edit flashcard"
+              >
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M15.232 5.232l3.536 3.536m-2.036-5.036a2.5 2.5 0 113.536 3.536L6.5 21.036H3v-3.572L16.732 3.732z" />
+                </svg>
+              </button>
             </div>
           </div>
         </div>
       </div>
 
       <WelcomeScreen v-else />
+
+      <!-- Shared Flashcard Edit Modal -->
+      <FlashcardEditModal
+        :card="activeModalCard"
+        :all-tags="tags"
+        @close="closeEditModal"
+        @card-updated="handleModalCardUpdated"
+        @card-parked="handleModalCardParked"
+        @card-deleted="handleModalCardDeleted"
+        @card-delete-reverted="handleModalCardDeleteReverted"
+        @tags-changed="fetchTags(true)"
+        @saving-change="handleModalSavingChange"
+        @error="(msg) => { errorMessage = msg }"
+      />
     </ClientOnly>
   </div>
 </template>

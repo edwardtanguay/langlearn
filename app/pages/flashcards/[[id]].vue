@@ -65,7 +65,7 @@ const isInitialLoading = useState('isInitialLoading', () => true)
 const activeSubTab = ref<'learn' | 'browse'>(route.query.tab === 'browse' || route.query.tab === 'manage' ? 'browse' : 'learn')
 
 // Batch Testing State & Strategies
-type StrategyId = 'most_important' | 'last_imported' | 'review_learned'
+type StrategyId = 'all' | 'last_imported' | 'most_important' | 'review_learned'
 
 interface BatchSlot {
   id: string
@@ -274,6 +274,7 @@ async function startBatchFromComplete() {
 }
 
 const strategyOptions = [
+  { id: 'all', label: 'All' },
   { id: 'last_imported', label: 'Newly imported untested' },
   { id: 'most_important', label: 'Most important unlearned' },
   { id: 'review_learned', label: 'Most important learned' }
@@ -284,6 +285,8 @@ const currentStrategyExplainer = computed(() => {
     return `Practicing flashcards tagged with "${selectedTag.value}".`
   }
   switch (selectedStrategy.value) {
+    case 'all':
+      return "Practicing all of your active flashcards regardless of status."
     case 'last_imported':
       return "Testing newly imported cards that haven't been tested yet."
     case 'most_important':

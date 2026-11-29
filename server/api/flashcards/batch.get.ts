@@ -55,6 +55,9 @@ export default defineEventHandler(async (event) => {
         }
       }
       orderBy = [{ rank: 'desc' }, { id: 'asc' }]
+    } else if (strategy === 'all') {
+      where.status = { not: 'DELETED' }
+      orderBy = [{ rank: 'desc' }, { id: 'asc' }]
     } else if (strategy === 'last_imported') {
       where.status = 'LEARNING'
       where.nextTestTime = null

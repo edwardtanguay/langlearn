@@ -50,6 +50,8 @@ export default defineEventHandler(async (event) => {
           }
         }
       }
+    } else if (strategy === 'all') {
+      strategyWhere.status = { not: 'DELETED' }
     } else if (strategy === 'last_imported') {
       strategyWhere.status = 'LEARNING'
       strategyWhere.nextTestTime = null

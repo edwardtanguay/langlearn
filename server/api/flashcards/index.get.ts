@@ -54,7 +54,10 @@ export default defineEventHandler(async (event) => {
       let orderBy: any = [{ rank: 'desc' }, { id: 'asc' }]
 
       if (!tagFilter && strategy) {
-        if (strategy === 'last_imported') {
+        if (strategy === 'all') {
+          where.status = { not: 'DELETED' }
+          orderBy = [{ rank: 'desc' }, { id: 'asc' }]
+        } else if (strategy === 'last_imported') {
           where.status = 'LEARNING'
           where.nextTestTime = null
           orderBy = [{ createdAt: 'desc' }, { id: 'asc' }]

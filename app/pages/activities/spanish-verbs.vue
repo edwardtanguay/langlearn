@@ -729,7 +729,7 @@ function highlightText(text: string): string {
       result += escapeHtml(token)
     }
   }
-  return result
+  return `<span>${result}</span>`
 }
 
 function verbMatchesSearch(v: SpanishVerb, normQuery: string): boolean {
@@ -3329,7 +3329,7 @@ onUnmounted(() => {
               class="text-sm sm:text-base font-medium cursor-pointer select-none rounded px-1.5"
               :class="revealedTranslations[currentRandomTarget.verb.verb]
                 ? 'text-gray-500 dark:text-gray-400'
-                : 'bg-gray-300/60 dark:bg-white/15 hover:bg-gray-300/80 dark:hover:bg-white/20 text-transparent'"
+                : 'bg-gray-900/8 dark:bg-white/8 hover:bg-gray-900/12 dark:hover:bg-white/12 text-transparent'"
               :title="revealedTranslations[currentRandomTarget.verb.verb] ? 'Click to hide English translation' : 'Click to reveal English translation'"
             >
               {{ currentRandomTarget.verb.translation }}
@@ -3878,7 +3878,7 @@ onUnmounted(() => {
               class="text-sm sm:text-base font-medium cursor-pointer select-none rounded px-1.5"
               :class="revealedTranslations[verb.verb]
                 ? 'text-gray-500 dark:text-gray-400'
-                : 'bg-gray-300/60 dark:bg-white/15 hover:bg-gray-300/80 dark:hover:bg-white/20 text-transparent'"
+                : 'bg-gray-900/8 dark:bg-white/8 hover:bg-gray-900/12 dark:hover:bg-white/12 text-transparent'"
               :title="revealedTranslations[verb.verb] ? 'Click to hide English translation' : 'Click to reveal English translation'"
             >
               {{ verb.translation }}
