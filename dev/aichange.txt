@@ -8,50 +8,72 @@
 		
 		
 - %%language-learning-activities
-	- x lla001
-		----------------------------------
-		## activity: scatoladilatta
-		
-		- create two images 
-			- one image of where everthing mentioned in the story takes place
-			- another image that shows the context of where Navigli is in relation to Milano and where Milano is in Italy
-		----------------------------------
-	- x lla002
-		----------------------------------
-		## main page
-		
-		- change "Worksheets for self-study, tandem meetups, and online language classes" to "Worksheets created with AI for self-study, tandem meetups, and online language classes. Use what you find here, or clone the [repo](https://github.com/edwardtanguay/language-learning-activities) and make your own.
-		
-		## README.md
-		
-		- reduce this file to about 20 lines
-			- when someone looks at it they should know exactly what to do
-			- here are the points to stress:
-				- how to use: clone, use skill like this: "/create-activity B1 Italian, a story about a German business man who visits Milano for an IT conference, use a deep Italian male voice for the audio, create a map that shows every place mentioned in the story"
-				- (provide an example for each language)
-			- mention that they need to have their own AI acocunt, mention some e.g. Claude, etc.
-				- mention that I use the "Google AI Pro" account for 21,99 euros per month
-		- keep the section "Made by" and "License"
-		----------------------------------
-	- x lla003
-		----------------------------------
-		## all activites
-		
-		- change the note on the right of "Immagin" from "clicca per ingrandire" to "drag labels to images, click to enlarge"
-			- of course write this in the language of the activity
-		----------------------------------
-	- .. lla004
-		----------------------------------
-		## all activites
-		
-		- swap the position of " Azzera le risposte " and "Reiniciar respuestas"
-			- make all activities look like that line in seryestar, where "Reiniciar respuestas" is a button on the right and "Azzera le risposte" is a link with arrow on the left
-			- and write into the skill create-activity and AGENTS.md so that this line is structured like this for all future activities
-		----------------------------------
 		
 	
 
  
  
 - %%langlearn
+	- .. langlearn01
+		----------------------------------
+		## Flashcards 
+		
+		- change "Browse" to "Manage"
+		- on manage mode
+			- reduce the list to extreme minimum: left: source langage, right: target language (that's all)
+				- the goal is to fit as many flashcards on a page vertically as possible
+				- on far right just one edit button, which basically brings up what one sees when one flips a flashcard, so the user can change anything from rank (bar) to tags to editing the fields, etc.
+				- make it look technical here, with courier font since this a "manage" site
+		
+		## Correction Journal
+		
+		- in CTRL-Click modal, allow entering any decimal number, e.g. 4.92929
+		- change he dropdown items, and what is in the dropdown before clicked from "background language color" to "text language color"
+		
+		## Verb pages
+		
+		- when hovering over the darker lines, there is a change in color between the left tense name and the "I" column, please make it all one color like the lighter rows
+		- think of something other than the blur to cover up the meaning of the word in English
+			- the blur is hard to look at
+			- and make the toggle quick, no slow fading
+		- if e.g. on Passato Prossimo, the word is so long that is splits on two lines, e.g. "abbiamo trovato", then make the cell larger so it fits in the cell
+			- you already to do this in e.g. "about to do (stare per)"
+		- CTRL-Enter
+			- should show the words for one second and then go back to blank
+			- should not show the cell the cursor is currently in
+		
+		## Pronunciation page
+		
+		- please make the French button the same style as the other buttons: not solid background but dark background with neon text and outline
+		- when clicking on the buttons, the number is replaced with a text that has a different size than the number, e.g. sometimes the number is 1,2,3 digits
+			- instead: replace it with the same "ghost loading graphic" that is the same length as the number digits so that while loading, the buttons don't resize horizontally
+		- put all buttons on one row
+			- under the buttons put the all/new/unlearned switch
+			
+		## Tags page
+		
+		- remove completely the extra line "#class 32 phrases"
+		- make the menu such that when a choice is clicked, that is all you see, please a subtle icon to go back to the menu where all are shown again
+		- if there is a pronunciation, then show it under the text in yellow and []
+		- replace the accordion-looking up/down arrow with solid up/down areas that are place to the right OUTSIDE the panel and without buttons, just the arrows to click, stacked on top of each other
+		- change the curvy color on the left side to a bar of the language color
+			- the bar is bright language color, the background is dark language color
+		- in text mode
+			- change it from blur to something else like just a light opacity bar, since the blur is hard to look at after awhile
+			- change on toggle, make it quick, no long fade, etc.
+		- remove "Click the blurred side to reveal or hide "
+		- where "#class 32 phrases" was, put a subtle menu of all languages that have cards
+			- clicking a language shows only those
+			- clicking the language again shows all
+			- if there is only one language, don't show it at all of course
+			
+		## Italian verbs page
+		
+		- when showing verbs for buttons Regular 1, Regular 2, Regular 3
+			- always list in this order -are, -ere, -ire
+			
+			
+			
+			
+		----------------------------------
 		

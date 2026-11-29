@@ -19,6 +19,7 @@ export default defineEventHandler(async (event) => {
   const user = await requireAuth(event)
   const query = getQuery(event)
   const strategy = (query.strategy as string) || 'last_imported'
+  const tagParam = ((query.tag as string) || '').trim()
 
   try {
     const dbUser = (await prisma.user.findUnique({
@@ -40,22 +41,22 @@ export default defineEventHandler(async (event) => {
       ownerId: dbUser.id
     }
 
-    if (strategy === 'last_imported') {
+    if (tagParam) {
+      strategyWhere.status = { not: 'DELETED' }
+      strategyWhere.tags = {
+        some: {
+          tag: {
+            abbreviation: tagParam
+          }
+        }
+      }
+    } else if (strategy === 'last_imported') {
       strategyWhere.status = 'LEARNING'
       strategyWhere.nextTestTime = null
     } else if (strategy === 'most_important') {
       strategyWhere.status = 'LEARNING'
     } else if (strategy === 'review_learned') {
       strategyWhere.status = 'LEARNED'
-    } else if (strategy === 'phrases_a_de') {
-      strategyWhere.status = { not: 'DELETED' }
-      strategyWhere.tags = {
-        some: {
-          tag: {
-            abbreviation: { in: ['à', 'de'] }
-          }
-        }
-      }
     } else {
       strategyWhere.status = 'LEARNING'
     }

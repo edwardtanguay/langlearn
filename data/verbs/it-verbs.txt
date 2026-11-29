@@ -1,5 +1,5 @@
 - verbs
-	- essere (irregular)
+	- essere (irregular) = to be
 		- sono, sei, è, siamo, siete, sono
 		- ero, eri, era, eravamo, eravate, erano
 		- sono stato, sei stato, è stato, siamo stati, siete stati, sono stati
@@ -10,7 +10,7 @@
 		- fossi, fossi, fosse, fossimo, foste, fossero
 		- *, sii, sia, siamo, siate, siano
 		- essendo, stato
-	- avere (irregular)
+	- avere (irregular) = to have
 		- ho, hai, ha, abbiamo, avete, hanno
 		- avevo, avevi, aveva, avevamo, avevate, avevano
 		- ho avuto, hai avuto, ha avuto, abbiamo avuto, avete avuto, hanno avuto
@@ -21,7 +21,7 @@
 		- avessi, avessi, avesse, avessimo, aveste, avessero
 		- *, abbi, abbia, abbiamo, abbiate, abbiano
 		- avendo, avuto
-	- fare (irregular)
+	- fare (irregular) = to do, to make
 		- faccio, fai, fa, facciamo, fate, fanno
 		- facevo, facevi, faceva, facevamo, facevate, facevano
 		- ho fatto, hai fatto, ha fatto, abbiamo fatto, avete fatto, hanno fatto
@@ -32,7 +32,7 @@
 		- facessi, facessi, facesse, facessimo, faceste, facessero
 		- *, fai, faccia, facciamo, fate, facciano
 		- facendo, fatto
-	- andare (irregular)
+	- andare (irregular) = to go
 		- vado, vai, va, andiamo, andate, vanno
 		- andavo, andavi, andava, andavamo, andavate, andavano
 		- sono andato, sei andato, è andato, siamo andati, siete andati, sono andati
@@ -43,7 +43,7 @@
 		- andassi, andassi, andasse, andassimo, andaste, andassero
 		- *, vai, vada, andiamo, andate, vadano
 		- andando, andato
-	- stare (irregular)
+	- stare (irregular) = to stay, to be
 		- sto, stai, sta, stiamo, state, stanno
 		- stavo, stavi, stava, stavamo, stavate, stavano
 		- sono stato, sei stato, è stato, siamo stati, siete stati, sono stati
@@ -54,7 +54,7 @@
 		- stessi, stessi, stesse, stessimo, steste, stessero
 		- *, stai, stia, stiamo, state, stiano
 		- stando, stato
-	- dare (irregular)
+	- dare (irregular) = to give
 		- do, dai, dà, diamo, date, danno
 		- davo, davi, dava, davamo, davate, davano
 		- ho dato, hai dato, ha dato, abbiamo dato, avete dato, hanno dato
@@ -65,7 +65,7 @@
 		- dessi, dessi, desse, dessimo, deste, dessero
 		- *, dai, dia, diamo, date, diano
 		- dando, dato
-	- dire (irregular)
+	- dire (irregular) = to say, to tell
 		- dico, dici, dice, diciamo, dite, dicono
 		- dicevo, dicevi, diceva, dicevamo, dicevate, dicevano
 		- ho detto, hai detto, ha detto, abbiamo detto, avete detto, hanno detto
@@ -76,7 +76,7 @@
 		- dicessi, dicessi, dicesse, dicessimo, diceste, dicessero
 		- *, di', dica, diciamo, dite, dicano
 		- dicendo, detto
-	- potere (irregular)
+	- potere (irregular) = to be able to, can
 		- posso, puoi, può, possiamo, potete, possono
 		- potevo, potevi, poteva, potevamo, potevate, potevano
 		- ho potuto, hai potuto, ha potuto, abbiamo potuto, avete potuto, hanno potuto
@@ -87,7 +87,7 @@
 		- potessi, potessi, potesse, potessimo, poteste, potessero
 		- *, *, *, *, *, *
 		- potendo, potuto
-	- volere (irregular)
+	- volere (irregular) = to want
 		- voglio, vuoi, vuole, vogliamo, volete, vogliono
 		- volevo, volevi, voleva, volevamo, volevate, volevano
 		- ho voluto, hai voluto, ha voluto, abbiamo voluto, avete voluto, hanno voluto
@@ -98,7 +98,7 @@
 		- volessi, volessi, volesse, volessimo, voleste, volessero
 		- *, vogli, voglia, vogliamo, vogliate, vogliano
 		- volendo, voluto
-	- dovere (irregular)
+	- dovere (irregular) = to have to, must
 		- devo, devi, deve, dobbiamo, dovete, devono
 		- dovevo, dovevi, doveva, dovevamo, dovevate, dovevano
 		- ho dovuto, hai dovuto, ha dovuto, abbiamo dovuto, avete dovuto, hanno dovuto
@@ -109,7 +109,7 @@
 		- dovessi, dovessi, dovesse, dovessimo, doveste, dovessero
 		- *, *, *, *, *, *
 		- dovendo, dovuto
-	- sapere (irregular)
+	- sapere (irregular) = to know (a fact), to know how to
 		- so, sai, sa, sappiamo, sapete, sanno
 		- sapevo, sapevi, sapeva, sapevamo, sapevate, sapevano
 		- ho saputo, hai saputo, ha saputo, abbiamo saputo, avete saputo, hanno saputo
@@ -120,7 +120,7 @@
 		- sapessi, sapessi, sapesse, sapessimo, sapeste, sapessero
 		- *, sappi, sappia, sappiamo, sappiate, sappiano
 		- sapendo, saputo
-	- venire (irregular)
+	- venire (irregular) = to come
 		- vengo, vieni, viene, veniamo, venite, vengono
 		- venivo, venivi, veniva, venivamo, venivate, venivano
 		- sono venuto, sei venuto, è venuto, siamo venuti, siete venuti, sono venuti
@@ -131,7 +131,7 @@
 		- venissi, venissi, venisse, venissimo, veniste, venissero
 		- *, vieni, venga, veniamo, venite, vengano
 		- venendo, venuto
-	- vedere (irregular)
+	- vedere (irregular) = to see
 		- vedo, vedi, vede, vediamo, vedete, vedono
 		- vedevo, vedevi, vedeva, vedevamo, vedevate, vedevano
 		- ho visto, hai visto, ha visto, abbiamo visto, avete visto, hanno visto
@@ -142,7 +142,7 @@
 		- vedessi, vedessi, vedesse, vedessimo, vedeste, vedessero
 		- *, vedi, veda, vediamo, vedete, vedano
 		- vedendo, visto
-	- prendere (irregular)
+	- prendere (irregular) = to take
 		- prendo, prendi, prende, prendiamo, prendete, prendono
 		- prendevo, prendevi, prendeva, prendevamo, prendevate, prendevano
 		- ho preso, hai preso, ha preso, abbiamo preso, avete preso, hanno preso
@@ -153,7 +153,7 @@
 		- prendessi, prendessi, prendesse, prendessimo, prendeste, prendessero
 		- *, prendi, prenda, prendiamo, prendete, prendano
 		- prendendo, preso
-	- parlare (regular)
+	- parlare (regular) = to speak, to talk
 		- parlo, parli, parla, parliamo, parlate, parlano
 		- parlavo, parlavi, parlava, parlavamo, parlavate, parlavano
 		- ho parlato, hai parlato, ha parlato, abbiamo parlato, avete parlato, hanno parlato
@@ -164,7 +164,7 @@
 		- parlassi, parlassi, parlasse, parlassimo, parlaste, parlassero
 		- *, parla, parli, parliamo, parlate, parlino
 		- parlando, parlato
-	- mangiare (regular)
+	- mangiare (regular) = to eat
 		- mangio, mangi, mangia, mangiamo, mangiate, mangiano
 		- mangiavo, mangiavi, mangiava, mangiavamo, mangiavate, mangiavano
 		- ho mangiato, hai mangiato, ha mangiato, abbiamo mangiato, avete mangiato, hanno mangiato
@@ -175,7 +175,7 @@
 		- mangiassi, mangiassi, mangiasse, mangiassimo, mangiaste, mangiassero
 		- *, mangia, mangi, mangiamo, mangiate, mangino
 		- mangiando, mangiato
-	- bere (irregular)
+	- bere (irregular) = to drink
 		- bevo, bevi, beve, beviamo, bevete, bevono
 		- bevevo, bevevi, beveva, bevevamo, bevevate, bevevano
 		- ho bevuto, hai bevuto, ha bevuto, abbiamo bevuto, avete bevuto, hanno bevuto
@@ -186,7 +186,7 @@
 		- bevessi, bevessi, bevesse, bevessimo, beveste, bevessero
 		- *, bevi, beva, beviamo, bevete, bevano
 		- bevendo, bevuto
-	- uscire (irregular)
+	- uscire (irregular) = to go out
 		- esco, esci, esce, usciamo, uscite, escono
 		- uscivo, uscivi, usciva, uscivamo, uscivate, uscivano
 		- sono uscito, sei uscito, è uscito, siamo usciti, siete usciti, sono usciti
@@ -197,7 +197,7 @@
 		- uscissi, uscissi, uscisse, uscissimo, usciste, uscissero
 		- *, esci, esca, usciamo, uscite, escano
 		- uscendo, uscito
-	- capire (regular)
+	- capire (regular) = to understand
 		- capisco, capisci, capisce, capiamo, capite, capiscono
 		- capivo, capivi, capiva, capivamo, capivate, capivano
 		- ho capito, hai capito, ha capito, abbiamo capito, avete capito, hanno capito
@@ -208,7 +208,7 @@
 		- capissi, capissi, capisse, capissimo, capiste, capissero
 		- *, capisci, capisca, capiamo, capite, capiscano
 		- capendo, capito
-	- trovare (regular)
+	- trovare (regular) = to find
 		- trovo, trovi, trova, troviamo, trovate, trovano
 		- trovavo, trovavi, trovava, trovavamo, trovavate, trovavano
 		- ho trovato, hai trovato, ha trovato, abbiamo trovato, avete trovato, hanno trovato
@@ -219,7 +219,7 @@
 		- trovassi, trovassi, trovasse, trovassimo, trovaste, trovassero
 		- *, trova, trovi, troviamo, trovate, trovino
 		- trovando, trovato
-	- pensare (regular)
+	- pensare (regular) = to think
 		- penso, pensi, pensa, pensiamo, pensate, pensano
 		- pensavo, pensavi, pensava, pensavamo, pensavate, pensavano
 		- ho pensato, hai pensato, ha pensato, abbiamo pensato, avete pensato, hanno pensato
@@ -230,7 +230,7 @@
 		- pensassi, pensassi, pensasse, pensassimo, pensaste, pensassero
 		- *, pensa, pensi, pensiamo, pensate, pensino
 		- pensando, pensato
-	- conoscere (irregular)
+	- conoscere (irregular) = to know (a person), to meet
 		- conosco, conosci, conosce, conosciamo, conoscete, conoscono
 		- conoscevo, conoscevi, conosceva, conoscevamo, conoscevavate, conoscevano
 		- ho conosciuto, hai conosciuto, ha conosciuto, abbiamo conosciuto, avete conosciuto, hanno conosciuto
@@ -241,7 +241,7 @@
 		- conoscessi, conoscessi, conoscesse, conoscessimo, conosceste, conoscessero
 		- *, conosci, conosca, conosciamo, conoscete, conoscano
 		- conoscendo, conosciuto
-	- rimanere (irregular)
+	- rimanere (irregular) = to remain, to stay
 		- rimango, rimani, rimane, rimaniamo, rimanete, rimangono
 		- rimanevo, rimanevi, rimaneva, rimanevamo, rimanevate, rimanevano
 		- sono rimasto, sei rimasto, è rimasto, siamo rimasti, siete rimasti, sono rimasti
@@ -252,7 +252,7 @@
 		- rimanessi, rimanessi, rimanesse, rimanessimo, rimaneste, rimanessero
 		- *, rimani, rimanga, rimaniamo, rimanete, rimangano
 		- rimanendo, rimasto
-	- chiedere (irregular)
+	- chiedere (irregular) = to ask
 		- chiedo, chiedi, chiede, chiediamo, chiedete, chiedono
 		- chiedevo, chiedevi, chiedeva, chiedevamo, chiedevate, chiedevano
 		- ho chiesto, hai chiesto, ha chiesto, abbiamo chiesto, avete chiesto, hanno chiesto
@@ -263,7 +263,7 @@
 		- chiedessi, chiedessi, chiedesse, chiedessimo, chiedeste, chiedessero
 		- *, chiedi, chieda, chiediamo, chiedete, chiedano
 		- chiedendo, chiesto
-	- cercare (regular)
+	- cercare (regular) = to look for, to search
 		- cerco, cerchi, cerca, cerchiamo, cercate, cercano
 		- cercavo, cercavi, cercava, cercavamo, cercavate, cercavano
 		- ho cercato, hai cercato, ha cercato, abbiamo cercato, avete cercato, hanno cercato
@@ -274,7 +274,7 @@
 		- cercassi, cercassi, cercasse, cercassimo, cercaste, cercassero
 		- *, cerca, cerchi, cerchiamo, cercate, cerchino
 		- cercando, cercato
-	- mettere (irregular)
+	- mettere (irregular) = to put
 		- metto, metti, mette, mettiamo, mettete, mettono
 		- mettevo, mettevi, metteva, mettevamo, mettevate, mettevano
 		- ho messo, hai messo, ha messo, abbiamo messo, avete messo, hanno messo
@@ -285,7 +285,7 @@
 		- mettessi, mettessi, mettesse, mettessimo, metteste, mettessero
 		- *, metti, metta, mettiamo, mettete, mettano
 		- mettendo, messo
-	- portare (regular)
+	- portare (regular) = to bring, to carry
 		- porto, porti, porta, portiamo, portate, portano
 		- portavo, portavi, portava, portavamo, portavate, portavano
 		- ho portato, hai portato, ha portato, abbiamo portato, avete portato, hanno portato
@@ -296,7 +296,7 @@
 		- portassi, portassi, portasse, portassimo, portaste, portassero
 		- *, porta, porti, portiamo, portate, portino
 		- portando, portato
-	- arrivare (regular)
+	- arrivare (regular) = to arrive
 		- arrivo, arrivi, arriva, arriviamo, arrivate, arrivano
 		- arrivavo, arrivavi, arrivava, arrivavamo, arrivavate, arrivavano
 		- sono arrivato, sei arrivato, è arrivato, siamo arrivati, siete arrivati, sono arrivati
@@ -307,7 +307,7 @@
 		- arrivassi, arrivassi, arrivasse, arrivassimo, arrivaste, arrivassero
 		- *, arriva, arrivi, arriviamo, arrivate, arrivino
 		- arrivando, arrivato
-	- passare (regular)
+	- passare (regular) = to pass, to spend (time)
 		- passo, passi, passa, passiamo, passate, passano
 		- passavo, passavi, passava, passavamo, passavate, passavano
 		- sono passato, sei passato, è passato, siamo passati, siete passati, sono passati
@@ -318,7 +318,7 @@
 		- passassi, passassi, passasse, passassimo, passaste, passassero
 		- *, passa, passi, passiamo, passate, passino
 		- passando, passato
-	- credere (regular)
+	- credere (regular) = to believe
 		- credo, credi, crede, crediamo, credete, credono
 		- credevo, credevi, credeva, credevamo, credevate, credevano
 		- ho creduto, hai creduto, ha creduto, abbiamo creduto, avete creduto, hanno creduto
@@ -329,7 +329,7 @@
 		- credessi, credessi, credesse, credessimo, credeste, credessero
 		- *, credi, creda, crediamo, credete, credano
 		- credendo, creduto
-	- sentire (regular)
+	- sentire (regular) = to hear, to feel
 		- sento, senti, sente, sentiamo, sentite, sentono
 		- sentivo, sentivi, sentiva, sentivamo, sentivate, sentivano
 		- ho sentito, hai sentito, ha sentito, abbiamo sentito, avete sentito, hanno sentito
@@ -340,7 +340,7 @@
 		- sentissi, sentissi, sentisse, sentissimo, sentiste, sentissero
 		- *, senti, senta, sentiamo, sentite, sentano
 		- sentendo, sentito
-	- lasciare (regular)
+	- lasciare (regular) = to leave, to let
 		- lascio, lasci, lascia, lasciamo, lasciate, lasciano
 		- lasciavo, lasciavi, lasciava, lasciavamo, lasciavate, lasciavano
 		- ho lasciato, hai lasciato, ha lasciato, abbiamo lasciato, avete lasciato, hanno lasciato
@@ -351,7 +351,7 @@
 		- lasciassi, lasciassi, lasciasse, lasciassimo, lasciaste, lasciassero
 		- *, lascia, lasci, lasciamo, lasciate, lascino
 		- lasciando, lasciato
-	- tornare (regular)
+	- tornare (regular) = to return, to come back
 		- torno, torni, torna, torniamo, tornate, tornano
 		- tornavo, tornavi, tornava, tornavamo, tornavate, tornavano
 		- sono tornato, sei tornato, è tornato, siamo tornati, siete tornati, sono tornati
@@ -362,7 +362,7 @@
 		- tornassi, tornassi, tornasse, tornassimo, tornaste, tornassero
 		- *, torna, torni, torniamo, tornate, tornino
 		- tornando, tornato
-	- sembrare (regular)
+	- sembrare (regular) = to seem
 		- sembro, sembri, sembra, sembriamo, sembrate, sembrano
 		- sembravo, sembravi, sembrava, sembravamo, sembravate, sembravano
 		- sono sembrato, sei sembrato, è sembrato, siamo sembrati, siete sembrati, sono sembrati
@@ -373,7 +373,7 @@
 		- sembrassi, sembrassi, sembrasse, sembrassimo, sembraste, sembrassero
 		- *, sembra, sembri, sembriamo, sembrate, sembrino
 		- sembrando, sembrato
-	- tenere (irregular)
+	- tenere (irregular) = to hold, to keep
 		- tengo, tieni, tiene, teniamo, tenete, tengono
 		- tenevo, tenevi, teneva, tenevamo, tenevate, tenevano
 		- ho tenuto, hai tenuto, ha tenuto, abbiamo tenuto, avete tenuto, hanno tenuto
@@ -384,7 +384,7 @@
 		- tenessi, tenessi, tenesse, tenessimo, teneste, tenessero
 		- *, tieni, tenga, teniamo, tenete, tengano
 		- tenendo, tenuto
-	- chiamare (regular)
+	- chiamare (regular) = to call
 		- chiamo, chiami, chiama, chiamiamo, chiamate, chiamano
 		- chiamavo, chiamavi, chiamava, chiamavamo, chiamavate, chiamavano
 		- ho chiamato, hai chiamato, ha chiamato, abbiamo chiamato, avete chiamato, hanno chiamato
@@ -395,7 +395,7 @@
 		- chiamassi, chiamassi, chiamasse, chiamassimo, chiamaste, chiamassero
 		- *, chiama, chiami, chiamiamo, chiamate, chiamino
 		- chiamando, chiamato
-	- vivere (irregular)
+	- vivere (irregular) = to live
 		- vivo, vivi, vive, viviamo, vivete, vivono
 		- vivevo, vivevi, viveva, vivevamo, vivevate, vivevano
 		- ho vissuto, hai vissuto, ha vissuto, abbiamo vissuto, avete vissuto, hanno vissuto
@@ -406,7 +406,7 @@
 		- vivessi, vivessi, vivesse, vivessimo, viveste, vivessero
 		- *, vivi, viva, viviamo, vivete, vivano
 		- vivendo, vissuto
-	- guardare (regular)
+	- guardare (regular) = to look at, to watch
 		- guardo, guardi, guarda, guardiamo, guardate, guardano
 		- guardavo, guardavi, guardava, guardavamo, guardavate, guardavano
 		- ho guardato, hai guardato, ha guardato, abbiamo guardato, avete guardato, hanno guardato
@@ -417,7 +417,7 @@
 		- guardassi, guardassi, guardasse, guardassimo, guardaste, guardassero
 		- *, guarda, guardi, guardiamo, guardate, guardino
 		- guardando, guardato
-	- scrivere (irregular)
+	- scrivere (irregular) = to write
 		- scrivo, scrivi, scrive, scriviamo, scrivete, scrivono
 		- scrivevo, scrivevi, scriveva, scrivevamo, scrivevate, scrivevano
 		- ho scritto, hai scritto, ha scritto, abbiamo scritto, avete scritto, hanno scritto
@@ -428,7 +428,7 @@
 		- scrivessi, scrivessi, scrivesse, scrivessimo, scriveste, scrivessero
 		- *, scrivi, scriva, scriviamo, scrivete, scrivano
 		- scrivendo, scritto
-	- leggere (irregular)
+	- leggere (irregular) = to read
 		- leggo, leggi, legge, leggiamo, leggete, leggono
 		- leggevo, leggevi, leggeva, leggevamo, leggevate, leggevano
 		- ho letto, hai letto, ha letto, abbiamo letto, avete letto, hanno letto
@@ -439,7 +439,7 @@
 		- leggessi, leggessi, leggesse, leggessimo, leggeste, leggessero
 		- *, leggi, legga, leggiamo, leggete, leggano
 		- leggendo, letto
-	- aprire (irregular)
+	- aprire (irregular) = to open
 		- apro, apri, apre, apriamo, aprite, aprono
 		- aprivo, aprivi, apriva, aprivamo, aprivate, aprivano
 		- ho aperto, hai aperto, ha aperto, abbiamo aperto, avete aperto, hanno aperto
@@ -450,7 +450,7 @@
 		- aprissi, aprissi, aprisse, aprissimo, apriste, aprissero
 		- *, apri, apra, apriamo, aprite, aprano
 		- aprendo, aperto
-	- chiudere (irregular)
+	- chiudere (irregular) = to close
 		- chiudo, chiudi, chiude, chiudiamo, chiudete, chiudono
 		- chiudevo, chiudevi, chiudeva, chiudevamo, chiudevate, chiudevano
 		- ho chiuso, hai chiuso, ha chiuso, abbiamo chiuso, avete chiuso, hanno chiuso
@@ -461,7 +461,7 @@
 		- chiudessi, chiudessi, chiudesse, chiudessimo, chiudeste, chiudessero
 		- *, chiudi, chiuda, chiudiamo, chiudete, chiudano
 		- chiudendo, chiuso
-	- cominciare (regular)
+	- cominciare (regular) = to begin, to start
 		- comincio, cominci, comincia, cominciamo, cominciate, cominciano
 		- cominciavo, cominciavi, cominciava, cominciavamo, cominciavate, cominciavano
 		- ho cominciato, hai cominciato, ha cominciato, abbiamo cominciato, avete cominciato, hanno cominciato
@@ -472,7 +472,7 @@
 		- cominciassi, cominciassi, cominciasse, cominciassimo, cominciaste, cominciassero
 		- *, comincia, cominci, cominciamo, cominciate, comincino
 		- cominciando, cominciato
-	- finire (regular)
+	- finire (regular) = to finish, to end
 		- finisco, finisci, finisce, finiamo, finite, finiscono
 		- finivo, finivi, finiva, finivamo, finivate, finivano
 		- ho finito, hai finito, ha finito, abbiamo finito, avete finito, hanno finito
@@ -483,7 +483,7 @@
 		- finissi, finissi, finisse, finissimo, finiste, finissero
 		- *, finisci, finisca, finiamo, finite, finiscano
 		- finendo, finito
-	- lavorare (regular)
+	- lavorare (regular) = to work
 		- lavoro, lavori, lavora, lavoriamo, lavorate, lavorano
 		- lavoravo, lavoravi, lavorava, lavoravamo, lavoravate, lavoravano
 		- ho lavorato, hai lavorato, ha lavorato, abbiamo lavorato, avete lavorato, hanno lavorato
@@ -494,7 +494,7 @@
 		- lavorassi, lavorassi, lavorasse, lavorassimo, lavoraste, lavorassero
 		- *, lavora, lavori, lavoriamo, lavorate, lavorino
 		- lavorando, lavorato
-	- studiare (regular)
+	- studiare (regular) = to study
 		- studio, studi, studia, studiamo, studiate, studiano
 		- studiavo, studiavi, studiava, studiavamo, studiavate, studiavano
 		- ho studiato, hai studiato, ha studiato, abbiamo studiato, avete studiato, hanno studiato
@@ -505,7 +505,7 @@
 		- studiassi, studiassi, studiasse, studiassimo, studiaste, studiassero
 		- *, studia, studi, studiamo, studiate, studino
 		- studiando, studiato
-	- imparare (regular)
+	- imparare (regular) = to learn
 		- imparo, impari, impara, impariamo, imparate, imparano
 		- imparavo, imparavi, imparava, imparavamo, imparavate, imparavano
 		- ho imparato, hai imparato, ha imparato, abbiamo imparato, avete imparato, hanno imparato
@@ -516,7 +516,7 @@
 		- imparassi, imparassi, imparasse, imparassimo, imparaste, imparassero
 		- *, impara, impari, impariamo, imparate, imparino
 		- imparando, imparato
-	- ricordare (regular)
+	- ricordare (regular) = to remember
 		- ricordo, ricordi, ricorda, ricordiamo, ricordate, ricordano
 		- ricordavo, ricordavi, ricordava, ricordavamo, ricordavate, ricordavano
 		- ho ricordato, hai ricordato, ha ricordato, abbiamo ricordato, avete ricordato, hanno ricordato
@@ -527,7 +527,7 @@
 		- ricordassi, ricordassi, ricordasse, ricordassimo, ricordaste, ricordassero
 		- *, ricorda, ricordi, ricordiamo, ricordate, ricordino
 		- ricordando, ricordato
-	- dimenticare (regular)
+	- dimenticare (regular) = to forget
 		- dimentico, dimentichi, dimentica, dimentichiamo, dimenticate, dimenticano
 		- dimenticavo, dimenticavi, dimenticava, dimenticavamo, dimenticavate, dimenticavano
 		- ho dimenticato, hai dimenticato, ha dimenticato, abbiamo dimenticato, avete dimenticato, hanno dimenticato
@@ -538,7 +538,7 @@
 		- dimenticassi, dimenticassi, dimenticasse, dimenticassimo, dimenticaste, dimenticassero
 		- *, dimentica, dimentichi, dimentichiamo, dimenticate, dimentichino
 		- dimenticando, dimenticato
-	- aspettare (regular)
+	- aspettare (regular) = to wait for
 		- aspetto, aspetti, aspetta, aspettiamo, aspettate, aspettano
 		- aspettavo, aspettavi, aspettava, aspettavamo, aspettavate, aspettavano
 		- ho aspettato, hai aspettato, ha aspettato, abbiamo aspettato, avete aspettato, hanno aspettato
@@ -549,7 +549,7 @@
 		- aspettassi, aspettassi, aspettasse, aspettassimo, aspettaste, aspettassero
 		- *, aspetta, aspetti, aspettiamo, aspettate, aspettino
 		- aspettando, aspettato
-	- usare (regular)
+	- usare (regular) = to use
 		- uso, usi, usa, usiamo, usate, usano
 		- usavo, usavi, usava, usavamo, usavate, usavano
 		- ho usato, hai usato, ha usato, abbiamo usato, avete usato, hanno usato
@@ -560,7 +560,7 @@
 		- usassi, usassi, usasse, usassimo, usaste, usassero
 		- *, usa, usi, usiamo, usate, usino
 		- usando, usato
-	- comprare (regular)
+	- comprare (regular) = to buy
 		- compro, compri, compra, compriamo, comprate, comprano
 		- compravo, compravi, comprava, compravamo, compravate, compravano
 		- ho comprato, hai comprato, ha comprato, abbiamo comprato, avete comprato, hanno comprato
@@ -571,7 +571,7 @@
 		- comprassi, comprassi, comprasse, comprassimo, compraste, comprassero
 		- *, compra, compri, compriamo, comprate, comprino
 		- comprando, comprato
-	- vendere (regular)
+	- vendere (regular) = to sell
 		- vendo, vendi, vende, vendiamo, vendete, vendono
 		- vendevo, vendevi, vendeva, vendevamo, vendevate, vendevano
 		- ho venduto, hai venduto, ha venduto, abbiamo venduto, avete venduto, hanno venduto
@@ -582,7 +582,7 @@
 		- vendessi, vendessi, vendesse, vendessimo, vendeste, vendessero
 		- *, vendi, venda, vendiamo, vendete, vendano
 		- vendendo, venduto
-	- pagare (regular)
+	- pagare (regular) = to pay
 		- pago, paghi, paga, paghiamo, pagate, pagano
 		- pagavo, pagavi, pagava, pagavamo, pagavate, pagavano
 		- ho pagato, hai pagato, ha pagato, abbiamo pagato, avete pagato, hanno pagato
@@ -593,7 +593,7 @@
 		- pagassi, pagassi, pagasse, pagassimo, pagaste, pagassero
 		- *, paga, paghi, paghiamo, pagate, paghino
 		- pagando, pagato
-	- aiutare (regular)
+	- aiutare (regular) = to help
 		- aiuto, aiuti, aiuta, aiutiamo, aiutate, aiutano
 		- aiutavo, aiutavi, aiutava, aiutavamo, aiutavate, aiutavano
 		- ho aiutato, hai aiutato, ha aiutato, abbiamo aiutato, avete aiutato, hanno aiutato
@@ -604,7 +604,7 @@
 		- aiutassi, aiutassi, aiutasse, aiutassimo, aiutaste, aiutassero
 		- *, aiuta, aiuti, aiutiamo, aiutate, aiutino
 		- aiutando, aiutato
-	- giocare (regular)
+	- giocare (regular) = to play
 		- gioco, giochi, gioca, giochiamo, giocate, giocano
 		- giocavo, giocavi, giocava, giocavamo, giocavate, giocavano
 		- ho giocato, hai giocato, ha giocato, abbiamo giocato, avete giocato, hanno giocato
@@ -615,7 +615,7 @@
 		- giocassi, giocassi, giocasse, giocassimo, giocaste, giocassero
 		- *, gioca, giochi, giochiamo, giocate, giochino
 		- giocando, giocato
-	- dormire (regular)
+	- dormire (regular) = to sleep
 		- dormo, dormi, dorme, dormiamo, dormite, dormono
 		- dormivo, dormivi, dormiva, dormivamo, dormivate, dormivano
 		- ho dormito, hai dormito, ha dormito, abbiamo dormito, avete dormito, hanno dormito
@@ -626,7 +626,7 @@
 		- dormissi, dormissi, dormisse, dormissimo, dormiste, dormissero
 		- *, dormi, dorma, dormiamo, dormite, dormano
 		- dormendo, dormito
-	- partire (regular)
+	- partire (regular) = to leave, to depart
 		- parto, parti, parte, partiamo, partite, partono
 		- partivo, partivi, partiva, partivamo, partivate, partivano
 		- sono partito, sei partito, è partito, siamo partiti, siete partiti, sono partiti
@@ -637,7 +637,7 @@
 		- partissi, partissi, partisse, partissimo, partiste, partissero
 		- *, parti, parta, partiamo, partite, partano
 		- partendo, partito
-	- entrare (regular)
+	- entrare (regular) = to enter
 		- entro, entri, entra, entriamo, entrate, entrano
 		- entravo, entravi, entrava, entravamo, entravate, entravano
 		- sono entrato, sei entrato, è entrato, siamo entrati, siete entrati, sono entrati
@@ -648,7 +648,7 @@
 		- entrassi, entrassi, entrasse, entrassimo, entraste, entrassero
 		- *, entra, entri, entriamo, entrate, entrino
 		- entrando, entrato
-	- cadere (irregular)
+	- cadere (irregular) = to fall
 		- cado, cadi, cade, cadiamo, cadete, cadono
 		- cadevo, cadevi, cadeva, cadevamo, cadevate, cadevano
 		- sono caduto, sei caduto, è caduto, siamo caduti, siete caduti, sono caduti
@@ -659,7 +659,7 @@
 		- cadessi, cadessi, cadesse, cadessimo, cadeste, cadessero
 		- *, cadi, cada, cadiamo, cadete, cadano
 		- cadendo, caduto
-	- correre (irregular)
+	- correre (irregular) = to run
 		- corro, corri, corre, corriamo, correte, corrono
 		- correvo, correvi, correva, correvamo, correvate, correvano
 		- ho corso, hai corso, ha corso, abbiamo corso, avete corso, hanno corso
@@ -670,7 +670,7 @@
 		- corressi, corressi, corresse, corressimo, correste, corressero
 		- *, corri, corra, corriamo, correte, corrano
 		- correndo, corso
-	- scegliere (irregular)
+	- scegliere (irregular) = to choose
 		- scelgo, scegli, sceglie, scegliamo, scegliete, scelgono
 		- sceglievo, sceglievi, sceglieva, sceglievamo, sceglievate, sceglievano
 		- ho scelto, hai scelto, ha scelto, abbiamo scelto, avete scelto, hanno scelto
@@ -681,7 +681,7 @@
 		- scegliessi, scegliessi, scegliesse, scegliessimo, sceglieste, scegliessero
 		- *, scegli, scelga, scegliamo, scegliete, scelgano
 		- scegliendo, scelto
-	- decidere (irregular)
+	- decidere (irregular) = to decide
 		- decido, decidi, decide, decidiamo, decidete, decidono
 		- decidevo, decidevi, decideva, decidevamo, decidevate, decidevano
 		- ho deciso, hai deciso, ha deciso, abbiamo deciso, avete deciso, hanno deciso
@@ -692,7 +692,7 @@
 		- decidessi, decidessi, decidesse, decidessimo, decideste, decidessero
 		- *, decidi, decida, decidiamo, decidete, decidano
 		- decidendo, deciso
-	- rispondere (irregular)
+	- rispondere (irregular) = to answer, to reply
 		- rispondo, rispondi, risponde, rispondiamo, rispondete, rispondono
 		- rispondevo, rispondevi, rispondeva, rispondevamo, rispondevate, rispondevano
 		- ho risposto, hai risposto, ha risposto, abbiamo risposto, avete risposto, hanno risposto
@@ -703,7 +703,7 @@
 		- rispondessi, rispondessi, rispondesse, rispondessimo, rispondeste, rispondessero
 		- *, rispondi, risponda, rispondiamo, rispondete, rispondano
 		- rispondendo, risposto
-	- spiegare (regular)
+	- spiegare (regular) = to explain
 		- spiego, spieghi, spiega, spieghiamo, spiegate, spiegano
 		- spiegavo, spiegavi, spiegava, spiegavamo, spiegavate, spiegavano
 		- ho spiegato, hai spiegato, ha spiegato, abbiamo spiegato, avete spiegato, hanno spiegato
@@ -714,7 +714,7 @@
 		- spiegassi, spiegassi, spiegasse, spiegassimo, spiegaste, spiegassero
 		- *, spiega, spieghi, spieghiamo, spiegate, spieghino
 		- spiegando, spiegato
-	- provare (regular)
+	- provare (regular) = to try, to try on
 		- provo, provi, prova, proviamo, provate, provano
 		- provavo, provavi, provava, provavamo, provavate, provavano
 		- ho provato, hai provato, ha provato, abbiamo provato, avete provato, hanno provato
@@ -725,7 +725,7 @@
 		- provassi, provassi, provasse, provassimo, provaste, provassero
 		- *, prova, provi, proviamo, provate, provino
 		- provando, provato
-	- cambiare (regular)
+	- cambiare (regular) = to change
 		- cambio, cambi, cambia, cambiamo, cambiate, cambiano
 		- cambiavo, cambiavi, cambiava, cambiavamo, cambiavate, cambiavano
 		- ho cambiato, hai cambiato, ha cambiato, abbiamo cambiato, avete cambiato, hanno cambiato
@@ -736,7 +736,7 @@
 		- cambiassi, cambiassi, cambiasse, cambiassimo, cambiaste, cambiassero
 		- *, cambia, cambi, cambiamo, cambiate, cambino
 		- cambiando, cambiato
-	- offrire (irregular)
+	- offrire (irregular) = to offer
 		- offro, offri, offre, offriamo, offrite, offrono
 		- offrivo, offrivi, offriva, offrivamo, offrivate, offrivano
 		- ho offerto, hai offerto, ha offerto, abbiamo offerto, avete offerto, hanno offerto
@@ -747,7 +747,7 @@
 		- offrissi, offrissi, offrisse, offrissimo, offriste, offrissero
 		- *, offri, offra, offriamo, offrite, offrano
 		- offrendo, offerto
-	- perdere (irregular)
+	- perdere (irregular) = to lose
 		- perdo, perdi, perde, perdiamo, perdete, perdono
 		- perdevo, perdevi, perdeva, perdevamo, perdevate, perdevano
 		- ho perso, hai perso, ha perso, abbiamo perso, avete perso, hanno perso
@@ -758,7 +758,7 @@
 		- perdessi, perdessi, perdesse, perdessimo, perdeste, perdessero
 		- *, perdi, perda, perdiamo, perdete, perdano
 		- perdendo, perso
-	- vincere (irregular)
+	- vincere (irregular) = to win
 		- vinco, vinci, vince, vinciamo, vincete, vincono
 		- vincevo, vincevi, vinceva, vincevamo, vincevate, vincevano
 		- ho vinto, hai vinto, ha vinto, abbiamo vinto, avete vinto, hanno vinto
@@ -769,7 +769,7 @@
 		- vincessi, vincessi, vincesse, vincessimo, vinceste, vincessero
 		- *, vinci, vinca, vinciamo, vincete, vincano
 		- vincendo, vinto
-	- morire (irregular)
+	- morire (irregular) = to die
 		- muoio, muori, muore, moriamo, morite, muoiono
 		- morivo, morivi, moriva, morivamo, morivate, morivano
 		- sono morto, sei morto, è morto, siamo morti, siete morti, sono morti
@@ -780,3 +780,36 @@
 		- morissi, morissi, morisse, morissimo, moriste, morissero
 		- *, muori, muoia, moriamo, morite, muoiano
 		- morendo, morto
+	- rendere (irregular) = to give back, to make (+ adjective)
+		- rendo, rendi, rende, rendiamo, rendete, rendono
+		- rendevo, rendevi, rendeva, rendevamo, rendevate, rendevano
+		- ho reso, hai reso, ha reso, abbiamo reso, avete reso, hanno reso
+		- resi, rendesti, rese, rendemmo, rendeste, resero
+		- renderò, renderai, renderà, renderemo, renderete, renderanno
+		- renderei, renderesti, renderebbe, renderemmo, rendereste, renderebbero
+		- renda, renda, renda, rendiamo, rendiate, rendano
+		- rendessi, rendessi, rendesse, rendessimo, rendeste, rendessero
+		- *, rendi, renda, rendiamo, rendete, rendano
+		- rendendo, reso
+	- scoprire (irregular) = to discover, to uncover
+		- scopro, scopri, scopre, scopriamo, scoprite, scoprono
+		- scoprivo, scoprivi, scopriva, scoprivamo, scoprivate, scoprivano
+		- ho scoperto, hai scoperto, ha scoperto, abbiamo scoperto, avete scoperto, hanno scoperto
+		- scoprii/scopersi, scopristi, scoprì/scoperse, scoprimmo, scopriste, scoprirono/scopersero
+		- scoprirò, scoprirai, scoprirà, scopriremo, scoprirete, scopriranno
+		- scoprirei, scopriresti, scoprirebbe, scopriremmo, scoprireste, scoprirebbero
+		- scopra, scopra, scopra, scopriamo, scopriate, scoprano
+		- scoprissi, scoprissi, scoprisse, scoprissimo, scopriste, scoprissero
+		- *, scopri, scopra, scopriamo, scoprite, scoprano
+		- scoprendo, scoperto
+	- ricevere (regular) = to receive
+		- ricevo, ricevi, riceve, riceviamo, ricevete, ricevono
+		- ricevevo, ricevevi, riceveva, ricevevamo, ricevevate, ricevevano
+		- ho ricevuto, hai ricevuto, ha ricevuto, abbiamo ricevuto, avete ricevuto, hanno ricevuto
+		- ricevei, ricevesti, ricevé, ricevemmo, riceveste, riceverono
+		- riceverò, riceverai, riceverà, riceveremo, riceverete, riceveranno
+		- riceverei, riceveresti, riceverebbe, riceveremmo, ricevereste, riceverebbero
+		- riceva, riceva, riceva, riceviamo, riceviate, ricevano
+		- ricevessi, ricevessi, ricevesse, ricevessimo, riceveste, ricevessero
+		- *, ricevi, riceva, riceviamo, ricevete, ricevano
+		- ricevendo, ricevuto

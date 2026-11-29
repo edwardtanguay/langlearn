@@ -61,8 +61,11 @@ const isLoadingQueue = ref(true)
 const isSearchPending = ref(false)
 const isInitialLoading = useState('isInitialLoading', () => true)
 
+// Submenu tab: Learn vs Browse
+const activeSubTab = ref<'learn' | 'browse'>(route.query.tab === 'browse' ? 'browse' : 'learn')
+
 // Batch Testing State & Strategies
-type StrategyId = 'most_important' | 'last_imported' | 'review_learned' | 'phrases_a_de'
+type StrategyId = 'most_important' | 'last_imported' | 'review_learned'
 
 interface BatchSlot {
   id: string
@@ -151,10 +154,18 @@ const dailyGoalPercentage = computed(() => {
   return Math.min(100, Math.round((reviewed / userDailyGoal.value) * 100))
 })
 
-const batchCompleteTags = computed(() =>
+const sortedTagGroups = computed(() =>
   availableTags.value
-    .filter(t => (t._count?.flashcards ?? 0) > 3)
+    .filter(t => (t._count?.flashcards ?? 0) > 0)
     .sort((a, b) => (b._count?.flashcards ?? 0) - (a._count?.flashcards ?? 0))
+)
+
+const batchCompleteTags = computed(() =>
+  sortedTagGroups.value.filter(t => (t._count?.flashcards ?? 0) > 3)
+)
+
+const effectiveStrategyKey = computed(() =>
+  selectedTag.value ? `tag:${selectedTag.value}` : selectedStrategy.value
 )
 
 const batchCompleteDestinations = computed(() => [
@@ -183,9 +194,9 @@ const selectedBatchCompleteGroupLabel = computed(() => {
   const sel = batchCompleteSelection.value
   if (sel.startsWith('tag:')) {
     const abbr = sel.slice(4)
-    const tag = batchCompleteTags.value.find(t => t.abbreviation === abbr)
+    const tag = sortedTagGroups.value.find(t => t.abbreviation === abbr)
       || availableTags.value.find(t => t.abbreviation === abbr)
-    return tag ? `#${tag.abbreviation} (${tag._count?.flashcards ?? 0})` : `#${abbr}`
+    return tag ? `TAG: ${tag.abbreviation} (${tag._count?.flashcards ?? 0})` : `TAG: ${abbr}`
   }
   const strat = strategyOptions.find(opt => opt.id === sel)
   return strat ? strat.label : 'Newly imported untested'
@@ -265,11 +276,13 @@ async function startBatchFromComplete() {
 const strategyOptions = [
   { id: 'last_imported', label: 'Newly imported untested' },
   { id: 'most_important', label: 'Most important unlearned' },
-  { id: 'review_learned', label: 'Most important learned' },
-  { id: 'phrases_a_de', label: 'Phrases with à/de' }
+  { id: 'review_learned', label: 'Most important learned' }
 ] as const
 
 const currentStrategyExplainer = computed(() => {
+  if (selectedTag.value) {
+    return `Practicing flashcards tagged with "${selectedTag.value}".`
+  }
   switch (selectedStrategy.value) {
     case 'last_imported':
       return "Testing newly imported cards that haven't been tested yet."
@@ -277,8 +290,6 @@ const currentStrategyExplainer = computed(() => {
       return "Practicing your highest-ranked unlearned flashcards."
     case 'review_learned':
       return "Refreshing flashcards you previously marked as learned."
-    case 'phrases_a_de':
-      return "Targeted practice on phrases containing prepositions à and de."
     default:
       return "Practicing your flashcards in focused batches."
   }
@@ -479,7 +490,19 @@ function selectStrategyOption(strategyId: StrategyId) {
   onStrategyChange()
 }
 
+function selectTagOption(tagAbbreviation: string) {
+  selectedTag.value = tagAbbreviation
+  isStrategyDropdownOpen.value = false
+  onStrategyChange()
+}
+
 const selectedStrategyLabel = computed(() => {
+  if (selectedTag.value) {
+    const tag = sortedTagGroups.value.find(t => t.abbreviation === selectedTag.value)
+      || availableTags.value.find(t => t.abbreviation === selectedTag.value)
+    const count = tag?._count?.flashcards
+    return count !== undefined ? `TAG: ${selectedTag.value} (${count})` : `TAG: ${selectedTag.value}`
+  }
   const item = strategyOptions.find(opt => opt.id === selectedStrategy.value)
   return item ? item.label : 'Newly imported untested'
 })
@@ -563,11 +586,12 @@ async function fetchBatchLanguages(reqId?: number) {
   const thisReqId = reqId ?? activeBatchRequestId
   isLoadingLanguages.value = true
   try {
+    const tagQuery = selectedTag.value ? `&tag=${encodeURIComponent(selectedTag.value)}` : ''
     const res = await $fetch<{
       languages: BatchLanguageItem[]
       threshold: number
       totalAvailable: number
-    }>(`/api/flashcards/batch-languages?strategy=${selectedStrategy.value}`)
+    }>(`/api/flashcards/batch-languages?strategy=${selectedStrategy.value}${tagQuery}`)
 
     if (thisReqId !== activeBatchRequestId) return
 
@@ -614,7 +638,7 @@ function saveBatchStateSnapshot(payload?: {
     headers: { 'Content-Type': 'application/json' },
     keepalive: true,
     body: JSON.stringify({
-      strategy: selectedStrategy.value,
+      strategy: effectiveStrategyKey.value,
       language: selectedLanguage.value,
       slots,
       queueIds,
@@ -715,7 +739,7 @@ async function fetchBatch(excludePrevious: boolean = false, ignoreRouteId: boole
             currentCardId?: string | null
             learnedInBatchCount?: number
             totalInBatch?: number
-          }>(`/api/flashcards/batch-state?strategy=${encodeURIComponent(selectedStrategy.value)}&language=${encodeURIComponent(selectedLanguage.value)}`),
+          }>(`/api/flashcards/batch-state?strategy=${encodeURIComponent(effectiveStrategyKey.value)}&language=${encodeURIComponent(selectedLanguage.value)}`),
           minDelay
         ])
 
@@ -1264,11 +1288,12 @@ function markAction(actionTaken: string, newStatus?: string) {
     }
     fetchCardStats()
     // Silent sync of batch language counts
+    const tagQuery = selectedTag.value ? `&tag=${encodeURIComponent(selectedTag.value)}` : ''
     $fetch<{
       languages: BatchLanguageItem[]
       threshold: number
       totalAvailable: number
-    }>(`/api/flashcards/batch-languages?strategy=${selectedStrategy.value}`).then((res) => {
+    }>(`/api/flashcards/batch-languages?strategy=${selectedStrategy.value}${tagQuery}`).then((res) => {
       if (res && !isLoadingLanguages.value) {
         availableLanguages.value = res.languages || []
         totalAvailableMatching.value = res.totalAvailable || 0
@@ -1452,7 +1477,7 @@ async function handleSelectCard(card: Flashcard) {
 }
 
 function handleGlobalKeyDown(event: KeyboardEvent) {
-  if (!currentCard.value) return
+  if (activeSubTab.value !== 'learn' || !currentCard.value) return
 
   const activeEl = document.activeElement
   const isFocusedOnInput = activeEl && (
@@ -1522,7 +1547,15 @@ async function fetchUserSettings() {
     }
     if (!route.params.id && !fromPronunciation.value) {
       if (data?.lastFlashcardStrategy) {
-        selectedStrategy.value = data.lastFlashcardStrategy
+        if (data.lastFlashcardStrategy.startsWith('tag:')) {
+          selectedTag.value = data.lastFlashcardStrategy.slice(4)
+        } else if (['last_imported', 'most_important', 'review_learned'].includes(data.lastFlashcardStrategy)) {
+          selectedTag.value = null
+          selectedStrategy.value = data.lastFlashcardStrategy as StrategyId
+        } else {
+          selectedTag.value = null
+          selectedStrategy.value = 'last_imported'
+        }
       }
       if (data?.lastFlashcardLanguage) {
         selectedLanguage.value = data.lastFlashcardLanguage
@@ -1556,6 +1589,28 @@ onMounted(async () => {
   }
 })
 
+function handleBrowseCardUpdated(updated: Flashcard) {
+  const qIdx = testQueue.value.findIndex(c => c.id === updated.id)
+  if (qIdx !== -1) {
+    testQueue.value[qIdx] = updated
+  }
+  const allIdx = currentBatchAllCards.value.findIndex(c => c.id === updated.id)
+  if (allIdx !== -1) {
+    currentBatchAllCards.value[allIdx] = updated
+  }
+}
+
+function handleBrowseCardDeleted(cardId: string) {
+  testQueue.value = testQueue.value.filter(c => c.id !== cardId)
+  currentBatchAllCards.value = currentBatchAllCards.value.filter(c => c.id !== cardId)
+  const slot = batchSlots.value.find(s => s.id === cardId)
+  if (slot) {
+    slot.status = 'deleted'
+  }
+  fetchCardStats()
+  fetchBatchLanguages()
+}
+
 onBeforeUnmount(() => {
   window.removeEventListener('keydown', handleGlobalKeyDown)
   document.removeEventListener('click', handleClickOutsideDropdowns)
@@ -1571,8 +1626,34 @@ onBeforeUnmount(() => {
       <div 
         v-if="loggedIn"
       >
-        <!-- Toggle Link for Search & Controls (Both desktop and mobile) -->
-        <div class="flex justify-center pt-0 pb-1">
+        <!-- Vertically-thin Submenu: Learn / Browse -->
+        <div class="flex justify-center pt-1 pb-1.5">
+          <div class="inline-flex items-center rounded-lg bg-gray-100 dark:bg-gray-800/80 border border-gray-200 dark:border-gray-700/80 p-0.5 gap-0.5">
+            <button
+              type="button"
+              @click="activeSubTab = 'learn'"
+              class="px-4 py-0.5 text-xs font-semibold rounded-md transition-colors cursor-pointer"
+              :class="activeSubTab === 'learn'
+                ? 'bg-white dark:bg-gray-900 text-gray-900 dark:text-white shadow-xs'
+                : 'text-gray-500 dark:text-gray-400 hover:text-gray-800 dark:hover:text-gray-200'"
+            >
+              Learn
+            </button>
+            <button
+              type="button"
+              @click="activeSubTab = 'browse'"
+              class="px-4 py-0.5 text-xs font-semibold rounded-md transition-colors cursor-pointer"
+              :class="activeSubTab === 'browse'
+                ? 'bg-white dark:bg-gray-900 text-gray-900 dark:text-white shadow-xs'
+                : 'text-gray-500 dark:text-gray-400 hover:text-gray-800 dark:hover:text-gray-200'"
+            >
+              Browse
+            </button>
+          </div>
+        </div>
+
+        <!-- Toggle Link for Search & Controls (Learn mode) -->
+        <div v-if="activeSubTab === 'learn'" class="flex justify-center pt-0 pb-1">
           <button
             type="button"
             @click="showControls = !showControls"
@@ -1591,9 +1672,9 @@ onBeforeUnmount(() => {
           </button>
         </div>
 
-        <!-- Unified Search & Controls Container with light outline -->
+        <!-- Unified Search & Controls Container (Shared by Learn & Browse) -->
         <div 
-          v-show="showControls"
+          v-show="showControls || activeSubTab === 'browse'"
           class="max-w-lg mx-auto w-full bg-gray-100/80 dark:bg-gray-800/50 border border-gray-200 dark:border-gray-700/70 rounded-2xl p-2.5 shadow-xs space-y-2 mb-2"
         >
           <SearchBox v-model="searchQuery" :stats="cardStats" @search="handleSearch" />
@@ -1711,9 +1792,20 @@ onBeforeUnmount(() => {
                     type="button"
                     @click="selectStrategyOption(opt.id)"
                     class="w-full text-left px-3 py-2 flex items-center justify-between transition-colors cursor-pointer"
-                    :class="selectedStrategy === opt.id ? 'bg-indigo-50 dark:bg-indigo-950/60 text-indigo-600 dark:text-indigo-400 font-semibold' : 'text-gray-700 dark:text-gray-200 hover:bg-gray-50 dark:hover:bg-gray-800'"
+                    :class="!selectedTag && selectedStrategy === opt.id ? 'bg-gray-100 dark:bg-gray-800 text-gray-900 dark:text-white font-semibold' : 'text-gray-700 dark:text-gray-200 hover:bg-gray-50 dark:hover:bg-gray-800'"
                   >
                     <span>{{ opt.label }}</span>
+                  </button>
+                  <div v-if="sortedTagGroups.length > 0" class="my-1 border-t border-gray-100 dark:border-gray-800" />
+                  <button
+                    v-for="tag in sortedTagGroups"
+                    :key="tag.id"
+                    type="button"
+                    @click="selectTagOption(tag.abbreviation)"
+                    class="w-full text-left px-3 py-2 flex items-center justify-between transition-colors cursor-pointer"
+                    :class="selectedTag === tag.abbreviation ? 'bg-gray-100 dark:bg-gray-800 text-gray-900 dark:text-white font-semibold' : 'text-gray-700 dark:text-gray-200 hover:bg-gray-50 dark:hover:bg-gray-800'"
+                  >
+                    <span>TAG: {{ tag.abbreviation }} ({{ tag._count?.flashcards ?? 0 }})</span>
                   </button>
                 </div>
               </div>
@@ -1721,7 +1813,21 @@ onBeforeUnmount(() => {
           </div>
         </div>
 
-        <!-- Active Practice Area -->
+        <!-- Browse View -->
+        <FlashcardBrowse
+          v-if="activeSubTab === 'browse'"
+          :search-query="searchQuery"
+          :selected-language="selectedLanguage"
+          :selected-strategy="selectedStrategy"
+          :selected-tag="selectedTag"
+          :all-tags="allTags"
+          @card-updated="handleBrowseCardUpdated"
+          @card-deleted="handleBrowseCardDeleted"
+          @tags-changed="fetchTags"
+        />
+
+        <!-- Active Practice Area (Learn View) -->
+        <template v-else>
         <div v-if="isSearching && showControls" class="max-w-lg mx-auto w-full mb-4">
           <SearchResults
             :search-results="searchResults"
@@ -2025,7 +2131,7 @@ onBeforeUnmount(() => {
                       <!-- Desktop popover -->
                       <div
                         v-if="isBatchCompleteGroupDropdownOpen"
-                        class="hidden sm:block absolute left-0 right-0 top-full mt-1.5 z-40 bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-700/80 rounded-xl shadow-xl p-2 space-y-1.5 text-xs"
+                        class="hidden sm:block absolute left-0 right-0 top-full mt-1.5 z-40 bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-700/80 rounded-xl shadow-xl p-2 space-y-1 text-xs max-h-64 overflow-y-auto"
                       >
                         <button
                           v-for="opt in strategyOptions"
@@ -2033,11 +2139,21 @@ onBeforeUnmount(() => {
                           type="button"
                           @click="selectBatchCompleteGroup(opt.id)"
                           class="w-full text-left px-3 py-2 rounded-xl flex items-center justify-between transition-colors cursor-pointer"
-                          :class="batchCompleteSelection === opt.id ? 'bg-indigo-50 dark:bg-indigo-950/60 text-indigo-600 dark:text-indigo-400 font-semibold' : 'text-gray-700 dark:text-gray-200 hover:bg-gray-50 dark:hover:bg-gray-800'"
+                          :class="batchCompleteSelection === opt.id ? 'bg-gray-100 dark:bg-gray-800 text-gray-900 dark:text-white font-semibold' : 'text-gray-700 dark:text-gray-200 hover:bg-gray-50 dark:hover:bg-gray-800'"
                         >
                           <span>{{ opt.label }}</span>
                         </button>
-
+                        <div v-if="sortedTagGroups.length > 0" class="my-1 border-t border-gray-100 dark:border-gray-800" />
+                        <button
+                          v-for="tag in sortedTagGroups"
+                          :key="`bc-tag-${tag.id}`"
+                          type="button"
+                          @click="selectBatchCompleteGroup(`tag:${tag.abbreviation}`)"
+                          class="w-full text-left px-3 py-2 rounded-xl flex items-center justify-between transition-colors cursor-pointer"
+                          :class="batchCompleteSelection === `tag:${tag.abbreviation}` ? 'bg-gray-100 dark:bg-gray-800 text-gray-900 dark:text-white font-semibold' : 'text-gray-700 dark:text-gray-200 hover:bg-gray-50 dark:hover:bg-gray-800'"
+                        >
+                          <span>TAG: {{ tag.abbreviation }} ({{ tag._count?.flashcards ?? 0 }})</span>
+                        </button>
                       </div>
 
                       <!-- Mobile bottom sheet -->
@@ -2061,10 +2177,22 @@ onBeforeUnmount(() => {
                               type="button"
                               @click="selectBatchCompleteGroup(opt.id)"
                               class="w-full text-left px-4 py-3 rounded-xl flex items-center justify-between text-sm transition-colors"
-                              :class="batchCompleteSelection === opt.id ? 'bg-indigo-50 dark:bg-indigo-950/50 text-indigo-600 dark:text-indigo-300 font-semibold' : 'text-gray-800 dark:text-gray-200'"
+                              :class="batchCompleteSelection === opt.id ? 'bg-gray-100 dark:bg-gray-800 text-gray-900 dark:text-white font-semibold' : 'text-gray-800 dark:text-gray-200'"
                             >
                               <span>{{ opt.label }}</span>
-                              <span v-if="batchCompleteSelection === opt.id" class="text-indigo-500 text-xs font-bold">✓</span>
+                              <span v-if="batchCompleteSelection === opt.id" class="text-xs font-bold">✓</span>
+                            </button>
+                            <div v-if="sortedTagGroups.length > 0" class="my-1 border-t border-gray-100 dark:border-gray-800" />
+                            <button
+                              v-for="tag in sortedTagGroups"
+                              :key="`mob-tag-${tag.id}`"
+                              type="button"
+                              @click="selectBatchCompleteGroup(`tag:${tag.abbreviation}`)"
+                              class="w-full text-left px-4 py-3 rounded-xl flex items-center justify-between text-sm transition-colors"
+                              :class="batchCompleteSelection === `tag:${tag.abbreviation}` ? 'bg-gray-100 dark:bg-gray-800 text-gray-900 dark:text-white font-semibold' : 'text-gray-800 dark:text-gray-200'"
+                            >
+                              <span>TAG: {{ tag.abbreviation }} ({{ tag._count?.flashcards ?? 0 }})</span>
+                              <span v-if="batchCompleteSelection === `tag:${tag.abbreviation}`" class="text-xs font-bold">✓</span>
                             </button>
                           </div>
                         </div>
@@ -2267,8 +2395,7 @@ onBeforeUnmount(() => {
 
           </div>
         </div>
-
-        
+        </template>
 
       </div>
 

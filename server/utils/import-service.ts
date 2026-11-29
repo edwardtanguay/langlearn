@@ -449,6 +449,18 @@ export async function processImportRows(userId: string, rows: ParsedRow[], clien
       await tx.userFlashcardActivity.createMany({
         data: activitiesToCreate
       })
+
+      // Reset active flashcard testing batches so newly imported cards appear immediately
+      await tx.userFlashcardBatch.deleteMany({
+        where: { userId: dbUser.id }
+      })
+      await tx.user.update({
+        where: { id: dbUser.id },
+        data: {
+          lastFlashcardStrategy: 'last_imported',
+          lastFlashcardLanguage: 'all'
+        }
+      })
     })
   }
 

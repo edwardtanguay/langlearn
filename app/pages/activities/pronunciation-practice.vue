@@ -1,6 +1,7 @@
 <script setup lang="ts">
-import { ref, computed, onMounted, watch } from 'vue'
+import { ref, computed, onMounted, onUnmounted, watch } from 'vue'
 import { ArrowLeftIcon, ArrowPathIcon } from '@heroicons/vue/24/outline'
+import { languageColors, getLanguageColor, getLanguageContrastTextColor } from '~/utils/languageColors'
 
 useHead({
   title: 'LangLearn - Pronunciation Practice',
@@ -11,6 +12,8 @@ useHead({
 
 const route = useRoute()
 const router = useRouter()
+
+type FilterMode = 'all' | 'new' | 'unlearned'
 
 interface Tag {
   id: string
@@ -27,26 +30,65 @@ interface Flashcard {
   status: string
   pronunciationStatus?: string
   pronunciationTimesTaken?: number
+  lastPronunciationActedAt?: number
   rank: number
   createdAt?: string | Date | null
   tags?: { tag: Tag }[]
 }
 
-interface Metrics {
-  learned: number
-  taken: number
-  new: number
-  total: number
+const STORAGE_KEY_LANG = 'pronunciation-practice-lang'
+const STORAGE_KEY_MODE = 'pronunciation-practice-mode'
+
+const STANDARD_LANGUAGE_ORDER = ['fr', 'es', 'de', 'nl', 'it']
+
+const languageDisplayNames: Record<string, string> = {
+  fr: 'French',
+  es: 'Spanish',
+  de: 'German',
+  nl: 'Dutch',
+  it: 'Italian',
+  en: 'English',
+  pl: 'Polish',
+  ru: 'Russian',
+  el: 'Greek',
+  is: 'Icelandic',
+  da: 'Danish'
 }
 
-import { languageColors } from '~/utils/languageColors'
+const filterModes: { value: FilterMode; label: string; title: string }[] = [
+  { value: 'all', label: 'all', title: 'All non-deleted cards (learned + unlearned)' },
+  { value: 'new', label: 'new', title: 'Never tested' },
+  { value: 'unlearned', label: 'unlearned', title: 'Tested, not yet learned' }
+]
+
+function getLanguageName(code: string): string {
+  const lower = code.toLowerCase()
+  return languageDisplayNames[lower] || code.toUpperCase()
+}
 
 const isLoading = ref(true)
-const cards = ref<Flashcard[]>([])
-const currentIndex = ref(0)
+const isStatsLoading = ref(true)
+let statsLoadTimer: ReturnType<typeof setTimeout> | null = null
+
+function clearStatsLoading() {
+  if (statsLoadTimer) clearTimeout(statsLoadTimer)
+  statsLoadTimer = setTimeout(() => {
+    isStatsLoading.value = false
+  }, 250)
+}
+
+function triggerStatsLoading() {
+  isStatsLoading.value = true
+  clearStatsLoading()
+}
+
+const allCards = ref<Flashcard[]>([])
+const practiceQueue = ref<Flashcard[]>([])
+const selectedLang = ref<string>('')
+const selectedMode = ref<FilterMode>('all')
+
 const isRevealed = ref(false)
 const showSourceText = ref(false)
-const isSubmittingAction = ref(false)
 
 function togglePhraseTranslation() {
   if (typeof window !== 'undefined') {
@@ -57,16 +99,122 @@ function togglePhraseTranslation() {
   }
   showSourceText.value = !showSourceText.value
 }
-const metrics = ref<Metrics>({
-  learned: 0,
-  taken: 0,
-  new: 0,
-  total: 0
+
+function cardMatchesMode(card: Flashcard, mode: FilterMode): boolean {
+  if (card.status === 'DELETED') return false
+  const isLearned = card.pronunciationStatus === 'LEARNED'
+  const timesTaken = card.pronunciationTimesTaken ?? 0
+  if (mode === 'all') return true
+  if (mode === 'new') return timesTaken === 0 && !isLearned
+  // mode === 'unlearned'
+  return timesTaken >= 1 && !isLearned
+}
+
+// Languages present in user's non-deleted valid pronunciation cards, in standard target language order
+const availableLanguages = computed<string[]>(() => {
+  const langSet = new Set<string>()
+  for (const c of allCards.value) {
+    if (c.status === 'DELETED') continue
+    const code = (c.backLanguage || '').toLowerCase()
+    if (code) langSet.add(code)
+  }
+  const langs = Array.from(langSet)
+  langs.sort((a, b) => {
+    const idxA = STANDARD_LANGUAGE_ORDER.indexOf(a)
+    const idxB = STANDARD_LANGUAGE_ORDER.indexOf(b)
+    if (idxA !== -1 && idxB !== -1) return idxA - idxB
+    if (idxA !== -1) return -1
+    if (idxB !== -1) return 1
+    return a.localeCompare(b)
+  })
+  return langs
 })
 
+// Live counts per language for the currently selected mode
+const languageCounts = computed<Record<string, number>>(() => {
+  const counts: Record<string, number> = {}
+  for (const lang of availableLanguages.value) {
+    counts[lang] = 0
+  }
+  for (const c of allCards.value) {
+    if (!cardMatchesMode(c, selectedMode.value)) continue
+    const code = (c.backLanguage || '').toLowerCase()
+    if (code) {
+      counts[code] = (counts[code] ?? 0) + 1
+    }
+  }
+  return counts
+})
+
+const selectedLangAllCount = computed(() => {
+  if (!selectedLang.value) return 0
+  return allCards.value.filter(
+    c => c.status !== 'DELETED' && (c.backLanguage || '').toLowerCase() === selectedLang.value
+  ).length
+})
+
+function buildQueueForSelection(prioritizeCardId?: string | null) {
+  const lang = selectedLang.value
+  const mode = selectedMode.value
+  const matching = allCards.value.filter(
+    c => (c.backLanguage || '').toLowerCase() === lang && cardMatchesMode(c, mode)
+  )
+
+  const newCards = matching.filter(c => (c.pronunciationTimesTaken ?? 0) === 0 && c.pronunciationStatus !== 'LEARNED')
+  const testingCards = matching.filter(c => (c.pronunciationTimesTaken ?? 0) >= 1 && c.pronunciationStatus !== 'LEARNED')
+  const learnedCards = matching.filter(c => c.pronunciationStatus === 'LEARNED')
+
+  newCards.sort((a, b) => (b.rank ?? 2.5) - (a.rank ?? 2.5))
+  testingCards.sort((a, b) => {
+    const lastA = a.lastPronunciationActedAt ?? 0
+    const lastB = b.lastPronunciationActedAt ?? 0
+    if (lastA !== lastB) return lastA - lastB
+    return (b.rank ?? 2.5) - (a.rank ?? 2.5)
+  })
+  learnedCards.sort((a, b) => (b.rank ?? 2.5) - (a.rank ?? 2.5))
+
+  const ordered = [...newCards, ...testingCards, ...learnedCards]
+
+  if (prioritizeCardId) {
+    const foundIdx = ordered.findIndex(c => c.id === prioritizeCardId)
+    if (foundIdx !== -1) {
+      const [target] = ordered.splice(foundIdx, 1)
+      if (target) ordered.unshift(target)
+    }
+  }
+
+  practiceQueue.value = ordered
+  isRevealed.value = false
+  showSourceText.value = false
+}
+
+function selectLanguage(lang: string) {
+  if (selectedLang.value === lang) return
+  selectedLang.value = lang
+  if (import.meta.client) {
+    try {
+      localStorage.setItem(STORAGE_KEY_LANG, lang)
+    } catch {}
+  }
+  triggerStatsLoading()
+  buildQueueForSelection()
+}
+
+function selectMode(mode: FilterMode) {
+  if (selectedMode.value === mode) return
+  selectedMode.value = mode
+  if (import.meta.client) {
+    try {
+      localStorage.setItem(STORAGE_KEY_MODE, mode)
+    } catch {}
+  }
+  triggerStatsLoading()
+  buildQueueForSelection()
+}
+
 const currentCard = computed(() => {
-  if (cards.value.length === 0) return null
-  return cards.value[currentIndex.value] || null
+  if (practiceQueue.value.length === 0) return null
+  return practiceQueue.value[0] || null
 })
 
 const sliderValue = ref(2.5)
@@ -82,18 +230,19 @@ function debouncedSaveRank() {
   if (rankDebounceTimer) clearTimeout(rankDebounceTimer)
   rankDebounceTimer = setTimeout(async () => {
     if (!currentCard.value) return
-    const originalRank = currentCard.value.rank
+    const card = currentCard.value
+    const originalRank = card.rank
     const newRank = parseFloat(sliderValue.value.toFixed(5))
-    currentCard.value.rank = newRank
+    card.rank = newRank
     try {
-      await $fetch(`/api/flashcards/${currentCard.value.id}/rank`, {
+      await $fetch(`/api/flashcards/${card.id}/rank`, {
         method: 'PATCH',
         body: { rank: newRank }
       })
     } catch (err) {
       console.error('Failed to save rank:', err)
-      if (currentCard.value) {
-        currentCard.value.rank = originalRank
+      card.rank = originalRank
+      if (currentCard.value?.id === card.id) {
         sliderValue.value = originalRank
       }
     }
@@ -143,39 +292,72 @@ function cardStatusLabel(card: Flashcard | null): string {
   return st.toUpperCase()
 }
 
-const loadData = async (isReview = false) => {
+const loadData = async () => {
   isLoading.value = true
+  isStatsLoading.value = true
   try {
-    const data = await $fetch<{ metrics: Metrics; cards: Flashcard[] }>(`/api/activities/pronunciation${isReview ? '?review=true' : ''}`)
+    const data = await $fetch<{ cards: Flashcard[] }>('/api/activities/pronunciation')
     if (data) {
-      metrics.value = data.metrics
-      cards.value = data.cards || []
-      currentIndex.value = 0
-      isRevealed.value = false
-      showSourceText.value = false
+      allCards.value = (data.cards || []).filter(c => c.status !== 'DELETED')
 
+      // Restore persisted preferences from localStorage
+      let savedMode: FilterMode | null = null
+      let savedLang: string | null = null
+      if (import.meta.client) {
+        try {
+          const m = localStorage.getItem(STORAGE_KEY_MODE)
+          if (m === 'all' || m === 'new' || m === 'unlearned') {
+            savedMode = m
+          }
+          const l = localStorage.getItem(STORAGE_KEY_LANG)
+          if (l) savedLang = l.toLowerCase()
+        } catch {}
+      }
+
+      if (savedMode) {
+        selectedMode.value = savedMode
+      }
+
+      const langs = availableLanguages.value
+      if (savedLang && langs.includes(savedLang)) {
+        selectedLang.value = savedLang
+      } else if (langs.length > 0 && !langs.includes(selectedLang.value)) {
+        selectedLang.value = langs[0]!
+      }
+
+      // Handle deep link ?cardId=... (e.g. returning from edit flashcard)
       const targetCardId = (route.query.cardId as string) || null
       if (targetCardId) {
-        const foundIdx = cards.value.findIndex(c => c.id === targetCardId)
-        if (foundIdx !== -1) {
-          const [targetCard] = cards.value.splice(foundIdx, 1)
-          if (targetCard) {
-            cards.value.unshift(targetCard)
+        const target = allCards.value.find(c => c.id === targetCardId)
+        if (target) {
+          const targetLang = (target.backLanguage || '').toLowerCase()
+          if (targetLang && langs.includes(targetLang)) {
+            selectedLang.value = targetLang
+          }
+          if (!cardMatchesMode(target, selectedMode.value)) {
+            selectedMode.value = 'all'
           }
         }
         router.replace({ query: { ...route.query, cardId: undefined } })
       }
-      currentIndex.value = 0
+
+      buildQueueForSelection(targetCardId)
     }
   } catch (err) {
     console.error('Failed to load pronunciation practice data:', err)
   } finally {
     isLoading.value = false
+    clearStatsLoading()
   }
 }
 
 onMounted(() => {
   loadData()
+})
+
+onUnmounted(() => {
+  if (statsLoadTimer) clearTimeout(statsLoadTimer)
+  if (rankDebounceTimer) clearTimeout(rankDebounceTimer)
 })
 
 const revealPronunciation = () => {
@@ -193,47 +375,38 @@ const openTranslateAudio = (card: Flashcard, event: MouseEvent) => {
 const handleAction = (action: 'LEARNED' | 'KEEP_TAKING') => {
   if (!currentCard.value) return
 
-  const cardId = currentCard.value.id
-  const wasUntested = (currentCard.value.pronunciationTimesTaken ?? 0) === 0
-  const wasLearned = currentCard.value.pronunciationStatus === 'LEARNED'
+  const card = currentCard.value
+  const cardId = card.id
+  const prevStatus = card.pronunciationStatus
+  const prevTimesTaken = card.pronunciationTimesTaken
+  const prevLastActedAt = card.lastPronunciationActedAt
+  const prevQueue = [...practiceQueue.value]
 
-  // Optimistic metrics update
-  if (action === 'LEARNED') {
-    if (!wasLearned) metrics.value.learned++
-  } else {
-    if (wasLearned) metrics.value.learned = Math.max(0, metrics.value.learned - 1)
-  }
+  // Optimistic update on card (updates live counts immediately via reactivity)
+  card.pronunciationStatus = action === 'LEARNED' ? 'LEARNED' : 'LEARNING'
+  card.pronunciationTimesTaken = (card.pronunciationTimesTaken ?? 0) + 1
+  card.lastPronunciationActedAt = Date.now()
 
-  if (wasUntested) {
-    metrics.value.taken++
-    metrics.value.new = Math.max(0, metrics.value.new - 1)
-  }
-
-  // Advance immediately
-  if (action === 'LEARNED') {
-    // Remove learned card from active practice list
-    cards.value.splice(currentIndex.value, 1)
-    currentIndex.value = 0
-  } else {
-    // Rotate card to the back
-    const [card] = cards.value.splice(currentIndex.value, 1)
-    if (card) {
-      card.pronunciationTimesTaken = (card.pronunciationTimesTaken ?? 0) + 1
-      card.pronunciationStatus = 'LEARNING'
-      cards.value.push(card)
-    }
-    currentIndex.value = 0
+  // Advance queue immediately
+  const [actedCard] = practiceQueue.value.splice(0, 1)
+  if (actedCard && cardMatchesMode(actedCard, selectedMode.value)) {
+    // Still belongs in the active mode (e.g. 'all', or 'unlearned' with KEEP_TAKING): rotate to back
+    practiceQueue.value.push(actedCard)
   }
 
   isRevealed.value = false
   showSourceText.value = false
 
-  // Persist to server in background
+  // Persist to server in background; revert on error
   $fetch('/api/activities/pronunciation-action', {
     method: 'POST',
     body: { cardId, action }
   }).catch((err) => {
     console.error('Failed to submit pronunciation action:', err)
+    card.pronunciationStatus = prevStatus
+    card.pronunciationTimesTaken = prevTimesTaken
+    card.lastPronunciationActedAt = prevLastActedAt
+    practiceQueue.value = prevQueue
   })
 }
 </script>
@@ -255,75 +428,115 @@ const handleAction = (action: 'LEARNED' | 'KEEP_TAKING') => {
       </span>
     </div>
 
-    <!-- Header Summary Metrics: Learned, Testing, New -->
-    <div class="grid grid-cols-3 gap-3">
-      <!-- Learned Metric -->
-      <div class="bg-white dark:bg-gray-900 border border-emerald-200 dark:border-emerald-900/60 rounded-2xl py-2 px-3 sm:py-2.5 text-center shadow-xs">
-        <div class="text-[10px] font-bold uppercase tracking-wider text-emerald-600 dark:text-emerald-400 mb-0.5">
-          Learned
-        </div>
-        <div
-          class="text-2xl sm:text-3xl font-black font-mono text-emerald-700 dark:text-emerald-300 transition-all duration-300"
-          :class="isLoading ? 'blur-[4px] opacity-40 select-none' : 'blur-none opacity-100'"
+    <!-- Language Selector Buttons + Three-Way Mode Switch (all / new / unlearned) -->
+    <div v-if="!isLoading && availableLanguages.length > 0" class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2.5">
+      <!-- One button per language showing live count for selected mode -->
+      <div class="flex flex-wrap items-center gap-2">
+        <button
+          v-for="lang in availableLanguages"
+          :key="lang"
+          type="button"
+          @click="selectLanguage(lang)"
+          class="px-3 py-1.5 rounded-xl text-xs sm:text-sm font-bold transition-all cursor-pointer shadow-xs border inline-flex items-center gap-1.5 select-none"
+          :style="selectedLang === lang ? {
+            backgroundColor: getLanguageColor(lang),
+            borderColor: getLanguageColor(lang),
+            color: getLanguageContrastTextColor(lang)
+          } : {
+            borderColor: `color-mix(in srgb, ${getLanguageColor(lang)} 50%, transparent)`,
+            color: getLanguageColor(lang),
+            backgroundColor: `color-mix(in srgb, ${getLanguageColor(lang)} 10%, transparent)`
+          }"
         >
-          {{ isLoading ? '88' : metrics.learned }}
-        </div>
+          <span>{{ getLanguageName(lang) }}</span>
+          <span class="font-mono text-[11px] sm:text-xs opacity-90">
+            (<span
+              class="inline-block transition-all duration-300"
+              :class="isStatsLoading ? 'blur-[4px] opacity-40 select-none' : 'blur-none opacity-100'"
+            >{{ isStatsLoading ? '--' : (languageCounts[lang] ?? 0) }}</span>)
+          </span>
+        </button>
       </div>
 
-      <!-- Testing Metric -->
-      <div class="bg-white dark:bg-gray-900 border border-indigo-200 dark:border-indigo-900/60 rounded-2xl py-2 px-3 sm:py-2.5 text-center shadow-xs">
-        <div class="text-[10px] font-bold uppercase tracking-wider text-indigo-600 dark:text-indigo-400 mb-0.5">
-          Testing
-        </div>
-        <div
-          class="text-2xl sm:text-3xl font-black font-mono text-indigo-700 dark:text-indigo-300 transition-all duration-300"
-          :class="isLoading ? 'blur-[4px] opacity-40 select-none' : 'blur-none opacity-100'"
+      <!-- Three-way switch: all / new / unlearned -->
+      <div
+        class="inline-flex items-center self-start sm:self-auto rounded-xl bg-gray-100 dark:bg-gray-900 border border-gray-200 dark:border-gray-800 p-0.5 shrink-0 select-none"
+        role="group"
+        aria-label="Card filter mode"
+      >
+        <button
+          v-for="m in filterModes"
+          :key="m.value"
+          type="button"
+          @click="selectMode(m.value)"
+          :title="m.title"
+          class="px-2.5 py-1 rounded-lg text-xs font-semibold transition-all cursor-pointer"
+          :class="selectedMode === m.value
+            ? 'bg-gray-900 dark:bg-white text-white dark:text-gray-900 shadow-xs'
+            : 'text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white'"
         >
-          {{ isLoading ? '88' : metrics.taken }}
-        </div>
-      </div>
-
-      <!-- New Metric -->
-      <div class="bg-white dark:bg-gray-900 border border-amber-200 dark:border-amber-900/60 rounded-2xl py-2 px-3 sm:py-2.5 text-center shadow-xs">
-        <div class="text-[10px] font-bold uppercase tracking-wider text-amber-600 dark:text-amber-400 mb-0.5">
-          New
-        </div>
-        <div
-          class="text-2xl sm:text-3xl font-black font-mono text-amber-700 dark:text-amber-300 transition-all duration-300"
-          :class="isLoading ? 'blur-[4px] opacity-40 select-none' : 'blur-none opacity-100'"
-        >
-          {{ isLoading ? '88' : metrics.new }}
-        </div>
+          {{ m.label }}
+        </button>
       </div>
     </div>
 
     <!-- Loading State -->
     <div v-if="isLoading" class="py-24 flex flex-col items-center justify-center space-y-3">
-      <div class="w-8 h-8 border-4 border-emerald-600 border-t-transparent rounded-full animate-spin"></div>
+      <div class="w-8 h-8 border-4 border-gray-400 border-t-transparent rounded-full animate-spin"></div>
       <p class="text-xs text-gray-400 font-mono">Loading pronunciation practice…</p>
     </div>
 
     <!-- Completed / Empty State -->
     <div
-      v-else-if="cards.length === 0"
+      v-else-if="practiceQueue.length === 0"
       class="bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-800 rounded-3xl p-8 text-center shadow-lg space-y-4"
     >
-      <div class="w-14 h-14 mx-auto rounded-2xl bg-emerald-50 dark:bg-emerald-950/60 text-emerald-600 dark:text-emerald-400 flex items-center justify-center text-3xl shadow-inner">
+      <div class="w-14 h-14 mx-auto rounded-2xl bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-gray-200 flex items-center justify-center text-3xl shadow-inner">
         🎉
       </div>
       <div class="space-y-1">
-        <h2 class="text-xl font-bold text-gray-900 dark:text-white">All Pronunciations Practiced!</h2>
+        <h2 class="text-xl font-bold text-gray-900 dark:text-white">
+          <template v-if="availableLanguages.length === 0">
+            No Pronunciation Cards
+          </template>
+          <template v-else-if="selectedMode === 'new'">
+            No New {{ getLanguageName(selectedLang) }} Cards Left!
+          </template>
+          <template v-else-if="selectedMode === 'unlearned'">
+            No Unlearned {{ getLanguageName(selectedLang) }} Cards!
+          </template>
+          <template v-else>
+            All Pronunciations Practiced!
+          </template>
+        </h2>
         <p class="text-xs sm:text-sm text-gray-500 dark:text-gray-400 max-w-sm mx-auto">
-          You've completed your current pronunciation cards. You can refresh to review them again or import more cards.
+          <template v-if="availableLanguages.length === 0">
+            Add pronunciation hints to your flashcards to practice them here.
+          </template>
+          <template v-else-if="selectedMode !== 'all' && selectedLangAllCount > 0">
+            Switch to another filter mode or language to keep practicing.
+          </template>
+          <template v-else>
+            You've completed your current pronunciation cards. You can refresh to review them again.
+          </template>
         </p>
       </div>
-      <div class="pt-2">
+      <div class="pt-2 flex items-center justify-center gap-2">
         <button
-          @click="loadData(true)"
-          class="px-5 py-2.5 bg-emerald-600 hover:bg-emerald-700 active:bg-emerald-800 text-white font-semibold rounded-xl text-xs shadow-md transition-all inline-flex items-center gap-2 cursor-pointer"
+          v-if="selectedMode !== 'all' && selectedLangAllCount > 0"
+          type="button"
+          @click="selectMode('all')"
+          class="px-5 py-2.5 bg-gray-900 dark:bg-white text-white dark:text-gray-900 font-semibold rounded-xl text-xs shadow-md transition-all inline-flex items-center gap-2 cursor-pointer hover:opacity-90"
+        >
+          <span>Show All ({{ selectedLangAllCount }})</span>
+        </button>
+        <button
+          type="button"
+          @click="loadData()"
+          class="px-5 py-2.5 bg-gray-200 dark:bg-gray-800 hover:bg-gray-300 dark:hover:bg-gray-700 text-gray-900 dark:text-white font-semibold rounded-xl text-xs shadow-xs transition-all inline-flex items-center gap-2 cursor-pointer"
         >
           <ArrowPathIcon class="w-4 h-4" />
-          <span>Practice Again</span>
+          <span>Refresh</span>
         </button>
       </div>
     </div>

@@ -392,9 +392,6 @@ async function moveItem(items: HowtoItem[], index: number, direction: 'up' | 'do
             <p class="text-xs sm:text-sm text-gray-600 dark:text-gray-300 leading-relaxed w-full">
               {{ selectedItem.description }}
             </p>
-            <p v-if="isAdmin" class="text-[11px] font-mono text-gray-400 dark:text-gray-500">
-              {{ selectedItem.imageFileMain || ('images/howtos/' + selectedItem.slug) }}
-            </p>
           </div>
 
           <!-- Admin CRUD Controls (Mobile: 1st centered; Desktop: 2nd right) -->

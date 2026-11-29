@@ -65,16 +65,6 @@ export default defineEventHandler(async (event) => {
     } else if (strategy === 'review_learned') {
       where.status = 'LEARNED'
       orderBy = [{ rank: 'desc' }, { id: 'asc' }]
-    } else if (strategy === 'phrases_a_de') {
-      where.status = { not: 'DELETED' }
-      where.tags = {
-        some: {
-          tag: {
-            abbreviation: { in: ['à', 'de'] }
-          }
-        }
-      }
-      orderBy = [{ rank: 'desc' }, { id: 'asc' }]
     } else {
       where.status = 'LEARNING'
       orderBy = [{ rank: 'desc' }, { id: 'asc' }]
@@ -91,7 +81,7 @@ export default defineEventHandler(async (event) => {
     })
 
     // If last_imported cards ran out, automatically test cards that are still open and were not marked as learned
-    if (strategy === 'last_imported' && flashcards.length === 0) {
+    if (!tagParam && strategy === 'last_imported' && flashcards.length === 0) {
       delete where.nextTestTime
       where.status = 'LEARNING'
       orderBy = [{ rank: 'desc' }, { id: 'asc' }]

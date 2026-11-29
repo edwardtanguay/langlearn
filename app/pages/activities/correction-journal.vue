@@ -1,5 +1,7 @@
 <script setup lang="ts">
 import { ref, computed, onMounted } from 'vue'
+import { getLanguageColor, getLanguageContrastTextColor } from '../../utils/languageColors'
+import { calculateOptimalRank } from '../../../server/utils/rank-config'
 import {
   BookOpenIcon,
   CheckCircleIcon,
@@ -294,7 +296,15 @@ function selectSection(id: string) {
   }
 }
 
-function handlePillClick(fcId: string) {
+function handlePillClick(fcId: string, event?: MouseEvent) {
+  if (event && (event.ctrlKey || event.metaKey)) {
+    event.preventDefault()
+    const bit = currentSection.value?.bits.find(b => b.type === 'flashcard' && b.id === fcId) as FlashcardBit | undefined
+    if (bit) {
+      openFlashcardModal(toggledStates.value[fcId] ? bit.correct : bit.incorrect)
+    }
+    return
+  }
   // If user selected text across the pill, don't trigger toggle
   const sel = window.getSelection()?.toString()
   if (sel && sel.trim().length > 0) {
@@ -496,8 +506,10 @@ const sectionSelectItems = computed(() => {
       unlearned,
       isAllLearned,
       statusText,
+      bgColor: getLanguageColor(sec.language),
+      fgColor: getLanguageContrastTextColor(sec.language),
       label: `${dateFormatted} → ${lang} → ${statusText}`,
-      class: sec.id === activeSectionId.value ? '!bg-gray-100 dark:!bg-gray-800' : ''
+      class: 'p-0.5'
     }
   })
 })
@@ -510,6 +522,67 @@ const currentSectionIndex = computed(() => {
   const idx = sectionSelectItems.value.findIndex(item => item.id === activeSectionId.value)
   return idx !== -1 ? idx + 1 : 1
 })
+
+// Create-flashcard modal state (Ctrl-click a phrase)
+const showCardModal = ref(false)
+const cardFront = ref('')
+const cardBack = ref('')
+const cardRank = ref<number>(3.5)
+const cardLanguage = ref('fr')
+const isSavingCard = ref(false)
+const cardError = ref('')
+const cardCreatedNote = ref('')
+let cardNoteTimer: ReturnType<typeof setTimeout> | null = null
+
+function openFlashcardModal(phrase: string) {
+  const targetPhrase = (phrase || '').replace(/\u00A0/g, ' ').trim()
+  if (!targetPhrase) return
+  // In this app, front is source language (English) and back is target language
+  cardFront.value = ''
+  cardBack.value = targetPhrase
+  cardLanguage.value = (currentSection.value?.language || 'fr').toLowerCase()
+  cardRank.value = calculateOptimalRank(targetPhrase)
+  cardError.value = ''
+  isSavingCard.value = false
+  showCardModal.value = true
+}
+
+function closeFlashcardModal() {
+  if (isSavingCard.value) return
+  showCardModal.value = false
+}
+
+async function saveFlashcardFromPhrase() {
+  if (isSavingCard.value) return
+  const front = cardFront.value.trim()
+  const back = cardBack.value.trim()
+  if (!front || !back) {
+    cardError.value = 'Front and back are required.'
+    return
+  }
+  isSavingCard.value = true
+  cardError.value = ''
+  try {
+    await $fetch('/api/activities/correction-journal-flashcard', {
+      method: 'POST',
+      body: {
+        front,
+        back,
+        language: cardLanguage.value,
+        frontLanguage: 'en',
+        rank: cardRank.value
+      }
+    })
+    showCardModal.value = false
+    cardCreatedNote.value = `Flashcard created: ${back}`
+    if (cardNoteTimer) clearTimeout(cardNoteTimer)
+    cardNoteTimer = setTimeout(() => { cardCreatedNote.value = '' }, 3000)
+  } catch (err: any) {
+    cardError.value = err?.data?.statusMessage || err?.statusMessage || 'Failed to create flashcard.'
+  } finally {
+    isSavingCard.value = false
+  }
+}
 
 // Reset modal state
 const showResetModal = ref(false)
@@ -565,6 +638,9 @@ onMounted(() => {
         </h1>
         <p class="text-sm text-gray-600 dark:text-gray-400 mt-1">
           Interactive daily corrections. Click red text to reveal corrections, then master each entry.
+        </p>
+        <p class="text-xs text-gray-500 dark:text-gray-400 mt-1">
+          Tip: Ctrl-click a phrase to make it a flashcard.
         </p>
       </div>
 
@@ -699,7 +775,7 @@ onMounted(() => {
             label-key="label"
             value-key="id"
             :ui="{
-              item: 'data-[state=checked]:!bg-gray-100 dark:data-[state=checked]:!bg-gray-800',
+              item: 'p-0.5 data-[highlighted]:brightness-110 data-[state=checked]:ring-2 data-[state=checked]:ring-white/80',
               itemTrailing: 'hidden'
             }"
             class="w-full sm:w-96 text-xs font-bold"
@@ -721,17 +797,18 @@ onMounted(() => {
               </span>
             </template>
             <template #item-label="{ item }">
-              <span class="flex items-center gap-1.5 py-0.5">
-                <span class="text-gray-700 dark:text-gray-300 font-medium">{{ item.dateFormatted }}</span>
-                <ArrowRightIcon class="w-3.5 h-3.5 text-gray-400 dark:text-gray-500 shrink-0" />
-                <span :class="['font-bold', item.langColorClass]">{{ item.lang }}</span>
-                <ArrowRightIcon class="w-3.5 h-3.5 text-gray-400 dark:text-gray-500 shrink-0" />
-                <span
-                  class="text-[11px] font-bold transition-all"
-                  :class="item.isAllLearned
-                    ? 'text-emerald-600 dark:text-emerald-400'
-                    : 'text-red-600 dark:text-red-400'"
-                >
+              <span
+                class="flex items-center gap-1.5 w-full px-2 py-1.5 -mx-1 rounded-md"
+                :class="selectedFilter === 'all' && item.isAllLearned && item.total > 0 ? 'opacity-50' : ''"
+                :style="selectedFilter === 'all' && item.isAllLearned && item.total > 0
+                  ? { backgroundColor: `color-mix(in srgb, ${item.bgColor} 30%, #1f2937)`, color: '#d1d5db' }
+                  : { backgroundColor: item.bgColor, color: item.fgColor }"
+              >
+                <span class="font-medium">{{ item.dateFormatted }}</span>
+                <ArrowRightIcon class="w-3.5 h-3.5 shrink-0" />
+                <span class="font-bold">{{ item.lang }}</span>
+                <ArrowRightIcon class="w-3.5 h-3.5 shrink-0" />
+                <span class="text-[11px] font-bold transition-all">
                   {{ item.statusText }}
                 </span>
               </span>
@@ -769,7 +846,7 @@ onMounted(() => {
               v-else-if="bit.type === 'flashcard'"
               role="button"
               tabindex="0"
-              @click="handlePillClick(bit.id)"
+              @click="handlePillClick(bit.id, $event)"
               @keydown.enter.prevent="toggleFlashcard(bit.id)"
               @keydown.space.prevent="toggleFlashcard(bit.id)"
               class="inline px-1 py-0 rounded font-bold transition-all duration-150 cursor-pointer select-text align-baseline border"
@@ -817,6 +894,78 @@ onMounted(() => {
           </div>
         </div>
       </div>
+    </div>
+
+    <!-- Success note -->
+    <div
+      v-if="cardCreatedNote"
+      class="fixed bottom-4 left-1/2 -translate-x-1/2 z-[70] px-4 py-2 rounded-xl bg-gray-900 text-white text-xs font-semibold border border-gray-700 shadow-lg"
+    >
+      {{ cardCreatedNote }}
+    </div>
+
+    <!-- Create Flashcard Modal (Ctrl-click a phrase) -->
+    <div
+      v-if="showCardModal"
+      class="fixed inset-0 z-[60] flex items-center justify-center bg-black/60 backdrop-blur-xs p-4"
+      @click.self="closeFlashcardModal"
+    >
+      <form
+        class="bg-white dark:bg-[#182030] border border-gray-200 dark:border-gray-700 rounded-2xl p-5 w-full max-w-md shadow-2xl space-y-4"
+        @submit.prevent="saveFlashcardFromPhrase"
+      >
+        <h3 class="text-base font-bold text-gray-900 dark:text-white">Create flashcard</h3>
+        <label class="block space-y-1">
+          <span class="text-xs font-semibold text-gray-500 dark:text-gray-400">Front (English)</span>
+          <input
+            v-model="cardFront"
+            :disabled="isSavingCard"
+            type="text"
+            autofocus
+            placeholder="English translation..."
+            class="w-full px-3 py-2 rounded-lg bg-gray-50 dark:bg-gray-900 border border-gray-300 dark:border-gray-700 text-sm text-gray-900 dark:text-white disabled:opacity-50"
+          />
+        </label>
+        <label class="block space-y-1">
+          <span class="text-xs font-semibold text-gray-500 dark:text-gray-400">Back ({{ cardLanguage.toUpperCase() }})</span>
+          <input
+            v-model="cardBack"
+            :disabled="isSavingCard"
+            type="text"
+            class="w-full px-3 py-2 rounded-lg bg-gray-50 dark:bg-gray-900 border border-gray-300 dark:border-gray-700 text-sm text-gray-900 dark:text-white disabled:opacity-50"
+          />
+        </label>
+        <label class="block space-y-1">
+          <span class="text-xs font-semibold text-gray-500 dark:text-gray-400">Rank</span>
+          <input
+            v-model.number="cardRank"
+            :disabled="isSavingCard"
+            type="number"
+            step="0.05"
+            min="0"
+            class="w-full px-3 py-2 rounded-lg bg-gray-50 dark:bg-gray-900 border border-gray-300 dark:border-gray-700 text-sm text-gray-900 dark:text-white disabled:opacity-50"
+          />
+        </label>
+        <p v-if="cardError" class="text-xs text-red-500">{{ cardError }}</p>
+        <div class="flex items-center justify-end gap-2 pt-1">
+          <button
+            type="button"
+            :disabled="isSavingCard"
+            @click="closeFlashcardModal"
+            class="px-3 py-1.5 rounded-lg text-xs font-semibold text-gray-600 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800 disabled:opacity-50 cursor-pointer"
+          >
+            Cancel
+          </button>
+          <button
+            type="submit"
+            :disabled="isSavingCard"
+            class="px-3.5 py-1.5 rounded-lg text-xs font-bold text-white bg-gray-700 hover:bg-gray-600 disabled:opacity-50 flex items-center gap-1.5 cursor-pointer"
+          >
+            <ArrowPathIcon v-if="isSavingCard" class="w-3.5 h-3.5 animate-spin" />
+            <span>{{ isSavingCard ? 'Saving...' : 'Save' }}</span>
+          </button>
+        </div>
+      </form>
     </div>
 
     <!-- Dark Red Reset Confirmation Modal -->

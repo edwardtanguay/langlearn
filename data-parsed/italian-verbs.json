@@ -2,6 +2,7 @@
   {
     "verb": "essere",
     "kind": "irregular",
+    "english": "to be",
     "presente": [
       "sono",
       "sei",
@@ -80,6 +81,7 @@
   {
     "verb": "avere",
     "kind": "irregular",
+    "english": "to have",
     "presente": [
       "ho",
       "hai",
@@ -158,6 +160,7 @@
   {
     "verb": "fare",
     "kind": "irregular",
+    "english": "to do, to make",
     "presente": [
       "faccio",
       "fai",
@@ -236,6 +239,7 @@
   {
     "verb": "andare",
     "kind": "irregular",
+    "english": "to go",
     "presente": [
       "vado",
       "vai",
@@ -314,6 +318,7 @@
   {
     "verb": "stare",
     "kind": "irregular",
+    "english": "to stay, to be",
     "presente": [
       "sto",
       "stai",
@@ -392,6 +397,7 @@
   {
     "verb": "dare",
     "kind": "irregular",
+    "english": "to give",
     "presente": [
       "do",
       "dai",
@@ -470,6 +476,7 @@
   {
     "verb": "dire",
     "kind": "irregular",
+    "english": "to say, to tell",
     "presente": [
       "dico",
       "dici",
@@ -548,6 +555,7 @@
   {
     "verb": "potere",
     "kind": "irregular",
+    "english": "to be able to, can",
     "presente": [
       "posso",
       "puoi",
@@ -626,6 +634,7 @@
   {
     "verb": "volere",
     "kind": "irregular",
+    "english": "to want",
     "presente": [
       "voglio",
       "vuoi",
@@ -704,6 +713,7 @@
   {
     "verb": "dovere",
     "kind": "irregular",
+    "english": "to have to, must",
     "presente": [
       "devo",
       "devi",
@@ -782,6 +792,7 @@
   {
     "verb": "sapere",
     "kind": "irregular",
+    "english": "to know (a fact), to know how to",
     "presente": [
       "so",
       "sai",
@@ -860,6 +871,7 @@
   {
     "verb": "venire",
     "kind": "irregular",
+    "english": "to come",
     "presente": [
       "vengo",
       "vieni",
@@ -938,6 +950,7 @@
   {
     "verb": "vedere",
     "kind": "irregular",
+    "english": "to see",
     "presente": [
       "vedo",
       "vedi",
@@ -1016,6 +1029,7 @@
   {
     "verb": "prendere",
     "kind": "irregular",
+    "english": "to take",
     "presente": [
       "prendo",
       "prendi",
@@ -1094,6 +1108,7 @@
   {
     "verb": "parlare",
     "kind": "regular",
+    "english": "to speak, to talk",
     "presente": [
       "parlo",
       "parli",
@@ -1172,6 +1187,7 @@
   {
     "verb": "mangiare",
     "kind": "regular",
+    "english": "to eat",
     "presente": [
       "mangio",
       "mangi",
@@ -1250,6 +1266,7 @@
   {
     "verb": "bere",
     "kind": "irregular",
+    "english": "to drink",
     "presente": [
       "bevo",
       "bevi",
@@ -1328,6 +1345,7 @@
   {
     "verb": "uscire",
     "kind": "irregular",
+    "english": "to go out",
     "presente": [
       "esco",
       "esci",
@@ -1406,6 +1424,7 @@
   {
     "verb": "capire",
     "kind": "regular",
+    "english": "to understand",
     "presente": [
       "capisco",
       "capisci",
@@ -1484,6 +1503,7 @@
   {
     "verb": "trovare",
     "kind": "regular",
+    "english": "to find",
     "presente": [
       "trovo",
       "trovi",
@@ -1562,6 +1582,7 @@
   {
     "verb": "pensare",
     "kind": "regular",
+    "english": "to think",
     "presente": [
       "penso",
       "pensi",
@@ -1640,6 +1661,7 @@
   {
     "verb": "conoscere",
     "kind": "irregular",
+    "english": "to know (a person), to meet",
     "presente": [
       "conosco",
       "conosci",
@@ -1718,6 +1740,7 @@
   {
     "verb": "rimanere",
     "kind": "irregular",
+    "english": "to remain, to stay",
     "presente": [
       "rimango",
       "rimani",
@@ -1796,6 +1819,7 @@
   {
     "verb": "chiedere",
     "kind": "irregular",
+    "english": "to ask",
     "presente": [
       "chiedo",
       "chiedi",
@@ -1874,6 +1898,7 @@
   {
     "verb": "cercare",
     "kind": "regular",
+    "english": "to look for, to search",
     "presente": [
       "cerco",
       "cerchi",
@@ -1952,6 +1977,7 @@
   {
     "verb": "mettere",
     "kind": "irregular",
+    "english": "to put",
     "presente": [
       "metto",
       "metti",
@@ -2030,6 +2056,7 @@
   {
     "verb": "portare",
     "kind": "regular",
+    "english": "to bring, to carry",
     "presente": [
       "porto",
       "porti",
@@ -2108,6 +2135,7 @@
   {
     "verb": "arrivare",
     "kind": "regular",
+    "english": "to arrive",
     "presente": [
       "arrivo",
       "arrivi",
@@ -2186,6 +2214,7 @@
   {
     "verb": "passare",
     "kind": "regular",
+    "english": "to pass, to spend (time)",
     "presente": [
       "passo",
       "passi",
@@ -2264,6 +2293,7 @@
   {
     "verb": "credere",
     "kind": "regular",
+    "english": "to believe",
     "presente": [
       "credo",
       "credi",
@@ -2342,6 +2372,7 @@
   {
     "verb": "sentire",
     "kind": "regular",
+    "english": "to hear, to feel",
     "presente": [
       "sento",
       "senti",
@@ -2420,6 +2451,7 @@
   {
     "verb": "lasciare",
     "kind": "regular",
+    "english": "to leave, to let",
     "presente": [
       "lascio",
       "lasci",
@@ -2498,6 +2530,7 @@
   {
     "verb": "tornare",
     "kind": "regular",
+    "english": "to return, to come back",
     "presente": [
       "torno",
       "torni",
@@ -2576,6 +2609,7 @@
   {
     "verb": "sembrare",
     "kind": "regular",
+    "english": "to seem",
     "presente": [
       "sembro",
       "sembri",
@@ -2654,6 +2688,7 @@
   {
     "verb": "tenere",
     "kind": "irregular",
+    "english": "to hold, to keep",
     "presente": [
       "tengo",
       "tieni",
@@ -2732,6 +2767,7 @@
   {
     "verb": "chiamare",
     "kind": "regular",
+    "english": "to call",
     "presente": [
       "chiamo",
       "chiami",
@@ -2810,6 +2846,7 @@
   {
     "verb": "vivere",
     "kind": "irregular",
+    "english": "to live",
     "presente": [
       "vivo",
       "vivi",
@@ -2888,6 +2925,7 @@
   {
     "verb": "guardare",
     "kind": "regular",
+    "english": "to look at, to watch",
     "presente": [
       "guardo",
       "guardi",
@@ -2966,6 +3004,7 @@
   {
     "verb": "scrivere",
     "kind": "irregular",
+    "english": "to write",
     "presente": [
       "scrivo",
       "scrivi",
@@ -3044,6 +3083,7 @@
   {
     "verb": "leggere",
     "kind": "irregular",
+    "english": "to read",
     "presente": [
       "leggo",
       "leggi",
@@ -3122,6 +3162,7 @@
   {
     "verb": "aprire",
     "kind": "irregular",
+    "english": "to open",
     "presente": [
       "apro",
       "apri",
@@ -3200,6 +3241,7 @@
   {
     "verb": "chiudere",
     "kind": "irregular",
+    "english": "to close",
     "presente": [
       "chiudo",
       "chiudi",
@@ -3278,6 +3320,7 @@
   {
     "verb": "cominciare",
     "kind": "regular",
+    "english": "to begin, to start",
     "presente": [
       "comincio",
       "cominci",
@@ -3356,6 +3399,7 @@
   {
     "verb": "finire",
     "kind": "regular",
+    "english": "to finish, to end",
     "presente": [
       "finisco",
       "finisci",
@@ -3434,6 +3478,7 @@
   {
     "verb": "lavorare",
     "kind": "regular",
+    "english": "to work",
     "presente": [
       "lavoro",
       "lavori",
@@ -3512,6 +3557,7 @@
   {
     "verb": "studiare",
     "kind": "regular",
+    "english": "to study",
     "presente": [
       "studio",
       "studi",
@@ -3590,6 +3636,7 @@
   {
     "verb": "imparare",
     "kind": "regular",
+    "english": "to learn",
     "presente": [
       "imparo",
       "impari",
@@ -3668,6 +3715,7 @@
   {
     "verb": "ricordare",
     "kind": "regular",
+    "english": "to remember",
     "presente": [
       "ricordo",
       "ricordi",
@@ -3746,6 +3794,7 @@
   {
     "verb": "dimenticare",
     "kind": "regular",
+    "english": "to forget",
     "presente": [
       "dimentico",
       "dimentichi",
@@ -3824,6 +3873,7 @@
   {
     "verb": "aspettare",
     "kind": "regular",
+    "english": "to wait for",
     "presente": [
       "aspetto",
       "aspetti",
@@ -3902,6 +3952,7 @@
   {
     "verb": "usare",
     "kind": "regular",
+    "english": "to use",
     "presente": [
       "uso",
       "usi",
@@ -3980,6 +4031,7 @@
   {
     "verb": "comprare",
     "kind": "regular",
+    "english": "to buy",
     "presente": [
       "compro",
       "compri",
@@ -4058,6 +4110,7 @@
   {
     "verb": "vendere",
     "kind": "regular",
+    "english": "to sell",
     "presente": [
       "vendo",
       "vendi",
@@ -4136,6 +4189,7 @@
   {
     "verb": "pagare",
     "kind": "regular",
+    "english": "to pay",
     "presente": [
       "pago",
       "paghi",
@@ -4214,6 +4268,7 @@
   {
     "verb": "aiutare",
     "kind": "regular",
+    "english": "to help",
     "presente": [
       "aiuto",
       "aiuti",
@@ -4292,6 +4347,7 @@
   {
     "verb": "giocare",
     "kind": "regular",
+    "english": "to play",
     "presente": [
       "gioco",
       "giochi",
@@ -4370,6 +4426,7 @@
   {
     "verb": "dormire",
     "kind": "regular",
+    "english": "to sleep",
     "presente": [
       "dormo",
       "dormi",
@@ -4448,6 +4505,7 @@
   {
     "verb": "partire",
     "kind": "regular",
+    "english": "to leave, to depart",
     "presente": [
       "parto",
       "parti",
@@ -4526,6 +4584,7 @@
   {
     "verb": "entrare",
     "kind": "regular",
+    "english": "to enter",
     "presente": [
       "entro",
       "entri",
@@ -4604,6 +4663,7 @@
   {
     "verb": "cadere",
     "kind": "irregular",
+    "english": "to fall",
     "presente": [
       "cado",
       "cadi",
@@ -4682,6 +4742,7 @@
   {
     "verb": "correre",
     "kind": "irregular",
+    "english": "to run",
     "presente": [
       "corro",
       "corri",
@@ -4760,6 +4821,7 @@
   {
     "verb": "scegliere",
     "kind": "irregular",
+    "english": "to choose",
     "presente": [
       "scelgo",
       "scegli",
@@ -4838,6 +4900,7 @@
   {
     "verb": "decidere",
     "kind": "irregular",
+    "english": "to decide",
     "presente": [
       "decido",
       "decidi",
@@ -4916,6 +4979,7 @@
   {
     "verb": "rispondere",
     "kind": "irregular",
+    "english": "to answer, to reply",
     "presente": [
       "rispondo",
       "rispondi",
@@ -4994,6 +5058,7 @@
   {
     "verb": "spiegare",
     "kind": "regular",
+    "english": "to explain",
     "presente": [
       "spiego",
       "spieghi",
@@ -5072,6 +5137,7 @@
   {
     "verb": "provare",
     "kind": "regular",
+    "english": "to try, to try on",
     "presente": [
       "provo",
       "provi",
@@ -5150,6 +5216,7 @@
   {
     "verb": "cambiare",
     "kind": "regular",
+    "english": "to change",
     "presente": [
       "cambio",
       "cambi",
@@ -5228,6 +5295,7 @@
   {
     "verb": "offrire",
     "kind": "irregular",
+    "english": "to offer",
     "presente": [
       "offro",
       "offri",
@@ -5306,6 +5374,7 @@
   {
     "verb": "perdere",
     "kind": "irregular",
+    "english": "to lose",
     "presente": [
       "perdo",
       "perdi",
@@ -5384,6 +5453,7 @@
   {
     "verb": "vincere",
     "kind": "irregular",
+    "english": "to win",
     "presente": [
       "vinco",
       "vinci",
@@ -5462,6 +5532,7 @@
   {
     "verb": "morire",
     "kind": "irregular",
+    "english": "to die",
     "presente": [
       "muoio",
       "muori",
@@ -5536,5 +5607,242 @@
     ],
     "gerund": "morendo",
     "pastParticiple": "morto"
+  },
+  {
+    "verb": "rendere",
+    "kind": "irregular",
+    "english": "to give back, to make (+ adjective)",
+    "presente": [
+      "rendo",
+      "rendi",
+      "rende",
+      "rendiamo",
+      "rendete",
+      "rendono"
+    ],
+    "imperfetto": [
+      "rendevo",
+      "rendevi",
+      "rendeva",
+      "rendevamo",
+      "rendevate",
+      "rendevano"
+    ],
+    "passatoProssimo": [
+      "ho reso",
+      "hai reso",
+      "ha reso",
+      "abbiamo reso",
+      "avete reso",
+      "hanno reso"
+    ],
+    "passatoRemoto": [
+      "resi",
+      "rendesti",
+      "rese",
+      "rendemmo",
+      "rendeste",
+      "resero"
+    ],
+    "futuro": [
+      "renderò",
+      "renderai",
+      "renderà",
+      "renderemo",
+      "renderete",
+      "renderanno"
+    ],
+    "condizionale": [
+      "renderei",
+      "renderesti",
+      "renderebbe",
+      "renderemmo",
+      "rendereste",
+      "renderebbero"
+    ],
+    "congiuntivoPresente": [
+      "renda",
+      "renda",
+      "renda",
+      "rendiamo",
+      "rendiate",
+      "rendano"
+    ],
+    "congiuntivoImperfetto": [
+      "rendessi",
+      "rendessi",
+      "rendesse",
+      "rendessimo",
+      "rendeste",
+      "rendessero"
+    ],
+    "imperativo": [
+      "*",
+      "rendi",
+      "renda",
+      "rendiamo",
+      "rendete",
+      "rendano"
+    ],
+    "gerund": "rendendo",
+    "pastParticiple": "reso"
+  },
+  {
+    "verb": "scoprire",
+    "kind": "irregular",
+    "english": "to discover, to uncover",
+    "presente": [
+      "scopro",
+      "scopri",
+      "scopre",
+      "scopriamo",
+      "scoprite",
+      "scoprono"
+    ],
+    "imperfetto": [
+      "scoprivo",
+      "scoprivi",
+      "scopriva",
+      "scoprivamo",
+      "scoprivate",
+      "scoprivano"
+    ],
+    "passatoProssimo": [
+      "ho scoperto",
+      "hai scoperto",
+      "ha scoperto",
+      "abbiamo scoperto",
+      "avete scoperto",
+      "hanno scoperto"
+    ],
+    "passatoRemoto": [
+      "scoprii/scopersi",
+      "scopristi",
+      "scoprì/scoperse",
+      "scoprimmo",
+      "scopriste",
+      "scoprirono/scopersero"
+    ],
+    "futuro": [
+      "scoprirò",
+      "scoprirai",
+      "scoprirà",
+      "scopriremo",
+      "scoprirete",
+      "scopriranno"
+    ],
+    "condizionale": [
+      "scoprirei",
+      "scopriresti",
+      "scoprirebbe",
+      "scopriremmo",
+      "scoprireste",
+      "scoprirebbero"
+    ],
+    "congiuntivoPresente": [
+      "scopra",
+      "scopra",
+      "scopra",
+      "scopriamo",
+      "scopriate",
+      "scoprano"
+    ],
+    "congiuntivoImperfetto": [
+      "scoprissi",
+      "scoprissi",
+      "scoprisse",
+      "scoprissimo",
+      "scopriste",
+      "scoprissero"
+    ],
+    "imperativo": [
+      "*",
+      "scopri",
+      "scopra",
+      "scopriamo",
+      "scoprite",
+      "scoprano"
+    ],
+    "gerund": "scoprendo",
+    "pastParticiple": "scoperto"
+  },
+  {
+    "verb": "ricevere",
+    "kind": "regular",
+    "english": "to receive",
+    "presente": [
+      "ricevo",
+      "ricevi",
+      "riceve",
+      "riceviamo",
+      "ricevete",
+      "ricevono"
+    ],
+    "imperfetto": [
+      "ricevevo",
+      "ricevevi",
+      "riceveva",
+      "ricevevamo",
+      "ricevevate",
+      "ricevevano"
+    ],
+    "passatoProssimo": [
+      "ho ricevuto",
+      "hai ricevuto",
+      "ha ricevuto",
+      "abbiamo ricevuto",
+      "avete ricevuto",
+      "hanno ricevuto"
+    ],
+    "passatoRemoto": [
+      "ricevei",
+      "ricevesti",
+      "ricevé",
+      "ricevemmo",
+      "riceveste",
+      "riceverono"
+    ],
+    "futuro": [
+      "riceverò",
+      "riceverai",
+      "riceverà",
+      "riceveremo",
+      "riceverete",
+      "riceveranno"
+    ],
+    "condizionale": [
+      "riceverei",
+      "riceveresti",
+      "riceverebbe",
+      "riceveremmo",
+      "ricevereste",
+      "riceverebbero"
+    ],
+    "congiuntivoPresente": [
+      "riceva",
+      "riceva",
+      "riceva",
+      "riceviamo",
+      "riceviate",
+      "ricevano"
+    ],
+    "congiuntivoImperfetto": [
+      "ricevessi",
+      "ricevessi",
+      "ricevesse",
+      "ricevessimo",
+      "riceveste",
+      "ricevessero"
+    ],
+    "imperativo": [
+      "*",
+      "ricevi",
+      "riceva",
+      "riceviamo",
+      "ricevete",
+      "ricevano"
+    ],
+    "gerund": "ricevendo",
+    "pastParticiple": "ricevuto"
   }
 ]

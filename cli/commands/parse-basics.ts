@@ -42,17 +42,8 @@ interface ParsedFileCategory {
 }
 
 function formatCategoryTitle(raw: string): string {
-  const minorWords = new Set(['of', 'and', 'the', 'in', 'on', 'at', 'to', 'for', 'with', 'de', 'la', 'le', 'et', 'y', 'en', 'e']);
-  return raw
-    .split(' ')
-    .map((word, index) => {
-      const lower = word.toLowerCase();
-      if (index > 0 && minorWords.has(lower)) {
-        return lower;
-      }
-      return word.charAt(0).toUpperCase() + word.slice(1);
-    })
-    .join(' ');
+  const s = raw.trim();
+  return s.charAt(0).toUpperCase() + s.slice(1);
 }
 
 function slugify(text: string): string {

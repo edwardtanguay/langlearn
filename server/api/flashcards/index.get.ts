@@ -25,22 +25,51 @@ export default defineEventHandler(async (event) => {
     const limit = !isNaN(limitParam) && limitParam > 0 ? limitParam : undefined
 
     if (allFilter) {
-      // Management mode: fetch all non-deleted cards
+      // Management / Browse mode: fetch non-deleted cards with optional filters
+      const language = (query.language as string | undefined)?.trim()
+      const strategy = (query.strategy as string | undefined)?.trim()
+      const q = (query.q as string | undefined)?.trim().toLowerCase() || ''
+      const searchWords = q ? q.split(/\s+/).filter(Boolean) : []
+
+      const where: any = {
+        ownerId: dbUser.id,
+        status: { not: 'DELETED' },
+        ...(excludeId ? { id: { not: excludeId } } : {}),
+        ...(language && language !== 'all' ? { backLanguage: language } : {}),
+        ...(tagFilter ? {
+          tags: {
+            some: { tag: { abbreviation: tagFilter } }
+          }
+        } : {}),
+        ...(searchWords.length > 0 ? {
+          AND: searchWords.map(word => ({
+            OR: [
+              { front: { contains: word } },
+              { back: { contains: word } }
+            ]
+          }))
+        } : {})
+      }
+
+      let orderBy: any = [{ rank: 'desc' }, { id: 'asc' }]
+
+      if (!tagFilter && strategy) {
+        if (strategy === 'last_imported') {
+          where.status = 'LEARNING'
+          where.nextTestTime = null
+          orderBy = [{ createdAt: 'desc' }, { id: 'asc' }]
+        } else if (strategy === 'most_important') {
+          where.status = 'LEARNING'
+          orderBy = [{ rank: 'desc' }, { id: 'asc' }]
+        } else if (strategy === 'review_learned') {
+          where.status = 'LEARNED'
+          orderBy = [{ rank: 'desc' }, { id: 'asc' }]
+        }
+      }
+
       const flashcards = await prisma.flashcard.findMany({
-        where: {
-          ownerId: dbUser.id,
-          status: { not: 'DELETED' },
-          ...(excludeId ? { id: { not: excludeId } } : {}),
-          ...(tagFilter ? {
-            tags: {
-              some: { tag: { abbreviation: tagFilter } }
-            }
-          } : {})
-        },
-        orderBy: [
-          { rank: 'desc' },
-          { id: 'asc' }
-        ],
+        where,
+        orderBy,
         take: limit,
         include: {
           owner: true,

@@ -29,7 +29,10 @@ export default defineEventHandler(async (event) => {
     const card = await prisma.flashcard.findFirst({
       where: {
         id: cardId,
-        ownerId: dbUser.id
+        ownerId: dbUser.id,
+        status: {
+          not: 'DELETED'
+        }
       }
     })
 

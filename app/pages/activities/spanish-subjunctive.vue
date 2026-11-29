@@ -22,6 +22,7 @@ interface StoredSubjunctiveState {
   inProgressKey: string | null
   revealStep: 0 | 1 | 2 | 3
   hasRecordedCurrentPresentation: boolean
+  isTop10Only?: boolean
 }
 
 interface HighlightSegment {
@@ -242,7 +243,8 @@ function saveState() {
       counts: testedCounts.value,
       inProgressKey: currentItem.value ? getItemKey(currentItem.value) : inProgressKey.value,
       revealStep: revealStep.value,
-      hasRecordedCurrentPresentation: hasRecordedCurrentPresentation.value
+      hasRecordedCurrentPresentation: hasRecordedCurrentPresentation.value,
+      isTop10Only: isTop10Only.value
     }
     localStorage.setItem(STORAGE_KEY, JSON.stringify(payload))
   } catch {
@@ -281,7 +283,8 @@ function loadState(): StoredSubjunctiveState {
       counts,
       inProgressKey: resumeKey,
       revealStep: step,
-      hasRecordedCurrentPresentation: recorded
+      hasRecordedCurrentPresentation: recorded,
+      isTop10Only: parsed.isTop10Only === true
     }
   } catch {
     return defaultState
@@ -326,16 +329,21 @@ function triggerStatsLoadingBlur() {
   }, 250)
 }
 
+function pickRandomExcluding(excludeKey: string | null): SubjunctiveItem | null {
+  const items = baseItems.value
+  if (items.length === 0) return null
+  const candidates = excludeKey ? items.filter(item => getItemKey(item) !== excludeKey) : items
+  const pool = candidates.length > 0 ? candidates : items
+  return pool[Math.floor(Math.random() * pool.length)] ?? null
+}
+
 function setTop10Mode(top10: boolean) {
-  if (isTop10Only.value === top10) return
   isTop10Only.value = top10
   triggerStatsLoadingBlur()
   const activeKey = currentItem.value ? getItemKey(currentItem.value) : null
-  const stillVisible = activeKey
-    ? baseItems.value.some(item => getItemKey(item) === activeKey)
-    : false
-  if (!stillVisible) {
-    const next = pickLeastTestedItem()
+  // Always shuffle to a different card so the click visibly changes something
+  {
+    const next = pickRandomExcluding(activeKey)
     resetPresentationState()
     if (next) {
       history.value = [next]
@@ -357,7 +365,7 @@ onMounted(() => {
   const loaded = loadState()
   testedCounts.value = loaded.counts
   inProgressKey.value = loaded.inProgressKey
-  isTop10Only.value = false
+  isTop10Only.value = loaded.isTop10Only === true
 
   let initialItem: SubjunctiveItem | null = null
   if (loaded.inProgressKey) {
@@ -480,6 +488,8 @@ function handleCardClick() {
 }
 
 function resetPresentationState() {
+  // Each time a card (re)opens, advance the bottom activity word one to the right
+  nextRandomVerb()
   revealStep.value = 0
   hasRecordedCurrentPresentation.value = false
   copiedTextField.value = null
@@ -796,8 +806,20 @@ function confirmResetAll() {
           :class="revealStep >= 1 ? 'blur-0 opacity-100' : 'blur-[5px] opacity-50 pointer-events-none select-none'"
           :aria-hidden="revealStep < 1"
         >
-          <div class="text-[11px] font-mono uppercase tracking-widest text-white">
-            Spanish
+          <div class="flex items-center gap-2">
+            <span class="text-[11px] font-mono uppercase tracking-widest text-white">
+              Spanish
+            </span>
+            <button
+              type="button"
+              :tabindex="revealStep >= 1 ? 0 : -1"
+              @click.stop="openGoogleExamples(currentItem.spanish)"
+              title="Look up 3 examples in Google Search"
+              class="ml-auto inline-flex items-center gap-1 px-1.5 py-0.5 rounded bg-gray-800 hover:bg-gray-700 text-gray-300 hover:text-white border border-gray-700 text-[10px] font-mono transition-colors cursor-pointer"
+            >
+              <MagnifyingGlassIcon class="w-3 h-3" />
+              <span>3 examples</span>
+            </button>
           </div>
           <div class="text-2xl sm:text-3xl font-black text-[#f43f5e] leading-snug">
             {{ currentItem.spanish }}
@@ -1152,15 +1174,15 @@ function confirmResetAll() {
                 </button>
               </div>
             </div>
-            <div class="text-xs font-normal leading-snug">
+            <div class="text-xs font-normal italic leading-snug text-white/60">
               <template v-if="searchQuery.trim()">
                 <span
                   v-for="(seg, sIdx) in getHighlightSegments(item.english, searchQuery)"
                   :key="sIdx"
-                  :class="seg.match ? 'font-medium text-white bg-white/15 rounded' : 'text-white/50'"
+                  :class="seg.match ? 'font-medium text-white bg-white/15 rounded not-italic' : 'text-white/40'"
                 >{{ seg.text }}</span>
               </template>
-              <span v-else class="text-gray-300">{{ item.english }}</span>
+              <span v-else class="text-white/60">{{ item.english }}</span>
             </div>
           </div>
         </div>
