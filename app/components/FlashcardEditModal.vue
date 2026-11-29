@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { ref, watch, onMounted, onBeforeUnmount } from 'vue'
+import { ref, computed, watch, onMounted, onBeforeUnmount } from 'vue'
 import { languageColors } from '~/utils/languageColors'
 
 export interface EditModalTag {
@@ -58,7 +58,8 @@ const languageNames: Record<string, string> = {
   el: 'GREEK'
 }
 
-// Keep a local mutable reference to the active card so tag/rank edits stay smooth
+// Keep a local mutable reference to the active card so rank edits stay smooth,
+// while text fields and tags are buffered as draft state until Save is clicked.
 const localCard = ref<EditModalFlashcard | null>(null)
 const editFront = ref('')
 const editBack = ref('')
@@ -70,15 +71,27 @@ const isAddingTag = ref(false)
 const newTagValue = ref('')
 const savingFields = ref<Record<string, boolean>>({})
 const localAllTags = ref<EditModalTag[]>([...props.allTags])
+const draftTags = ref<EditModalFlashcardTag[]>([])
+
+const draftTagsCard = computed(() => ({
+  tags: draftTags.value
+}))
 
 let rankDebounceTimer: ReturnType<typeof setTimeout> | null = null
-let tagsDebounceTimer: ReturnType<typeof setTimeout> | null = null
-let tagReqSeq = 0
 
 watch(
   () => props.allTags,
   (next) => {
-    localAllTags.value = [...(next || [])]
+    const nextList = [...(next || [])]
+    // Keep any draft-only tags that were added in the currently open modal
+    if (localCard.value) {
+      for (const dt of draftTags.value) {
+        if (!nextList.some(t => t.abbreviation === dt.tag.abbreviation)) {
+          nextList.push({ ...dt.tag })
+        }
+      }
+    }
+    localAllTags.value = nextList
   },
   { deep: true }
 )
@@ -88,13 +101,22 @@ watch(
   (nextCard) => {
     if (!nextCard) {
       localCard.value = null
+      draftTags.value = []
       isAddingTag.value = false
       newTagValue.value = ''
+      localAllTags.value = [...(props.allTags || [])]
       return
     }
     localCard.value = nextCard
     if (!localCard.value.tags) {
       localCard.value.tags = []
+    }
+    draftTags.value = localCard.value.tags.map(t => ({ tag: { ...t.tag } }))
+    localAllTags.value = [...(props.allTags || [])]
+    for (const dt of draftTags.value) {
+      if (!localAllTags.value.some(t => t.abbreviation === dt.tag.abbreviation)) {
+        localAllTags.value.push({ ...dt.tag })
+      }
     }
     editFront.value = nextCard.front || ''
     editBack.value = nextCard.back || ''
@@ -124,12 +146,23 @@ onMounted(() => {
 onBeforeUnmount(() => {
   window.removeEventListener('keydown', handleKeyDown)
   if (rankDebounceTimer) clearTimeout(rankDebounceTimer)
-  if (tagsDebounceTimer) clearTimeout(tagsDebounceTimer)
 })
+
+function haveTagsChanged(original: EditModalFlashcardTag[], draft: EditModalFlashcardTag[]): boolean {
+  const origSet = Array.from(new Set((original || []).map(t => t.tag.abbreviation))).sort()
+  const draftSet = Array.from(new Set((draft || []).map(t => t.tag.abbreviation))).sort()
+  if (origSet.length !== draftSet.length) return true
+  return origSet.some((abbr, i) => abbr !== draftSet[i])
+}
 
 async function saveEdit() {
   const card = localCard.value
   if (!card || isSavingEdit.value) return
+
+  // If the user typed a new tag and clicked Save directly without blurring first, include it
+  if (isAddingTag.value && newTagValue.value.trim()) {
+    submitNewTag()
+  }
 
   const newFront = editFront.value.trim().replace(/\s+/g, ' ')
   const newBack = editBack.value.trim().replace(/\s+/g, ' ')
@@ -138,35 +171,74 @@ async function saveEdit() {
   const newPron = editPronunciation.value.trim().replace(/\s+/g, ' ') || null
   const newHook = editMemoryHook.value.trim().replace(/\s+/g, ' ') || null
 
+  const textChanged =
+    newFront !== (card.front || '') ||
+    newBack !== (card.back || '') ||
+    newPron !== (card.pronunciation || null) ||
+    newHook !== (card.memoryHook || null)
+
+  const tagsChanged = haveTagsChanged(card.tags || [], draftTags.value)
+
+  if (!textChanged && !tagsChanged) {
+    emit('close')
+    return
+  }
+
   const snapshot = {
     front: card.front,
     back: card.back,
     pronunciation: card.pronunciation,
-    memoryHook: card.memoryHook
+    memoryHook: card.memoryHook,
+    tags: (card.tags || []).map(t => ({ tag: { ...t.tag } }))
   }
+  const nextDraftTags = draftTags.value.map(t => ({ tag: { ...t.tag } }))
+  const nextTagAbbreviations = nextDraftTags.map(t => t.tag.abbreviation)
 
   // Optimistic update and immediately return to the manage/tags list
   card.front = newFront
   card.back = newBack
   card.pronunciation = newPron
   card.memoryHook = newHook
+  if (tagsChanged) {
+    card.tags = nextDraftTags
+  }
   emit('card-updated', card)
   emit('saving-change', { cardId: card.id, saving: true })
   emit('close')
 
   try {
-    const updated = await $fetch<EditModalFlashcard>(`/api/flashcards/${card.id}`, {
-      method: 'PUT',
-      body: {
-        front: newFront,
-        back: newBack,
-        pronunciation: newPron,
-        memoryHook: newHook
+    if (textChanged) {
+      const updated = await $fetch<EditModalFlashcard>(`/api/flashcards/${card.id}`, {
+        method: 'PUT',
+        body: {
+          front: newFront,
+          back: newBack,
+          pronunciation: newPron,
+          memoryHook: newHook
+        }
+      })
+      if (updated) {
+        const preservedTags = tagsChanged ? card.tags : updated.tags
+        Object.assign(card, updated)
+        if (preservedTags) {
+          card.tags = preservedTags
+        }
       }
-    })
-    if (updated) {
-      Object.assign(card, updated)
-      emit('card-updated', card)
+    }
+
+    if (tagsChanged) {
+      const tagUpdated = await $fetch<EditModalFlashcard>(`/api/flashcards/${card.id}/tags`, {
+        method: 'POST',
+        body: { tags: nextTagAbbreviations }
+      })
+      if (tagUpdated?.tags) {
+        card.tags = tagUpdated.tags
+      }
+    }
+
+    emit('card-updated', card)
+    if (tagsChanged) {
+      emit('tags-changed')
     }
   } catch (err) {
     console.error('Failed to save flashcard edit:', err)
@@ -174,7 +246,11 @@ async function saveEdit() {
     card.back = snapshot.back
     card.pronunciation = snapshot.pronunciation
     card.memoryHook = snapshot.memoryHook
+    card.tags = snapshot.tags
     emit('card-updated', card)
+    if (tagsChanged) {
+      emit('tags-changed')
+    }
     emit('error', 'Failed to save changes. Reverted.')
   } finally {
     emit('saving-change', { cardId: card.id, saving: false })
@@ -273,84 +349,40 @@ async function handleDelete() {
 }
 
 function toggleTag(tagAbbreviation: string) {
-  const card = localCard.value
-  if (!card) return
-  if (!card.tags) card.tags = []
-  const currentTags = card.tags.map(t => t.tag.abbreviation)
-  const snapshotTags = card.tags.map(t => ({ tag: { ...t.tag } }))
+  if (!localCard.value) return
+  const exists = draftTags.value.some(t => t.tag.abbreviation === tagAbbreviation)
 
-  if (currentTags.includes(tagAbbreviation)) {
-    card.tags = card.tags.filter(t => t.tag.abbreviation !== tagAbbreviation)
+  if (exists) {
+    draftTags.value = draftTags.value.filter(t => t.tag.abbreviation !== tagAbbreviation)
   } else {
-    card.tags = [
-      ...card.tags,
-      { tag: { id: 'temp-' + tagAbbreviation, abbreviation: tagAbbreviation } }
+    const existingMeta = localAllTags.value.find(t => t.abbreviation === tagAbbreviation)
+    draftTags.value = [
+      ...draftTags.value,
+      {
+        tag: existingMeta
+          ? { ...existingMeta }
+          : { id: 'temp-' + tagAbbreviation, abbreviation: tagAbbreviation }
+      }
     ]
   }
-
-  emit('card-updated', card)
-  debouncedSaveTags(card, snapshotTags)
 }
 
 function submitNewTag() {
   const val = newTagValue.value.trim().toLowerCase()
   isAddingTag.value = false
   newTagValue.value = ''
-  const card = localCard.value
-  if (!val || !card) return
-  if (!card.tags) card.tags = []
+  if (!val || !localCard.value) return
 
-  const currentTags = card.tags.map(t => t.tag.abbreviation)
-  if (!currentTags.includes(val)) {
-    const snapshotTags = card.tags.map(t => ({ tag: { ...t.tag } }))
-    card.tags = [
-      ...card.tags,
-      { tag: { id: 'temp-' + val, abbreviation: val } }
-    ]
-    if (!localAllTags.value.some(t => t.abbreviation === val)) {
+  if (!draftTags.value.some(t => t.tag.abbreviation === val)) {
+    const existingMeta = localAllTags.value.find(t => t.abbreviation === val)
+    const tagObj = existingMeta
+      ? { ...existingMeta }
+      : { id: 'temp-' + val, abbreviation: val }
+    draftTags.value = [...draftTags.value, { tag: tagObj }]
+    if (!existingMeta) {
       localAllTags.value = [...localAllTags.value, { id: 'temp-' + Date.now(), abbreviation: val }]
     }
-    emit('card-updated', card)
-    debouncedSaveTags(card, snapshotTags)
   }
-}
-
-function debouncedSaveTags(card: EditModalFlashcard, snapshotTags: EditModalFlashcardTag[]) {
-  if (tagsDebounceTimer) clearTimeout(tagsDebounceTimer)
-
-  const cardId = card.id
-  tagsDebounceTimer = setTimeout(async () => {
-    const currentTags = (card.tags || []).map(t => t.tag.abbreviation)
-    const reqId = ++tagReqSeq
-    savingFields.value.tags = true
-    emit('saving-change', { cardId, saving: true })
-
-    try {
-      const response = await $fetch<EditModalFlashcard>(`/api/flashcards/${cardId}/tags`, {
-        method: 'POST',
-        body: { tags: currentTags }
-      })
-      if (reqId === tagReqSeq) {
-        if (response?.tags) {
-          card.tags = response.tags
-        }
-        emit('card-updated', card)
-        emit('tags-changed')
-      }
-    } catch (err) {
-      console.error('Failed to save tags:', err)
-      if (reqId === tagReqSeq) {
-        card.tags = snapshotTags
-        emit('card-updated', card)
-        emit('error', 'Failed to save tags. Reverted.')
-      }
-    } finally {
-      if (reqId === tagReqSeq) {
-        savingFields.value.tags = false
-      }
-      emit('saving-change', { cardId, saving: false })
-    }
-  }, 400)
 }
 </script>
 
@@ -426,7 +458,7 @@ function debouncedSaveTags(card: EditModalFlashcard, snapshotTags: EditModalFlas
 
           <FlashcardTags
             :all-tags="localAllTags as any"
-            :current-card="localCard as any"
+            :current-card="draftTagsCard as any"
             :saving-fields="savingFields"
             v-model:is-adding-tag="isAddingTag"
             v-model:new-tag-value="newTagValue"

@@ -175,7 +175,7 @@ const dailyGoalPercentage = computed(() => {
 const sortedTagGroups = computed(() =>
   availableTags.value
     .filter(t => (t._count?.flashcards ?? 0) > 0)
-    .sort((a, b) => (b._count?.flashcards ?? 0) - (a._count?.flashcards ?? 0))
+    .sort((a, b) => a.abbreviation.localeCompare(b.abbreviation, undefined, { sensitivity: 'base' }))
 )
 
 const batchCompleteTags = computed(() =>
@@ -1431,7 +1431,10 @@ function submitNewTag() {
     ]
     
     if (!allTags.value.some(t => t.abbreviation === val)) {
-      allTags.value = [...allTags.value, { id: 'temp-' + Date.now(), abbreviation: val }]
+      allTags.value = [...allTags.value, { id: 'temp-' + Date.now(), abbreviation: val, _count: { flashcards: 1 } }]
+    }
+    if (!availableTags.value.some(t => t.abbreviation === val)) {
+      availableTags.value = [...availableTags.value, { id: 'temp-' + Date.now(), abbreviation: val, _count: { flashcards: 1 } }]
     }
 
     debouncedSaveTags()
@@ -1621,6 +1624,25 @@ onMounted(async () => {
 })
 
 function handleBrowseCardUpdated(updated: Flashcard) {
+  if (updated.tags && updated.tags.length > 0) {
+    for (const ft of updated.tags) {
+      const abbr = ft.tag?.abbreviation
+      if (!abbr) continue
+      if (!allTags.value.some(t => t.abbreviation === abbr)) {
+        allTags.value = [
+          ...allTags.value,
+          { id: ft.tag.id || `temp-${abbr}`, abbreviation: abbr, _count: { flashcards: 1 } }
+        ]
+      }
+      if (!availableTags.value.some(t => t.abbreviation === abbr)) {
+        availableTags.value = [
+          ...availableTags.value,
+          { id: ft.tag.id || `temp-${abbr}`, abbreviation: abbr, _count: { flashcards: 1 } }
+        ]
+      }
+    }
+  }
+
   const qIdx = testQueue.value.findIndex(c => c.id === updated.id)
   if (qIdx !== -1) {
     testQueue.value[qIdx] = updated

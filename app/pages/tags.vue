@@ -92,7 +92,7 @@ const activeModalCard = ref<Flashcard | null>(null)
 const sortedTags = computed(() =>
   tags.value
     .filter(t => (t._count?.flashcards ?? 0) > 0)
-    .sort((a, b) => (b._count?.flashcards ?? 0) - (a._count?.flashcards ?? 0))
+    .sort((a, b) => a.abbreviation.localeCompare(b.abbreviation, undefined, { sensitivity: 'base' }))
 )
 
 const selectedTagObj = computed(() =>
@@ -183,7 +183,17 @@ async function fetchTags(silent = false) {
   }
   try {
     const res = await $fetch<TagSummary[]>('/api/tags')
-    tags.value = (res || []).filter(t => (t._count?.flashcards ?? 0) > 0)
+    const serverTags = (res || []).filter(t => (t._count?.flashcards ?? 0) > 0)
+    // Preserve optimistic newly-created tags while a card save is still in-flight
+    if (Object.keys(savingCardIds.value).length > 0) {
+      const serverAbbrs = new Set(serverTags.map(t => t.abbreviation))
+      const pendingTempTags = tags.value.filter(
+        t => t.id.startsWith('temp-') && !serverAbbrs.has(t.abbreviation)
+      )
+      tags.value = [...serverTags, ...pendingTempTags]
+    } else {
+      tags.value = serverTags
+    }
   } catch (err) {
     if (!silent) {
       console.error('Failed to load tags:', err)
@@ -238,6 +248,7 @@ function clearSelectedTag() {
   revealedIds.value = new Set()
   persistSelection()
   syncUrlQuery()
+  fetchTags(true)
 }
 
 function toggleLanguageFilter(langCode: string) {
@@ -281,6 +292,25 @@ function closeEditModal() {
 }
 
 function handleModalCardUpdated(updated: EditModalFlashcard) {
+  // Optimistically ensure any newly created tags appear in the tag menu right away
+  if (updated.tags && updated.tags.length > 0) {
+    const missingTags: TagSummary[] = []
+    for (const ft of updated.tags) {
+      const abbr = ft.tag?.abbreviation
+      if (abbr && !tags.value.some(t => t.abbreviation === abbr)) {
+        missingTags.push({
+          id: ft.tag.id || `temp-${abbr}`,
+          abbreviation: abbr,
+          description: ft.tag.description ?? null,
+          _count: { flashcards: 1 }
+        })
+      }
+    }
+    if (missingTags.length > 0) {
+      tags.value = [...tags.value, ...missingTags]
+    }
+  }
+
   const idx = tagCards.value.findIndex(c => c.id === updated.id)
   const stillHasCurrentTag =
     !selectedTag.value ||
