@@ -9140,13 +9140,478 @@
           ],
           "flashcardsCount": 40,
           "wordCount": 152
+        },
+        {
+          "id": "2026-11-29-sec-2",
+          "day": "2026-11-29",
+          "sectionIndex": 2,
+          "language": "fr",
+          "rawText": "Grazie per il tuo messaggio rapido!\n\nSono madrelingua inglese, vivo e lavoro a Berlino de 30 anni e parlo [C1 aleman;tedesco a livello C1]. Sto imparando il francese, lo [espagnolo;spagnolo] e l'italiano con Preply, [ogni mese una altre lingua;una lingua diversa ogni mese]: [ottobre;a ottobre] è stato [francese;il francese], [noviembre;novembre] [espagnolo;lo spagnolo], e a dicembre l'italiano. Il mio [Italian;italiano] scritto e [lettura;di lettura] è [B1;a livello B1], [pero;ma] ho bisogno [la;di] pratica con [conversazione;la conversazione].\n\nCome [tu;te], sono [svillupatore;uno sviluppatore] software. Ho creato [une;un] sito dove posso [creare;generare] [le attività;attività] linguistiche con l'IA.\nhttps://language-learning-activities.vercel.app\n[Forse;A volte] uso [le;queste] attività con mi [insegnente;insegnante] Preply. Se [tu vogli;vuoi], [possi;puoi] [le usi anche;usarle anche tu] per le [tuoe;tue] [lezione;lezioni]: [clonare;basta clonare] [le Repo;il reppository] e [usi;usare] [le;lo] skill /create-activity.\n\n[En April;Ad aprile] 2025, ho [corruto;corso] la [marathona;maratona] [de;di] Milano con mi [hija;figlia]. La città [e;è] [molta;molto] bella e moderna, abbiamo [bueni memori lì;bei ricordi di quel posto]!\n\nPer una [leziona;lezione], posso [rencontrare solo a;solo alle] 22:00 ma [ogni giorno;tutti giorni] . [Seraste;Sarebbe] possibile per te? [Si non,;Altrimenti] posso [anche rencontrare a;anche alle] 7:00 [lundi hasta vendredi;dal lunedì al venerdì].",
+          "bits": [
+            {
+              "type": "text",
+              "text": "Grazie per il tuo messaggio rapido!\n\nSono madrelingua inglese, vivo e lavoro a Berlino de 30 anni e parlo "
+            },
+            {
+              "type": "flashcard",
+              "id": "2026-11-29-sec-2-fc-1",
+              "incorrect": "C1 aleman",
+              "correct": "tedesco a livello C1"
+            },
+            {
+              "type": "text",
+              "text": ". Sto imparando il francese, lo "
+            },
+            {
+              "type": "flashcard",
+              "id": "2026-11-29-sec-2-fc-2",
+              "incorrect": "espagnolo",
+              "correct": "spagnolo"
+            },
+            {
+              "type": "text",
+              "text": " e l'italiano con Preply, "
+            },
+            {
+              "type": "flashcard",
+              "id": "2026-11-29-sec-2-fc-3",
+              "incorrect": "ogni mese una altre lingua",
+              "correct": "una lingua diversa ogni mese"
+            },
+            {
+              "type": "text",
+              "text": ": "
+            },
+            {
+              "type": "flashcard",
+              "id": "2026-11-29-sec-2-fc-4",
+              "incorrect": "ottobre",
+              "correct": "a ottobre"
+            },
+            {
+              "type": "text",
+              "text": " è stato "
+            },
+            {
+              "type": "flashcard",
+              "id": "2026-11-29-sec-2-fc-5",
+              "incorrect": "francese",
+              "correct": "il francese"
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "flashcard",
+              "id": "2026-11-29-sec-2-fc-6",
+              "incorrect": "noviembre",
+              "correct": "novembre"
+            },
+            {
+              "type": "text",
+              "text": " "
+            },
+            {
+              "type": "flashcard",
+              "id": "2026-11-29-sec-2-fc-7",
+              "incorrect": "espagnolo",
+              "correct": "lo spagnolo"
+            },
+            {
+              "type": "text",
+              "text": ", e a dicembre l'italiano. Il mio "
+            },
+            {
+              "type": "flashcard",
+              "id": "2026-11-29-sec-2-fc-8",
+              "incorrect": "Italian",
+              "correct": "italiano"
+            },
+            {
+              "type": "text",
+              "text": " scritto e "
+            },
+            {
+              "type": "flashcard",
+              "id": "2026-11-29-sec-2-fc-9",
+              "incorrect": "lettura",
+              "correct": "di lettura"
+            },
+            {
+              "type": "text",
+              "text": " è "
+            },
+            {
+              "type": "flashcard",
+              "id": "2026-11-29-sec-2-fc-10",
+              "incorrect": "B1",
+              "correct": "a livello B1"
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "flashcard",
+              "id": "2026-11-29-sec-2-fc-11",
+              "incorrect": "pero",
+              "correct": "ma"
+            },
+            {
+              "type": "text",
+              "text": " ho bisogno "
+            },
+            {
+              "type": "flashcard",
+              "id": "2026-11-29-sec-2-fc-12",
+              "incorrect": "la",
+              "correct": "di"
+            },
+            {
+              "type": "text",
+              "text": " pratica con "
+            },
+            {
+              "type": "flashcard",
+              "id": "2026-11-29-sec-2-fc-13",
+              "incorrect": "conversazione",
+              "correct": "la conversazione"
+            },
+            {
+              "type": "text",
+              "text": ".\n\nCome "
+            },
+            {
+              "type": "flashcard",
+              "id": "2026-11-29-sec-2-fc-14",
+              "incorrect": "tu",
+              "correct": "te"
+            },
+            {
+              "type": "text",
+              "text": ", sono "
+            },
+            {
+              "type": "flashcard",
+              "id": "2026-11-29-sec-2-fc-15",
+              "incorrect": "svillupatore",
+              "correct": "uno sviluppatore"
+            },
+            {
+              "type": "text",
+              "text": " software. Ho creato "
+            },
+            {
+              "type": "flashcard",
+              "id": "2026-11-29-sec-2-fc-16",
+              "incorrect": "une",
+              "correct": "un"
+            },
+            {
+              "type": "text",
+              "text": " sito dove posso "
+            },
+            {
+              "type": "flashcard",
+              "id": "2026-11-29-sec-2-fc-17",
+              "incorrect": "creare",
+              "correct": "generare"
+            },
+            {
+              "type": "text",
+              "text": " "
+            },
+            {
+              "type": "flashcard",
+              "id": "2026-11-29-sec-2-fc-18",
+              "incorrect": "le attività",
+              "correct": "attività"
+            },
+            {
+              "type": "text",
+              "text": " linguistiche con l'IA.\nhttps://language-learning-activities.vercel.app\n"
+            },
+            {
+              "type": "flashcard",
+              "id": "2026-11-29-sec-2-fc-19",
+              "incorrect": "Forse",
+              "correct": "A volte"
+            },
+            {
+              "type": "text",
+              "text": " uso "
+            },
+            {
+              "type": "flashcard",
+              "id": "2026-11-29-sec-2-fc-20",
+              "incorrect": "le",
+              "correct": "queste"
+            },
+            {
+              "type": "text",
+              "text": " attività con mi "
+            },
+            {
+              "type": "flashcard",
+              "id": "2026-11-29-sec-2-fc-21",
+              "incorrect": "insegnente",
+              "correct": "insegnante"
+            },
+            {
+              "type": "text",
+              "text": " Preply. Se "
+            },
+            {
+              "type": "flashcard",
+              "id": "2026-11-29-sec-2-fc-22",
+              "incorrect": "tu vogli",
+              "correct": "vuoi"
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "flashcard",
+              "id": "2026-11-29-sec-2-fc-23",
+              "incorrect": "possi",
+              "correct": "puoi"
+            },
+            {
+              "type": "text",
+              "text": " "
+            },
+            {
+              "type": "flashcard",
+              "id": "2026-11-29-sec-2-fc-24",
+              "incorrect": "le usi anche",
+              "correct": "usarle anche tu"
+            },
+            {
+              "type": "text",
+              "text": " per le "
+            },
+            {
+              "type": "flashcard",
+              "id": "2026-11-29-sec-2-fc-25",
+              "incorrect": "tuoe",
+              "correct": "tue"
+            },
+            {
+              "type": "text",
+              "text": " "
+            },
+            {
+              "type": "flashcard",
+              "id": "2026-11-29-sec-2-fc-26",
+              "incorrect": "lezione",
+              "correct": "lezioni"
+            },
+            {
+              "type": "text",
+              "text": ": "
+            },
+            {
+              "type": "flashcard",
+              "id": "2026-11-29-sec-2-fc-27",
+              "incorrect": "clonare",
+              "correct": "basta clonare"
+            },
+            {
+              "type": "text",
+              "text": " "
+            },
+            {
+              "type": "flashcard",
+              "id": "2026-11-29-sec-2-fc-28",
+              "incorrect": "le Repo",
+              "correct": "il reppository"
+            },
+            {
+              "type": "text",
+              "text": " e "
+            },
+            {
+              "type": "flashcard",
+              "id": "2026-11-29-sec-2-fc-29",
+              "incorrect": "usi",
+              "correct": "usare"
+            },
+            {
+              "type": "text",
+              "text": " "
+            },
+            {
+              "type": "flashcard",
+              "id": "2026-11-29-sec-2-fc-30",
+              "incorrect": "le",
+              "correct": "lo"
+            },
+            {
+              "type": "text",
+              "text": " skill /create-activity.\n\n"
+            },
+            {
+              "type": "flashcard",
+              "id": "2026-11-29-sec-2-fc-31",
+              "incorrect": "En April",
+              "correct": "Ad aprile"
+            },
+            {
+              "type": "text",
+              "text": " 2025, ho "
+            },
+            {
+              "type": "flashcard",
+              "id": "2026-11-29-sec-2-fc-32",
+              "incorrect": "corruto",
+              "correct": "corso"
+            },
+            {
+              "type": "text",
+              "text": " la "
+            },
+            {
+              "type": "flashcard",
+              "id": "2026-11-29-sec-2-fc-33",
+              "incorrect": "marathona",
+              "correct": "maratona"
+            },
+            {
+              "type": "text",
+              "text": " "
+            },
+            {
+              "type": "flashcard",
+              "id": "2026-11-29-sec-2-fc-34",
+              "incorrect": "de",
+              "correct": "di"
+            },
+            {
+              "type": "text",
+              "text": " Milano con mi "
+            },
+            {
+              "type": "flashcard",
+              "id": "2026-11-29-sec-2-fc-35",
+              "incorrect": "hija",
+              "correct": "figlia"
+            },
+            {
+              "type": "text",
+              "text": ". La città "
+            },
+            {
+              "type": "flashcard",
+              "id": "2026-11-29-sec-2-fc-36",
+              "incorrect": "e",
+              "correct": "è"
+            },
+            {
+              "type": "text",
+              "text": " "
+            },
+            {
+              "type": "flashcard",
+              "id": "2026-11-29-sec-2-fc-37",
+              "incorrect": "molta",
+              "correct": "molto"
+            },
+            {
+              "type": "text",
+              "text": " bella e moderna, abbiamo "
+            },
+            {
+              "type": "flashcard",
+              "id": "2026-11-29-sec-2-fc-38",
+              "incorrect": "bueni memori lì",
+              "correct": "bei ricordi di quel posto"
+            },
+            {
+              "type": "text",
+              "text": "!\n\nPer una "
+            },
+            {
+              "type": "flashcard",
+              "id": "2026-11-29-sec-2-fc-39",
+              "incorrect": "leziona",
+              "correct": "lezione"
+            },
+            {
+              "type": "text",
+              "text": ", posso "
+            },
+            {
+              "type": "flashcard",
+              "id": "2026-11-29-sec-2-fc-40",
+              "incorrect": "rencontrare solo a",
+              "correct": "solo alle"
+            },
+            {
+              "type": "text",
+              "text": " 22:00 ma "
+            },
+            {
+              "type": "flashcard",
+              "id": "2026-11-29-sec-2-fc-41",
+              "incorrect": "ogni giorno",
+              "correct": "tutti giorni"
+            },
+            {
+              "type": "text",
+              "text": " . "
+            },
+            {
+              "type": "flashcard",
+              "id": "2026-11-29-sec-2-fc-42",
+              "incorrect": "Seraste",
+              "correct": "Sarebbe"
+            },
+            {
+              "type": "text",
+              "text": " possibile per te? "
+            },
+            {
+              "type": "flashcard",
+              "id": "2026-11-29-sec-2-fc-43",
+              "incorrect": "Si non,",
+              "correct": "Altrimenti"
+            },
+            {
+              "type": "text",
+              "text": " posso "
+            },
+            {
+              "type": "flashcard",
+              "id": "2026-11-29-sec-2-fc-44",
+              "incorrect": "anche rencontrare a",
+              "correct": "anche alle"
+            },
+            {
+              "type": "text",
+              "text": " 7:00 "
+            },
+            {
+              "type": "flashcard",
+              "id": "2026-11-29-sec-2-fc-45",
+              "incorrect": "lundi hasta vendredi",
+              "correct": "dal lunedì al venerdì"
+            },
+            {
+              "type": "text",
+              "text": "."
+            }
+          ],
+          "flashcardsCount": 45,
+          "wordCount": 165
         }
       ],
-      "totalWords": 152,
-      "totalFlashcards": 40
+      "totalWords": 317,
+      "totalFlashcards": 85
     }
   ],
-  "totalSections": 48,
-  "totalWords": 5315,
-  "totalFlashcards": 829
+  "totalSections": 49,
+  "totalWords": 5480,
+  "totalFlashcards": 874
 }
