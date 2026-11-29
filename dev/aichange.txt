@@ -1,47 +1,57 @@
+- nnnnnnnnnnn
+	- .. changes001
+		----------------------------------
+		## nnnnn
+		
+		
+		----------------------------------
+		
+		
 - %%language-learning-activities
-	- langacts002
+	- x lla001
 		----------------------------------
+		## activity: scatoladilatta
+		
+		- create two images 
+			- one image of where everthing mentioned in the story takes place
+			- another image that shows the context of where Navigli is in relation to Milano and where Milano is in Italy
 		----------------------------------
+	- x lla002
+		----------------------------------
+		## main page
+		
+		- change "Worksheets for self-study, tandem meetups, and online language classes" to "Worksheets created with AI for self-study, tandem meetups, and online language classes. Use what you find here, or clone the [repo](https://github.com/edwardtanguay/language-learning-activities) and make your own.
+		
+		## README.md
+		
+		- reduce this file to about 20 lines
+			- when someone looks at it they should know exactly what to do
+			- here are the points to stress:
+				- how to use: clone, use skill like this: "/create-activity B1 Italian, a story about a German business man who visits Milano for an IT conference, use a deep Italian male voice for the audio, create a map that shows every place mentioned in the story"
+				- (provide an example for each language)
+			- mention that they need to have their own AI acocunt, mention some e.g. Claude, etc.
+				- mention that I use the "Google AI Pro" account for 21,99 euros per month
+		- keep the section "Made by" and "License"
+		----------------------------------
+	- x lla003
+		----------------------------------
+		## all activites
+		
+		- change the note on the right of "Immagin" from "clicca per ingrandire" to "drag labels to images, click to enlarge"
+			- of course write this in the language of the activity
+		----------------------------------
+	- .. lla004
+		----------------------------------
+		## all activites
+		
+		- swap the position of " Azzera le risposte " and "Reiniciar respuestas"
+			- make all activities look like that line in seryestar, where "Reiniciar respuestas" is a button on the right and "Azzera le risposte" is a link with arrow on the left
+			- and write into the skill create-activity and AGENTS.md so that this line is structured like this for all future activities
+		----------------------------------
+		
+	
 
+ 
+ 
 - %%langlearn
-	- x langacts001
-		----------------------------------
-		## Spanish Subjuntive activity
-		
-		- x change the top 10 switch so that it shows modern switch between [ All | Top 10 ] and the current choice is selected, the default on the page is All
-		- x on the "< sean > [3 examples]" lines, put come kind of light background between the arrows behind the word so that it makes the arrows-and-word look more like a unit instead of three separate pieces
-		- x give a very slight background change to alternate groups in the verb table, e.g. a bit brighter for imperfecto/préterito and the subjunctive group
-		
-		
-		## Italian Verbs Page
-		
-		- x in "Learn Mode" it still shows "---" for the tenses, it should show the words as it does on the Spanish verb page
-		
-		## Versioning
-		
-		- x when showing the permalink, do not show the "up arrow" on the right, even in admin mode
-		- x in fact, when showing permalink, never show it in admin mode
-		- if screen is scrolled all the way to the top, don't show the up-arrows on the right at all
-			- blend then in with a quick fade as soon as the page scrolls down from the top
-		----------------------------------
-	- x langacts002
-		----------------------------------
-		## Verb Pages
-		
-		- x make the alternate row in the verb tables a little bit brighter to distinguish it as its own area
-
-		## Spanish Subjuntive activity
-		
-		- x for the "< sean > [3 examples]" lines, make this smaller so it looks "minor" as if to say, "here, you can test your knowledge on these, too, if you want, but it's not that important", e.g. the font should not be bold and should be smaller
-		
-		## Versioning
-		
-		- x when fading in and out the arrows on the right that go back up to the top, make the fade twice as long
-		----------------------------------
-	- x langacts003
-		----------------------------------
-		## Spanish Subjuntive activity
-		
-		- x for the "< sean > [3 examples]" lines, put double padding above it so it is not so close to the dividing line above it, it should have the sense that it is "separate activity if the user wants to do this"
-		----------------------------------
 		

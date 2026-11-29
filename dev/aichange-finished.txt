@@ -477,3 +477,178 @@
 		- when searching, for words that have partial text found in them, change their pill border to the language color
 			- for instance, if you search for "vamo" then "vivamos" should have "vamo" red and its pill border should be red
 				
+				
+
+	- x langacts001
+		----------------------------------
+		## all activities, skill md file, agents.md
+		
+		- remove the "go back to space" button that appears in the 1,2,3,4,5 menu
+		- all we need are those number buttons and then the "go back to top" if the user has scrolled down
+		----------------------------------
+	- ,, langacts002
+		----------------------------------
+		## main page
+		
+		- x change subtitle to: "Worksheets for self-study, tandem meetups, and online language classes"
+		- x filter panel
+			- if a button has a bubble with a number, then make the whole button that color (not white)
+			- when a button is selected (all, language, or level) then show it as selected with a dark shadow, make it obvious)
+			- make all permalinks NOT contain the "/index.html" at the end
+			
+		## activity page
+		
+		- x add permalink in activity right above the activity on the top right: "Copy URL for this activity [link icon]"
+			- make it work the same when clicked as the one on the main page
+			- make the permalink NOT contain the "/index.html" at the end
+		- x desktop
+			- allow zooming in on larger graphics (on mobile after clicking on the image, you can zoom in further with your fingers; make this possible in desktop as well)
+		- x on menu buttons 1,2,3,... remove the hover titles
+		
+		## all pages
+		
+		- x for the activity icons, remove the little icon that allows to zoom in and remove the zoom-in capability
+		----------------------------------
+	- x langacts002
+		----------------------------------
+		## main page
+		
+		- filter panel
+			- if button is selected, then don't show a hand over it on hover
+				- and don't allow it to be clicked (but don't show it as disabled, but selected)
+				
+		----------------------------------
+	- .. langacts003
+		----------------------------------
+		## main page
+		
+		- filter panel
+			- when language buttons are not selected, then give them a border of their color (but with no bubble/number)
+		
+		## activity
+		
+		- on the audio player put a button on the far right [ -5 sec ] which jumps back fix seconds and starts playing again
+		
+		## site
+		
+		- for all "copied URLs" don't include the trailing "/"
+		----------------------------------
+	- x langacts004
+		----------------------------------
+		## main page
+		
+		- x filter panel
+			- remove "Level: All B1 B2" entirely
+			- on "Language:", remove the "All" button
+			- default state of site is all selected (same as now)
+			- if user clicks a language button, then only it is selected (as now)
+			- if user clicks that selected langauge button, that means "all" again
+			- unselected buttons 
+				- should have a number button but no background color in it
+				- should have a bit less opacity so they look more "unselected"
+		
+		## activity
+		
+		-  on the audio player, instead of the -5s button, put a << and >> button which move the audio -5 and +5 seconds and keeps playing
+		- x on desktop when page is focused, allow right and left arrow on page to click the left and right jump buttons
+		----------------------------------
+	- x langacts005
+		----------------------------------
+		## main page
+		
+		- filter panel
+			- no hovers over any buttons
+			- unselected buttons should have WHITE background and be a bit more faded
+		
+		## activity
+		
+		- on the audio player, since arrow buttons move the page up and down
+			- allow CTRL-right-arrow and CTRL-left-arrow on page to click the right and left jump buttons
+		----------------------------------
+	- x langacts006
+		----------------------------------
+		## main page
+		
+		- filter panel
+			- on mobile, for the buttons, use the two-letter language abbreviations instead of the long names
+		----------------------------------				
+		
+		
+		
+
+	- x langacts001
+		----------------------------------
+		## full site
+		
+		- x on all pages, put a moon/sun icon in the far upper/right which switches the site from dark mode to light mode, remember it in localstorage
+		
+		## main page 
+		
+		- filter panel
+			- make the non-selected buttons look less like they are "disabled" and more like they are "unselected"
+		- on the main page, clicking the little magnifying glass on the activity icon doesn't show it in full, please fix that (it works on the activity page itself)
+		----------------------------------	
+	- x langacts002
+		----------------------------------
+		## create images for dubbiabologna
+		
+		- a map of Emilia-Romagna with Bologna and other major cities, also rivers, lakes and mountains with names
+		
+		## main page
+		
+		- filter panel
+			- now the unselected buttons look too selected
+				- dim them a bit but not so much that they look disabled
+				- and give the selected button more shadow on both light/dark modes which says "this button is selected"
+		----------------------------------	
+	- x langacts003
+		----------------------------------
+		## activities page
+		
+		- currently, when a page loads online, the images take time to load and so then pop in abruptly when they are loaded
+			- instead, create professional-looking, nuanced skeleton areas where the images will appear and have them showing immediately when the page loads
+			- then fade the images in subtely as they are available
+		----------------------------------			
+		
+		
+		
+	- x langacts001
+		----------------------------------
+		## Spanish Subjuntive activity
+		
+		- x change the top 10 switch so that it shows modern switch between [ All | Top 10 ] and the current choice is selected, the default on the page is All
+		- x on the "< sean > [3 examples]" lines, put come kind of light background between the arrows behind the word so that it makes the arrows-and-word look more like a unit instead of three separate pieces
+		- x give a very slight background change to alternate groups in the verb table, e.g. a bit brighter for imperfecto/préterito and the subjunctive group
+		
+		
+		## Italian Verbs Page
+		
+		- x in "Learn Mode" it still shows "---" for the tenses, it should show the words as it does on the Spanish verb page
+		
+		## Versioning
+		
+		- x when showing the permalink, do not show the "up arrow" on the right, even in admin mode
+		- x in fact, when showing permalink, never show it in admin mode
+		- if screen is scrolled all the way to the top, don't show the up-arrows on the right at all
+			- blend then in with a quick fade as soon as the page scrolls down from the top
+		----------------------------------
+	- x langacts002
+		----------------------------------
+		## Verb Pages
+		
+		- x make the alternate row in the verb tables a little bit brighter to distinguish it as its own area
+
+		## Spanish Subjuntive activity
+		
+		- x for the "< sean > [3 examples]" lines, make this smaller so it looks "minor" as if to say, "here, you can test your knowledge on these, too, if you want, but it's not that important", e.g. the font should not be bold and should be smaller
+		
+		## Versioning
+		
+		- x when fading in and out the arrows on the right that go back up to the top, make the fade twice as long
+		----------------------------------
+	- x langacts003
+		----------------------------------
+		## Spanish Subjuntive activity
+		
+		- x for the "< sean > [3 examples]" lines, put double padding above it so it is not so close to the dividing line above it, it should have the sense that it is "separate activity if the user wants to do this"
+		----------------------------------

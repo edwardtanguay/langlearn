@@ -1317,3 +1317,13 @@ VERB: nnnnnnn
 	- IMSU: 
 	- IPER: 
 	- CONJ:
+	
+	
+	
+Però ci sono tante eccezioni, soprattutto con le parole che al singolare finiscono in -e:
+la lezione → le lezioni
+la stazione → le stazioni
+la chiave → le chiavi
+la notte → le notti
+la frase → le frasi
+la canzone → le canzoni

@@ -333,3 +333,103 @@ imperativo afirmativo y negativo
 
 Hablamos pronto!
 ---
+2026-11-20
+---es
+Me acabo de dar cuenta que la película que mi esposa y yo ver [hoy;esta] noche [comenza las 20 horas;comienze a las 20:00] y [que significo;eso significa] que no [puedo vuelver;podré volver] [en;a] tiempo [por;para] nuestra classe. Lo siento, el conflicto no [era;estaba] en mi mente toda la semana. 
+
+Y esa fue nuestra última clase juntos, [por que;porque] comenzo con italiano al principio diciembre y hasta [pues;entonces] necesito praticar mucho cada noche [por tener;para alcanzar] al menos un nivel de conversación en italiano.
+
+Gracias por las clases, [ellas eran;fueron] muy [utilizan;utiles] para [mi;mí]. [Encontró;Me gustó] especialemente que siempre encontrábamos temas de [discuter;los que hablar], la conversación era siempre natural, [de;desde] vulcanes hasta religión, [hasta;pasando por] agentes y skills. 
+
+Si quieres mantener el contacto sobre temas de IA, tengo un Discord Server donde [posto informaciones;publico información] sobre una aplicación para el aprendizaje de idiomas que estoy desarrollando para ayudarme a aprender mis 10 idiomas. https://fastfollow.vercel.app
+---
+2026-11-21
+---fr
+hier ma femme et moi [assister;avons assisté] [le;au] film Notre Salut ici à Berlin [pendant le;dans le cadre de la] French Film Week. Après [le film;la projection], le [directeur de film;le réalisiteur], Emmanuel Marre, a parlé avec les spectateurs, c'était un [soir memorable;soirée mémorable]. [By the way;D'ailleurs], ma femme et moi [planifions toujours des;sommes toujours en train de planifier nos] vacances [à la région;en] Bourgogne et Paris, probablement [a la beginning;au début du mois] de septembre
+---
+2026-11-22
+---it
+Grazie per il [tio mensage;tuo messaggio]. [En realto;In realtà], [mi;il mio] livello [en momenta;al momento] é circa A2, penso. No uso il traduttore come Google Translate, ma [escribo primero;scrivo prima] [tan bueno che;il meglio] possibile e [dopo pregunta l'IA; poi chiedo all'IA] [de correctare mi texto;di correggere il mio testo].
+
+Como [deserolledor;sviluppatore] software ho [credato un sitio de;creato un sito] web per [recorderare;ricordare] e [me testerare sobre las differences;mettermi alla prova sulle differenze] [entre il mia version;tra la mia versione] e [la verion de l;quella dell]'IA. 
+
+So che molto [che escribo ora e plus espanolo o frances;di quello che scrivo ora è più spagnolo o francese], ma [il exercise é per mi efficace;l'esercizio è efficace per me] perché imparo le [differencias entre lo espagnol y;differenze tra lo spagnolo e] l'italiano. 
+
+E credo che [molte Italani;molti italiani] possano [entienden;capire] anche lo spagnolo.
+
+[Lasse me entiendo;Lasciami capire] l'italiano per una [semana;settimana], e poi farò una [clase per nosotros;lezione per noi]. [Hasta pues;A presto].
+---fr
+Oui, ma femme et moi [discutons;avons discuté] [les;des] scènes et [les;des] thèmes [de;du] film [desde cette soirée;depuis ce soir]. [Au sujet;Concernant] notre séjour, nous [savoirerons;en saurons] plus dans les [prochaines;prochains] mois. Pouvez-vous m'écrire [un;par] email ou whatsapp avec les [informations de contact que j'ai laissé;coordonnées que j'ai laissées] à Dijon, [puisque;car] je n'ai pas votre numéro de [téléfon;téléphone]. J'ai hâte de planifier notre voyage et [espère;j'espère] aussi [pour un bon temps à;qu'il fera beau en] septembre. Amitíes, Edward
+---
+2026-11-24
+---it
+[ho inscrivito per;ho prenotato] una leziona con te [sull deciembre 1;il 1 dicembre], [entonces diciembre seró;quindi dicembre sarà] il mese [d;dell]'italiano. 
+
+Ho creato tre [activitados;attività] [in le ultime giornas;negli ultimi giorni], puoi [le vedere;vederle] qui:
+https://language-learning-activities.vercel.app/?lang=it 
+
+[Mi obbjetivo;Il mio obiettivo] é [di creare;creare] un [activado per;attività al] giorno e [di lavoro sullo mi misma;lavorarci da solo]. [Como;Come] sviluppatore c'é anche [una opportunidad;l'opportunità] [por mi de apprendere;di imparare] [quello;ciò] che l'IA [puó;può] fare. 
+
+[Cada actividado;Ogni attività] ha [seis partes;sei parti]: 1. immagini, 2. lettura, 3. comprensione rapida, 4. comprension approfondita, 5. vocabulario, e 6. domande di discussione. 
+
+[Il;La] parte [piú;più] centrale é la lettura: un [patterno;pattern] che uso [é;è] una piccola storia di una persona che [habite irgendwo reales e fare qualcosa;abita in un posto reale e fa qualcosa], ad esempio, tiene una lezione sui verbi in una scuola. In questo modo [apprendo sulla la geographia;imparo la geografia] d'Italia mentre [apprendo sulla;imparo] un argomento [grammatica;di grammatica], per esempio. [Li;I] testi sono [usually entre;di solito tra le] 400 et le 600 [paroles;parole].
+
+[In la;Nell']ultima settimana ho [spiegato;scoperto] che l'IA [puó creer;può creare] anche un file [di audio;audio] con [un voca;una voce] IA che [lee;legge] il testo. La qualitá [é;è] molto [buono;buona]. Posso anche [dire;specificare], per esempio, [une voca;una voce] [feminina intellecuelle;femminile intellettuale] o un teenager [masculine;maschile], [etc;ecc]. 
+
+Ho anche [descubato;scoperto] che posso [chiedo l;chiedere all]'IA di creare [molto accurate mappas;mappa molto accurate] e [info chartos;schemi informativi] per [di conjugationes de verbes;le coniugazioni dei verbi], ecc. [Le;I] quiz e [domande;le domande] di discussione [audono di;aiutano a] capire il testo.
+
+Il mio obiettivo è [cada giorno creare;creare ogni giorno] un [activittà;attività], leggere il testo, fare [todo le;tutti i] quiz [i por ainsi che posso escoltare;e così poter ascoltare] [il ;l']audio senza testo e capirlo. 
+
+Forse possiamo [utilare los activados in el classe anche;usare le attività anche in classe]. [Si;Se] hai [los ideos;delle idee], [dimilos;dimmele]. Forse possiamo fare l'attività [juntos;insieme] e discutere gli argomenti mentre la facciamo.
+
+Per esempio, una cosa che faccio con [mi;il mio] tandem francese è: mentre lui parla, scrivo [sus errores;i suoi errori] e [en la fin de classe;alle fine della lezione], [discutamos;discutiamo] [los errores;gli errori] e [envio lui;glieli invio] anche per email. [Es;È] simplice [però;ma] utile.
+
+Posso creare [le actività;attività] [sulle todo los argumentos;su tutti li argomenti], [entonces;quindi] se hai [idees por en;idee per un] argomento, mandamele.
+---
+2026-11-25
+---it
+Grazie per il tuo [meggagio;messaggio]. Abito [en;a] Berlino e lavoro come sviluppatore software. Ho anche [un degree dell'universitario;una laurea] in [linguisticà;linguistica]. Mi interesso molto [en ;all']apprendimento [di lengue;delle lingue] e [in;al] momento [imparo;sto imparando] [frances;francese], spagnolo e italiano. 
+
+Cerco qualcuno con cui [posso;poter] parlare italiano [regularemente;regolarmente] e che [ha experiencia in lengua;abbia esperienza nell']apprendimento delle lingue, [e ha gli;con] idee e metodi su come imparare [più megliore e più rapido;meglio e più velocemente]. Trovo interessante che tu [ho abito;abbia vissuto] in [Irlande;Irlanda] per 10 anni. Sono [madrelinguingo;madrelingua] [inglèse;inglese], vivo in [alemáno;Germania] [desde;da] 30 anni e ha imparato [tedesco;il tedesco] [alla;fino al livello] C1 [come;da] adulto. Quindi abbiamo qualcosa in [common;commune].
+
+Il mio italiano [scrivere e leggere;scritto e letto] è quasi B1, [però;mentre] credo che [mi italiano parlare e;il mio parlato sia] [in momento sul nivel ;ancora intorno all']A2. [Però sono;Sono però] molto [motivado;motivato] [di attainare;a raggiongere] un [nivel dove ho un;livello in cui abbia] fluidità [in conversacione;nelle conversazioni]. Voglio [focusare sul ;concentrarmi sull']italiano [in;a] dicembre. [In;Al] momento [practico;pratico] [il mio ;l']italiano con queste attività che creo con l'AI:
+https://language-learning-activities.vercel.app/?lang=it
+
+[Loro sono;Sono] [effetivi;efficaci] per [mi;me]: le ho [usato;usate] in modo [differenti;diversi] con [mi engsenganti;i miei insegnanti] spagnolo [di;su] Preply e le uso anche ora con il mio tandem di francese. Posso [le creare;crearle] [con;su] qualsiasi argomento, quindi sono [interessante;interessanti] sia per [estudiante;gli studenti] che per [ensendiante;gli insegnanti] e ci danno molto di cui [discutare;discutere]. Con ogni [insegnanti;insegnante] trovo modi [differenti;diversi] [como possiamo usare;di usarle]: a volte per la grammatica, a volte [di;per] discutere [un;di] argomenti [spechifici;specifici], [o;oppure] per [imparare;approfondire] [la;il] paese [i culture;e la cultura], ecc.
+
+In [todo modo;ogni caso], se [tutti questi;tutte questo] ti sembre intressante, dimmelo e posse prenotare [un;una] lezione con te.
+---
+2026-11-29
+---it
+Grazie per il tuo messaggio! 
+
+Sono [madrelinguia;madrelingua] inglese, ma ho [abito;vivo] e lavoro in Germania [per molto de;da più di] 30 anni. Sto imperando [francese;il francese], [spagnolo;lo spagnolo] e [italiano;l'italiano] [mostly;soprattutto] [perqué;perché] amo [di apprendere;imparare] [lingue;le lingue] e conosco [molto;molte] persone [de mio;del] lavoro e [viaggeres;dei viaggi] che parlano queste lingue, e voglio poter parlare con loro [nell;in] queste [lengue;lingue]. 
+
+Il mio italiano [de scritto;scritto] e [de leggo;di lettura] è [B1;a livello B1], ma ho bisgno [più;di più] [practicamento;pratica] [con;con la] conversazione.
+
+Come sviluppatore software, creo attività linguistiche con [AI;l'AI] (https://language-learning-activities.vercel.app) per [fare il ;rendere l']apprendimento più interessante, [since;perché] posso creare gli attività su [ogni salisiasi;qualsiasi] argomento, per esempio [customiazido;personalizzate] [per le interesse de me;in base ai miei interessi] e [mi Preply insegnatente;a quelli del mio insegnante di Preply]. 
+
+[Ma what concerns;Per quanto riguarda] il formato [di;delle] lezione, sono flessibile: a [veces;volte] [faccio;facciamo] grammatica, a [veces;volte] creo [una ;un']attività per [nos;noi], oppure facciamo una conversazione [libre;libera]. Posso [me adaptare;adattarmi] [di le methodi;a metodi] diversi.
+
+[Queste;Quali] sono i tuoi formati [favori;preferiti] per le lezione?
+---
+Grazie per il tuo messaggio rapido!
+
+Sono madrelingua inglese, vivo e lavoro a Berlino de 30 anni e parlo [C1 aleman;tedesco a livello C1]. Sto imparando il francese, lo [espagnolo;spagnolo] e l'italiano con Preply, [ogni mese una altre lingua;una lingua diversa ogni mese]: [ottobre;a ottobre] è stato [francese;il francese], [noviembre;novembre] [espagnolo;lo spagnolo], e a dicembre l'italiano. Il mio [Italian;italiano] scritto e [lettura;di lettura] è [B1;a livello B1], [pero;ma] ho bisogno [la;di] pratica con [conversazione;la conversazione]. 
+
+Come [tu;te], sono [svillupatore;uno sviluppatore] software. Ho creato [une;un] sito dove posso [creare;generare] [le attività;attività] linguistiche con l'IA.
+https://language-learning-activities.vercel.app
+[Forse;A volte] uso [le;queste] attività con mi [insegnente;insegnante] Preply. Se [tu vogli;vuoi], [possi;puoi] [le usi anche;usarle anche tu] per le [tuoe;tue] [lezione;lezioni]: [clonare;basta clonare] [le Repo;il reppository] e [usi;usare] [le;lo] skill /create-activity.
+
+[En April;Ad aprile] 2025, ho [corruto;corso] la [marathona;maratona] [de;di] Milano con mi [hija;figlia]. La città [e;è] [molta;molto] bella e moderna, abbiamo [bueni memori lì;bei ricordi di quel posto]!
+
+Per una [leziona;lezione], posso [rencontrare solo a;solo alle] 22:00 ma [ogni giorno;tutti giorni] . [Seraste;Sarebbe] possibile per te? [Si non,;Altrimenti] posso [anche rencontrare a;anche alle] 7:00 [lundi hasta vendredi;dal lunedì al venerdì].
+
+
+
+
+
+
+
+
+
