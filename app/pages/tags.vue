@@ -29,13 +29,30 @@ interface Flashcard {
   back: string
   frontLanguage: string
   backLanguage: string
+  pronunciation?: string | null
   status: string
   rank: number
+}
+
+const LANGUAGE_ORDER = ['fr', 'es', 'de', 'nl', 'it', 'en', 'pl', 'ru', 'el', 'is', 'da']
+const LANGUAGE_LABELS: Record<string, string> = {
+  en: 'English',
+  fr: 'French',
+  de: 'German',
+  es: 'Spanish',
+  it: 'Italian',
+  nl: 'Dutch',
+  pl: 'Polish',
+  ru: 'Russian',
+  el: 'Greek',
+  is: 'Icelandic',
+  da: 'Danish'
 }
 
 const tags = ref<TagSummary[]>([])
 const isLoadingTags = ref(true)
 const selectedTag = ref<string | null>(null)
+const selectedLanguageFilter = ref<string | null>(null)
 
 const tagCards = ref<Flashcard[]>([])
 const isLoadingCards = ref(false)
@@ -53,6 +70,40 @@ const sortedTags = computed(() =>
     .filter(t => (t._count?.flashcards ?? 0) > 0)
     .sort((a, b) => (b._count?.flashcards ?? 0) - (a._count?.flashcards ?? 0))
 )
+
+const selectedTagObj = computed(() =>
+  selectedTag.value ? sortedTags.value.find(t => t.abbreviation === selectedTag.value) ?? null : null
+)
+
+const tagLanguages = computed(() => {
+  const counts = new Map<string, number>()
+  for (const card of tagCards.value) {
+    const code = (card.backLanguage || '').toLowerCase()
+    if (!code) continue
+    counts.set(code, (counts.get(code) ?? 0) + 1)
+  }
+  return Array.from(counts.entries())
+    .map(([code, count]) => ({
+      code,
+      label: LANGUAGE_LABELS[code] || code.toUpperCase(),
+      count
+    }))
+    .sort((a, b) => {
+      const idxA = LANGUAGE_ORDER.indexOf(a.code)
+      const idxB = LANGUAGE_ORDER.indexOf(b.code)
+      const rankA = idxA === -1 ? 999 : idxA
+      const rankB = idxB === -1 ? 999 : idxB
+      if (rankA !== rankB) return rankA - rankB
+      return a.label.localeCompare(b.label)
+    })
+})
+
+const filteredTagCards = computed(() => {
+  if (!selectedLanguageFilter.value) return tagCards.value
+  return tagCards.value.filter(
+    c => (c.backLanguage || '').toLowerCase() === selectedLanguageFilter.value
+  )
+})
 
 let loadCardsReqId = 0
 
@@ -72,6 +123,7 @@ async function fetchTags() {
 
 async function selectTag(abbreviation: string) {
   selectedTag.value = abbreviation
+  selectedLanguageFilter.value = null
   revealedIds.value = new Set()
   const reqId = ++loadCardsReqId
   isLoadingCards.value = true
@@ -90,6 +142,16 @@ async function selectTag(abbreviation: string) {
       isLoadingCards.value = false
     }
   }
+}
+
+function clearSelectedTag() {
+  selectedTag.value = null
+  selectedLanguageFilter.value = null
+  revealedIds.value = new Set()
+}
+
+function toggleLanguageFilter(langCode: string) {
+  selectedLanguageFilter.value = selectedLanguageFilter.value === langCode ? null : langCode
 }
 
 function setViewMode(mode: 'show' | 'test') {
@@ -112,14 +174,19 @@ function toggleReveal(cardId: string) {
   revealedIds.value = next
 }
 
-async function moveCard(index: number, direction: 'up' | 'down') {
-  const targetIndex = direction === 'up' ? index - 1 : index + 1
-  if (targetIndex < 0 || targetIndex >= tagCards.value.length) return
+async function moveCard(visibleIndex: number, direction: 'up' | 'down') {
+  const visibleList = filteredTagCards.value
+  const targetVisibleIndex = direction === 'up' ? visibleIndex - 1 : visibleIndex + 1
+  if (targetVisibleIndex < 0 || targetVisibleIndex >= visibleList.length) return
 
-  const cardA = tagCards.value[index]
-  const cardB = tagCards.value[targetIndex]
+  const cardA = visibleList[visibleIndex]
+  const cardB = visibleList[targetVisibleIndex]
   if (!cardA || !cardB) return
   if (movingCardIds.value[cardA.id] || movingCardIds.value[cardB.id]) return
+
+  const fullIdxA = tagCards.value.findIndex(c => c.id === cardA.id)
+  const fullIdxB = tagCards.value.findIndex(c => c.id === cardB.id)
+  if (fullIdxA === -1 || fullIdxB === -1) return
 
   // Determine which card should end up higher (index 0 is highest rank)
   const higherCard = direction === 'up' ? cardA : cardB
@@ -128,10 +195,10 @@ async function moveCard(index: number, direction: 'up' | 'down') {
   // Snapshot for revert
   const previousOrder = tagCards.value.map(c => ({ ...c }))
 
-  // Optimistic swap in list
+  // Optimistic swap in full list
   const updatedList = [...tagCards.value]
-  updatedList[index] = cardB
-  updatedList[targetIndex] = cardA
+  updatedList[fullIdxA] = cardB
+  updatedList[fullIdxB] = cardA
   tagCards.value = updatedList
 
   movingCardIds.value[cardA.id] = true
@@ -178,14 +245,14 @@ onMounted(async () => {
 </script>
 
 <template>
-  <div class="max-w-4xl mx-auto px-4 py-6 space-y-6">
+  <div class="max-w-4xl mx-auto px-4 py-6 space-y-5">
     <ClientOnly>
-      <div v-if="loggedIn" class="space-y-6">
+      <div v-if="loggedIn" class="space-y-4">
         <!-- Header -->
         <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
           <div>
             <h1 class="text-2xl font-bold text-gray-900 dark:text-white">Tags</h1>
-            <p class="text-xs text-gray-500 dark:text-gray-400 mt-0.5">
+            <p v-if="!selectedTag" class="text-xs text-gray-500 dark:text-gray-400 mt-0.5">
               Click a tag to view or test all matching phrases.
             </p>
           </div>
@@ -226,8 +293,8 @@ onMounted(async () => {
           {{ errorMessage }}
         </div>
 
-        <!-- Tag Picker -->
-        <div class="bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-800 rounded-2xl p-4">
+        <!-- Tag Picker (collapses to selected tag + subtle back icon once a tag is chosen) -->
+        <div class="bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-800 rounded-2xl p-3 sm:p-4">
           <div v-if="isLoadingTags" class="flex items-center gap-2 text-xs text-gray-500 dark:text-gray-400 py-2">
             <span class="w-4 h-4 border-2 border-gray-400 border-t-transparent rounded-full animate-spin"></span>
             <span>Loading tags...</span>
@@ -237,16 +304,38 @@ onMounted(async () => {
             No tags found on your flashcards yet.
           </div>
 
+          <!-- Collapsed Tag View -->
+          <div v-else-if="selectedTag" class="flex items-center gap-2">
+            <button
+              type="button"
+              @click="clearSelectedTag"
+              class="inline-flex items-center justify-center w-7 h-7 rounded-lg text-gray-400 hover:text-gray-900 dark:hover:text-white hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors cursor-pointer"
+              title="Back to all tags"
+              aria-label="Back to all tags"
+            >
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
+              </svg>
+            </button>
+            <button
+              type="button"
+              @click="clearSelectedTag"
+              class="px-3 py-1 rounded-xl text-xs font-semibold bg-gray-900 dark:bg-white text-white dark:text-gray-900 border border-gray-900 dark:border-white shadow-xs flex items-center gap-1.5 cursor-pointer"
+              title="Show all tags"
+            >
+              <span>#{{ selectedTag }}</span>
+              <span v-if="selectedTagObj" class="opacity-70 font-mono text-[11px]">({{ selectedTagObj._count?.flashcards ?? tagCards.length }})</span>
+            </button>
+          </div>
+
+          <!-- Full Tag Menu -->
           <div v-else class="flex flex-wrap gap-2">
             <button
               v-for="tag in sortedTags"
               :key="tag.id"
               type="button"
               @click="selectTag(tag.abbreviation)"
-              class="px-3 py-1.5 rounded-xl text-xs font-semibold border transition-all cursor-pointer flex items-center gap-1.5"
-              :class="selectedTag === tag.abbreviation
-                ? 'bg-gray-900 dark:bg-white text-white dark:text-gray-900 border-gray-900 dark:border-white shadow-xs'
-                : 'bg-gray-50 dark:bg-gray-800/80 text-gray-700 dark:text-gray-200 border-gray-200 dark:border-gray-700 hover:bg-gray-100 dark:hover:bg-gray-800'"
+              class="px-3 py-1.5 rounded-xl text-xs font-semibold border transition-all cursor-pointer flex items-center gap-1.5 bg-gray-50 dark:bg-gray-800/80 text-gray-700 dark:text-gray-200 border-gray-200 dark:border-gray-700 hover:bg-gray-100 dark:hover:bg-gray-800"
             >
               <span>#{{ tag.abbreviation }}</span>
               <span class="opacity-70 font-mono text-[11px]">({{ tag._count?.flashcards ?? 0 }})</span>
@@ -256,18 +345,28 @@ onMounted(async () => {
 
         <!-- Phrases List for Selected Tag -->
         <div v-if="selectedTag" class="space-y-3">
-          <div class="flex items-center justify-between px-1">
-            <div class="flex items-center gap-2">
-              <h2 class="text-base font-bold text-gray-900 dark:text-white">
-                #{{ selectedTag }}
-              </h2>
-              <span v-if="!isLoadingCards" class="text-xs text-gray-500 dark:text-gray-400">
-                {{ tagCards.length }} {{ tagCards.length === 1 ? 'phrase' : 'phrases' }}
-              </span>
-            </div>
-            <span v-if="viewMode === 'test'" class="text-[11px] text-gray-500 dark:text-gray-400">
-              Click the blurred side to reveal or hide
-            </span>
+          <!-- Subtle Language Filter Menu (only shown if >1 languages have cards in this tag) -->
+          <div
+            v-if="!isLoadingCards && tagLanguages.length > 1"
+            class="flex flex-wrap items-center gap-1.5 px-1"
+          >
+            <button
+              v-for="lang in tagLanguages"
+              :key="lang.code"
+              type="button"
+              @click="toggleLanguageFilter(lang.code)"
+              class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-xs transition-colors cursor-pointer border"
+              :class="selectedLanguageFilter === lang.code
+                ? 'bg-gray-900/80 dark:bg-white/10 text-white border-white/25 font-semibold'
+                : 'bg-transparent text-gray-500 dark:text-gray-400 border-transparent hover:text-gray-800 dark:hover:text-gray-200 hover:bg-gray-100/60 dark:hover:bg-gray-800/60'"
+            >
+              <span
+                class="w-2 h-2 rounded-full shrink-0"
+                :style="{ backgroundColor: getLanguageColor(lang.code) }"
+              />
+              <span>{{ lang.label }}</span>
+              <span class="text-[10px] font-mono opacity-60">{{ lang.count }}</span>
+            </button>
           </div>
 
           <!-- Loading Cards -->
@@ -284,7 +383,7 @@ onMounted(async () => {
 
           <!-- Empty Tag -->
           <div
-            v-else-if="tagCards.length === 0"
+            v-else-if="filteredTagCards.length === 0"
             class="p-8 text-center bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-800 rounded-2xl text-sm text-gray-500 dark:text-gray-400"
           >
             No active phrases found for #{{ selectedTag }}.
@@ -293,59 +392,79 @@ onMounted(async () => {
           <!-- Phrase Rows -->
           <div v-else class="space-y-2">
             <div
-              v-for="(card, index) in tagCards"
+              v-for="(card, index) in filteredTagCards"
               :key="card.id"
-              class="bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-800 rounded-xl px-3.5 py-2.5 flex items-center gap-3 transition-all"
-              :style="{ borderLeftWidth: '4px', borderLeftColor: getLanguageColor(card.backLanguage) }"
+              class="flex items-center gap-2"
             >
-              <!-- Source (Left) & Target (Right) -->
-              <div class="flex-1 grid grid-cols-1 sm:grid-cols-2 gap-1.5 sm:gap-4 items-center min-w-0">
-                <div class="text-sm text-gray-900 dark:text-gray-100 font-medium break-words">
-                  {{ card.front }}
-                </div>
-
+              <!-- Card Panel with Straight Vertical Language Bar & Dark Language Background -->
+              <div
+                class="flex-1 min-w-0 flex items-stretch overflow-hidden rounded-r-xl rounded-l-none border border-l-0 border-white/10"
+                :style="{
+                  backgroundColor: `color-mix(in srgb, ${getLanguageColor(card.backLanguage)} 18%, #111827)`
+                }"
+              >
+                <!-- Straight Vertical Language Color Bar -->
                 <div
-                  @click="toggleReveal(card.id)"
-                  class="text-sm text-gray-700 dark:text-gray-200 break-words rounded-lg px-2 py-1 -mx-2 -my-1 transition-all duration-200"
-                  :class="[
-                    viewMode === 'test' ? 'cursor-pointer hover:bg-gray-50 dark:hover:bg-gray-800/60' : '',
-                    !isCardRevealed(card.id) ? 'blur-md select-none opacity-60' : ''
-                  ]"
-                  :title="viewMode === 'test' ? (isCardRevealed(card.id) ? 'Click to hide' : 'Click to reveal') : undefined"
-                >
-                  {{ card.back }}
+                  class="w-1.5 shrink-0 self-stretch"
+                  :style="{ backgroundColor: getLanguageColor(card.backLanguage) }"
+                />
+
+                <!-- Source (Left) & Target (Right) -->
+                <div class="flex-1 min-w-0 px-3.5 py-2.5 grid grid-cols-1 sm:grid-cols-2 gap-1.5 sm:gap-4 items-center">
+                  <div class="text-sm text-gray-100 font-medium break-words flex items-center gap-1.5">
+                    <span>{{ card.front }}</span>
+                    <span
+                      v-if="movingCardIds[card.id]"
+                      class="w-3 h-3 border-2 border-white/50 border-t-transparent rounded-full animate-spin shrink-0"
+                      title="Saving order..."
+                    ></span>
+                  </div>
+
+                  <div
+                    @click="toggleReveal(card.id)"
+                    class="text-sm text-gray-100 break-words"
+                    :class="viewMode === 'test' ? 'cursor-pointer' : ''"
+                    :title="viewMode === 'test' ? (isCardRevealed(card.id) ? 'Click to hide' : 'Click to reveal') : undefined"
+                  >
+                    <span
+                      :class="!isCardRevealed(card.id) ? 'bg-white/15 text-transparent select-none rounded px-1.5 py-0.5 box-decoration-clone' : ''"
+                    >
+                      {{ card.back }}
+                    </span>
+                    <div
+                      v-if="card.pronunciation && card.pronunciation.trim() && isCardRevealed(card.id)"
+                      class="text-yellow-400 text-xs mt-0.5 font-mono"
+                    >
+                      [{{ card.pronunciation }}]
+                    </div>
+                  </div>
                 </div>
               </div>
 
-              <!-- Reorder Up / Down Controls (updates global rank without displaying rank) -->
-              <div class="flex items-center gap-1 shrink-0">
-                <span
-                  v-if="movingCardIds[card.id]"
-                  class="w-3.5 h-3.5 border-2 border-gray-400 border-t-transparent rounded-full animate-spin mr-1"
-                  title="Saving order..."
-                ></span>
+              <!-- Reorder Up / Down Solid Triangles (OUTSIDE the card panel, stacked vertically, no box/border) -->
+              <div class="flex flex-col items-center justify-center gap-0.5 shrink-0">
                 <button
                   type="button"
                   @click="moveCard(index, 'up')"
                   :disabled="index === 0 || Boolean(movingCardIds[card.id])"
-                  class="w-7 h-7 rounded-lg border border-gray-200 dark:border-gray-700 bg-gray-50 dark:bg-gray-800 hover:bg-gray-100 dark:hover:bg-gray-700 text-gray-700 dark:text-gray-200 flex items-center justify-center transition-colors cursor-pointer disabled:opacity-30 disabled:cursor-not-allowed"
+                  class="p-0.5 bg-transparent border-0 text-gray-400 hover:text-white cursor-pointer disabled:opacity-20 disabled:cursor-not-allowed leading-none"
                   title="Move up"
                   aria-label="Move card up"
                 >
-                  <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M5 15l7-7 7 7" />
+                  <svg class="w-3 h-3" viewBox="0 0 12 10" fill="currentColor">
+                    <polygon points="6,1 11,9 1,9" />
                   </svg>
                 </button>
                 <button
                   type="button"
                   @click="moveCard(index, 'down')"
-                  :disabled="index === tagCards.length - 1 || Boolean(movingCardIds[card.id])"
-                  class="w-7 h-7 rounded-lg border border-gray-200 dark:border-gray-700 bg-gray-50 dark:bg-gray-800 hover:bg-gray-100 dark:hover:bg-gray-700 text-gray-700 dark:text-gray-200 flex items-center justify-center transition-colors cursor-pointer disabled:opacity-30 disabled:cursor-not-allowed"
+                  :disabled="index === filteredTagCards.length - 1 || Boolean(movingCardIds[card.id])"
+                  class="p-0.5 bg-transparent border-0 text-gray-400 hover:text-white cursor-pointer disabled:opacity-20 disabled:cursor-not-allowed leading-none"
                   title="Move down"
                   aria-label="Move card down"
                 >
-                  <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M19 9l-7 7-7-7" />
+                  <svg class="w-3 h-3" viewBox="0 0 12 10" fill="currentColor">
+                    <polygon points="1,1 11,1 6,9" />
                   </svg>
                 </button>
               </div>

@@ -1,6 +1,5 @@
 <script setup lang="ts">
 import { ref, computed, onMounted } from 'vue'
-import { getLanguageColor, getLanguageContrastTextColor } from '../../utils/languageColors'
 import { calculateOptimalRank } from '../../../server/utils/rank-config'
 import {
   BookOpenIcon,
@@ -469,7 +468,7 @@ const languageTextColors: Record<string, string> = {
   is: 'text-[#0891b2] dark:text-cyan-400',
   da: 'text-[#ff1493] dark:text-pink-400',
   en: 'text-[#9333ea] dark:text-purple-400',
-  el: 'text-[#7e4402] dark:text-amber-600'
+  el: 'text-[#0d9488] dark:text-teal-400'
 }
 
 function getLanguageTextColor(langCode: string): string {
@@ -506,8 +505,6 @@ const sectionSelectItems = computed(() => {
       unlearned,
       isAllLearned,
       statusText,
-      bgColor: getLanguageColor(sec.language),
-      fgColor: getLanguageContrastTextColor(sec.language),
       label: `${dateFormatted} → ${lang} → ${statusText}`,
       class: 'p-0.5'
     }
@@ -775,39 +772,40 @@ onMounted(() => {
             label-key="label"
             value-key="id"
             :ui="{
-              item: 'p-0.5 data-[highlighted]:brightness-110 data-[state=checked]:ring-2 data-[state=checked]:ring-white/80',
+              item: 'p-0.5 data-[highlighted]:bg-gray-100 dark:data-[highlighted]:bg-gray-800/80 data-[state=checked]:ring-1 data-[state=checked]:ring-gray-400/60 dark:data-[state=checked]:ring-white/40',
               itemTrailing: 'hidden'
             }"
             class="w-full sm:w-96 text-xs font-bold"
           >
             <template #default>
-              <span v-if="currentSectionSelectItem" class="flex items-center gap-1.5 truncate">
-                <span class="text-gray-700 dark:text-gray-300 font-medium">{{ currentSectionSelectItem.dateFormatted }}</span>
-                <ArrowRightIcon class="w-3.5 h-3.5 text-gray-400 dark:text-gray-500 shrink-0" />
-                <span :class="['font-bold', currentSectionSelectItem.langColorClass]">{{ currentSectionSelectItem.lang }}</span>
-                <ArrowRightIcon class="w-3.5 h-3.5 text-gray-400 dark:text-gray-500 shrink-0" />
-                <span
-                  class="font-bold transition-all"
-                  :class="currentSectionSelectItem.isAllLearned
-                    ? 'text-emerald-600 dark:text-emerald-400'
-                    : 'text-red-600 dark:text-red-400'"
-                >
+              <span
+                v-if="currentSectionSelectItem"
+                class="flex items-center gap-1.5 truncate"
+                :class="currentSectionSelectItem.langColorClass"
+              >
+                <span class="font-medium">{{ currentSectionSelectItem.dateFormatted }}</span>
+                <ArrowRightIcon class="w-3.5 h-3.5 opacity-70 shrink-0" />
+                <span class="font-bold">{{ currentSectionSelectItem.lang }}</span>
+                <ArrowRightIcon class="w-3.5 h-3.5 opacity-70 shrink-0" />
+                <span class="font-bold transition-all">
                   {{ currentSectionSelectItem.statusText }}
                 </span>
               </span>
             </template>
             <template #item-label="{ item }">
               <span
-                class="flex items-center gap-1.5 w-full px-2 py-1.5 -mx-1 rounded-md"
-                :class="selectedFilter === 'all' && item.isAllLearned && item.total > 0 ? 'opacity-50' : ''"
-                :style="selectedFilter === 'all' && item.isAllLearned && item.total > 0
-                  ? { backgroundColor: `color-mix(in srgb, ${item.bgColor} 30%, #1f2937)`, color: '#d1d5db' }
-                  : { backgroundColor: item.bgColor, color: item.fgColor }"
+                class="flex items-center gap-1.5 w-full px-2 py-1.5 -mx-1 rounded-md transition-colors"
+                :class="[
+                  item.langColorClass,
+                  selectedFilter === 'all' && item.isAllLearned && item.total > 0
+                    ? 'opacity-45 bg-gray-200/60 dark:bg-black/35'
+                    : ''
+                ]"
               >
                 <span class="font-medium">{{ item.dateFormatted }}</span>
-                <ArrowRightIcon class="w-3.5 h-3.5 shrink-0" />
+                <ArrowRightIcon class="w-3.5 h-3.5 opacity-70 shrink-0" />
                 <span class="font-bold">{{ item.lang }}</span>
-                <ArrowRightIcon class="w-3.5 h-3.5 shrink-0" />
+                <ArrowRightIcon class="w-3.5 h-3.5 opacity-70 shrink-0" />
                 <span class="text-[11px] font-bold transition-all">
                   {{ item.statusText }}
                 </span>
@@ -941,7 +939,7 @@ onMounted(() => {
             v-model.number="cardRank"
             :disabled="isSavingCard"
             type="number"
-            step="0.05"
+            step="any"
             min="0"
             class="w-full px-3 py-2 rounded-lg bg-gray-50 dark:bg-gray-900 border border-gray-300 dark:border-gray-700 text-sm text-gray-900 dark:text-white disabled:opacity-50"
           />

@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { ref, computed, onMounted, onUnmounted, watch } from 'vue'
 import { ArrowLeftIcon, ArrowPathIcon } from '@heroicons/vue/24/outline'
-import { languageColors, getLanguageColor, getLanguageContrastTextColor } from '~/utils/languageColors'
+import { languageColors, getLanguageColor } from '~/utils/languageColors'
 
 useHead({
   title: 'LangLearn - Pronunciation Practice',
@@ -429,38 +429,44 @@ const handleAction = (action: 'LEARNED' | 'KEEP_TAKING') => {
     </div>
 
     <!-- Language Selector Buttons + Three-Way Mode Switch (all / new / unlearned) -->
-    <div v-if="!isLoading && availableLanguages.length > 0" class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2.5">
-      <!-- One button per language showing live count for selected mode -->
-      <div class="flex flex-wrap items-center gap-2">
+    <div v-if="!isLoading && availableLanguages.length > 0" class="flex flex-col gap-2.5">
+      <!-- One row of language buttons showing live count for selected mode -->
+      <div class="flex flex-nowrap items-center gap-2 overflow-x-auto py-1">
         <button
           v-for="lang in availableLanguages"
           :key="lang"
           type="button"
           @click="selectLanguage(lang)"
-          class="px-3 py-1.5 rounded-xl text-xs sm:text-sm font-bold transition-all cursor-pointer shadow-xs border inline-flex items-center gap-1.5 select-none"
+          class="px-3 py-1.5 rounded-xl text-xs sm:text-sm font-bold transition-all cursor-pointer border inline-flex items-center gap-1.5 select-none shrink-0 whitespace-nowrap"
+          :class="selectedLang === lang ? 'opacity-100' : 'opacity-80 hover:opacity-100'"
           :style="selectedLang === lang ? {
-            backgroundColor: getLanguageColor(lang),
+            backgroundColor: `color-mix(in srgb, ${getLanguageColor(lang)} 18%, #111827)`,
             borderColor: getLanguageColor(lang),
-            color: getLanguageContrastTextColor(lang)
-          } : {
-            borderColor: `color-mix(in srgb, ${getLanguageColor(lang)} 50%, transparent)`,
             color: getLanguageColor(lang),
-            backgroundColor: `color-mix(in srgb, ${getLanguageColor(lang)} 10%, transparent)`
+            boxShadow: `0 0 0 2px color-mix(in srgb, ${getLanguageColor(lang)} 55%, transparent), 0 0 12px color-mix(in srgb, ${getLanguageColor(lang)} 30%, transparent)`
+          } : {
+            backgroundColor: `color-mix(in srgb, ${getLanguageColor(lang)} 10%, #111827)`,
+            borderColor: `color-mix(in srgb, ${getLanguageColor(lang)} 45%, transparent)`,
+            color: getLanguageColor(lang)
           }"
         >
           <span>{{ getLanguageName(lang) }}</span>
           <span class="font-mono text-[11px] sm:text-xs opacity-90">
-            (<span
-              class="inline-block transition-all duration-300"
-              :class="isStatsLoading ? 'blur-[4px] opacity-40 select-none' : 'blur-none opacity-100'"
-            >{{ isStatsLoading ? '--' : (languageCounts[lang] ?? 0) }}</span>)
+            (<span class="relative inline-flex items-center justify-center tabular-nums">
+              <span :class="isStatsLoading ? 'invisible' : 'transition-opacity duration-300 opacity-100'">{{ languageCounts[lang] ?? '00' }}</span>
+              <span
+                v-if="isStatsLoading"
+                aria-hidden="true"
+                class="absolute inset-0 rounded bg-current/25 animate-pulse"
+              />
+            </span>)
           </span>
         </button>
       </div>
 
-      <!-- Three-way switch: all / new / unlearned -->
+      <!-- Three-way switch directly underneath: all / new / unlearned -->
       <div
-        class="inline-flex items-center self-start sm:self-auto rounded-xl bg-gray-100 dark:bg-gray-900 border border-gray-200 dark:border-gray-800 p-0.5 shrink-0 select-none"
+        class="inline-flex items-center self-start rounded-xl bg-gray-100 dark:bg-gray-900 border border-gray-200 dark:border-gray-800 p-0.5 shrink-0 select-none"
         role="group"
         aria-label="Card filter mode"
       >

@@ -14,12 +14,12 @@
  
  
 - %%langlearn
-	- .. langlearn01
+	- .. langlearn002
 		----------------------------------
 		## Flashcards 
 		
-		- change "Browse" to "Manage"
-		- on manage mode
+		- x change "Browse" to "Manage"
+		- x on manage mode
 			- reduce the list to extreme minimum: left: source langage, right: target language (that's all)
 				- the goal is to fit as many flashcards on a page vertically as possible
 				- on far right just one edit button, which basically brings up what one sees when one flips a flashcard, so the user can change anything from rank (bar) to tags to editing the fields, etc.
@@ -27,27 +27,27 @@
 		
 		## Correction Journal
 		
-		- in CTRL-Click modal, allow entering any decimal number, e.g. 4.92929
-		- change he dropdown items, and what is in the dropdown before clicked from "background language color" to "text language color"
+		- x in CTRL-Click modal, allow entering any decimal number, e.g. 4.92929
+		- x change he dropdown items, and what is in the dropdown before clicked from "background language color" to "text language color"
 		
 		## Verb pages
 		
-		- when hovering over the darker lines, there is a change in color between the left tense name and the "I" column, please make it all one color like the lighter rows
-		- think of something other than the blur to cover up the meaning of the word in English
+		- x when hovering over the darker lines, there is a change in color between the left tense name and the "I" column, please make it all one color like the lighter rows
+		- x think of something other than the blur to cover up the meaning of the word in English
 			- the blur is hard to look at
 			- and make the toggle quick, no slow fading
-		- if e.g. on Passato Prossimo, the word is so long that is splits on two lines, e.g. "abbiamo trovato", then make the cell larger so it fits in the cell
+		- x if e.g. on Passato Prossimo, the word is so long that is splits on two lines, e.g. "abbiamo trovato", then make the cell larger so it fits in the cell
 			- you already to do this in e.g. "about to do (stare per)"
-		- CTRL-Enter
+		- x CTRL-Enter
 			- should show the words for one second and then go back to blank
 			- should not show the cell the cursor is currently in
 		
 		## Pronunciation page
 		
-		- please make the French button the same style as the other buttons: not solid background but dark background with neon text and outline
-		- when clicking on the buttons, the number is replaced with a text that has a different size than the number, e.g. sometimes the number is 1,2,3 digits
+		- x please make the French button the same style as the other buttons: not solid background but dark background with neon text and outline
+		- x when clicking on the buttons, the number is replaced with a text that has a different size than the number, e.g. sometimes the number is 1,2,3 digits
 			- instead: replace it with the same "ghost loading graphic" that is the same length as the number digits so that while loading, the buttons don't resize horizontally
-		- put all buttons on one row
+		- x put all buttons on one row
 			- under the buttons put the all/new/unlearned switch
 			
 		## Tags page
@@ -71,9 +71,54 @@
 		
 		- when showing verbs for buttons Regular 1, Regular 2, Regular 3
 			- always list in this order -are, -ere, -ire
-			
-			
-			
-			
+		----------------------------------
+	- .. langlearn002
+		----------------------------------
+		## Flashcards
+		
+		- on manage page
+			- clicking edit should automatically go into the "edit" mode as if when looking at the back, the user had clicked "edit"
+				- then save goes back to the manage page
+			- when showing the edit form, under that only show
+				- rank bar
+				- [Park] [Delete]
+				- all the tags
+			- at top remove everything on the line above the card except the "X" button on the top right
+			- delete the whole bottom line "Delete flashcard" on left and "close" on right
+			- both the "cancel" and the top-right "X" go back to the manage page
+			- make the left side bar the dark langauge color, and the background color of the row the dark language color
+		- add a dropdown option to the right dropdown: "All"
+			- so if "All langauges" is listed left and "All" right, then absolutely all flashcards are available
+		- don't show the stars in the text on the right
+		- also show all the text for each side
+		- change the "[edit]" to an edit icon and put it outside the cell to the right
+		- when searching, highlight the found text
+				
+		## Correction Journal
+		
+		- change "Unlearned" in menu switch to white
+		- remove the stats button for now
+		- in the dropdown
+			- change the Spanish color from pink to the standard red
+	
+		## Verb pages
+		
+		- make the blank area next to the infinite a bit dimmer
+		- on search now, the verb cells show words run together without spaces, e.g. "abbiamoavuto", make sure spaces are shown even when searching
+
+		## Tags page
+		
+		- for the arrows on the right to move the items up and down, give them more "space to click" so they are easier to click
+		- you can take the "<" out from the left side of the selected tag
+		- also remove the outline at top
+		- when a tag is selected, keep the subtitle above under "Tags"
+		- also put an edit button on the side that works exactly like the edit button in "Flashcard Manage" so that users here can edit the flashcards, e.g. change tags, edit any mistakes in the text, etc.
+		- don't show the stars in the right column
+		- if there is a pronunciation note, don't show that as a dimmed bar when hiding the text, only show the bar for the text
+			- but when flipped, of course show the pronunciation note
+		- save selection as in localstorage
+		- also, reflect the state of the selectiosn (tag and language) in the URL so we can permalink here
+		- add a link icon and "permalink" in upper right to copy the permalink here
+		
 		----------------------------------
 		

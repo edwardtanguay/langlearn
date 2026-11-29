@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import { ref, computed, watch, onMounted } from 'vue'
-import { getLanguageColor, getLanguageContrastTextColor } from '~/utils/languageColors'
+import { ref, computed, watch, onMounted, onBeforeUnmount } from 'vue'
+import { languageColors, getLanguageColor } from '~/utils/languageColors'
 
 interface Tag {
   id: string
@@ -42,29 +42,63 @@ const emit = defineEmits<{
   (e: 'tags-changed'): void
 }>()
 
+const languageNames: Record<string, string> = {
+  en: 'ENGLISH',
+  fr: 'FRENCH',
+  de: 'GERMAN',
+  es: 'SPANISH',
+  it: 'ITALIAN',
+  nl: 'DUTCH',
+  pl: 'POLISH',
+  ru: 'RUSSIAN',
+  is: 'ICELANDIC',
+  da: 'DANISH',
+  el: 'GREEK'
+}
+
 const cards = ref<Flashcard[]>([])
 const isLoading = ref(true)
 const errorMessage = ref<string | null>(null)
-const displayLimit = ref(50)
+const displayLimit = ref(100)
 
 // Track per-card in-flight API spinners
 const savingCardIds = ref<Record<string, boolean>>({})
 const deletingCardIds = ref<Record<string, boolean>>({})
 
-// Inline edit state
-const editingCardId = ref<string | null>(null)
-const editForm = ref({
-  front: '',
-  back: '',
-  rank: 2.5,
-  status: 'LEARNING',
-  tagsText: '',
-  pronunciation: '',
-  memoryHook: ''
-})
+// Modal state (preserves scroll position in the list)
+const activeModalCardId = ref<string | null>(null)
+const isModalEditing = ref(false)
+const isSavingModalEdit = ref(false)
+const modalEditFront = ref('')
+const modalEditBack = ref('')
+const modalEditPronunciation = ref('')
+const modalEditMemoryHook = ref('')
+const modalSliderValue = ref(2.5)
+const modalIsAddingTag = ref(false)
+const modalNewTagValue = ref('')
+const modalSavingFields = ref<Record<string, boolean>>({})
+const modalActionNote = ref<string | null>(null)
+const localAllTags = ref<Tag[]>([...props.allTags])
 
+let modalActionNoteTimer: ReturnType<typeof setTimeout> | null = null
+let modalRankDebounceTimer: ReturnType<typeof setTimeout> | null = null
+let modalTagsDebounceTimer: ReturnType<typeof setTimeout> | null = null
+let modalTagReqSeq = 0
 let fetchSeq = 0
 let searchTimer: ReturnType<typeof setTimeout> | null = null
+
+watch(
+  () => props.allTags,
+  (next) => {
+    localAllTags.value = [...(next || [])]
+  },
+  { deep: true }
+)
+
+const activeModalCard = computed<Flashcard | null>(() => {
+  if (!activeModalCardId.value) return null
+  return cards.value.find(c => c.id === activeModalCardId.value) ?? null
+})
 
 async function fetchCards() {
   const reqId = ++fetchSeq
@@ -88,10 +122,10 @@ async function fetchCards() {
     const res = await $fetch<Flashcard[]>(`/api/flashcards?${params.toString()}`)
     if (reqId !== fetchSeq) return
     cards.value = (res || []).filter(c => c.status !== 'DELETED')
-    displayLimit.value = 50
+    displayLimit.value = 100
   } catch (err) {
     if (reqId === fetchSeq) {
-      console.error('Failed to load flashcards for browse:', err)
+      console.error('Failed to load flashcards for manage:', err)
       errorMessage.value = 'Failed to load flashcards.'
     }
   } finally {
@@ -106,7 +140,7 @@ const visibleCards = computed(() => cards.value.slice(0, displayLimit.value))
 watch(
   () => [props.selectedLanguage, props.selectedStrategy, props.selectedTag],
   () => {
-    editingCardId.value = null
+    closeModal()
     fetchCards()
   }
 )
@@ -121,77 +155,107 @@ watch(
   }
 )
 
-onMounted(() => {
-  fetchCards()
-})
-
-function startEdit(card: Flashcard) {
-  if (savingCardIds.value[card.id] || deletingCardIds.value[card.id]) return
-  editingCardId.value = card.id
-  editForm.value = {
-    front: card.front,
-    back: card.back,
-    rank: Number(card.rank ?? 2.5),
-    status: card.status || 'LEARNING',
-    tagsText: card.tags.map(t => t.tag.abbreviation).join(', '),
-    pronunciation: card.pronunciation || '',
-    memoryHook: card.memoryHook || ''
+function handleKeyDown(e: KeyboardEvent) {
+  if (!activeModalCardId.value) return
+  if (e.key === 'Escape') {
+    if (modalIsAddingTag.value) return
+    e.preventDefault()
+    if (isModalEditing.value) {
+      cancelModalEdit()
+    } else {
+      closeModal()
+    }
   }
 }
 
-function cancelEdit() {
-  editingCardId.value = null
+onMounted(() => {
+  window.addEventListener('keydown', handleKeyDown)
+  fetchCards()
+})
+
+onBeforeUnmount(() => {
+  window.removeEventListener('keydown', handleKeyDown)
+  if (modalActionNoteTimer) clearTimeout(modalActionNoteTimer)
+  if (modalRankDebounceTimer) clearTimeout(modalRankDebounceTimer)
+  if (modalTagsDebounceTimer) clearTimeout(modalTagsDebounceTimer)
+  if (searchTimer) clearTimeout(searchTimer)
+})
+
+function openModal(card: Flashcard) {
+  if (deletingCardIds.value[card.id]) return
+  activeModalCardId.value = card.id
+  isModalEditing.value = false
+  isSavingModalEdit.value = false
+  modalEditFront.value = card.front
+  modalEditBack.value = card.back
+  modalEditPronunciation.value = card.pronunciation || ''
+  modalEditMemoryHook.value = card.memoryHook || ''
+  modalSliderValue.value = Number(card.rank ?? 2.5)
+  modalIsAddingTag.value = false
+  modalNewTagValue.value = ''
+  modalActionNote.value = null
 }
 
-function parseTagsInput(text: string): string[] {
-  return Array.from(
-    new Set(
-      text
-        .split(/[\s,]+/)
-        .map(t => t.replace(/^#/, '').trim().toLowerCase())
-        .filter(Boolean)
-    )
-  )
+function closeModal() {
+  activeModalCardId.value = null
+  isModalEditing.value = false
+  modalIsAddingTag.value = false
+  modalNewTagValue.value = ''
+  modalActionNote.value = null
 }
 
-async function saveEdit(card: Flashcard) {
-  if (savingCardIds.value[card.id]) return
+function showModalActionNote(msg: string) {
+  modalActionNote.value = msg
+  if (modalActionNoteTimer) clearTimeout(modalActionNoteTimer)
+  modalActionNoteTimer = setTimeout(() => {
+    modalActionNote.value = null
+  }, 2000)
+}
 
-  const newFront = editForm.value.front.trim().replace(/\s+/g, ' ')
-  const newBack = editForm.value.back.trim().replace(/\s+/g, ' ')
+function startModalEdit() {
+  const card = activeModalCard.value
+  if (!card || isSavingModalEdit.value) return
+  modalEditFront.value = card.front
+  modalEditBack.value = card.back
+  modalEditPronunciation.value = card.pronunciation || ''
+  modalEditMemoryHook.value = card.memoryHook || ''
+  isModalEditing.value = true
+}
+
+function cancelModalEdit() {
+  if (isSavingModalEdit.value) return
+  isModalEditing.value = false
+}
+
+async function saveModalEdit() {
+  const card = activeModalCard.value
+  if (!card || isSavingModalEdit.value) return
+
+  const newFront = modalEditFront.value.trim().replace(/\s+/g, ' ')
+  const newBack = modalEditBack.value.trim().replace(/\s+/g, ' ')
   if (!newFront || !newBack) return
 
-  const parsedRank = Math.max(0, Math.min(5, Number(editForm.value.rank) || 0))
-  const newRank = parseFloat(parsedRank.toFixed(5))
-  const newStatus = editForm.value.status || 'LEARNING'
-  const newPron = editForm.value.pronunciation.trim().replace(/\s+/g, ' ') || null
-  const newHook = editForm.value.memoryHook.trim().replace(/\s+/g, ' ') || null
-  const newTagAbbrevs = parseTagsInput(editForm.value.tagsText)
-  const oldTagAbbrevs = card.tags.map(t => t.tag.abbreviation)
-  const tagsChanged =
-    newTagAbbrevs.length !== oldTagAbbrevs.length ||
-    newTagAbbrevs.some((t, i) => t !== oldTagAbbrevs[i])
+  const newPron = modalEditPronunciation.value.trim().replace(/\s+/g, ' ') || null
+  const newHook = modalEditMemoryHook.value.trim().replace(/\s+/g, ' ') || null
 
-  // Snapshot for revert
-  const snapshot: Flashcard = {
-    ...card,
-    tags: card.tags.map(t => ({ tag: { ...t.tag } }))
+  const snapshot = {
+    front: card.front,
+    back: card.back,
+    pronunciation: card.pronunciation,
+    memoryHook: card.memoryHook
   }
 
   // Optimistic update
   card.front = newFront
   card.back = newBack
-  card.rank = newRank
-  card.status = newStatus
   card.pronunciation = newPron
   card.memoryHook = newHook
-  if (tagsChanged) {
-    card.tags = newTagAbbrevs.map(abbr => ({
-      tag: { id: 'temp-' + abbr, abbreviation: abbr }
-    }))
-  }
-
-  editingCardId.value = null
+  modalEditFront.value = newFront
+  modalEditBack.value = newBack
+  modalEditPronunciation.value = newPron || ''
+  modalEditMemoryHook.value = newHook || ''
+  isModalEditing.value = false
+  isSavingModalEdit.value = true
   savingCardIds.value[card.id] = true
   errorMessage.value = null
 
@@ -201,42 +265,280 @@ async function saveEdit(card: Flashcard) {
       body: {
         front: newFront,
         back: newBack,
-        rank: newRank,
-        status: newStatus,
         pronunciation: newPron,
         memoryHook: newHook
       }
     })
-
-    let finalCard = updated
-    if (tagsChanged) {
-      finalCard = await $fetch<Flashcard>(`/api/flashcards/${card.id}/tags`, {
-        method: 'POST',
-        body: { tags: newTagAbbrevs }
-      })
-      emit('tags-changed')
+    if (updated) {
+      const idx = cards.value.findIndex(c => c.id === card.id)
+      if (idx !== -1) {
+        cards.value[idx] = { ...cards.value[idx]!, ...updated }
+      }
+      emit('card-updated', cards.value[idx] || updated)
+    } else {
+      emit('card-updated', card)
     }
-
-    const idx = cards.value.findIndex(c => c.id === card.id)
-    if (idx !== -1 && finalCard) {
-      cards.value[idx] = finalCard
-    }
-    emit('card-updated', finalCard || card)
   } catch (err) {
     console.error('Failed to save flashcard edit:', err)
-    // Revert optimistic update
-    const idx = cards.value.findIndex(c => c.id === card.id)
-    if (idx !== -1) {
-      cards.value[idx] = snapshot
-    }
+    card.front = snapshot.front
+    card.back = snapshot.back
+    card.pronunciation = snapshot.pronunciation
+    card.memoryHook = snapshot.memoryHook
+    isModalEditing.value = true
     errorMessage.value = 'Failed to save changes. Reverted.'
   } finally {
+    isSavingModalEdit.value = false
     delete savingCardIds.value[card.id]
   }
 }
 
+function debouncedSaveModalRank() {
+  const card = activeModalCard.value
+  if (!card) return
+  const cardId = card.id
+  const originalRank = card.rank
+  const newRank = parseFloat(modalSliderValue.value.toFixed(5))
+  // Optimistic update
+  card.rank = newRank
+
+  if (modalRankDebounceTimer) clearTimeout(modalRankDebounceTimer)
+  modalRankDebounceTimer = setTimeout(async () => {
+    savingCardIds.value[cardId] = true
+    try {
+      await $fetch(`/api/flashcards/${cardId}/rank`, {
+        method: 'PATCH',
+        body: { rank: newRank }
+      })
+      const match = cards.value.find(c => c.id === cardId)
+      if (match) emit('card-updated', match)
+    } catch (err) {
+      console.error('Failed to save rank:', err)
+      const match = cards.value.find(c => c.id === cardId)
+      if (match) {
+        match.rank = originalRank
+        if (activeModalCardId.value === cardId) {
+          modalSliderValue.value = originalRank
+        }
+      }
+      errorMessage.value = 'Failed to save rank. Reverted.'
+    } finally {
+      delete savingCardIds.value[cardId]
+    }
+  }, 500)
+}
+
+async function handleModalAction(actionTaken: string, newStatus?: string) {
+  const card = activeModalCard.value
+  if (!card) return
+
+  if (actionTaken === 'MARKED_AS_DELETED' || newStatus === 'DELETED') {
+    await deleteCard(card)
+    return
+  }
+
+  const cardId = card.id
+  const previousStatus = card.status
+  const optimisticStatus = newStatus || (actionTaken === 'MARKED_AS_KEEP_TESTING' ? 'LEARNING' : card.status)
+
+  card.status = optimisticStatus
+  savingCardIds.value[cardId] = true
+  errorMessage.value = null
+
+  if (actionTaken === 'MARKED_AS_LEARNED') showModalActionNote('marked as learned')
+  else if (actionTaken === 'MARKED_AS_KEEP_TESTING') showModalActionNote('marked as keep testing')
+  else if (actionTaken === 'MARKED_AS_PARKED') showModalActionNote('marked as parked')
+
+  try {
+    await $fetch(`/api/flashcards/${cardId}/action`, {
+      method: 'POST',
+      body: { actionTaken, ...(newStatus ? { status: newStatus } : {}) }
+    })
+    emit('card-updated', card)
+  } catch (err) {
+    console.error('Failed to update card status:', err)
+    card.status = previousStatus
+    errorMessage.value = 'Failed to update status. Reverted.'
+  } finally {
+    delete savingCardIds.value[cardId]
+  }
+}
+
+async function handleModalUpdatePhrase(newPhrase: string) {
+  const card = activeModalCard.value
+  if (!card) return
+  const cardId = card.id
+  const previousBack = card.back
+
+  card.back = newPhrase
+  modalEditBack.value = newPhrase
+  savingCardIds.value[cardId] = true
+
+  try {
+    await $fetch(`/api/flashcards/${cardId}`, {
+      method: 'PUT',
+      body: {
+        front: card.front,
+        back: newPhrase,
+        pronunciation: card.pronunciation,
+        memoryHook: card.memoryHook
+      }
+    })
+    emit('card-updated', card)
+  } catch (err) {
+    console.error('Failed to update phrase highlight:', err)
+    card.back = previousBack
+    modalEditBack.value = previousBack
+    errorMessage.value = 'Failed to update highlight. Reverted.'
+  } finally {
+    delete savingCardIds.value[cardId]
+  }
+}
+
+function toggleFirstLetter(text: string): string {
+  if (!text) return text
+  const match = text.match(/\p{L}/u)
+  if (!match || match.index === undefined) return text
+  const idx = match.index
+  const char = text[idx]
+  if (!char) return text
+  const isUpper = char === char.toUpperCase() && char !== char.toLowerCase()
+  const toggled = isUpper ? char.toLowerCase() : char.toUpperCase()
+  return text.slice(0, idx) + toggled + text.slice(idx + 1)
+}
+
+async function toggleModalFirstLetter() {
+  const card = activeModalCard.value
+  if (!card) return
+  const cardId = card.id
+  const previousBack = card.back
+  const updated = toggleFirstLetter(card.back)
+
+  card.back = updated
+  modalEditBack.value = updated
+  showModalActionNote('toggles first letter lowercase/uppercase')
+  savingCardIds.value[cardId] = true
+
+  try {
+    await $fetch(`/api/flashcards/${cardId}`, {
+      method: 'PUT',
+      body: {
+        front: card.front,
+        back: updated,
+        pronunciation: card.pronunciation,
+        memoryHook: card.memoryHook
+      }
+    })
+    emit('card-updated', card)
+  } catch (err) {
+    console.error('Failed to toggle first letter:', err)
+    card.back = previousBack
+    modalEditBack.value = previousBack
+    errorMessage.value = 'Failed to update case. Reverted.'
+  } finally {
+    delete savingCardIds.value[cardId]
+  }
+}
+
+function toggleModalTag(tagAbbreviation: string) {
+  const card = activeModalCard.value
+  if (!card) return
+  const currentTags = card.tags.map(t => t.tag.abbreviation)
+  const snapshotTags = card.tags.map(t => ({ tag: { ...t.tag } }))
+
+  if (currentTags.includes(tagAbbreviation)) {
+    card.tags = card.tags.filter(t => t.tag.abbreviation !== tagAbbreviation)
+  } else {
+    card.tags = [
+      ...card.tags,
+      { tag: { id: 'temp-' + tagAbbreviation, abbreviation: tagAbbreviation } }
+    ]
+  }
+
+  debouncedSaveModalTags(card.id, snapshotTags)
+}
+
+function submitModalNewTag() {
+  const val = modalNewTagValue.value.trim().toLowerCase()
+  modalIsAddingTag.value = false
+  modalNewTagValue.value = ''
+  const card = activeModalCard.value
+  if (!val || !card) return
+
+  const currentTags = card.tags.map(t => t.tag.abbreviation)
+  if (!currentTags.includes(val)) {
+    const snapshotTags = card.tags.map(t => ({ tag: { ...t.tag } }))
+    card.tags = [
+      ...card.tags,
+      { tag: { id: 'temp-' + val, abbreviation: val } }
+    ]
+    if (!localAllTags.value.some(t => t.abbreviation === val)) {
+      localAllTags.value = [...localAllTags.value, { id: 'temp-' + Date.now(), abbreviation: val }]
+    }
+    debouncedSaveModalTags(card.id, snapshotTags)
+  }
+}
+
+function debouncedSaveModalTags(cardId: string, snapshotTags: FlashcardTag[]) {
+  if (modalTagsDebounceTimer) clearTimeout(modalTagsDebounceTimer)
+
+  modalTagsDebounceTimer = setTimeout(async () => {
+    const card = cards.value.find(c => c.id === cardId)
+    if (!card) return
+
+    const currentTags = card.tags.map(t => t.tag.abbreviation)
+    const reqId = ++modalTagReqSeq
+    modalSavingFields.value.tags = true
+    savingCardIds.value[cardId] = true
+
+    try {
+      const response = await $fetch<Flashcard>(`/api/flashcards/${cardId}/tags`, {
+        method: 'POST',
+        body: { tags: currentTags }
+      })
+      if (reqId === modalTagReqSeq) {
+        if (response?.tags) {
+          card.tags = response.tags
+        }
+        emit('card-updated', card)
+        emit('tags-changed')
+      }
+    } catch (err) {
+      console.error('Failed to save tags:', err)
+      if (reqId === modalTagReqSeq) {
+        card.tags = snapshotTags
+        errorMessage.value = 'Failed to save tags. Reverted.'
+      }
+    } finally {
+      if (reqId === modalTagReqSeq) {
+        modalSavingFields.value.tags = false
+      }
+      delete savingCardIds.value[cardId]
+    }
+  }, 400)
+}
+
+function openModalAudio() {
+  const card = activeModalCard.value
+  if (!card) return
+  const cleanBack = (card.back || '').replace(/\*/g, '')
+  const url = `https://translate.google.com/?sl=${card.backLanguage}&tl=${card.frontLanguage}&text=${encodeURIComponent(cleanBack)}&op=translate`
+  window.open(url, '_blank')
+}
+
+function handleModalOpenExamples(word: string) {
+  const card = activeModalCard.value
+  if (!card) return
+  const targetCode = card.backLanguage || 'fr'
+  const sourceCode = card.frontLanguage || 'en'
+  const targetName = (languageNames[targetCode] || targetCode).toLowerCase()
+  const sourceName = (languageNames[sourceCode] || sourceCode).toLowerCase()
+  const query = `create 3 examples in ${targetName} with "${word}", give translation in ${sourceName}, but all explanations and meta-language is in ${targetName}`
+  const url = `https://www.google.com/search?q=${encodeURIComponent(query)}`
+  window.open(url, '_blank')
+}
+
 async function deleteCard(card: Flashcard) {
-  if (deletingCardIds.value[card.id] || savingCardIds.value[card.id]) return
+  if (deletingCardIds.value[card.id]) return
   const confirmed = window.confirm(`Are you sure you want to delete this flashcard?\n\n"${card.front}" → "${card.back}"`)
   if (!confirmed) return
 
@@ -246,8 +548,8 @@ async function deleteCard(card: Flashcard) {
   const removedCard = cards.value[cardIdx]!
   // Optimistic removal
   cards.value.splice(cardIdx, 1)
-  if (editingCardId.value === card.id) {
-    editingCardId.value = null
+  if (activeModalCardId.value === card.id) {
+    closeModal()
   }
   deletingCardIds.value[card.id] = true
   errorMessage.value = null
@@ -269,243 +571,217 @@ async function deleteCard(card: Flashcard) {
   }
 }
 
-function statusBadgeLabel(status: string): string {
+function statusLabel(status: string): string {
   const s = (status || '').toUpperCase()
-  if (s === 'LEARNED') return 'Learned'
-  if (s === 'PARKED') return 'Parked'
-  return 'Learning'
+  if (s === 'LEARNED') return 'LEARNED'
+  if (s === 'PARKED') return 'PARKED'
+  return 'LEARNING'
 }
 </script>
 
 <template>
-  <div class="w-full max-w-3xl mx-auto space-y-3 mt-2">
+  <div
+    class="w-full max-w-4xl mx-auto space-y-1.5 mt-1 font-mono"
+    style="font-family: 'Courier New', Courier, monospace"
+  >
     <!-- Summary bar -->
-    <div class="flex items-center justify-between text-xs text-gray-500 dark:text-gray-400 px-1">
-      <span v-if="isLoading" class="inline-flex items-center gap-2">
-        <span class="w-3.5 h-3.5 border-2 border-gray-400 border-t-transparent rounded-full animate-spin"></span>
-        <span>Loading flashcards...</span>
+    <div class="flex items-center justify-between text-[11px] text-gray-500 dark:text-gray-400 px-1">
+      <span v-if="isLoading" class="inline-flex items-center gap-1.5">
+        <span class="w-3 h-3 border-2 border-gray-400 border-t-transparent rounded-full animate-spin"></span>
+        <span>loading...</span>
       </span>
       <span v-else>
         {{ cards.length }} {{ cards.length === 1 ? 'card' : 'cards' }}
       </span>
-      <span v-if="errorMessage" class="text-red-500 dark:text-red-400 font-medium">
+      <span v-if="errorMessage" class="text-red-500 dark:text-red-400 font-semibold">
         {{ errorMessage }}
       </span>
     </div>
 
     <!-- Loading Skeleton -->
-    <div v-if="isLoading" class="space-y-2">
+    <div
+      v-if="isLoading"
+      class="border border-gray-200 dark:border-gray-800 rounded-md overflow-hidden divide-y divide-gray-200 dark:divide-gray-800 bg-white dark:bg-gray-950"
+    >
       <div
-        v-for="n in 6"
+        v-for="n in 12"
         :key="n"
-        class="p-3.5 rounded-xl bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-800 animate-pulse space-y-2"
+        class="px-2 py-1.5 animate-pulse flex items-center justify-between gap-3"
       >
-        <div class="flex justify-between gap-4">
-          <div class="h-4 w-2/5 bg-gray-200 dark:bg-gray-800 rounded"></div>
-          <div class="h-4 w-2/5 bg-gray-200 dark:bg-gray-800 rounded"></div>
-        </div>
-        <div class="h-3 w-1/4 bg-gray-200 dark:bg-gray-800 rounded"></div>
+        <div class="h-3 w-2/5 bg-gray-200 dark:bg-gray-800 rounded-xs"></div>
+        <div class="h-3 w-2/5 bg-gray-200 dark:bg-gray-800 rounded-xs"></div>
+        <div class="h-3 w-8 bg-gray-200 dark:bg-gray-800 rounded-xs"></div>
       </div>
     </div>
 
     <!-- Empty State -->
     <div
       v-else-if="cards.length === 0"
-      class="p-8 text-center bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-800 rounded-2xl text-sm text-gray-500 dark:text-gray-400"
+      class="p-6 text-center bg-white dark:bg-gray-950 border border-gray-200 dark:border-gray-800 rounded-md text-xs text-gray-500 dark:text-gray-400"
     >
       No flashcards match the current search and filter.
     </div>
 
-    <!-- Cards List -->
+    <!-- Compact Technical Cards List -->
     <div v-else class="space-y-2">
-      <div
-        v-for="card in visibleCards"
-        :key="card.id"
-        class="bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-800 rounded-xl p-3 transition-all"
-        :style="{ borderLeftWidth: '4px', borderLeftColor: getLanguageColor(card.backLanguage) }"
-      >
-        <!-- Inline Edit Mode -->
-        <form
-          v-if="editingCardId === card.id"
-          @submit.prevent="saveEdit(card)"
-          class="space-y-2.5"
+      <div class="border border-gray-200 dark:border-gray-800 rounded-md overflow-hidden divide-y divide-gray-200/80 dark:divide-gray-800/80 bg-white dark:bg-gray-950">
+        <div
+          v-for="card in visibleCards"
+          :key="card.id"
+          class="flex items-center gap-2 py-1 px-2 hover:bg-gray-50 dark:hover:bg-gray-900/80 transition-colors"
+          :style="{ borderLeftWidth: '3px', borderLeftColor: getLanguageColor(card.backLanguage) }"
         >
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
-            <div>
-              <label class="block text-[10px] uppercase tracking-wider text-gray-400 mb-0.5">
-                Front ({{ (card.frontLanguage || 'en').toUpperCase() }})
-              </label>
-              <input
-                v-model="editForm.front"
-                type="text"
-                :disabled="Boolean(savingCardIds[card.id])"
-                @keydown.enter.prevent="saveEdit(card)"
-                @keydown.escape.prevent="cancelEdit"
-                class="w-full px-2.5 py-1.5 text-sm bg-gray-50 dark:bg-gray-800 border border-gray-300 dark:border-gray-700 rounded-lg text-gray-900 dark:text-white focus:outline-none focus:ring-1 focus:ring-gray-400"
-                required
-              />
-            </div>
-            <div>
-              <label class="block text-[10px] uppercase tracking-wider text-gray-400 mb-0.5">
-                Back ({{ (card.backLanguage || 'fr').toUpperCase() }})
-              </label>
-              <input
-                v-model="editForm.back"
-                type="text"
-                :disabled="Boolean(savingCardIds[card.id])"
-                @keydown.enter.prevent="saveEdit(card)"
-                @keydown.escape.prevent="cancelEdit"
-                class="w-full px-2.5 py-1.5 text-sm bg-gray-50 dark:bg-gray-800 border border-gray-300 dark:border-gray-700 rounded-lg text-gray-900 dark:text-white focus:outline-none focus:ring-1 focus:ring-gray-400"
-                required
-              />
-            </div>
-          </div>
-
-          <div class="grid grid-cols-1 sm:grid-cols-3 gap-2">
-            <div>
-              <label class="block text-[10px] uppercase tracking-wider text-gray-400 mb-0.5">
-                Rank (0–5)
-              </label>
-              <input
-                v-model.number="editForm.rank"
-                type="number"
-                min="0"
-                max="5"
-                step="0.1"
-                :disabled="Boolean(savingCardIds[card.id])"
-                @keydown.enter.prevent="saveEdit(card)"
-                @keydown.escape.prevent="cancelEdit"
-                class="w-full px-2.5 py-1.5 text-xs bg-gray-50 dark:bg-gray-800 border border-gray-300 dark:border-gray-700 rounded-lg text-gray-900 dark:text-white focus:outline-none focus:ring-1 focus:ring-gray-400 font-mono"
-              />
-            </div>
-            <div>
-              <label class="block text-[10px] uppercase tracking-wider text-gray-400 mb-0.5">
-                Status
-              </label>
-              <select
-                v-model="editForm.status"
-                :disabled="Boolean(savingCardIds[card.id])"
-                class="w-full px-2.5 py-1.5 text-xs bg-gray-50 dark:bg-gray-800 border border-gray-300 dark:border-gray-700 rounded-lg text-gray-900 dark:text-white focus:outline-none focus:ring-1 focus:ring-gray-400"
-              >
-                <option value="LEARNING">Learning</option>
-                <option value="LEARNED">Learned</option>
-                <option value="PARKED">Parked</option>
-              </select>
-            </div>
-            <div>
-              <label class="block text-[10px] uppercase tracking-wider text-gray-400 mb-0.5">
-                Tags (comma-separated)
-              </label>
-              <input
-                v-model="editForm.tagsText"
-                type="text"
-                placeholder="e.g. class, travel"
-                :disabled="Boolean(savingCardIds[card.id])"
-                @keydown.enter.prevent="saveEdit(card)"
-                @keydown.escape.prevent="cancelEdit"
-                class="w-full px-2.5 py-1.5 text-xs bg-gray-50 dark:bg-gray-800 border border-gray-300 dark:border-gray-700 rounded-lg text-gray-900 dark:text-white focus:outline-none focus:ring-1 focus:ring-gray-400"
-              />
-            </div>
-          </div>
-
-          <div class="flex items-center justify-between pt-1">
-            <span class="text-[10px] text-gray-400">Press Enter to save, Esc to cancel</span>
-            <div class="flex items-center gap-2">
-              <button
-                type="button"
-                @click="cancelEdit"
-                :disabled="Boolean(savingCardIds[card.id])"
-                class="px-3 py-1 text-xs rounded-lg border border-gray-300 dark:border-gray-700 text-gray-600 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors cursor-pointer disabled:opacity-50"
-              >
-                Cancel
-              </button>
-              <button
-                type="submit"
-                :disabled="Boolean(savingCardIds[card.id])"
-                class="px-3 py-1 text-xs font-semibold rounded-lg bg-gray-900 dark:bg-white text-white dark:text-gray-900 hover:opacity-90 transition-opacity cursor-pointer disabled:opacity-50 inline-flex items-center gap-1.5"
-              >
-                <span v-if="savingCardIds[card.id]" class="w-3 h-3 border-2 border-current border-t-transparent rounded-full animate-spin"></span>
-                <span>Save</span>
-              </button>
-            </div>
-          </div>
-        </form>
-
-        <!-- Display Mode -->
-        <div v-else class="space-y-2">
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-1.5 sm:gap-4 items-baseline">
-            <div class="text-sm text-gray-900 dark:text-gray-100 font-medium break-words flex items-center gap-1.5">
-              <span>{{ card.front }}</span>
+          <div class="flex-1 min-w-0 grid grid-cols-2 gap-2 items-baseline text-xs sm:text-sm leading-snug">
+            <div class="text-gray-900 dark:text-gray-100 truncate flex items-center gap-1.5" :title="card.front">
+              <span class="truncate">{{ card.front }}</span>
               <span
                 v-if="savingCardIds[card.id]"
-                class="inline-block w-3 h-3 border-2 border-gray-400 border-t-transparent rounded-full animate-spin shrink-0"
+                class="inline-block w-2.5 h-2.5 border-2 border-gray-400 border-t-transparent rounded-full animate-spin shrink-0"
                 title="Saving..."
               ></span>
             </div>
-            <div class="text-sm text-gray-700 dark:text-gray-300 break-words">
+            <div class="text-gray-600 dark:text-gray-300 truncate" :title="card.back">
               {{ card.back }}
             </div>
           </div>
 
-          <div class="flex flex-wrap items-center justify-between gap-2 pt-1 border-t border-gray-100 dark:border-gray-800/80 text-[11px]">
-            <div class="flex flex-wrap items-center gap-1.5">
-              <span
-                class="px-1.5 py-0.5 rounded font-bold uppercase text-[10px]"
-                :style="{
-                  backgroundColor: getLanguageColor(card.backLanguage),
-                  color: getLanguageContrastTextColor(card.backLanguage)
-                }"
-              >
-                {{ (card.backLanguage || 'fr').toUpperCase() }}
-              </span>
-              <span class="px-1.5 py-0.5 rounded bg-gray-100 dark:bg-gray-800 text-gray-600 dark:text-gray-400 font-medium">
-                {{ statusBadgeLabel(card.status) }}
-              </span>
-              <span class="px-1.5 py-0.5 rounded bg-gray-100 dark:bg-gray-800 text-gray-500 dark:text-gray-400 font-mono">
-                rank {{ Number(card.rank ?? 0).toFixed(2) }}
-              </span>
-              <span
-                v-for="ft in card.tags"
-                :key="ft.tag.abbreviation"
-                class="px-1.5 py-0.5 rounded bg-gray-100 dark:bg-gray-800 text-gray-600 dark:text-gray-300 font-mono"
-              >
-                #{{ ft.tag.abbreviation }}
-              </span>
-            </div>
-
-            <div class="flex items-center gap-3 shrink-0">
-              <button
-                type="button"
-                @click="startEdit(card)"
-                :disabled="Boolean(savingCardIds[card.id] || deletingCardIds[card.id])"
-                class="text-xs text-gray-700 dark:text-gray-200 hover:underline font-medium cursor-pointer disabled:opacity-40"
-              >
-                Edit
-              </button>
-              <button
-                type="button"
-                @click="deleteCard(card)"
-                :disabled="Boolean(savingCardIds[card.id] || deletingCardIds[card.id])"
-                class="text-[11px] text-red-900 dark:text-red-950 hover:text-red-800 dark:hover:text-red-800 underline cursor-pointer disabled:opacity-40 transition-colors"
-                title="Delete flashcard"
-              >
-                Delete
-              </button>
-            </div>
-          </div>
+          <button
+            type="button"
+            @click="openModal(card)"
+            :disabled="Boolean(deletingCardIds[card.id])"
+            class="shrink-0 px-1.5 py-0.5 text-[11px] text-gray-500 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white hover:bg-gray-200/70 dark:hover:bg-gray-800 rounded-xs cursor-pointer disabled:opacity-40 transition-colors"
+            title="Edit flashcard"
+          >
+            [edit]
+          </button>
         </div>
       </div>
 
       <!-- Load More -->
-      <div v-if="cards.length > displayLimit" class="flex justify-center pt-2">
+      <div v-if="cards.length > displayLimit" class="flex justify-center pt-1">
         <button
           type="button"
-          @click="displayLimit += 50"
-          class="px-4 py-1.5 text-xs font-medium rounded-lg border border-gray-300 dark:border-gray-700 text-gray-700 dark:text-gray-200 hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors cursor-pointer"
+          @click="displayLimit += 100"
+          class="px-3 py-1 text-xs rounded-md border border-gray-300 dark:border-gray-700 text-gray-700 dark:text-gray-200 hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors cursor-pointer"
         >
           Show more ({{ cards.length - displayLimit }} remaining)
         </button>
       </div>
     </div>
+
+    <!-- Flipped-Card Edit Modal Overlay -->
+    <Teleport to="body">
+      <div
+        v-if="activeModalCard"
+        class="fixed inset-0 z-50 flex items-center justify-center bg-black/70 backdrop-blur-[2px] p-3 sm:p-4 overflow-y-auto"
+        @click.self="closeModal"
+      >
+        <div
+          class="w-full max-w-lg my-auto space-y-2.5 sm:space-y-3"
+          style="font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif"
+          @click.stop
+        >
+          <!-- Modal top bar: Front text + status + spinner + close -->
+          <div class="flex items-center justify-between gap-2 px-1 text-xs text-gray-200">
+            <div class="flex items-center gap-2 min-w-0">
+              <span class="font-mono text-[10px] uppercase tracking-wider text-gray-400 shrink-0">
+                {{ (activeModalCard.frontLanguage || 'en').toUpperCase() }} → {{ (activeModalCard.backLanguage || 'fr').toUpperCase() }}
+              </span>
+              <span class="text-gray-300 truncate font-medium" :title="activeModalCard.front">
+                {{ activeModalCard.front }}
+              </span>
+              <span
+                v-if="savingCardIds[activeModalCard.id]"
+                class="w-3 h-3 border-2 border-white/60 border-t-transparent rounded-full animate-spin shrink-0"
+                title="Saving..."
+              ></span>
+            </div>
+            <div class="flex items-center gap-2 shrink-0">
+              <span class="text-[10px] font-mono uppercase tracking-wider text-gray-400">
+                {{ statusLabel(activeModalCard.status) }}
+              </span>
+              <button
+                type="button"
+                @click="closeModal"
+                class="w-7 h-7 rounded-lg bg-white/10 hover:bg-white/20 text-white flex items-center justify-center cursor-pointer transition-colors"
+                title="Close (Esc)"
+                aria-label="Close modal"
+              >
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <!-- Flipped Card (FlashcardBack) -->
+          <div class="relative w-full h-[215px] sm:h-[256px]">
+            <FlashcardBack
+              :current-card="activeModalCard"
+              :language-names="languageNames"
+              :language-colors="languageColors"
+              :is-flipped="true"
+              :is-editing="isModalEditing"
+              :is-saving-edit="isSavingModalEdit"
+              v-model:editFront="modalEditFront"
+              v-model:editBack="modalEditBack"
+              v-model:editPronunciation="modalEditPronunciation"
+              v-model:editMemoryHook="modalEditMemoryHook"
+              @open-audio="openModalAudio"
+              @start-edit="startModalEdit"
+              @cancel-edit="cancelModalEdit"
+              @save-edit="saveModalEdit"
+              @open-examples="handleModalOpenExamples"
+            />
+          </div>
+
+          <!-- Flipped Card Controls Panel -->
+          <div class="w-full bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-800 rounded-2xl p-2 sm:p-3 space-y-2 sm:space-y-3 shadow-2xl">
+            <FlashcardRankSlider
+              v-model="modalSliderValue"
+              @save-rank="debouncedSaveModalRank"
+            />
+
+            <FlashcardStatusButtons
+              :phrase="activeModalCard.back"
+              :action-note="modalActionNote"
+              @action="handleModalAction"
+              @update-phrase="handleModalUpdatePhrase"
+              @toggle-first-letter="toggleModalFirstLetter"
+            />
+
+            <FlashcardTags
+              :all-tags="localAllTags"
+              :current-card="activeModalCard"
+              :saving-fields="modalSavingFields"
+              v-model:is-adding-tag="modalIsAddingTag"
+              v-model:new-tag-value="modalNewTagValue"
+              @toggle-tag="toggleModalTag"
+              @submit-new-tag="submitModalNewTag"
+            />
+
+            <!-- Subtle dark-red destructive Delete link -->
+            <div class="flex items-center justify-between pt-1 px-1">
+              <button
+                type="button"
+                @click="deleteCard(activeModalCard)"
+                :disabled="Boolean(deletingCardIds[activeModalCard.id])"
+                class="text-[11px] text-red-900 dark:text-red-950 hover:text-red-800 dark:hover:text-red-800 underline cursor-pointer disabled:opacity-40 transition-colors"
+                title="Delete flashcard"
+              >
+                Delete flashcard
+              </button>
+              <button
+                type="button"
+                @click="closeModal"
+                class="text-xs text-gray-500 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white cursor-pointer transition-colors"
+              >
+                Close
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </Teleport>
   </div>
 </template>

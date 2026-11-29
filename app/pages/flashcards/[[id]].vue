@@ -61,8 +61,8 @@ const isLoadingQueue = ref(true)
 const isSearchPending = ref(false)
 const isInitialLoading = useState('isInitialLoading', () => true)
 
-// Submenu tab: Learn vs Browse
-const activeSubTab = ref<'learn' | 'browse'>(route.query.tab === 'browse' ? 'browse' : 'learn')
+// Submenu tab: Learn vs Manage
+const activeSubTab = ref<'learn' | 'browse'>(route.query.tab === 'browse' || route.query.tab === 'manage' ? 'browse' : 'learn')
 
 // Batch Testing State & Strategies
 type StrategyId = 'most_important' | 'last_imported' | 'review_learned'
@@ -1626,7 +1626,7 @@ onBeforeUnmount(() => {
       <div 
         v-if="loggedIn"
       >
-        <!-- Vertically-thin Submenu: Learn / Browse -->
+        <!-- Vertically-thin Submenu: Learn / Manage -->
         <div class="flex justify-center pt-1 pb-1.5">
           <div class="inline-flex items-center rounded-lg bg-gray-100 dark:bg-gray-800/80 border border-gray-200 dark:border-gray-700/80 p-0.5 gap-0.5">
             <button
@@ -1647,7 +1647,7 @@ onBeforeUnmount(() => {
                 ? 'bg-white dark:bg-gray-900 text-gray-900 dark:text-white shadow-xs'
                 : 'text-gray-500 dark:text-gray-400 hover:text-gray-800 dark:hover:text-gray-200'"
             >
-              Browse
+              Manage
             </button>
           </div>
         </div>
