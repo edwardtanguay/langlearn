@@ -1,0 +1,785 @@
+<script setup lang="ts">
+import { ref, computed, onMounted, onBeforeUnmount } from 'vue'
+import { getLanguageColor } from '~/utils/languageColors'
+import type { EditModalFlashcard } from '~/components/FlashcardEditModal.vue'
+
+useHead({
+  title: 'LangLearn - Tags',
+  meta: [
+    { name: 'description', content: 'Browse and test your flashcards grouped by tag.' }
+  ]
+})
+
+const route = useRoute()
+
+const config = useRuntimeConfig()
+const isBypass = config.public.bypassAuth
+const auth = !isBypass ? useAuth() : null
+const loggedIn = computed(() => (isBypass ? true : (auth?.loggedIn ?? false)))
+
+interface TagSummary {
+  id: string
+  abbreviation: string
+  description?: string | null
+  _count?: {
+    flashcards: number
+  }
+}
+
+interface FlashcardTag {
+  tag: {
+    id: string
+    abbreviation: string
+    description?: string | null
+  }
+}
+
+interface Flashcard {
+  id: string
+  front: string
+  back: string
+  frontLanguage: string
+  backLanguage: string
+  pronunciation?: string | null
+  memoryHook?: string | null
+  status: string
+  rank: number
+  tags?: FlashcardTag[]
+}
+
+const STORAGE_KEY = 'langlearn_tags_state'
+const LANGUAGE_ORDER = ['fr', 'es', 'de', 'nl', 'it', 'en', 'pl', 'ru', 'el', 'is', 'da']
+const LANGUAGE_LABELS: Record<string, string> = {
+  en: 'English',
+  fr: 'French',
+  de: 'German',
+  es: 'Spanish',
+  it: 'Italian',
+  nl: 'Dutch',
+  pl: 'Polish',
+  ru: 'Russian',
+  el: 'Greek',
+  is: 'Icelandic',
+  da: 'Danish'
+}
+
+const tags = ref<TagSummary[]>([])
+const isLoadingTags = ref(true)
+const selectedTag = ref<string | null>(null)
+const selectedLanguageFilter = ref<string | null>(null)
+
+const tagCards = ref<Flashcard[]>([])
+const isLoadingCards = ref(false)
+const errorMessage = ref<string | null>(null)
+
+// Show vs Test switch
+const viewMode = ref<'show' | 'test'>('show')
+const revealedIds = ref<Set<string>>(new Set())
+
+// Permalink copy feedback
+const permalinkCopied = ref(false)
+let permalinkCopyTimer: ReturnType<typeof setTimeout> | null = null
+
+// Track cards currently saving rank swap or modal edits
+const movingCardIds = ref<Record<string, boolean>>({})
+const savingCardIds = ref<Record<string, boolean>>({})
+const pulsingCardId = ref<string | null>(null)
+let pulseTimer: ReturnType<typeof setTimeout> | null = null
+
+// Shared Edit Modal state
+const activeModalCard = ref<Flashcard | null>(null)
+
+const sortedTags = computed(() =>
+  tags.value
+    .filter(t => (t._count?.flashcards ?? 0) > 0)
+    .sort((a, b) => a.abbreviation.localeCompare(b.abbreviation, undefined, { sensitivity: 'base' }))
+)
+
+const selectedTagObj = computed(() =>
+  selectedTag.value ? sortedTags.value.find(t => t.abbreviation === selectedTag.value) ?? null : null
+)
+
+const tagLanguages = computed(() => {
+  const counts = new Map<string, number>()
+  for (const card of tagCards.value) {
+    const code = (card.backLanguage || '').toLowerCase()
+    if (!code) continue
+    counts.set(code, (counts.get(code) ?? 0) + 1)
+  }
+  return Array.from(counts.entries())
+    .map(([code, count]) => ({
+      code,
+      label: LANGUAGE_LABELS[code] || code.toUpperCase(),
+      count
+    }))
+    .sort((a, b) => {
+      const idxA = LANGUAGE_ORDER.indexOf(a.code)
+      const idxB = LANGUAGE_ORDER.indexOf(b.code)
+      const rankA = idxA === -1 ? 999 : idxA
+      const rankB = idxB === -1 ? 999 : idxB
+      if (rankA !== rankB) return rankA - rankB
+      return a.label.localeCompare(b.label)
+    })
+})
+
+const filteredTagCards = computed(() => {
+  if (!selectedLanguageFilter.value) return tagCards.value
+  return tagCards.value.filter(
+    c => (c.backLanguage || '').toLowerCase() === selectedLanguageFilter.value
+  )
+})
+
+let loadCardsReqId = 0
+
+function persistSelection() {
+  if (import.meta.client) {
+    try {
+      localStorage.setItem(
+        STORAGE_KEY,
+        JSON.stringify({
+          tag: selectedTag.value,
+          lang: selectedLanguageFilter.value,
+          viewMode: viewMode.value
+        })
+      )
+    } catch (err) {
+      console.error('Failed to persist tags selection:', err)
+    }
+  }
+}
+
+function syncUrlQuery() {
+  if (!import.meta.client) return
+  const url = new URL(window.location.href)
+  url.searchParams.delete('tag')
+  url.searchParams.delete('lang')
+  if (selectedTag.value) {
+    url.searchParams.set('tag', selectedTag.value)
+    if (selectedLanguageFilter.value) {
+      url.searchParams.set('lang', selectedLanguageFilter.value)
+    }
+  }
+  window.history.replaceState(window.history.state, '', `${url.pathname}${url.search}${url.hash}`)
+}
+
+async function copyPermalink() {
+  if (!import.meta.client) return
+  try {
+    await navigator.clipboard.writeText(window.location.href)
+    permalinkCopied.value = true
+    if (permalinkCopyTimer) clearTimeout(permalinkCopyTimer)
+    permalinkCopyTimer = setTimeout(() => {
+      permalinkCopied.value = false
+    }, 2000)
+  } catch (err) {
+    console.error('Failed to copy permalink:', err)
+  }
+}
+
+async function fetchTags(silent = false) {
+  if (!silent) {
+    isLoadingTags.value = true
+    errorMessage.value = null
+  }
+  try {
+    const res = await $fetch<TagSummary[]>('/api/tags')
+    const serverTags = (res || []).filter(t => (t._count?.flashcards ?? 0) > 0)
+    // Preserve optimistic newly-created tags while a card save is still in-flight
+    if (Object.keys(savingCardIds.value).length > 0) {
+      const serverAbbrs = new Set(serverTags.map(t => t.abbreviation))
+      const pendingTempTags = tags.value.filter(
+        t => t.id.startsWith('temp-') && !serverAbbrs.has(t.abbreviation)
+      )
+      tags.value = [...serverTags, ...pendingTempTags]
+    } else {
+      tags.value = serverTags
+    }
+  } catch (err) {
+    if (!silent) {
+      console.error('Failed to load tags:', err)
+      errorMessage.value = 'Failed to load tags.'
+    }
+  } finally {
+    if (!silent) {
+      isLoadingTags.value = false
+    }
+  }
+}
+
+async function selectTag(abbreviation: string, initialLang: string | null = null) {
+  selectedTag.value = abbreviation
+  selectedLanguageFilter.value = initialLang ? initialLang.toLowerCase() : null
+  revealedIds.value = new Set()
+  persistSelection()
+  syncUrlQuery()
+
+  const reqId = ++loadCardsReqId
+  isLoadingCards.value = true
+  errorMessage.value = null
+  try {
+    const res = await $fetch<Flashcard[]>(`/api/flashcards?all=true&tag=${encodeURIComponent(abbreviation)}`)
+    if (reqId !== loadCardsReqId) return
+    tagCards.value = (res || []).filter(c => c.status !== 'DELETED')
+
+    // If a language filter was restored/provided but doesn't exist in this tag's cards, clear it
+    if (
+      selectedLanguageFilter.value &&
+      !tagCards.value.some(c => (c.backLanguage || '').toLowerCase() === selectedLanguageFilter.value)
+    ) {
+      selectedLanguageFilter.value = null
+      persistSelection()
+      syncUrlQuery()
+    }
+  } catch (err) {
+    if (reqId === loadCardsReqId) {
+      console.error('Failed to load cards for tag:', err)
+      errorMessage.value = 'Failed to load phrases for this tag.'
+    }
+  } finally {
+    if (reqId === loadCardsReqId) {
+      isLoadingCards.value = false
+    }
+  }
+}
+
+function clearSelectedTag() {
+  selectedTag.value = null
+  selectedLanguageFilter.value = null
+  revealedIds.value = new Set()
+  persistSelection()
+  syncUrlQuery()
+  fetchTags(true)
+}
+
+function toggleLanguageFilter(langCode: string) {
+  selectedLanguageFilter.value = selectedLanguageFilter.value === langCode ? null : langCode
+  persistSelection()
+  syncUrlQuery()
+}
+
+function setViewMode(mode: 'show' | 'test') {
+  viewMode.value = mode
+  revealedIds.value = new Set()
+  persistSelection()
+}
+
+function isCardRevealed(cardId: string): boolean {
+  return viewMode.value === 'show' || revealedIds.value.has(cardId)
+}
+
+function toggleReveal(cardId: string) {
+  if (viewMode.value !== 'test') return
+  const next = new Set(revealedIds.value)
+  if (next.has(cardId)) {
+    next.delete(cardId)
+  } else {
+    next.add(cardId)
+  }
+  revealedIds.value = next
+}
+
+function stripStars(text: string): string {
+  return (text || '').replace(/\*/g, '')
+}
+
+function openEditModal(card: Flashcard) {
+  errorMessage.value = null
+  activeModalCard.value = card
+}
+
+function closeEditModal() {
+  activeModalCard.value = null
+}
+
+function handleModalCardUpdated(updated: EditModalFlashcard) {
+  // Optimistically ensure any newly created tags appear in the tag menu right away
+  if (updated.tags && updated.tags.length > 0) {
+    const missingTags: TagSummary[] = []
+    for (const ft of updated.tags) {
+      const abbr = ft.tag?.abbreviation
+      if (abbr && !tags.value.some(t => t.abbreviation === abbr)) {
+        missingTags.push({
+          id: ft.tag.id || `temp-${abbr}`,
+          abbreviation: abbr,
+          description: ft.tag.description ?? null,
+          _count: { flashcards: 1 }
+        })
+      }
+    }
+    if (missingTags.length > 0) {
+      tags.value = [...tags.value, ...missingTags]
+    }
+  }
+
+  const idx = tagCards.value.findIndex(c => c.id === updated.id)
+  const stillHasCurrentTag =
+    !selectedTag.value ||
+    !updated.tags ||
+    updated.tags.some(t => t.tag.abbreviation === selectedTag.value)
+
+  if (!stillHasCurrentTag) {
+    if (idx !== -1) {
+      tagCards.value = tagCards.value.filter(c => c.id !== updated.id)
+      if (selectedLanguageFilter.value && filteredTagCards.value.length === 0 && tagCards.value.length > 0) {
+        selectedLanguageFilter.value = null
+        persistSelection()
+        syncUrlQuery()
+      }
+    }
+  } else if (idx !== -1) {
+    tagCards.value[idx] = { ...tagCards.value[idx]!, ...(updated as Flashcard) }
+  } else if (selectedTag.value) {
+    // Re-added the current tag while modal stayed open
+    tagCards.value = [updated as Flashcard, ...tagCards.value]
+  }
+}
+
+function handleModalCardParked(parked: EditModalFlashcard) {
+  handleModalCardUpdated(parked)
+}
+
+function handleModalCardDeleted(cardId: string) {
+  tagCards.value = tagCards.value.filter(c => c.id !== cardId)
+  if (selectedLanguageFilter.value && filteredTagCards.value.length === 0 && tagCards.value.length > 0) {
+    selectedLanguageFilter.value = null
+    persistSelection()
+    syncUrlQuery()
+  }
+}
+
+async function handleTagsChanged() {
+  await fetchTags(true)
+  if (selectedTag.value) {
+    const tagStillExists = sortedTags.value.some(t => t.abbreviation === selectedTag.value)
+    if (!tagStillExists) {
+      activeModalCard.value = null
+      clearSelectedTag()
+    } else if (selectedLanguageFilter.value && filteredTagCards.value.length === 0) {
+      selectedLanguageFilter.value = null
+      persistSelection()
+      syncUrlQuery()
+    }
+  }
+}
+
+function handleModalCardDeleteReverted(card: EditModalFlashcard) {
+  if (!tagCards.value.some(c => c.id === card.id)) {
+    tagCards.value = [card as Flashcard, ...tagCards.value]
+  }
+}
+
+function handleModalSavingChange({ cardId, saving }: { cardId: string; saving: boolean }) {
+  if (saving) {
+    savingCardIds.value[cardId] = true
+  } else {
+    delete savingCardIds.value[cardId]
+  }
+}
+
+async function moveCard(visibleIndex: number, direction: 'up' | 'down') {
+  const visibleList = filteredTagCards.value
+  const targetVisibleIndex = direction === 'up' ? visibleIndex - 1 : visibleIndex + 1
+  if (targetVisibleIndex < 0 || targetVisibleIndex >= visibleList.length) return
+
+  const cardA = visibleList[visibleIndex]
+  const cardB = visibleList[targetVisibleIndex]
+  if (!cardA || !cardB) return
+  if (movingCardIds.value[cardA.id] || movingCardIds.value[cardB.id]) return
+
+  const fullIdxA = tagCards.value.findIndex(c => c.id === cardA.id)
+  const fullIdxB = tagCards.value.findIndex(c => c.id === cardB.id)
+  if (fullIdxA === -1 || fullIdxB === -1) return
+
+  // Determine which card should end up higher (index 0 is highest rank)
+  const higherCard = direction === 'up' ? cardA : cardB
+  const lowerCard = direction === 'up' ? cardB : cardA
+
+  // Snapshot for revert
+  const previousOrder = tagCards.value.map(c => ({ ...c }))
+
+  // Optimistic swap in full list
+  const updatedList = [...tagCards.value]
+  updatedList[fullIdxA] = cardB
+  updatedList[fullIdxB] = cardA
+  tagCards.value = updatedList
+
+  // Trigger a subtle pulse on the moved card
+  pulsingCardId.value = null
+  if (import.meta.client) {
+    requestAnimationFrame(() => {
+      pulsingCardId.value = cardA.id
+      if (pulseTimer) clearTimeout(pulseTimer)
+      pulseTimer = setTimeout(() => {
+        pulsingCardId.value = null
+      }, 520)
+    })
+  }
+
+  movingCardIds.value[cardA.id] = true
+  movingCardIds.value[cardB.id] = true
+  errorMessage.value = null
+
+  try {
+    const res = await $fetch<{ ok: boolean; cards?: Array<{ id: string; rank: number }> }>(
+      '/api/flashcards/swap-rank',
+      {
+        method: 'POST',
+        body: {
+          higherCardId: higherCard.id,
+          lowerCardId: lowerCard.id
+        }
+      }
+    )
+
+    if (res?.cards) {
+      for (const updated of res.cards) {
+        const match = tagCards.value.find(c => c.id === updated.id)
+        if (match) {
+          match.rank = updated.rank
+        }
+      }
+    }
+  } catch (err) {
+    console.error('Failed to swap card ranks:', err)
+    tagCards.value = previousOrder
+    errorMessage.value = 'Failed to reorder cards. Reverted.'
+  } finally {
+    delete movingCardIds.value[cardA.id]
+    delete movingCardIds.value[cardB.id]
+  }
+}
+
+onMounted(async () => {
+  if (!loggedIn.value) {
+    isLoadingTags.value = false
+    return
+  }
+
+  // Restore saved state from URL (takes precedence) or localStorage
+  let savedTag: string | null = null
+  let savedLang: string | null = null
+  let savedMode: 'show' | 'test' = 'show'
+
+  if (import.meta.client) {
+    try {
+      const raw = localStorage.getItem(STORAGE_KEY)
+      if (raw) {
+        const parsed = JSON.parse(raw)
+        if (typeof parsed.tag === 'string' && parsed.tag.trim()) savedTag = parsed.tag.trim()
+        if (typeof parsed.lang === 'string' && parsed.lang.trim()) savedLang = parsed.lang.trim().toLowerCase()
+        if (parsed.viewMode === 'test' || parsed.viewMode === 'show') savedMode = parsed.viewMode
+      }
+    } catch {
+      // Ignore malformed storage
+    }
+  }
+
+  viewMode.value = savedMode
+
+  const urlTag = typeof route.query.tag === 'string' && route.query.tag.trim() ? route.query.tag.trim() : null
+  const urlLang = typeof route.query.lang === 'string' && route.query.lang.trim() ? route.query.lang.trim().toLowerCase() : null
+
+  const initialTag = urlTag || savedTag
+  const initialLang = urlTag ? urlLang : savedLang
+
+  await fetchTags()
+
+  if (initialTag) {
+    await selectTag(initialTag, initialLang)
+  }
+})
+
+onBeforeUnmount(() => {
+  if (permalinkCopyTimer) clearTimeout(permalinkCopyTimer)
+  if (pulseTimer) clearTimeout(pulseTimer)
+})
+</script>
+
+<template>
+  <div class="max-w-4xl mx-auto px-4 py-6 space-y-5">
+    <ClientOnly>
+      <div v-if="loggedIn" class="space-y-4">
+        <!-- Header -->
+        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+          <div>
+            <h1 class="text-2xl font-bold text-gray-900 dark:text-white">Tags</h1>
+            <p class="text-xs text-gray-500 dark:text-gray-400 mt-0.5">
+              Click a tag to view or test all matching phrases.
+            </p>
+          </div>
+
+          <!-- Upper right controls (visible when a tag is selected): Permalink + Show / Test Switch -->
+          <div
+            v-if="selectedTag"
+            class="flex items-center gap-2 self-start sm:self-auto"
+          >
+            <button
+              type="button"
+              @click="copyPermalink"
+              class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-medium text-gray-500 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white hover:bg-gray-100 dark:hover:bg-gray-800/80 border border-transparent hover:border-gray-200 dark:hover:border-gray-700/80 transition-colors cursor-pointer"
+              title="Copy permalink to this view"
+            >
+              <svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13.19 8.688a4.5 4.5 0 011.242 7.244l-4.5 4.5a4.5 4.5 0 01-6.364-6.364l1.757-1.757m13.35-.622l1.757-1.757a4.5 4.5 0 00-6.364-6.364l-4.5 4.5a4.5 4.5 0 001.242 7.244" />
+              </svg>
+              <span>{{ permalinkCopied ? 'Copied!' : 'permalink' }}</span>
+            </button>
+
+            <div
+              class="inline-flex items-center rounded-lg bg-gray-100 dark:bg-gray-800/80 border border-gray-200 dark:border-gray-700/80 p-0.5 gap-0.5"
+            >
+              <button
+                type="button"
+                @click="setViewMode('show')"
+                class="px-3.5 py-1 text-xs font-semibold rounded-md transition-colors cursor-pointer"
+                :class="viewMode === 'show'
+                  ? 'bg-white dark:bg-gray-900 text-gray-900 dark:text-white shadow-xs'
+                  : 'text-gray-500 dark:text-gray-400 hover:text-gray-800 dark:hover:text-gray-200'"
+              >
+                Show
+              </button>
+              <button
+                type="button"
+                @click="setViewMode('test')"
+                class="px-3.5 py-1 text-xs font-semibold rounded-md transition-colors cursor-pointer"
+                :class="viewMode === 'test'
+                  ? 'bg-white dark:bg-gray-900 text-gray-900 dark:text-white shadow-xs'
+                  : 'text-gray-500 dark:text-gray-400 hover:text-gray-800 dark:hover:text-gray-200'"
+              >
+                Test
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Error Banner -->
+        <div
+          v-if="errorMessage"
+          class="p-3 rounded-xl bg-red-50 dark:bg-red-950/30 border border-red-200 dark:border-red-900/60 text-xs text-red-700 dark:text-red-300"
+        >
+          {{ errorMessage }}
+        </div>
+
+        <!-- Tag Picker: no outline/box when a tag is selected -->
+        <div v-if="selectedTag && !isLoadingTags" class="flex items-center gap-2">
+          <button
+            type="button"
+            @click="clearSelectedTag"
+            class="px-3 py-1 rounded-xl text-xs font-semibold bg-gray-900 dark:bg-white text-white dark:text-gray-900 border border-gray-900 dark:border-white shadow-xs flex items-center gap-1.5 cursor-pointer"
+            title="Show all tags"
+          >
+            <span>#{{ selectedTag }}</span>
+            <span v-if="selectedTagObj" class="opacity-70 font-mono text-[11px]">({{ selectedTagObj._count?.flashcards ?? tagCards.length }})</span>
+          </button>
+        </div>
+
+        <!-- Full Tag Menu / Loading / Empty (with box) -->
+        <div
+          v-else
+          class="bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-800 rounded-2xl p-3 sm:p-4"
+        >
+          <div v-if="isLoadingTags" class="flex items-center gap-2 text-xs text-gray-500 dark:text-gray-400 py-2">
+            <span class="w-4 h-4 border-2 border-gray-400 border-t-transparent rounded-full animate-spin"></span>
+            <span>Loading tags...</span>
+          </div>
+
+          <div v-else-if="sortedTags.length === 0" class="text-sm text-gray-500 dark:text-gray-400 py-2">
+            No tags found on your flashcards yet.
+          </div>
+
+          <div v-else class="flex flex-wrap gap-2">
+            <button
+              v-for="tag in sortedTags"
+              :key="tag.id"
+              type="button"
+              @click="selectTag(tag.abbreviation)"
+              class="px-3 py-1.5 rounded-xl text-xs font-semibold border transition-all cursor-pointer flex items-center gap-1.5 bg-gray-50 dark:bg-gray-800/80 text-gray-700 dark:text-gray-200 border-gray-200 dark:border-gray-700 hover:bg-gray-100 dark:hover:bg-gray-800"
+            >
+              <span>#{{ tag.abbreviation }}</span>
+              <span class="opacity-70 font-mono text-[11px]">({{ tag._count?.flashcards ?? 0 }})</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Phrases List for Selected Tag -->
+        <div v-if="selectedTag" class="space-y-3">
+          <!-- Subtle Language Filter Menu (only shown if >1 languages have cards in this tag) -->
+          <div
+            v-if="!isLoadingCards && tagLanguages.length > 1"
+            class="flex flex-wrap items-center gap-1.5 px-1"
+          >
+            <button
+              v-for="lang in tagLanguages"
+              :key="lang.code"
+              type="button"
+              @click="toggleLanguageFilter(lang.code)"
+              class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-xs transition-colors cursor-pointer border"
+              :class="selectedLanguageFilter === lang.code
+                ? 'bg-gray-900/80 dark:bg-white/10 text-white border-white/25 font-semibold'
+                : 'bg-transparent text-gray-500 dark:text-gray-400 border-transparent hover:text-gray-800 dark:hover:text-gray-200 hover:bg-gray-100/60 dark:hover:bg-gray-800/60'"
+            >
+              <span
+                class="w-2 h-2 rounded-full shrink-0"
+                :style="{ backgroundColor: getLanguageColor(lang.code) }"
+              />
+              <span>{{ lang.label }}</span>
+              <span class="text-[10px] font-mono opacity-60">{{ lang.count }}</span>
+            </button>
+          </div>
+
+          <!-- Loading Cards -->
+          <div v-if="isLoadingCards" class="space-y-2">
+            <div
+              v-for="n in 6"
+              :key="n"
+              class="p-3.5 rounded-xl bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-800 animate-pulse flex justify-between gap-4"
+            >
+              <div class="h-4 w-2/5 bg-gray-200 dark:bg-gray-800 rounded"></div>
+              <div class="h-4 w-2/5 bg-gray-200 dark:bg-gray-800 rounded"></div>
+            </div>
+          </div>
+
+          <!-- Empty Tag -->
+          <div
+            v-else-if="filteredTagCards.length === 0"
+            class="p-8 text-center bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-800 rounded-2xl text-sm text-gray-500 dark:text-gray-400"
+          >
+            No active phrases found for #{{ selectedTag }}.
+          </div>
+
+          <!-- Phrase Rows -->
+          <div v-else class="space-y-2">
+            <div
+              v-for="(card, index) in filteredTagCards"
+              :key="card.id"
+              class="flex items-center gap-1.5"
+            >
+              <!-- Card Panel with Straight Vertical Language Bar & Dark Language Background -->
+              <div
+                class="flex-1 min-w-0 flex items-stretch overflow-hidden rounded-r-xl rounded-l-none border border-l-0 border-white/10"
+                :class="pulsingCardId === card.id ? 'tag-card-moved-pulse' : ''"
+                :style="{
+                  backgroundColor: `color-mix(in srgb, ${getLanguageColor(card.backLanguage)} 18%, #111827)`
+                }"
+              >
+                <!-- Straight Vertical Language Color Bar -->
+                <div
+                  class="w-1.5 shrink-0 self-stretch"
+                  :style="{ backgroundColor: getLanguageColor(card.backLanguage) }"
+                />
+
+                <!-- Source (Left) & Target (Right) -->
+                <div class="flex-1 min-w-0 px-3.5 py-2.5 grid grid-cols-1 sm:grid-cols-2 gap-1.5 sm:gap-4 items-center">
+                  <div class="text-sm text-gray-100 font-medium break-words flex items-center gap-1.5">
+                    <span>{{ card.front }}</span>
+                    <span
+                      v-if="movingCardIds[card.id] || savingCardIds[card.id]"
+                      class="w-3 h-3 border-2 border-white/50 border-t-transparent rounded-full animate-spin shrink-0"
+                      title="Saving..."
+                    ></span>
+                  </div>
+
+                  <div
+                    @click="toggleReveal(card.id)"
+                    class="text-sm text-gray-100 break-words"
+                    :class="viewMode === 'test' ? 'cursor-pointer' : ''"
+                    :title="viewMode === 'test' ? (isCardRevealed(card.id) ? 'Click to hide' : 'Click to reveal') : undefined"
+                  >
+                    <span
+                      v-if="!isCardRevealed(card.id)"
+                      class="inline-block h-4 w-36 sm:w-44 rounded bg-white/15 align-middle select-none"
+                      aria-hidden="true"
+                    />
+                    <span v-else>
+                      {{ stripStars(card.back) }}
+                    </span>
+                    <div
+                      v-if="card.pronunciation && card.pronunciation.trim() && isCardRevealed(card.id)"
+                      class="text-yellow-400 text-xs mt-0.5 font-mono"
+                    >
+                      [{{ card.pronunciation }}]
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Reorder Up / Down Solid Triangles (generous click targets) -->
+              <div class="flex flex-col items-center justify-center shrink-0">
+                <button
+                  type="button"
+                  @click="moveCard(index, 'up')"
+                  :disabled="index === 0 || Boolean(movingCardIds[card.id])"
+                  class="w-7 h-6 flex items-center justify-center rounded-md bg-transparent border-0 text-gray-400 hover:text-white hover:bg-white/10 cursor-pointer disabled:opacity-20 disabled:hover:bg-transparent disabled:cursor-not-allowed transition-colors"
+                  title="Move up"
+                  aria-label="Move card up"
+                >
+                  <svg class="w-3 h-3" viewBox="0 0 12 10" fill="currentColor">
+                    <polygon points="6,1 11,9 1,9" />
+                  </svg>
+                </button>
+                <button
+                  type="button"
+                  @click="moveCard(index, 'down')"
+                  :disabled="index === filteredTagCards.length - 1 || Boolean(movingCardIds[card.id])"
+                  class="w-7 h-6 flex items-center justify-center rounded-md bg-transparent border-0 text-gray-400 hover:text-white hover:bg-white/10 cursor-pointer disabled:opacity-20 disabled:hover:bg-transparent disabled:cursor-not-allowed transition-colors"
+                  title="Move down"
+                  aria-label="Move card down"
+                >
+                  <svg class="w-3 h-3" viewBox="0 0 12 10" fill="currentColor">
+                    <polygon points="1,1 11,1 6,9" />
+                  </svg>
+                </button>
+              </div>
+
+              <!-- Edit Icon Button (outermost right) -->
+              <button
+                type="button"
+                @click="openEditModal(card)"
+                class="shrink-0 p-2 rounded-lg text-gray-400 hover:text-white hover:bg-white/10 transition-colors cursor-pointer"
+                title="Edit flashcard"
+                aria-label="Edit flashcard"
+              >
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M15.232 5.232l3.536 3.536m-2.036-5.036a2.5 2.5 0 113.536 3.536L6.5 21.036H3v-3.572L16.732 3.732z" />
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <WelcomeScreen v-else />
+
+      <!-- Shared Flashcard Edit Modal -->
+      <FlashcardEditModal
+        :card="activeModalCard"
+        :all-tags="tags"
+        @close="closeEditModal"
+        @card-updated="handleModalCardUpdated"
+        @card-parked="handleModalCardParked"
+        @card-deleted="handleModalCardDeleted"
+        @card-delete-reverted="handleModalCardDeleteReverted"
+        @tags-changed="handleTagsChanged"
+        @saving-change="handleModalSavingChange"
+        @error="(msg) => { errorMessage = msg }"
+      />
+    </ClientOnly>
+  </div>
+</template>
+
+<style scoped>
+@keyframes tagCardMovedPulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(255, 255, 255, 0.35);
+    filter: brightness(1.32);
+  }
+  100% {
+    box-shadow: 0 0 0 6px rgba(255, 255, 255, 0);
+    filter: brightness(1);
+  }
+}
+
+.tag-card-moved-pulse {
+  animation: tagCardMovedPulse 500ms ease-out;
+}
+</style>

@@ -19,6 +19,7 @@ export interface SpanishVerb {
   imperative: string[];
   gerund: string;
   pastParticiple: string;
+  translation: string;
 }
 
 export function parseSpanishVerbs(): { verbs: SpanishVerb[]; totalVerbs: number } {
@@ -91,6 +92,9 @@ export function parseSpanishVerbs(): { verbs: SpanishVerb[]; totalVerbs: number 
   const parsedVerbs: SpanishVerb[] = [];
 
   for (const raw of rawVerbs) {
+    const translationLine = raw.lines.find(l => /^en:\s*/i.test(l));
+    const translation = translationLine ? translationLine.replace(/^en:\s*/i, '').trim() : '';
+    raw.lines = raw.lines.filter(l => !/^en:\s*/i.test(l));
     if (raw.lines.length < 8) {
       continue;
     }
@@ -120,7 +124,8 @@ export function parseSpanishVerbs(): { verbs: SpanishVerb[]; totalVerbs: number 
       imperfectSubjunctive,
       imperative,
       gerund: nonFinite[0] || '',
-      pastParticiple: nonFinite[1] || ''
+      pastParticiple: nonFinite[1] || '',
+      translation
     });
   }
 

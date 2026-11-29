@@ -181,6 +181,14 @@ const handleConfirmImport = async () => {
       headers: tz ? { 'x-client-timezone': tz } : {},
       body: { mobileImportText: text, tz, lowercaseFirst: lowercaseFirst.value }
     })
+    // Refresh shared flashcard stats after import
+    $fetch('/api/flashcards/stats', {
+      headers: tz ? { 'x-client-timezone': tz } : {},
+      query: tz ? { tz } : undefined
+    }).then((stats: any) => {
+      const cardStats = useState<any>('flashcardStats')
+      if (stats) cardStats.value = stats
+    }).catch(() => {})
     importSuccessStats.value = {
       count: totalCount,
       languages: currentBreakdown

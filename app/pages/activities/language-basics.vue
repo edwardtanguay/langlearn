@@ -1016,6 +1016,12 @@ const filteredCategories = computed(() => {
 
 // Accordion toggle handler
 function toggleCategory(catId: string) {
+  if (import.meta.client) {
+    const selection = window.getSelection()?.toString().trim()
+    if (selection && selection.length > 0) {
+      return
+    }
+  }
   if (openCategoryId.value === catId) {
     openCategoryId.value = null
   } else {
@@ -1685,22 +1691,25 @@ function isFlashcardOpen(itemId: string): boolean {
               : ''
           ]"
         >
-          <!-- Accordion Header Button: title left, 100% or progress bar right -->
-          <button
-            type="button"
+          <!-- Accordion Header: title left (selectable), 100% or progress bar right -->
+          <div
+            role="button"
+            tabindex="0"
             @click="toggleCategory(cat.id)"
-            class="w-full px-4 py-3.5 flex items-center justify-between text-left cursor-pointer transition-colors select-none"
+            @keydown.enter.prevent="toggleCategory(cat.id)"
+            @keydown.space.prevent="toggleCategory(cat.id)"
+            class="w-full px-4 py-3.5 flex items-center justify-between text-left cursor-pointer transition-colors"
             :class="isCategoryExpanded(cat.id)
               ? 'bg-gray-100/90 dark:bg-[#1c273a]'
               : 'bg-gray-50 dark:bg-[#192335]'"
           >
             <div class="flex items-center gap-2 min-w-0 pr-2">
-              <span class="text-sm font-bold text-gray-900 dark:text-white truncate">
+              <span class="text-sm font-bold text-gray-900 dark:text-white truncate select-text cursor-text">
                 {{ getCategoryTitle(cat) }}
               </span>
             </div>
 
-            <div class="flex items-center gap-3 shrink-0">
+            <div class="flex items-center gap-3 shrink-0 select-none">
               <!-- Visual indication when category is 100%: bold count and accomplished checkmark with fixed width -->
               <div
                 v-if="!isStatsLoading && getCategoryLearnedPercentage(cat) === 100"
@@ -1736,7 +1745,7 @@ function isFlashcardOpen(itemId: string): boolean {
                 </div>
               </div>
             </div>
-          </button>
+          </div>
 
           <!-- Accordion Content Area -->
           <div v-if="isCategoryExpanded(cat.id)" class="px-4 pb-4 pt-1 border-t border-gray-200 dark:border-gray-700/80 space-y-3">

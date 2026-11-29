@@ -15,7 +15,8 @@ import {
   LinkIcon,
   SparklesIcon,
   QueueListIcon,
-  BookOpenIcon
+  BookOpenIcon,
+  TagIcon
 } from '@heroicons/vue/24/outline'
 
 interface CardStats {
@@ -182,6 +183,7 @@ const navItems = computed(() => {
   if (loggedIn.value) {
     if (isAdmin.value) {
       items.push({ name: 'Flashcards', path: '/flashcards', icon: DocumentTextIcon })
+      items.push({ name: 'Tags', path: '/tags', icon: TagIcon })
       // Batches and Dev moved to Profile -> Developer section
       items.push({ name: 'Activities', path: '/activities', icon: DocumentTextIcon })
       items.push({ name: 'Links', path: '/links', icon: LinkIcon })
@@ -190,6 +192,7 @@ const navItems = computed(() => {
       items.push({ name: 'About', path: '/about', icon: InformationCircleIcon })
     } else {
       items.push({ name: 'Flashcards', path: '/flashcards', icon: DocumentTextIcon })
+      items.push({ name: 'Tags', path: '/tags', icon: TagIcon })
       // Batches and Dev moved to Profile -> Developer section
       items.push({ name: 'Import', path: '/import', icon: ArrowUpTrayIcon })
       items.push({ name: 'Activities', path: '/activities', icon: DocumentTextIcon })

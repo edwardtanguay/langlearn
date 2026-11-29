@@ -67,7 +67,8 @@
       "hablen"
     ],
     "gerund": "hablando",
-    "pastParticiple": "hablado"
+    "pastParticiple": "hablado",
+    "translation": "to speak"
   },
   {
     "verb": "comer",
@@ -137,7 +138,8 @@
       "coman"
     ],
     "gerund": "comiendo",
-    "pastParticiple": "comido"
+    "pastParticiple": "comido",
+    "translation": "to eat"
   },
   {
     "verb": "creer",
@@ -207,7 +209,8 @@
       "crean"
     ],
     "gerund": "creyendo",
-    "pastParticiple": "creído"
+    "pastParticiple": "creído",
+    "translation": "to believe"
   },
   {
     "verb": "vivir",
@@ -277,7 +280,8 @@
       "vivan"
     ],
     "gerund": "viviendo",
-    "pastParticiple": "vivido"
+    "pastParticiple": "vivido",
+    "translation": "to live"
   },
   {
     "verb": "ir",
@@ -347,7 +351,8 @@
       "vayan"
     ],
     "gerund": "yendo",
-    "pastParticiple": "ido"
+    "pastParticiple": "ido",
+    "translation": "to go"
   },
   {
     "verb": "ser",
@@ -417,7 +422,8 @@
       "sean"
     ],
     "gerund": "siendo",
-    "pastParticiple": "sido"
+    "pastParticiple": "sido",
+    "translation": "to be (permanent)"
   },
   {
     "verb": "estar",
@@ -487,7 +493,8 @@
       "estén"
     ],
     "gerund": "estando",
-    "pastParticiple": "estado"
+    "pastParticiple": "estado",
+    "translation": "to be (state/location)"
   },
   {
     "verb": "haber",
@@ -557,7 +564,8 @@
       "hayan"
     ],
     "gerund": "habiendo",
-    "pastParticiple": "habido"
+    "pastParticiple": "habido",
+    "translation": "to have (auxiliary)"
   },
   {
     "verb": "tener",
@@ -627,7 +635,8 @@
       "tengan"
     ],
     "gerund": "teniendo",
-    "pastParticiple": "tenido"
+    "pastParticiple": "tenido",
+    "translation": "to have"
   },
   {
     "verb": "hacer",
@@ -697,7 +706,8 @@
       "hagan"
     ],
     "gerund": "haciendo",
-    "pastParticiple": "hecho"
+    "pastParticiple": "hecho",
+    "translation": "to do, to make"
   },
   {
     "verb": "dar",
@@ -767,7 +777,8 @@
       "den"
     ],
     "gerund": "dando",
-    "pastParticiple": "dado"
+    "pastParticiple": "dado",
+    "translation": "to give"
   },
   {
     "verb": "ver",
@@ -837,7 +848,8 @@
       "vean"
     ],
     "gerund": "viendo",
-    "pastParticiple": "visto"
+    "pastParticiple": "visto",
+    "translation": "to see"
   },
   {
     "verb": "quedar",
@@ -907,7 +919,8 @@
       "queden"
     ],
     "gerund": "quedando",
-    "pastParticiple": "quedado"
+    "pastParticiple": "quedado",
+    "translation": "to stay, to meet up"
   },
   {
     "verb": "quedarse",
@@ -977,7 +990,8 @@
       "quédense"
     ],
     "gerund": "quedándose",
-    "pastParticiple": "quedado"
+    "pastParticiple": "quedado",
+    "translation": "to stay (remain)"
   },
   {
     "verb": "irse",
@@ -1047,7 +1061,8 @@
       "váyanse"
     ],
     "gerund": "yéndose",
-    "pastParticiple": "ido"
+    "pastParticiple": "ido",
+    "translation": "to leave, to go away"
   },
   {
     "verb": "ponerse",
@@ -1117,7 +1132,8 @@
       "pónganse"
     ],
     "gerund": "poniéndose",
-    "pastParticiple": "puesto"
+    "pastParticiple": "puesto",
+    "translation": "to put on, to become"
   },
   {
     "verb": "sentirse",
@@ -1187,7 +1203,8 @@
       "siéntanse"
     ],
     "gerund": "sintiéndose",
-    "pastParticiple": "sentido"
+    "pastParticiple": "sentido",
+    "translation": "to feel"
   },
   {
     "verb": "darse",
@@ -1257,7 +1274,8 @@
       "dense"
     ],
     "gerund": "dándose",
-    "pastParticiple": "dado"
+    "pastParticiple": "dado",
+    "translation": "to give oneself, to realize"
   },
   {
     "verb": "enterarse",
@@ -1327,7 +1345,8 @@
       "entérense"
     ],
     "gerund": "enterándose",
-    "pastParticiple": "enterado"
+    "pastParticiple": "enterado",
+    "translation": "to find out"
   },
   {
     "verb": "sentarse",
@@ -1397,7 +1416,8 @@
       "siéntense"
     ],
     "gerund": "sentándose",
-    "pastParticiple": "sentado"
+    "pastParticiple": "sentado",
+    "translation": "to sit down"
   },
   {
     "verb": "acordarse",
@@ -1467,7 +1487,8 @@
       "acuérdense"
     ],
     "gerund": "acordándose",
-    "pastParticiple": "acordado"
+    "pastParticiple": "acordado",
+    "translation": "to remember"
   },
   {
     "verb": "verse",
@@ -1537,7 +1558,8 @@
       "véanse"
     ],
     "gerund": "viéndose",
-    "pastParticiple": "visto"
+    "pastParticiple": "visto",
+    "translation": "to see oneself, to look"
   },
   {
     "verb": "venir",
@@ -1607,7 +1629,8 @@
       "vengan"
     ],
     "gerund": "viniendo",
-    "pastParticiple": "venido"
+    "pastParticiple": "venido",
+    "translation": "to come"
   },
   {
     "verb": "deber",
@@ -1677,7 +1700,8 @@
       "deban"
     ],
     "gerund": "debiendo",
-    "pastParticiple": "debido"
+    "pastParticiple": "debido",
+    "translation": "to must, to owe"
   },
   {
     "verb": "poder",
@@ -1747,7 +1771,8 @@
       "puedan"
     ],
     "gerund": "pudiendo",
-    "pastParticiple": "podido"
+    "pastParticiple": "podido",
+    "translation": "to be able to, can"
   },
   {
     "verb": "poner",
@@ -1817,7 +1842,8 @@
       "pongan"
     ],
     "gerund": "poniendo",
-    "pastParticiple": "puesto"
+    "pastParticiple": "puesto",
+    "translation": "to put"
   },
   {
     "verb": "salir",
@@ -1887,7 +1913,8 @@
       "salgan"
     ],
     "gerund": "saliendo",
-    "pastParticiple": "salido"
+    "pastParticiple": "salido",
+    "translation": "to go out, to leave"
   },
   {
     "verb": "decir",
@@ -1957,7 +1984,8 @@
       "digan"
     ],
     "gerund": "diciendo",
-    "pastParticiple": "dicho"
+    "pastParticiple": "dicho",
+    "translation": "to say, to tell"
   },
   {
     "verb": "saber",
@@ -2027,7 +2055,8 @@
       "sepan"
     ],
     "gerund": "sabiendo",
-    "pastParticiple": "sabido"
+    "pastParticiple": "sabido",
+    "translation": "to know (facts), to know how"
   },
   {
     "verb": "dormir",
@@ -2097,7 +2126,8 @@
       "duerman"
     ],
     "gerund": "durmiendo",
-    "pastParticiple": "dormido"
+    "pastParticiple": "dormido",
+    "translation": "to sleep"
   },
   {
     "verb": "oír",
@@ -2167,7 +2197,8 @@
       "oigan"
     ],
     "gerund": "oyendo",
-    "pastParticiple": "oído"
+    "pastParticiple": "oído",
+    "translation": "to hear"
   },
   {
     "verb": "corregir",
@@ -2237,7 +2268,8 @@
       "corrijan"
     ],
     "gerund": "corrigiendo",
-    "pastParticiple": "corregido"
+    "pastParticiple": "corregido",
+    "translation": "to correct"
   },
   {
     "verb": "prohibir",
@@ -2307,7 +2339,8 @@
       "prohíban"
     ],
     "gerund": "prohibiendo",
-    "pastParticiple": "prohibido"
+    "pastParticiple": "prohibido",
+    "translation": "to forbid"
   },
   {
     "verb": "practicar",
@@ -2377,7 +2410,8 @@
       "practiquen"
     ],
     "gerund": "practicando",
-    "pastParticiple": "practicado"
+    "pastParticiple": "practicado",
+    "translation": "to practice"
   },
   {
     "verb": "caer",
@@ -2447,7 +2481,8 @@
       "caigan"
     ],
     "gerund": "cayendo",
-    "pastParticiple": "caído"
+    "pastParticiple": "caído",
+    "translation": "to fall"
   },
   {
     "verb": "querer",
@@ -2517,7 +2552,8 @@
       "quieran"
     ],
     "gerund": "queriendo",
-    "pastParticiple": "querido"
+    "pastParticiple": "querido",
+    "translation": "to want, to love"
   },
   {
     "verb": "soler",
@@ -2587,7 +2623,8 @@
       "*"
     ],
     "gerund": "soliendo",
-    "pastParticiple": "solido"
+    "pastParticiple": "solido",
+    "translation": "to usually do"
   },
   {
     "verb": "necesitar",
@@ -2657,7 +2694,8 @@
       "necesiten"
     ],
     "gerund": "necesitando",
-    "pastParticiple": "necesitado"
+    "pastParticiple": "necesitado",
+    "translation": "to need"
   },
   {
     "verb": "gustar",
@@ -2727,7 +2765,8 @@
       "gusten"
     ],
     "gerund": "gustando",
-    "pastParticiple": "gustado"
+    "pastParticiple": "gustado",
+    "translation": "to be pleasing, to like"
   },
   {
     "verb": "trabajar",
@@ -2797,7 +2836,8 @@
       "trabajen"
     ],
     "gerund": "trabajando",
-    "pastParticiple": "trabajado"
+    "pastParticiple": "trabajado",
+    "translation": "to work"
   },
   {
     "verb": "aprender",
@@ -2867,7 +2907,8 @@
       "aprendan"
     ],
     "gerund": "aprendiendo",
-    "pastParticiple": "aprendido"
+    "pastParticiple": "aprendido",
+    "translation": "to learn"
   },
   {
     "verb": "abrir",
@@ -2937,7 +2978,8 @@
       "abran"
     ],
     "gerund": "abriendo",
-    "pastParticiple": "abierto"
+    "pastParticiple": "abierto",
+    "translation": "to open"
   },
   {
     "verb": "tomar",
@@ -3007,7 +3049,8 @@
       "tomen"
     ],
     "gerund": "tomando",
-    "pastParticiple": "tomado"
+    "pastParticiple": "tomado",
+    "translation": "to take, to drink"
   },
   {
     "verb": "beber",
@@ -3077,7 +3120,8 @@
       "beban"
     ],
     "gerund": "bebiendo",
-    "pastParticiple": "bebido"
+    "pastParticiple": "bebido",
+    "translation": "to drink"
   },
   {
     "verb": "escribir",
@@ -3147,7 +3191,8 @@
       "escriban"
     ],
     "gerund": "escribiendo",
-    "pastParticiple": "escrito"
+    "pastParticiple": "escrito",
+    "translation": "to write"
   },
   {
     "verb": "llegar",
@@ -3217,7 +3262,8 @@
       "lleguen"
     ],
     "gerund": "llegando",
-    "pastParticiple": "llegado"
+    "pastParticiple": "llegado",
+    "translation": "to arrive"
   },
   {
     "verb": "llevar",
@@ -3287,7 +3333,8 @@
       "lleven"
     ],
     "gerund": "llevando",
-    "pastParticiple": "llevado"
+    "pastParticiple": "llevado",
+    "translation": "to carry, to wear"
   },
   {
     "verb": "llamar",
@@ -3357,7 +3404,8 @@
       "llamen"
     ],
     "gerund": "llamando",
-    "pastParticiple": "llamado"
+    "pastParticiple": "llamado",
+    "translation": "to call"
   },
   {
     "verb": "llenar",
@@ -3427,7 +3475,8 @@
       "llenen"
     ],
     "gerund": "llenando",
-    "pastParticiple": "llenado"
+    "pastParticiple": "llenado",
+    "translation": "to fill"
   },
   {
     "verb": "llorar",
@@ -3497,7 +3546,8 @@
       "lloren"
     ],
     "gerund": "llorando",
-    "pastParticiple": "llorado"
+    "pastParticiple": "llorado",
+    "translation": "to cry"
   },
   {
     "verb": "llover",
@@ -3567,7 +3617,8 @@
       "lluevan"
     ],
     "gerund": "lloviendo",
-    "pastParticiple": "llovido"
+    "pastParticiple": "llovido",
+    "translation": "to rain"
   },
   {
     "verb": "echar",
@@ -3637,7 +3688,8 @@
       "echen"
     ],
     "gerund": "echando",
-    "pastParticiple": "echado"
+    "pastParticiple": "echado",
+    "translation": "to throw, to cast"
   },
   {
     "verb": "coger",
@@ -3707,7 +3759,8 @@
       "cojan"
     ],
     "gerund": "cogiendo",
-    "pastParticiple": "cogido"
+    "pastParticiple": "cogido",
+    "translation": "to take, to catch"
   },
   {
     "verb": "visitar",
@@ -3777,7 +3830,8 @@
       "visiten"
     ],
     "gerund": "visitando",
-    "pastParticiple": "visitado"
+    "pastParticiple": "visitado",
+    "translation": "to visit"
   },
   {
     "verb": "bailar",
@@ -3847,7 +3901,8 @@
       "bailen"
     ],
     "gerund": "bailando",
-    "pastParticiple": "bailado"
+    "pastParticiple": "bailado",
+    "translation": "to dance"
   },
   {
     "verb": "cenar",
@@ -3917,7 +3972,8 @@
       "cenen"
     ],
     "gerund": "cenando",
-    "pastParticiple": "cenado"
+    "pastParticiple": "cenado",
+    "translation": "to have dinner"
   },
   {
     "verb": "cancelar",
@@ -3987,7 +4043,8 @@
       "cancelen"
     ],
     "gerund": "cancelando",
-    "pastParticiple": "cancelado"
+    "pastParticiple": "cancelado",
+    "translation": "to cancel"
   },
   {
     "verb": "nadar",
@@ -4057,7 +4114,8 @@
       "naden"
     ],
     "gerund": "nadando",
-    "pastParticiple": "nadado"
+    "pastParticiple": "nadado",
+    "translation": "to swim"
   },
   {
     "verb": "entrar",
@@ -4127,7 +4185,8 @@
       "entren"
     ],
     "gerund": "entrando",
-    "pastParticiple": "entrado"
+    "pastParticiple": "entrado",
+    "translation": "to enter"
   },
   {
     "verb": "estudiar",
@@ -4197,7 +4256,8 @@
       "estudien"
     ],
     "gerund": "estudiando",
-    "pastParticiple": "estudiado"
+    "pastParticiple": "estudiado",
+    "translation": "to study"
   },
   {
     "verb": "entender",
@@ -4267,7 +4327,8 @@
       "entiendan"
     ],
     "gerund": "entendiendo",
-    "pastParticiple": "entendido"
+    "pastParticiple": "entendido",
+    "translation": "to understand"
   },
   {
     "verb": "comprender",
@@ -4337,7 +4398,8 @@
       "comprendan"
     ],
     "gerund": "comprendiendo",
-    "pastParticiple": "comprendido"
+    "pastParticiple": "comprendido",
+    "translation": "to comprehend, to understand"
   },
   {
     "verb": "escuchar",
@@ -4407,7 +4469,8 @@
       "escuchen"
     ],
     "gerund": "escuchando",
-    "pastParticiple": "escuchado"
+    "pastParticiple": "escuchado",
+    "translation": "to listen"
   },
   {
     "verb": "comenzar",
@@ -4477,7 +4540,8 @@
       "comiencen"
     ],
     "gerund": "comenzando",
-    "pastParticiple": "comenzado"
+    "pastParticiple": "comenzado",
+    "translation": "to begin"
   },
   {
     "verb": "molestar",
@@ -4547,7 +4611,8 @@
       "molesten"
     ],
     "gerund": "molestando",
-    "pastParticiple": "molestado"
+    "pastParticiple": "molestado",
+    "translation": "to bother"
   },
   {
     "verb": "saludar",
@@ -4617,7 +4682,8 @@
       "saluden"
     ],
     "gerund": "saludando",
-    "pastParticiple": "saludado"
+    "pastParticiple": "saludado",
+    "translation": "to greet"
   },
   {
     "verb": "incomodar",
@@ -4687,7 +4753,8 @@
       "incomoden"
     ],
     "gerund": "incomodando",
-    "pastParticiple": "incomodado"
+    "pastParticiple": "incomodado",
+    "translation": "to bother, to make uncomfortable"
   },
   {
     "verb": "invitar",
@@ -4757,7 +4824,8 @@
       "inviten"
     ],
     "gerund": "invitando",
-    "pastParticiple": "invitado"
+    "pastParticiple": "invitado",
+    "translation": "to invite"
   },
   {
     "verb": "sentir",
@@ -4827,7 +4895,8 @@
       "sientan"
     ],
     "gerund": "sintiendo",
-    "pastParticiple": "sentido"
+    "pastParticiple": "sentido",
+    "translation": "to feel, to regret"
   },
   {
     "verb": "lastimar",
@@ -4897,7 +4966,8 @@
       "lastimen"
     ],
     "gerund": "lastimando",
-    "pastParticiple": "lastimado"
+    "pastParticiple": "lastimado",
+    "translation": "to hurt"
   },
   {
     "verb": "sufrir",
@@ -4967,7 +5037,8 @@
       "sufran"
     ],
     "gerund": "sufriendo",
-    "pastParticiple": "sufrido"
+    "pastParticiple": "sufrido",
+    "translation": "to suffer"
   },
   {
     "verb": "enviar",
@@ -5037,7 +5108,8 @@
       "envíen"
     ],
     "gerund": "enviando",
-    "pastParticiple": "enviado"
+    "pastParticiple": "enviado",
+    "translation": "to send"
   },
   {
     "verb": "preocupar",
@@ -5107,7 +5179,8 @@
       "preocupen"
     ],
     "gerund": "preocupando",
-    "pastParticiple": "preocupado"
+    "pastParticiple": "preocupado",
+    "translation": "to worry"
   },
   {
     "verb": "responder",
@@ -5177,7 +5250,8 @@
       "respondan"
     ],
     "gerund": "respondiendo",
-    "pastParticiple": "respondido"
+    "pastParticiple": "respondido",
+    "translation": "to answer, to respond"
   },
   {
     "verb": "contestar",
@@ -5247,7 +5321,8 @@
       "contesten"
     ],
     "gerund": "contestando",
-    "pastParticiple": "contestado"
+    "pastParticiple": "contestado",
+    "translation": "to answer"
   },
   {
     "verb": "pasar",
@@ -5317,7 +5392,8 @@
       "pasen"
     ],
     "gerund": "pasando",
-    "pastParticiple": "pasado"
+    "pastParticiple": "pasado",
+    "translation": "to pass, to happen"
   },
   {
     "verb": "dejar",
@@ -5387,7 +5463,8 @@
       "dejen"
     ],
     "gerund": "dejando",
-    "pastParticiple": "dejado"
+    "pastParticiple": "dejado",
+    "translation": "to leave, to let"
   },
   {
     "verb": "seguir",
@@ -5457,7 +5534,8 @@
       "sigan"
     ],
     "gerund": "siguiendo",
-    "pastParticiple": "seguido"
+    "pastParticiple": "seguido",
+    "translation": "to follow, to continue"
   },
   {
     "verb": "encontrar",
@@ -5527,7 +5605,8 @@
       "encuentren"
     ],
     "gerund": "encontrando",
-    "pastParticiple": "encontrado"
+    "pastParticiple": "encontrado",
+    "translation": "to find"
   },
   {
     "verb": "pensar",
@@ -5597,7 +5676,8 @@
       "piensen"
     ],
     "gerund": "pensando",
-    "pastParticiple": "pensado"
+    "pastParticiple": "pensado",
+    "translation": "to think"
   },
   {
     "verb": "volver",
@@ -5667,7 +5747,8 @@
       "vuelvan"
     ],
     "gerund": "volviendo",
-    "pastParticiple": "vuelto"
+    "pastParticiple": "vuelto",
+    "translation": "to return"
   },
   {
     "verb": "conocer",
@@ -5737,7 +5818,8 @@
       "conozcan"
     ],
     "gerund": "conociendo",
-    "pastParticiple": "conocido"
+    "pastParticiple": "conocido",
+    "translation": "to know (people/places), to meet"
   },
   {
     "verb": "parecer",
@@ -5807,7 +5889,8 @@
       "parezcan"
     ],
     "gerund": "pareciendo",
-    "pastParticiple": "parecido"
+    "pastParticiple": "parecido",
+    "translation": "to seem"
   },
   {
     "verb": "mirar",
@@ -5877,7 +5960,8 @@
       "miren"
     ],
     "gerund": "mirando",
-    "pastParticiple": "mirado"
+    "pastParticiple": "mirado",
+    "translation": "to look at"
   },
   {
     "verb": "esperar",
@@ -5947,7 +6031,8 @@
       "esperen"
     ],
     "gerund": "esperando",
-    "pastParticiple": "esperado"
+    "pastParticiple": "esperado",
+    "translation": "to wait, to hope"
   },
   {
     "verb": "buscar",
@@ -6017,7 +6102,8 @@
       "busquen"
     ],
     "gerund": "buscando",
-    "pastParticiple": "buscado"
+    "pastParticiple": "buscado",
+    "translation": "to look for"
   },
   {
     "verb": "comprar",
@@ -6087,7 +6173,8 @@
       "compren"
     ],
     "gerund": "comprando",
-    "pastParticiple": "comprado"
+    "pastParticiple": "comprado",
+    "translation": "to buy"
   },
   {
     "verb": "contar",
@@ -6157,7 +6244,8 @@
       "cuenten"
     ],
     "gerund": "contando",
-    "pastParticiple": "contado"
+    "pastParticiple": "contado",
+    "translation": "to count, to tell"
   },
   {
     "verb": "empezar",
@@ -6227,7 +6315,8 @@
       "empiecen"
     ],
     "gerund": "empezando",
-    "pastParticiple": "empezado"
+    "pastParticiple": "empezado",
+    "translation": "to start"
   },
   {
     "verb": "recordar",
@@ -6297,7 +6386,8 @@
       "recuerden"
     ],
     "gerund": "recordando",
-    "pastParticiple": "recordado"
+    "pastParticiple": "recordado",
+    "translation": "to remember"
   },
   {
     "verb": "terminar",
@@ -6367,7 +6457,8 @@
       "terminen"
     ],
     "gerund": "terminando",
-    "pastParticiple": "terminado"
+    "pastParticiple": "terminado",
+    "translation": "to finish"
   },
   {
     "verb": "permitir",
@@ -6437,7 +6528,8 @@
       "permitan"
     ],
     "gerund": "permitiendo",
-    "pastParticiple": "permitido"
+    "pastParticiple": "permitido",
+    "translation": "to allow"
   },
   {
     "verb": "aparecer",
@@ -6507,7 +6599,8 @@
       "aparezcan"
     ],
     "gerund": "apareciendo",
-    "pastParticiple": "aparecido"
+    "pastParticiple": "aparecido",
+    "translation": "to appear"
   },
   {
     "verb": "conseguir",
@@ -6577,7 +6670,8 @@
       "consigan"
     ],
     "gerund": "consiguiendo",
-    "pastParticiple": "conseguido"
+    "pastParticiple": "conseguido",
+    "translation": "to get, to achieve"
   },
   {
     "verb": "usar",
@@ -6647,7 +6741,8 @@
       "usen"
     ],
     "gerund": "usando",
-    "pastParticiple": "usado"
+    "pastParticiple": "usado",
+    "translation": "to use"
   },
   {
     "verb": "mantener",
@@ -6717,7 +6812,8 @@
       "mantengan"
     ],
     "gerund": "manteniendo",
-    "pastParticiple": "mantenido"
+    "pastParticiple": "mantenido",
+    "translation": "to maintain, to keep"
   },
   {
     "verb": "resultar",
@@ -6787,7 +6883,8 @@
       "resulten"
     ],
     "gerund": "resultando",
-    "pastParticiple": "resultado"
+    "pastParticiple": "resultado",
+    "translation": "to turn out, to result"
   },
   {
     "verb": "leer",
@@ -6857,7 +6954,8 @@
       "lean"
     ],
     "gerund": "leyendo",
-    "pastParticiple": "leído"
+    "pastParticiple": "leído",
+    "translation": "to read"
   },
   {
     "verb": "cambiar",
@@ -6927,7 +7025,8 @@
       "cambien"
     ],
     "gerund": "cambiando",
-    "pastParticiple": "cambiado"
+    "pastParticiple": "cambiado",
+    "translation": "to change"
   },
   {
     "verb": "presentar",
@@ -6997,7 +7096,8 @@
       "presenten"
     ],
     "gerund": "presentando",
-    "pastParticiple": "presentado"
+    "pastParticiple": "presentado",
+    "translation": "to present, to introduce"
   },
   {
     "verb": "crear",
@@ -7067,7 +7167,8 @@
       "creen"
     ],
     "gerund": "creando",
-    "pastParticiple": "creado"
+    "pastParticiple": "creado",
+    "translation": "to create"
   },
   {
     "verb": "considerar",
@@ -7137,7 +7238,8 @@
       "consideren"
     ],
     "gerund": "considerando",
-    "pastParticiple": "considerado"
+    "pastParticiple": "considerado",
+    "translation": "to consider"
   },
   {
     "verb": "ganar",
@@ -7207,7 +7309,8 @@
       "ganen"
     ],
     "gerund": "ganando",
-    "pastParticiple": "ganado"
+    "pastParticiple": "ganado",
+    "translation": "to win, to earn"
   },
   {
     "verb": "vender",
@@ -7277,7 +7380,8 @@
       "vendan"
     ],
     "gerund": "vendiendo",
-    "pastParticiple": "vendido"
+    "pastParticiple": "vendido",
+    "translation": "to sell"
   },
   {
     "verb": "traer",
@@ -7347,7 +7451,8 @@
       "traigan"
     ],
     "gerund": "trayendo",
-    "pastParticiple": "traído"
+    "pastParticiple": "traído",
+    "translation": "to bring"
   },
   {
     "verb": "partir",
@@ -7417,7 +7522,8 @@
       "partan"
     ],
     "gerund": "partiendo",
-    "pastParticiple": "partido"
+    "pastParticiple": "partido",
+    "translation": "to depart, to split"
   },
   {
     "verb": "morir",
@@ -7487,7 +7593,8 @@
       "mueran"
     ],
     "gerund": "muriendo",
-    "pastParticiple": "muerto"
+    "pastParticiple": "muerto",
+    "translation": "to die"
   },
   {
     "verb": "aceptar",
@@ -7557,7 +7664,8 @@
       "acepten"
     ],
     "gerund": "aceptando",
-    "pastParticiple": "aceptado"
+    "pastParticiple": "aceptado",
+    "translation": "to accept"
   },
   {
     "verb": "realizar",
@@ -7627,7 +7735,8 @@
       "realicen"
     ],
     "gerund": "realizando",
-    "pastParticiple": "realizado"
+    "pastParticiple": "realizado",
+    "translation": "to carry out, to achieve"
   },
   {
     "verb": "suponer",
@@ -7697,7 +7806,8 @@
       "supongan"
     ],
     "gerund": "suponiendo",
-    "pastParticiple": "supuesto"
+    "pastParticiple": "supuesto",
+    "translation": "to suppose"
   },
   {
     "verb": "lograr",
@@ -7767,7 +7877,8 @@
       "logren"
     ],
     "gerund": "logrando",
-    "pastParticiple": "logrado"
+    "pastParticiple": "logrado",
+    "translation": "to achieve"
   },
   {
     "verb": "explicar",
@@ -7837,7 +7948,8 @@
       "expliquen"
     ],
     "gerund": "explicando",
-    "pastParticiple": "explicado"
+    "pastParticiple": "explicado",
+    "translation": "to explain"
   },
   {
     "verb": "preguntar",
@@ -7907,7 +8019,8 @@
       "pregunten"
     ],
     "gerund": "preguntando",
-    "pastParticiple": "preguntado"
+    "pastParticiple": "preguntado",
+    "translation": "to ask"
   },
   {
     "verb": "tocar",
@@ -7977,7 +8090,8 @@
       "toquen"
     ],
     "gerund": "tocando",
-    "pastParticiple": "tocado"
+    "pastParticiple": "tocado",
+    "translation": "to touch, to play (instrument)"
   },
   {
     "verb": "reconocer",
@@ -8047,7 +8161,8 @@
       "reconozcan"
     ],
     "gerund": "reconociendo",
-    "pastParticiple": "reconocido"
+    "pastParticiple": "reconocido",
+    "translation": "to recognize"
   },
   {
     "verb": "pedir",
@@ -8117,7 +8232,8 @@
       "pidan"
     ],
     "gerund": "pidiendo",
-    "pastParticiple": "pedido"
+    "pastParticiple": "pedido",
+    "translation": "to ask for, to order"
   },
   {
     "verb": "recibir",
@@ -8187,7 +8303,8 @@
       "reciban"
     ],
     "gerund": "recibiendo",
-    "pastParticiple": "recibido"
+    "pastParticiple": "recibido",
+    "translation": "to receive"
   },
   {
     "verb": "perder",
@@ -8257,7 +8374,8 @@
       "pierdan"
     ],
     "gerund": "perdiendo",
-    "pastParticiple": "perdido"
+    "pastParticiple": "perdido",
+    "translation": "to lose, to miss"
   },
   {
     "verb": "producir",
@@ -8327,7 +8445,8 @@
       "produzcan"
     ],
     "gerund": "produciendo",
-    "pastParticiple": "producido"
+    "pastParticiple": "producido",
+    "translation": "to produce"
   },
   {
     "verb": "ocurrir",
@@ -8397,7 +8516,8 @@
       "ocurran"
     ],
     "gerund": "ocurriendo",
-    "pastParticiple": "ocurrido"
+    "pastParticiple": "ocurrido",
+    "translation": "to occur, to happen"
   },
   {
     "verb": "mostrar",
@@ -8467,7 +8587,8 @@
       "muestren"
     ],
     "gerund": "mostrando",
-    "pastParticiple": "mostrado"
+    "pastParticiple": "mostrado",
+    "translation": "to show"
   },
   {
     "verb": "mover",
@@ -8537,7 +8658,8 @@
       "muevan"
     ],
     "gerund": "moviendo",
-    "pastParticiple": "movido"
+    "pastParticiple": "movido",
+    "translation": "to move"
   },
   {
     "verb": "jugar",
@@ -8607,7 +8729,8 @@
       "jueguen"
     ],
     "gerund": "jugando",
-    "pastParticiple": "jugado"
+    "pastParticiple": "jugado",
+    "translation": "to play"
   },
   {
     "verb": "pagar",
@@ -8677,7 +8800,8 @@
       "paguen"
     ],
     "gerund": "pagando",
-    "pastParticiple": "pagado"
+    "pastParticiple": "pagado",
+    "translation": "to pay"
   },
   {
     "verb": "ayudar",
@@ -8747,6 +8871,7 @@
       "ayuden"
     ],
     "gerund": "ayudando",
-    "pastParticiple": "ayudado"
+    "pastParticiple": "ayudado",
+    "translation": "to help"
   }
 ]

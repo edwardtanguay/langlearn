@@ -57,20 +57,48 @@ export default defineEventHandler(async (event) => {
     // Calculate metrics:
     // Learned: marked as LEARNED
     // Taken: taken at least once (pronunciationTimesTaken >= 1)
-    // New: untested (pronunciationTimesTaken === 0)
+    // New: untested (pronunciationTimesTaken === 0 && pronunciationStatus !== 'LEARNED')
     const learned = validCards.filter(c => c.pronunciationStatus === 'LEARNED').length
     const taken = validCards.filter(c => (c.pronunciationTimesTaken ?? 0) >= 1).length
-    const newCount = validCards.filter(c => (c.pronunciationTimesTaken ?? 0) === 0).length
+    const newCount = validCards.filter(c => (c.pronunciationTimesTaken ?? 0) === 0 && c.pronunciationStatus !== 'LEARNED').length
+
+    // Build per-language counts for all / new / unlearned
+    const countsByLanguage: Record<string, { all: number; new: number; unlearned: number }> = {}
+    for (const c of validCards) {
+      const lang = (c.backLanguage || 'unknown').toLowerCase()
+      if (!countsByLanguage[lang]) {
+        countsByLanguage[lang] = { all: 0, new: 0, unlearned: 0 }
+      }
+      countsByLanguage[lang].all++
+      const isLearned = c.pronunciationStatus === 'LEARNED'
+      const timesTaken = c.pronunciationTimesTaken ?? 0
+      if (timesTaken === 0 && !isLearned) {
+        countsByLanguage[lang].new++
+      } else if (timesTaken >= 1 && !isLearned) {
+        countsByLanguage[lang].unlearned++
+      }
+    }
 
     const query = getQuery(event)
-    const reviewMode = query.review === 'true'
+    const langFilter = typeof query.lang === 'string' && query.lang.trim() ? query.lang.trim().toLowerCase() : null
+    const modeFilter = typeof query.mode === 'string' && ['all', 'new', 'unlearned'].includes(query.mode)
+      ? (query.mode as 'all' | 'new' | 'unlearned')
+      : null
 
-    // Separate unlearned cards into "new" (untested) and "testing" (in-progress)
-    const unlearned = validCards.filter(c => c.pronunciationStatus !== 'LEARNED')
-    const learnedCards = validCards.filter(c => c.pronunciationStatus === 'LEARNED')
+    let filteredCards = validCards
+    if (langFilter) {
+      filteredCards = filteredCards.filter(c => (c.backLanguage || '').toLowerCase() === langFilter)
+    }
+    if (modeFilter === 'new') {
+      filteredCards = filteredCards.filter(c => (c.pronunciationTimesTaken ?? 0) === 0 && c.pronunciationStatus !== 'LEARNED')
+    } else if (modeFilter === 'unlearned') {
+      filteredCards = filteredCards.filter(c => (c.pronunciationTimesTaken ?? 0) >= 1 && c.pronunciationStatus !== 'LEARNED')
+    }
 
-    const newCards = unlearned.filter(c => (c.pronunciationTimesTaken ?? 0) === 0)
-    const testingCards = unlearned.filter(c => (c.pronunciationTimesTaken ?? 0) >= 1)
+    // Separate into new, testing (unlearned), and learned for consistent ordering
+    const newCards = filteredCards.filter(c => (c.pronunciationTimesTaken ?? 0) === 0 && c.pronunciationStatus !== 'LEARNED')
+    const testingCards = filteredCards.filter(c => (c.pronunciationTimesTaken ?? 0) >= 1 && c.pronunciationStatus !== 'LEARNED')
+    const learnedCards = filteredCards.filter(c => c.pronunciationStatus === 'LEARNED')
 
     // Group 1: New untested cards sorted by rank descending (highest priority first)
     newCards.sort((a, b) => (b.rank ?? 2.5) - (a.rank ?? 2.5))
@@ -83,12 +111,18 @@ export default defineEventHandler(async (event) => {
       return (b.rank ?? 2.5) - (a.rank ?? 2.5)
     })
 
-    const rawQueue = unlearned.length > 0
-      ? [...newCards, ...testingCards]
-      : (reviewMode ? learnedCards.sort((a, b) => (b.rank ?? 2.5) - (a.rank ?? 2.5)) : [])
+    // Group 3: Learned cards sorted by rank descending
+    learnedCards.sort((a, b) => (b.rank ?? 2.5) - (a.rank ?? 2.5))
 
-    // Strip internal activities relation before sending to client
-    const practiceQueue = rawQueue.map(({ activities, ...card }) => card)
+    const rawQueue = [...newCards, ...testingCards, ...learnedCards]
+
+    // Strip internal activities relation before sending to client, preserving lastPronunciationActedAt for client sorting
+    const practiceQueue = rawQueue.map(({ activities, ...card }) => ({
+      ...card,
+      lastPronunciationActedAt: activities?.[0]?.whenActedUpon
+        ? new Date(activities[0].whenActedUpon).getTime()
+        : 0
+    }))
 
     return {
       metrics: {
@@ -97,6 +131,7 @@ export default defineEventHandler(async (event) => {
         new: newCount,
         total: validCards.length
       },
+      countsByLanguage,
       cards: practiceQueue
     }
   } catch (error: any) {

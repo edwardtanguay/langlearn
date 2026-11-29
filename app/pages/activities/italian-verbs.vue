@@ -18,6 +18,7 @@ import {
 interface ItalianVerb {
   verb: string
   kind: 'regular' | 'irregular'
+  english: string
   presente: string[]
   imperfetto: string[]
   passatoProssimo: string[]
@@ -51,6 +52,91 @@ useHead({
 })
 
 const verbs = rawItalianVerbs as ItalianVerb[]
+
+const { isAdmin, isMember, fetchRole } = useCurrentUser()
+const canRequestVerb = computed(() => isAdmin.value || isMember.value)
+
+// Per-verb English translation reveal state (not persisted)
+const revealedEnglishVerbs = ref<Record<string, boolean>>({})
+
+function toggleEnglishReveal(verbName: string) {
+  revealedEnglishVerbs.value[verbName] = !revealedEnglishVerbs.value[verbName]
+}
+
+function isEnglishRevealed(verbName: string): boolean {
+  return !!revealedEnglishVerbs.value[verbName]
+}
+
+// Verb addition request state (optimistic UI with spinner & error revert)
+type VerbRequestState = 'submitting' | 'requested' | 'error'
+const verbRequestStates = ref<Record<string, VerbRequestState>>({})
+const verbRequestErrors = ref<Record<string, string>>({})
+
+function getVerbRequestKey(word: string): string {
+  return normalizeForSearch(word.trim())
+}
+
+async function requestVerbAddition(rawWord: string) {
+  const word = rawWord.trim()
+  if (!word || !canRequestVerb.value) return
+  const key = getVerbRequestKey(word)
+  if (verbRequestStates.value[key] === 'submitting' || verbRequestStates.value[key] === 'requested') {
+    return
+  }
+
+  verbRequestStates.value[key] = 'submitting'
+  verbRequestErrors.value[key] = ''
+
+  try {
+    await $fetch('/api/version-items/quick-add', {
+      method: 'POST',
+      body: {
+        type: 'BUGFIX',
+        body: `itv: Added verb "${word}"`
+      }
+    })
+    verbRequestStates.value[key] = 'requested'
+  } catch (err: any) {
+    verbRequestStates.value[key] = 'error'
+    verbRequestErrors.value[key] = err?.data?.statusMessage || err?.message || 'Failed to submit request'
+  }
+}
+
+// Mobile horizontal swipe for changing pronouns
+const touchStartX = ref<number | null>(null)
+const touchStartY = ref<number | null>(null)
+
+function handleVerbTouchStart(event: TouchEvent) {
+  if (!isMobile.value || event.touches.length !== 1) return
+  const touch = event.touches[0]
+  if (!touch) return
+  touchStartX.value = touch.clientX
+  touchStartY.value = touch.clientY
+}
+
+function handleVerbTouchEnd(event: TouchEvent, verbName?: string) {
+  if (!isMobile.value || touchStartX.value === null || touchStartY.value === null) return
+  const touch = event.changedTouches[0]
+  if (!touch) {
+    touchStartX.value = null
+    touchStartY.value = null
+    return
+  }
+  const dx = touch.clientX - touchStartX.value
+  const dy = touch.clientY - touchStartY.value
+  touchStartX.value = null
+  touchStartY.value = null
+
+  if (Math.abs(dx) >= 45 && Math.abs(dx) > Math.abs(dy) * 1.2) {
+    if (dx < 0) {
+      if (verbName) nextVerbMobilePronoun(verbName)
+      else nextMobilePronoun()
+    } else {
+      if (verbName) prevVerbMobilePronoun(verbName)
+      else prevMobilePronoun()
+    }
+  }
+}
 
 const PRONOUNS = [
   { idx: 0, label: 'io' },
@@ -377,17 +463,17 @@ function triggerMobileHintForVerb(verbName: string) {
 
 function triggerPeekForVerb(verbName: string) {
   peekingVerb.value = verbName
+  peekingExcludedInputId.value = null
   if (peekTimer) clearTimeout(peekTimer)
   if (peekFadeTimer) clearTimeout(peekFadeTimer)
   isPeeking.value = true
   peekFading.value = false
   peekTimer = setTimeout(() => {
-    peekFading.value = true
-    peekFadeTimer = setTimeout(() => {
-      isPeeking.value = false
-      peekFading.value = false
-      peekingVerb.value = null
-    }, 300)
+    peekTimer = null
+    isPeeking.value = false
+    peekFading.value = false
+    peekingVerb.value = null
+    peekingExcludedInputId.value = null
   }, 1000)
 }
 
@@ -417,8 +503,11 @@ const VERB_GROUPS: VerbGroup[] = [
   { id: 'all', name: 'all', verbs: [] },
   { id: 'core', name: 'core', verbs: ['essere', 'avere', 'fare', 'andare', 'stare'] },
   { id: 'modal', name: 'modal', verbs: ['potere', 'volere', 'dovere', 'sapere'] },
-  { id: 'regular', name: 'regular', verbs: ['parlare', 'mangiare', 'capire', 'trovare'] },
-  { id: 'irregular', name: 'irregular', verbs: ['dare', 'dire', 'venire', 'vedere', 'prendere', 'bere', 'uscire'] }
+  { id: 'regular-1', name: 'regular 1', verbs: ['parlare', 'credere', 'dormire'] },
+  { id: 'regular-2', name: 'regular 2', verbs: ['lavorare', 'vendere', 'sentire'] },
+  { id: 'regular-3', name: 'regular 3', verbs: ['arrivare', 'ricevere', 'partire'] },
+  { id: 'regular', name: 'all regular', verbs: [] },
+  { id: 'irregular', name: 'all irregular', verbs: [] }
 ]
 
 const combineGroups = ref(false)
@@ -509,6 +598,14 @@ const alphabetizedVerbs = computed(() => {
   return [...verbs].sort((a, b) => a.verb.localeCompare(b.verb))
 })
 
+// "Verbs to Show" filter input
+const verbListFilter = ref('')
+const filteredAlphabetizedVerbs = computed(() => {
+  const q = normalizeForSearch(verbListFilter.value.trim())
+  if (!q) return alphabetizedVerbs.value
+  return alphabetizedVerbs.value.filter(v => normalizeForSearch(v.verb).includes(q))
+})
+
 // Search state & helper functions
 const searchQuery = ref('')
 const isSearchActiveOrFocused = ref(false)
@@ -516,6 +613,16 @@ const previousShowControls = ref(true)
 const pausedRandomTest = ref(false)
 const pausedFullTest = ref(false)
 const savedFocusInputId = ref('')
+
+const searchTokens = computed<string[]>(() => {
+  const raw = searchQuery.value.trim()
+  if (!raw) return []
+  return raw.split(/\s+/).filter(Boolean)
+})
+
+const normalizedSearchTokens = computed<string[]>(() => {
+  return searchTokens.value.map(t => normalizeForSearch(t)).filter(Boolean)
+})
 
 function normalizeForSearch(str: string): string {
   if (!str) return ''
@@ -569,12 +676,12 @@ function highlightText(text: string): string {
     return escapeHtml(text || '')
   }
 
-  const query = searchQuery.value.trim()
-  const normQuery = normalizeForSearch(query)
-  if (!normQuery) return escapeHtml(text)
+  const normQueries = [...normalizedSearchTokens.value].sort((a, b) => b.length - a.length)
+  if (normQueries.length === 0) return escapeHtml(text)
 
   const normText = normalizeForSearch(text)
-  if (!normText.includes(normQuery)) {
+  const anyMatch = normQueries.some(q => normText.includes(q))
+  if (!anyMatch) {
     return escapeHtml(text)
   }
 
@@ -584,13 +691,14 @@ function highlightText(text: string): string {
   for (const token of tokens) {
     if (!token) continue
     const normToken = normalizeForSearch(token)
-    if (normToken && normToken.includes(normQuery)) {
-      result += highlightWordMatches(token, normQuery)
+    const matchedQuery = normToken ? normQueries.find(q => normToken.includes(q)) : undefined
+    if (matchedQuery) {
+      result += highlightWordMatches(token, matchedQuery)
     } else {
       result += escapeHtml(token)
     }
   }
-  return result
+  return `<span>${result}</span>`
 }
 
 function verbMatchesSearch(v: ItalianVerb, normQuery: string): boolean {
@@ -608,22 +716,27 @@ function verbMatchesSearch(v: ItalianVerb, normQuery: string): boolean {
   return false
 }
 
-const isSearching = computed(() => !!searchQuery.value.trim())
+const isSearching = computed(() => searchTokens.value.length > 0)
 
 function cellMatchesSearch(text?: string | null): boolean {
   if (!text || text === '—' || text === '-' || !isSearching.value) return false
-  const normQuery = normalizeForSearch(searchQuery.value.trim())
-  if (!normQuery) return false
-  return normalizeForSearch(text).includes(normQuery)
+  const normQueries = normalizedSearchTokens.value
+  if (normQueries.length === 0) return false
+  const normText = normalizeForSearch(text)
+  return normQueries.some(q => normText.includes(q))
 }
 
 function isExactSearchMatch(text?: string | null): boolean {
   if (!text || text === '—' || !isSearching.value) return false
-  const normQuery = normalizeForSearch(searchQuery.value.trim())
-  if (!normQuery) return false
-  if (normalizeForSearch(text.trim()) === normQuery) return true
+  const normQueries = normalizedSearchTokens.value
+  if (normQueries.length === 0) return false
+  const normTrimmed = normalizeForSearch(text.trim())
+  if (normQueries.some(q => normTrimmed === q)) return true
   const tokens = text.split(/([^\p{L}\p{M}]+)/u).filter(t => /[\p{L}\p{M}]/u.test(t))
-  return tokens.some(t => normalizeForSearch(t) === normQuery)
+  return tokens.some(t => {
+    const normT = normalizeForSearch(t)
+    return normQueries.some(q => normT === q)
+  })
 }
 
 function getSearchCellClass(text?: string | null): string {
@@ -639,12 +752,33 @@ function getSearchCellClass(text?: string | null): string {
   return 'bg-gray-100 dark:bg-gray-800 text-gray-500 dark:text-gray-300/75 !border-[#194d19]/50 dark:!border-[#4ade80]/50'
 }
 
+const showStudyTenseSwitcher = computed(() => isSearching.value || (!isTestMode.value && !isRandomTestMode.value))
+const isPastOrFutureStudyView = computed(() => showStudyTenseSwitcher.value && studyTenseMode.value !== 'standard')
+
 const STANDARD_GROUP_STARTS = new Set(['imperfetto', 'futuro', 'congiuntivoPresente', 'imperativo'])
 const STANDARD_TINTED_GROUP_KEYS = new Set(['imperfetto', 'passatoProssimo', 'passatoRemoto', 'congiuntivoPresente', 'congiuntivoImperfetto'])
+const COMPOUND_TENSE_KEYS = new Set([
+  'passatoProssimo',
+  'past-prossimo',
+  'past-progressive',
+  'past-trapassato',
+  'fut-stare-per',
+  'fut-progressive',
+  'fut-anteriore'
+])
+
+function isCompoundTense(tenseKey: string): boolean {
+  return COMPOUND_TENSE_KEYS.has(tenseKey)
+}
+
+function isRowTinted(tenseKey: string): boolean {
+  const isStandardView = studyTenseMode.value === 'standard' || (!isSearching.value && (isTestMode.value || isRandomTestMode.value))
+  return isStandardView && STANDARD_TINTED_GROUP_KEYS.has(tenseKey)
+}
 
 function getRowBorderClass(tenseKey: string, tenseIdx: number): string {
   if (tenseIdx === 0) return ''
-  const isStandardView = studyTenseMode.value === 'standard' || isTestMode.value || isRandomTestMode.value || isSearching.value
+  const isStandardView = studyTenseMode.value === 'standard' || (!isSearching.value && (isTestMode.value || isRandomTestMode.value))
   if (!isStandardView || STANDARD_GROUP_STARTS.has(tenseKey)) {
     return 'border-t border-gray-200 dark:border-gray-700'
   }
@@ -652,11 +786,10 @@ function getRowBorderClass(tenseKey: string, tenseIdx: number): string {
 }
 
 function getRowGroupBgClass(tenseKey: string): string {
-  const isStandardView = studyTenseMode.value === 'standard' || isTestMode.value || isRandomTestMode.value || isSearching.value
-  if (isStandardView && STANDARD_TINTED_GROUP_KEYS.has(tenseKey)) {
-    return 'bg-gray-100 dark:bg-white/[0.065]'
+  if (isRowTinted(tenseKey)) {
+    return 'bg-gray-100 hover:bg-gray-50 dark:bg-white/[0.065] dark:hover:bg-white/[0.13]'
   }
-  return ''
+  return 'hover:bg-gray-50/80 dark:hover:bg-white/[0.055]'
 }
 
 interface StudyRow {
@@ -672,7 +805,7 @@ const STARE_FUTURE = ['starò', 'starai', 'starà', 'staremo', 'starete', 'stara
 const AVERE_FUTURE = ['avrò', 'avrai', 'avrà', 'avremo', 'avrete', 'avranno']
 
 function getStudyRowsForVerb(verb: ItalianVerb): StudyRow[] {
-  if (isTestMode.value || isRandomTestMode.value || isSearching.value || studyTenseMode.value === 'standard') {
+  if ((!isSearching.value && (isTestMode.value || isRandomTestMode.value)) || studyTenseMode.value === 'standard') {
     return FINITE_TENSES.map(t => ({
       key: t.key,
       label: t.label,
@@ -726,13 +859,58 @@ function getVerbSearchScore(v: ItalianVerb, normQuery: string): number {
 }
 
 const searchMatchingVerbs = computed(() => {
-  const q = normalizeForSearch(searchQuery.value.trim())
-  if (!q) return []
-  return verbs
-    .map((v, idx) => ({ v, idx, score: getVerbSearchScore(v, q) }))
-    .filter(item => item.score > 0)
+  const normTokens = normalizedSearchTokens.value
+  if (normTokens.length === 0) return []
+
+  if (normTokens.length === 1) {
+    const q = normTokens[0]!
+    return verbs
+      .map((v, idx) => ({ v, idx, score: getVerbSearchScore(v, q) }))
+      .filter(item => item.score > 0)
+      .sort((a, b) => b.score - a.score || a.idx - b.idx)
+      .map(item => item.v)
+  }
+
+  // Multi-verb search: union of verbs whose infinitive contains any token (case/accent-insensitive)
+  const matched: { v: ItalianVerb; idx: number; score: number }[] = []
+  verbs.forEach((v, idx) => {
+    const normVerb = normalizeForSearch(v.verb)
+    let bestScore = 0
+    for (const q of normTokens) {
+      if (normVerb === q) {
+        bestScore = Math.max(bestScore, 3)
+      } else if (normVerb.includes(q)) {
+        bestScore = Math.max(bestScore, 2)
+      }
+    }
+    if (bestScore > 0) {
+      matched.push({ v, idx, score: bestScore })
+    }
+  })
+
+  return matched
     .sort((a, b) => b.score - a.score || a.idx - b.idx)
     .map(item => item.v)
+})
+
+const unmatchedSearchTokens = computed<string[]>(() => {
+  const tokens = searchTokens.value
+  if (tokens.length === 0) return []
+  const isMulti = tokens.length > 1
+  const seen = new Set<string>()
+  const unmatched: string[] = []
+  for (const token of tokens) {
+    const norm = normalizeForSearch(token)
+    if (!norm || seen.has(norm)) continue
+    seen.add(norm)
+    const hasMatch = isMulti
+      ? verbs.some(v => normalizeForSearch(v.verb).includes(norm))
+      : verbs.some(v => verbMatchesSearch(v, norm))
+    if (!hasMatch) {
+      unmatched.push(token)
+    }
+  }
+  return unmatched
 })
 
 function handleSearchFocus() {
@@ -749,6 +927,14 @@ function handleSearchFocus() {
   if (isTestMode.value) {
     pausedFullTest.value = true
   }
+}
+
+function onSearchInputEvent(event: Event) {
+  const target = event.target as HTMLInputElement | null
+  if (target) {
+    searchQuery.value = target.value
+  }
+  handleSearchInput()
 }
 
 function handleSearchInput() {
@@ -906,7 +1092,7 @@ const hintState = ref<{
   active: boolean
 } | null>(null)
 
-// Peek state for CTRL-ENTER keypress
+// Peek state for CTRL-ENTER keypress (1-second timed peek, excluding the currently focused cell)
 const isPeeking = ref(false)
 const peekFading = ref(false)
 const peekingVerb = ref<string | null>(null)
@@ -918,6 +1104,90 @@ const activeFocusedTenseKey = ref<string | null>(null)
 const activeFocusedPronounIdx = ref<number | null>(null)
 let peekTimer: any = null
 let peekFadeTimer: any = null
+
+function resolvePeekTarget(): { targetVerb: string | null; restoreInputId: string; activeInputId: string | null } {
+  const activeEl = typeof document !== 'undefined' ? (document.activeElement as HTMLElement | null) : null
+
+  if (!isTestMode.value && !isRandomTestMode.value) {
+    return {
+      targetVerb: activeStudyVerb.value || 'ALL',
+      restoreInputId: '',
+      activeInputId: null
+    }
+  }
+  if (isRandomTestMode.value) {
+    const isRandomInputFocused = activeEl?.id === 'random-test-input'
+    return {
+      targetVerb: currentRandomTarget.value?.verb?.verb || null,
+      restoreInputId: 'random-test-input',
+      activeInputId: isRandomInputFocused ? 'random-test-input' : null
+    }
+  }
+  let targetInputIdToRestore = ''
+  let activeInputId: string | null = null
+  let targetVerb = ''
+  if (activeEl && activeEl.id && activeEl.id.startsWith('input-')) {
+    targetInputIdToRestore = activeEl.id
+    activeInputId = activeEl.id
+    const rawId = activeEl.id.slice('input-'.length)
+    if (rawId.endsWith('-gerund')) {
+      targetVerb = rawId.slice(0, -'-gerund'.length)
+    } else if (rawId.endsWith('-pastParticiple')) {
+      targetVerb = rawId.slice(0, -'-pastParticiple'.length)
+    } else {
+      const lastDash = rawId.lastIndexOf('-')
+      if (lastDash !== -1) {
+        const rest = rawId.slice(0, lastDash)
+        const secondLastDash = rest.lastIndexOf('-')
+        if (secondLastDash !== -1) {
+          targetVerb = rest.slice(0, secondLastDash)
+        }
+      }
+    }
+  }
+  if (!targetVerb) {
+    targetVerb = lastFocusedVerb.value || filteredVerbList.value[0]?.verb || ''
+    if (lastFocusedInputId.value) {
+      targetInputIdToRestore = lastFocusedInputId.value
+    }
+  }
+  return {
+    targetVerb: targetVerb || null,
+    restoreInputId: targetInputIdToRestore,
+    activeInputId
+  }
+}
+
+function triggerKeyboardPeek(isRepeat = false) {
+  if (isRepeat) return
+  if (peekTimer) { clearTimeout(peekTimer); peekTimer = null }
+  if (peekFadeTimer) { clearTimeout(peekFadeTimer); peekFadeTimer = null }
+
+  const { targetVerb, restoreInputId, activeInputId } = resolvePeekTarget()
+  peekingVerb.value = targetVerb
+  peekingExcludedInputId.value = activeInputId
+  peekFading.value = false
+  isPeeking.value = true
+
+  peekTimer = setTimeout(() => {
+    peekTimer = null
+    isPeeking.value = false
+    peekFading.value = false
+    peekingVerb.value = null
+    peekingExcludedInputId.value = null
+    if (restoreInputId && typeof document !== 'undefined') {
+      nextTick(() => {
+        if (isTypingInExternalInput() || document.activeElement?.id?.startsWith('verb-search-input')) {
+          return
+        }
+        const el = document.getElementById(restoreInputId) as HTMLInputElement | null
+        if (el && document.activeElement !== el) {
+          el.focus()
+        }
+      })
+    }
+  }, 1000)
+}
 
 function isVerbPeeking(verbName: string): boolean {
   if (!isPeeking.value) return false
@@ -1006,94 +1276,32 @@ function blankActiveCell() {
 }
 
 function triggerPeek() {
-  if (!isTestMode.value && !isRandomTestMode.value) {
-    if (activeStudyVerb.value) {
-      peekingVerb.value = activeStudyVerb.value
-    } else {
-      peekingVerb.value = 'ALL'
-    }
-    peekingExcludedInputId.value = null
+  if (peekTimer) { clearTimeout(peekTimer); peekTimer = null }
+  if (peekFadeTimer) { clearTimeout(peekFadeTimer); peekFadeTimer = null }
 
-    if (peekTimer) clearTimeout(peekTimer)
-    if (peekFadeTimer) clearTimeout(peekFadeTimer)
-
-    isPeeking.value = true
-    peekFading.value = false
-
-    peekTimer = setTimeout(() => {
-      peekFading.value = true
-      peekFadeTimer = setTimeout(() => {
-        isPeeking.value = false
-        peekFading.value = false
-        peekingVerb.value = null
-      }, 300)
-    }, 1000)
-    return
-  }
-
-  let targetInputIdToRestore = ''
-  if (isRandomTestMode.value) {
-    peekingVerb.value = currentRandomTarget.value?.verb?.verb || null
-    targetInputIdToRestore = 'random-test-input'
-  } else {
-    const activeEl = typeof document !== 'undefined' ? (document.activeElement as HTMLElement | null) : null
-    let targetVerb = ''
-    if (activeEl && activeEl.id && activeEl.id.startsWith('input-')) {
-      targetInputIdToRestore = activeEl.id
-      const rawId = activeEl.id.slice('input-'.length)
-      if (rawId.endsWith('-gerund')) {
-        targetVerb = rawId.slice(0, -'-gerund'.length)
-      } else if (rawId.endsWith('-pastParticiple')) {
-        targetVerb = rawId.slice(0, -'-pastParticiple'.length)
-      } else {
-        const lastDash = rawId.lastIndexOf('-')
-        if (lastDash !== -1) {
-          const rest = rawId.slice(0, lastDash)
-          const secondLastDash = rest.lastIndexOf('-')
-          if (secondLastDash !== -1) {
-            targetVerb = rest.slice(0, secondLastDash)
-          }
-        }
-      }
-    }
-    if (!targetVerb) {
-      targetVerb = lastFocusedVerb.value || filteredVerbList.value[0]?.verb || ''
-      if (lastFocusedInputId.value) {
-        targetInputIdToRestore = lastFocusedInputId.value
-      }
-    }
-    peekingVerb.value = targetVerb
-  }
-
-  peekingExcludedInputId.value = targetInputIdToRestore || null
-
-  blankActiveCell()
-
-  if (peekTimer) clearTimeout(peekTimer)
-  if (peekFadeTimer) clearTimeout(peekFadeTimer)
-
-  isPeeking.value = true
+  const { targetVerb, restoreInputId } = resolvePeekTarget()
+  peekingVerb.value = targetVerb
+  peekingExcludedInputId.value = null
   peekFading.value = false
+  isPeeking.value = true
 
   peekTimer = setTimeout(() => {
-    peekFading.value = true
-    peekFadeTimer = setTimeout(() => {
-      isPeeking.value = false
-      peekFading.value = false
-      peekingVerb.value = null
-      peekingExcludedInputId.value = null
-      if (targetInputIdToRestore && typeof document !== 'undefined') {
-        nextTick(() => {
-          if (isTypingInExternalInput() || document.activeElement?.id?.startsWith('verb-search-input')) {
-            return
-          }
-          const el = document.getElementById(targetInputIdToRestore) as HTMLInputElement | null
-          if (el) {
-            el.focus()
-          }
-        })
-      }
-    }, 300)
+    peekTimer = null
+    isPeeking.value = false
+    peekFading.value = false
+    peekingVerb.value = null
+    peekingExcludedInputId.value = null
+    if (restoreInputId && typeof document !== 'undefined') {
+      nextTick(() => {
+        if (isTypingInExternalInput() || document.activeElement?.id?.startsWith('verb-search-input')) {
+          return
+        }
+        const el = document.getElementById(restoreInputId) as HTMLInputElement | null
+        if (el) {
+          el.focus()
+        }
+      })
+    }
   }, 1000)
 }
 
@@ -1473,9 +1681,34 @@ watch(
   { deep: true }
 )
 
+const ORDERED_REGULAR_GROUP_IDS = new Set(['regular-1', 'regular-2', 'regular-3'])
+const verbsByName = new Map(verbs.map(v => [v.verb, v]))
+
+const matchedOrderedRegularGroup = computed(() => {
+  const activeSet = selectedVerbsSet.value
+  return VERB_GROUPS.find(
+    g =>
+      ORDERED_REGULAR_GROUP_IDS.has(g.id) &&
+      selectedVerbs.value.length === g.verbs.length &&
+      g.verbs.every(v => activeSet.has(v))
+  ) || null
+})
+
+const activeVerbDisplayNames = computed(() => {
+  if (matchedOrderedRegularGroup.value) {
+    return matchedOrderedRegularGroup.value.verbs
+  }
+  return selectedVerbs.value
+})
+
 const filteredVerbList = computed(() => {
   if (isSearching.value) {
     return searchMatchingVerbs.value
+  }
+  if (matchedOrderedRegularGroup.value) {
+    return matchedOrderedRegularGroup.value.verbs
+      .map(name => verbsByName.get(name))
+      .filter((v): v is ItalianVerb => Boolean(v))
   }
   const activeSet = selectedVerbsSet.value
   return verbs.filter(v => activeSet.has(v.verb))
@@ -1607,6 +1840,7 @@ function triggerHint(cellKey: string, expectedAnswer: string, event: KeyboardEve
 }
 
 function handleBlur(verb: ItalianVerb, tenseKey: string, pronounIdx: number, event: FocusEvent) {
+  if (isPeeking.value) return
   const related = event?.relatedTarget as HTMLElement | null
   if (isTypingInExternalInput(related) || (related && related.id?.startsWith('verb-search-input')) || (typeof document !== 'undefined' && document.activeElement?.id?.startsWith('verb-search-input'))) {
     return
@@ -1735,7 +1969,8 @@ function handleKeyDown(
   if (event.key === 'Enter') {
     event.preventDefault()
     if (event.ctrlKey || event.metaKey) {
-      triggerPeek()
+      event.stopPropagation()
+      triggerKeyboardPeek(event.repeat)
       return
     }
     const currentInput = event.target as HTMLInputElement
@@ -2160,6 +2395,7 @@ function validateRandomTest(shouldRefocus = true) {
 }
 
 function handleRandomBlur(event?: FocusEvent) {
+  if (isPeeking.value) return
   if (waitingForNextRandomKey.value) return
   const related = event?.relatedTarget as HTMLElement | null
   if (isTypingInExternalInput(related) || (related && related.id?.startsWith('verb-search-input')) || (typeof document !== 'undefined' && document.activeElement?.id?.startsWith('verb-search-input'))) {
@@ -2205,7 +2441,7 @@ function handleRandomInputKeyDown(event: KeyboardEvent) {
     if ((event.ctrlKey || event.metaKey) && event.key === 'Enter') {
       event.preventDefault()
       event.stopPropagation()
-      triggerPeek()
+      triggerKeyboardPeek(event.repeat)
       return
     }
     event.preventDefault()
@@ -2228,7 +2464,7 @@ function handleRandomInputKeyDown(event: KeyboardEvent) {
     event.preventDefault()
     event.stopPropagation()
     if (event.ctrlKey || event.metaKey) {
-      triggerPeek()
+      triggerKeyboardPeek(event.repeat)
       return
     }
     validateRandomTest()
@@ -2263,11 +2499,12 @@ function handleGlobalKeyDown(e: KeyboardEvent) {
   if (isTypingInExternalInput(e.target)) return
   if ((e.ctrlKey || e.metaKey) && e.key === 'Enter') {
     e.preventDefault()
-    triggerPeek()
+    triggerKeyboardPeek(e.repeat)
   }
 }
 
 onMounted(() => {
+  fetchRole()
   loadSelectionState()
   loadDifficultWords()
   checkMobile()
@@ -2372,13 +2609,17 @@ onUnmounted(() => {
         <input
           id="verb-search-input-mobile"
           type="text"
-          v-model="searchQuery"
-          @input="handleSearchInput"
+          :value="searchQuery"
+          @input="onSearchInputEvent"
           @focus="handleSearchFocus"
           @blur="handleSearchBlur"
           @pointerdown="handleSearchFocus"
           @mousedown="handleSearchFocus"
           @keydown.esc="clearSearch"
+          autocomplete="off"
+          autocorrect="off"
+          autocapitalize="off"
+          spellcheck="false"
           placeholder="Search conjugations..."
           class="w-full pl-9 pr-10 py-1.5 text-xs rounded-xl border border-gray-300 dark:border-gray-700 bg-white dark:bg-[#182030] text-gray-900 dark:text-white placeholder-gray-400 dark:placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-[#194d19] focus:border-[#194d19] transition-all shadow-xs"
         />
@@ -2412,13 +2653,17 @@ onUnmounted(() => {
         <input
           id="verb-search-input"
           type="text"
-          v-model="searchQuery"
-          @input="handleSearchInput"
+          :value="searchQuery"
+          @input="onSearchInputEvent"
           @focus="handleSearchFocus"
           @blur="handleSearchBlur"
           @pointerdown="handleSearchFocus"
           @mousedown="handleSearchFocus"
           @keydown.esc="clearSearch"
+          autocomplete="off"
+          autocorrect="off"
+          autocapitalize="off"
+          spellcheck="false"
           placeholder="Search conjugations..."
           class="w-full pl-9 pr-10 py-1.5 text-xs sm:text-sm rounded-xl border border-gray-300 dark:border-gray-700 bg-white dark:bg-[#182030] text-gray-900 dark:text-white placeholder-gray-400 dark:placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-[#194d19] focus:border-[#194d19] transition-all shadow-xs"
         />
@@ -2543,10 +2788,39 @@ onUnmounted(() => {
 
         <!-- Individual Verbs List -->
         <div class="space-y-1.5 pt-1">
-          <div class="flex items-center justify-between">
-            <span class="text-xs font-extrabold uppercase tracking-wider text-gray-700 dark:text-gray-300">
-              Verbs to Show ({{ selectedVerbs.length }} of {{ verbs.length }})
-            </span>
+          <div class="flex items-center justify-between gap-3 flex-wrap">
+            <div class="flex items-center gap-2.5 flex-wrap">
+              <span class="text-xs font-extrabold uppercase tracking-wider text-gray-700 dark:text-gray-300">
+                Verbs to Show ({{ selectedVerbs.length }} of {{ verbs.length }})
+              </span>
+              <div class="relative">
+                <div class="absolute inset-y-0 left-0 pl-2 flex items-center pointer-events-none text-gray-400">
+                  <MagnifyingGlassIcon class="w-3.5 h-3.5" />
+                </div>
+                <input
+                  id="verb-list-filter-input"
+                  type="text"
+                  :value="verbListFilter"
+                  @input="verbListFilter = ($event.target as HTMLInputElement).value"
+                  @keydown.esc="verbListFilter = ''"
+                  autocomplete="off"
+                  autocorrect="off"
+                  autocapitalize="off"
+                  spellcheck="false"
+                  placeholder="Filter verbs..."
+                  class="w-44 pl-7 pr-6 py-0.5 text-xs rounded-lg border border-gray-300 dark:border-gray-600 bg-white dark:bg-[#121824] text-gray-900 dark:text-white placeholder-gray-400 dark:placeholder-gray-500 focus:outline-none focus:ring-1 focus:ring-[#194d19] focus:border-[#194d19]"
+                />
+                <button
+                  v-if="verbListFilter"
+                  type="button"
+                  @click="verbListFilter = ''"
+                  class="absolute inset-y-0 right-0 px-1.5 flex items-center text-gray-400 hover:text-gray-700 dark:hover:text-white cursor-pointer"
+                  title="Clear filter"
+                >
+                  <XMarkIcon class="w-3.5 h-3.5" />
+                </button>
+              </div>
+            </div>
             <div class="flex items-center gap-2 text-xs font-semibold">
               <button
                 type="button"
@@ -2566,18 +2840,58 @@ onUnmounted(() => {
             </div>
           </div>
           <div class="flex flex-wrap gap-2 max-h-40 overflow-y-auto p-1.5 rounded-l-none rounded-r-xl border border-gray-300 dark:border-white/25">
-            <button
-              v-for="v in alphabetizedVerbs"
-              :key="v.verb"
-              type="button"
-              @click="toggleIndividualVerb(v.verb)"
-              class="px-2.5 py-1 rounded-lg text-xs font-bold transition-colors cursor-pointer border select-none"
-              :class="selectedVerbsSet.has(v.verb)
-                ? 'bg-[#194d19] text-white border-[#194d19]'
-                : 'bg-gray-50 dark:bg-gray-800/60 text-gray-700 dark:text-gray-300 border-gray-300 dark:border-gray-700 hover:bg-gray-200/60 dark:hover:bg-gray-700/40'"
-            >
-              <span :class="selectedVerbsSet.has(v.verb) && !isAndroidChrome ? 'inline-block -translate-y-[2px]' : ''">{{ v.verb }}</span>
-            </button>
+            <template v-if="filteredAlphabetizedVerbs.length > 0">
+              <button
+                v-for="v in filteredAlphabetizedVerbs"
+                :key="v.verb"
+                type="button"
+                @click="toggleIndividualVerb(v.verb)"
+                class="px-2.5 py-1 rounded-lg text-xs font-bold transition-colors cursor-pointer border select-none"
+                :class="selectedVerbsSet.has(v.verb)
+                  ? 'bg-[#194d19] text-white border-[#194d19]'
+                  : 'bg-gray-50 dark:bg-gray-800/60 text-gray-700 dark:text-gray-300 border-gray-300 dark:border-gray-700 hover:bg-gray-200/60 dark:hover:bg-gray-700/40'"
+              >
+                <span :class="selectedVerbsSet.has(v.verb) && !isAndroidChrome ? 'inline-block -translate-y-[2px]' : ''">{{ v.verb }}</span>
+              </button>
+            </template>
+            <div v-else class="w-full py-2 px-1 flex items-center flex-wrap gap-2 text-xs text-gray-500 dark:text-gray-400">
+              <span>No verbs matching "{{ verbListFilter.trim() }}".</span>
+              <template v-if="canRequestVerb && verbListFilter.trim()">
+                <button
+                  type="button"
+                  :disabled="verbRequestStates[getVerbRequestKey(verbListFilter)] === 'submitting' || verbRequestStates[getVerbRequestKey(verbListFilter)] === 'requested'"
+                  @click="requestVerbAddition(verbListFilter)"
+                  class="px-2.5 py-1 rounded-lg text-xs font-bold border transition-colors cursor-pointer inline-flex items-center gap-1.5 disabled:opacity-70 disabled:cursor-not-allowed"
+                  :class="verbRequestStates[getVerbRequestKey(verbListFilter)] === 'requested'
+                    ? 'bg-emerald-950/30 border-emerald-600 text-emerald-400'
+                    : 'bg-[#194d19] hover:bg-[#133b13] text-white border-[#194d19]'"
+                >
+                  <ArrowPathIcon
+                    v-if="verbRequestStates[getVerbRequestKey(verbListFilter)] === 'submitting'"
+                    class="w-3.5 h-3.5 animate-spin shrink-0"
+                  />
+                  <CheckIcon
+                    v-else-if="verbRequestStates[getVerbRequestKey(verbListFilter)] === 'requested'"
+                    class="w-3.5 h-3.5 shrink-0"
+                  />
+                  <span v-if="verbRequestStates[getVerbRequestKey(verbListFilter)] === 'submitting'">
+                    Requesting "{{ verbListFilter.trim() }}"...
+                  </span>
+                  <span v-else-if="verbRequestStates[getVerbRequestKey(verbListFilter)] === 'requested'">
+                    Requested "{{ verbListFilter.trim() }}"
+                  </span>
+                  <span v-else>
+                    Request "{{ verbListFilter.trim() }}" be added to the list
+                  </span>
+                </button>
+                <span
+                  v-if="verbRequestStates[getVerbRequestKey(verbListFilter)] === 'error'"
+                  class="text-rose-500 dark:text-rose-400 font-semibold"
+                >
+                  {{ verbRequestErrors[getVerbRequestKey(verbListFilter)] || 'Request failed' }}
+                </span>
+              </template>
+            </div>
           </div>
         </div>
       </div>
@@ -2733,9 +3047,9 @@ onUnmounted(() => {
 
           <!-- Verbs to Show -->
           <div class="space-y-2 pt-2 border-t border-gray-200 dark:border-gray-700">
-            <div class="flex items-center justify-between">
+            <div class="flex items-center justify-between gap-2 flex-wrap">
               <span class="text-xs font-extrabold uppercase tracking-wider text-gray-700 dark:text-gray-300">
-                Verbs ({{ selectedVerbs.length }}/{{ verbs.length }})
+                Verbs to Show ({{ selectedVerbs.length }}/{{ verbs.length }})
               </span>
               <div class="flex items-center gap-2 text-xs font-semibold">
                 <button
@@ -2755,19 +3069,86 @@ onUnmounted(() => {
                 </button>
               </div>
             </div>
-            <div class="flex flex-wrap gap-1.5 p-1.5 max-h-40 overflow-y-auto bg-gray-50 dark:bg-[#121824]/50 rounded-l-none rounded-r-xl border border-gray-300 dark:border-white/25">
+            <div class="relative">
+              <div class="absolute inset-y-0 left-0 pl-2.5 flex items-center pointer-events-none text-gray-400">
+                <MagnifyingGlassIcon class="w-3.5 h-3.5" />
+              </div>
+              <input
+                id="verb-list-filter-input-mobile"
+                type="text"
+                :value="verbListFilter"
+                @input="verbListFilter = ($event.target as HTMLInputElement).value"
+                @keydown.esc="verbListFilter = ''"
+                autocomplete="off"
+                autocorrect="off"
+                autocapitalize="off"
+                spellcheck="false"
+                placeholder="Filter verbs..."
+                class="w-full pl-8 pr-7 py-1 text-xs rounded-lg border border-gray-300 dark:border-gray-600 bg-white dark:bg-[#121824] text-gray-900 dark:text-white placeholder-gray-400 dark:placeholder-gray-500 focus:outline-none focus:ring-1 focus:ring-[#194d19] focus:border-[#194d19]"
+              />
               <button
-                v-for="v in alphabetizedVerbs"
-                :key="v.verb"
+                v-if="verbListFilter"
                 type="button"
-                @click="toggleIndividualVerb(v.verb)"
-                class="px-2 py-0.5 rounded-md text-xs font-semibold transition-colors cursor-pointer border select-none"
-                :class="selectedVerbsSet.has(v.verb)
-                  ? 'bg-[#194d19] text-white border-[#194d19]'
-                  : 'bg-white dark:bg-gray-800 text-gray-700 dark:text-gray-300 border-gray-300 dark:border-gray-700 hover:bg-gray-200/60 dark:hover:bg-gray-700/40'"
+                @click="verbListFilter = ''"
+                class="absolute inset-y-0 right-0 px-2 flex items-center text-gray-400 hover:text-gray-700 dark:hover:text-white cursor-pointer"
+                title="Clear filter"
               >
-                <span :class="selectedVerbsSet.has(v.verb) && !isAndroidChrome ? 'inline-block -translate-y-[2px]' : ''">{{ v.verb }}</span>
+                <XMarkIcon class="w-3.5 h-3.5" />
               </button>
+            </div>
+            <div class="flex flex-wrap gap-1.5 p-1.5 max-h-40 overflow-y-auto bg-gray-50 dark:bg-[#121824]/50 rounded-l-none rounded-r-xl border border-gray-300 dark:border-white/25">
+              <template v-if="filteredAlphabetizedVerbs.length > 0">
+                <button
+                  v-for="v in filteredAlphabetizedVerbs"
+                  :key="v.verb"
+                  type="button"
+                  @click="toggleIndividualVerb(v.verb)"
+                  class="px-2 py-0.5 rounded-md text-xs font-semibold transition-colors cursor-pointer border select-none"
+                  :class="selectedVerbsSet.has(v.verb)
+                    ? 'bg-[#194d19] text-white border-[#194d19]'
+                    : 'bg-white dark:bg-gray-800 text-gray-700 dark:text-gray-300 border-gray-300 dark:border-gray-700 hover:bg-gray-200/60 dark:hover:bg-gray-700/40'"
+                >
+                  <span :class="selectedVerbsSet.has(v.verb) && !isAndroidChrome ? 'inline-block -translate-y-[2px]' : ''">{{ v.verb }}</span>
+                </button>
+              </template>
+              <div v-else class="w-full py-2 px-1 flex flex-col items-start gap-2 text-xs text-gray-500 dark:text-gray-400">
+                <span>No verbs matching "{{ verbListFilter.trim() }}".</span>
+                <template v-if="canRequestVerb && verbListFilter.trim()">
+                  <button
+                    type="button"
+                    :disabled="verbRequestStates[getVerbRequestKey(verbListFilter)] === 'submitting' || verbRequestStates[getVerbRequestKey(verbListFilter)] === 'requested'"
+                    @click="requestVerbAddition(verbListFilter)"
+                    class="px-2.5 py-1 rounded-lg text-xs font-bold border transition-colors cursor-pointer inline-flex items-center gap-1.5 disabled:opacity-70 disabled:cursor-not-allowed"
+                    :class="verbRequestStates[getVerbRequestKey(verbListFilter)] === 'requested'
+                      ? 'bg-emerald-950/30 border-emerald-600 text-emerald-400'
+                      : 'bg-[#194d19] hover:bg-[#133b13] text-white border-[#194d19]'"
+                  >
+                    <ArrowPathIcon
+                      v-if="verbRequestStates[getVerbRequestKey(verbListFilter)] === 'submitting'"
+                      class="w-3.5 h-3.5 animate-spin shrink-0"
+                    />
+                    <CheckIcon
+                      v-else-if="verbRequestStates[getVerbRequestKey(verbListFilter)] === 'requested'"
+                      class="w-3.5 h-3.5 shrink-0"
+                    />
+                    <span v-if="verbRequestStates[getVerbRequestKey(verbListFilter)] === 'submitting'">
+                      Requesting "{{ verbListFilter.trim() }}"...
+                    </span>
+                    <span v-else-if="verbRequestStates[getVerbRequestKey(verbListFilter)] === 'requested'">
+                      Requested "{{ verbListFilter.trim() }}"
+                    </span>
+                    <span v-else>
+                      Request "{{ verbListFilter.trim() }}" be added to the list
+                    </span>
+                  </button>
+                  <span
+                    v-if="verbRequestStates[getVerbRequestKey(verbListFilter)] === 'error'"
+                    class="text-rose-500 dark:text-rose-400 font-semibold"
+                  >
+                    {{ verbRequestErrors[getVerbRequestKey(verbListFilter)] || 'Request failed' }}
+                  </span>
+                </template>
+              </div>
             </div>
           </div>
 
@@ -2865,20 +3246,32 @@ onUnmounted(() => {
         v-if="!isSearching && selectedVerbs.length > 1 && selectedVerbs.length < verbs.length"
         :class="[activeVerbListTextClass, 'font-black tracking-wider text-center text-[#194d19] dark:text-[#4ade80] leading-snug']"
       >
-        <span v-if="activeExactGroupName" class="uppercase text-gray-900 dark:text-white">{{ activeExactGroupName }}: </span><span class="lowercase">{{ selectedVerbs.join(', ') }}</span>
+        <span v-if="activeExactGroupName" class="uppercase text-gray-900 dark:text-white">{{ activeExactGroupName }}: </span><span class="lowercase">{{ activeVerbDisplayNames.join(', ') }}</span>
       </div>
 
       <!-- Single Verb Table for Random Target -->
       <div class="bg-white dark:bg-[#182030] rounded-2xl border-2 border-gray-200 dark:border-gray-700 shadow-sm overflow-hidden">
         <!-- Verb Header with NEXT > button (Desktop when correct) and Pronoun Arrows (Mobile) -->
         <div class="px-3 sm:px-5 py-2 sm:py-4 border-b border-gray-200 dark:border-gray-700 bg-gray-50/70 dark:bg-[#151d2c] flex flex-row items-center justify-between gap-2 sm:gap-4">
-          <div class="space-y-0.5">
+          <div class="flex items-baseline flex-wrap gap-x-2.5 gap-y-0.5 min-w-0">
             <h2
-              class="!mb-0 text-2xl font-black text-[#194d19] dark:text-[#4ade80] capitalize tracking-tight inline-block origin-left"
+              class="!mb-0 text-2xl font-black text-[#194d19] dark:text-[#4ade80] tracking-tight inline-block origin-left"
               :class="{ 'animate-verb-zoom': isVerbZooming }"
             >
               {{ currentRandomTarget.verb.verb }}
             </h2>
+            <button
+              v-if="currentRandomTarget.verb.english"
+              type="button"
+              @click.stop="toggleEnglishReveal(currentRandomTarget.verb.verb)"
+              class="text-sm sm:text-base font-medium cursor-pointer select-none text-left rounded px-1.5"
+              :class="isEnglishRevealed(currentRandomTarget.verb.verb)
+                ? 'text-gray-500 dark:text-gray-400'
+                : 'bg-gray-900/8 dark:bg-white/8 hover:bg-gray-900/12 dark:hover:bg-white/12 text-transparent'"
+              :title="isEnglishRevealed(currentRandomTarget.verb.verb) ? 'Click to hide English translation' : 'Click to reveal English translation'"
+            >
+              {{ currentRandomTarget.verb.english }}
+            </button>
           </div>
 
           <!-- Mobile: Peek, Hint, < and > buttons in title area -->
@@ -2939,7 +3332,10 @@ onUnmounted(() => {
         </div>
 
         <!-- Finite Conjugation Table -->
-        <div>
+        <div
+          @touchstart.passive="handleVerbTouchStart"
+          @touchend.passive="handleVerbTouchEnd($event)"
+        >
           <!-- Mobile Row: GER[___] and PAR[___] on left, red pronoun text centered above verb column -->
           <div class="sm:hidden relative px-2.5 py-2 border-b border-gray-200 dark:border-gray-700 bg-gray-100/60 dark:bg-[#121824]/60 flex items-center justify-between gap-1.5">
             <!-- Left side: GER[___] and PAR[___] on one line -->
@@ -3217,10 +3613,12 @@ onUnmounted(() => {
                 <tr
                   v-for="tense in FINITE_TENSES"
                   :key="tense.key"
-                  class="hover:bg-gray-50/50 dark:hover:bg-gray-800/30 transition-colors"
+                  class="group transition-colors"
+                  :class="getRowGroupBgClass(tense.key)"
                 >
                   <td
-                    class="py-2.5 px-3 sm:px-4 font-mono text-[10px] sm:text-[11px] uppercase font-bold text-gray-600 dark:text-gray-400 whitespace-nowrap bg-gray-50/30 dark:bg-[#151d2c]/30 w-[36%] sm:w-72"
+                    class="py-2.5 px-3 sm:px-4 font-mono text-[10px] sm:text-[11px] uppercase font-bold text-gray-600 dark:text-gray-400 whitespace-nowrap w-[36%] sm:w-72 transition-colors"
+                    :class="!isRowTinted(tense.key) ? 'bg-gray-50/30 dark:bg-[#151d2c]/30 group-hover:bg-transparent dark:group-hover:bg-transparent' : ''"
                   >
                     <span
                       class="inline-block"
@@ -3235,8 +3633,9 @@ onUnmounted(() => {
                   <td
                     v-for="p in displayedPronouns"
                     :key="p.idx"
-                    class="py-2 px-2 sm:px-3 text-center"
+                    class="py-2 text-center"
                     :class="[
+                      isCompoundTense(tense.key) ? 'px-1 sm:px-1.5' : 'px-2 sm:px-3',
                       isMobile ? 'w-[64%] pr-7' : 'w-[58%] sm:w-[calc((100%-18rem)/6)]',
                       p.idx !== currentMobilePronounIdx ? 'hidden sm:table-cell' : '',
                       { 'border-r border-dotted border-gray-300 dark:border-gray-600': !isMobile && p.idx === 2 }
@@ -3253,14 +3652,15 @@ onUnmounted(() => {
                   <!-- If this cell is the tested one -->
                   <div
                     v-else-if="currentRandomTarget.tenseKey === tense.key && currentRandomTarget.pronounIdx === p.idx"
-                    class="relative inline-block w-full max-w-[130px] h-[26px] align-middle text-center"
+                    class="relative inline-block w-full align-middle text-center"
+                    :class="isCompoundTense(tense.key) ? 'min-h-[28px]' : 'max-w-[130px] h-[26px]'"
                   >
                     <template v-if="isMobile">
                       <button
                         v-if="!isMobileRandomRevealed"
                         type="button"
                         @click.stop="revealMobileRandomTarget"
-                        class="w-full h-[26px] px-2 py-0.5 text-xs font-mono font-bold rounded-lg border border-dashed border-[#194d19] dark:border-[#4ade80] cursor-pointer select-none active:scale-95"
+                        class="w-full min-h-[26px] px-2 py-0.5 text-xs leading-tight font-mono font-bold rounded-lg border border-dashed border-[#194d19] dark:border-[#4ade80] cursor-pointer select-none active:scale-95"
                         :class="randomTestAnswer
                           ? (isHintActive(randomKey) ? 'text-emerald-500 dark:text-emerald-400' : 'text-gray-900 dark:text-white')
                           : 'text-gray-400 dark:text-gray-500'"
@@ -3271,7 +3671,7 @@ onUnmounted(() => {
                         <button
                           type="button"
                           @click.stop="openGoogleExamples(currentRandomTarget.expected, { verb: currentRandomTarget.verb.verb, tenseKey: currentRandomTarget.tenseKey, tenseLabel: currentRandomTarget.tenseLabel, pronounLabel: PRONOUNS[currentRandomTarget.pronounIdx]?.label })"
-                          class="w-full h-[26px] px-2.5 py-0.5 text-xs font-bold rounded-lg bg-gray-100/90 dark:bg-gray-800/80 border border-gray-200/80 dark:border-gray-700/80 text-gray-900 dark:text-white inline-flex items-center justify-center font-mono cursor-pointer hover:bg-gray-200/80 dark:hover:bg-gray-700/80 transition-colors"
+                          class="w-full min-h-[26px] px-2 py-1 text-xs leading-tight font-bold rounded-lg bg-gray-100/90 dark:bg-gray-800/80 border border-gray-200/80 dark:border-gray-700/80 text-gray-900 dark:text-white inline-flex items-center justify-center font-mono cursor-pointer hover:bg-gray-200/80 dark:hover:bg-gray-700/80 transition-colors"
                           title="Click for 3 example sentences"
                         >
                           {{ currentRandomTarget.expected.split('/')[0].trim() }}
@@ -3286,6 +3686,14 @@ onUnmounted(() => {
                         </button>
                       </template>
                     </template>
+                    <span
+                      v-else-if="isPeeking && peekingExcludedInputId !== 'random-test-input'"
+                      @click.stop="openGoogleExamples(currentRandomTarget.expected, { verb: currentRandomTarget.verb.verb, tenseKey: currentRandomTarget.tenseKey, tenseLabel: currentRandomTarget.tenseLabel, pronounLabel: PRONOUNS[currentRandomTarget.pronounIdx]?.label })"
+                      class="w-full min-h-[26px] py-1 text-xs leading-tight border border-transparent font-medium select-none font-mono inline-flex items-center justify-center cursor-pointer text-amber-500 dark:text-amber-400 italic"
+                      :class="isCompoundTense(tense.key) ? 'px-1' : 'px-2'"
+                    >
+                      {{ currentRandomTarget.expected.split('/')[0].trim() }}
+                    </span>
                     <input
                       v-else
                       id="random-test-input"
@@ -3297,13 +3705,16 @@ onUnmounted(() => {
                       @blur="handleRandomBlur($event)"
                       @focus="handleCellFocus"
                       @click="handleCellClick($event, currentRandomTarget.expected, waitingForNextRandomKey || randomTestStatus === 'correct', { verb: currentRandomTarget.verb.verb, tenseKey: currentRandomTarget.tenseKey, tenseLabel: currentRandomTarget.tenseLabel, pronounLabel: PRONOUNS[currentRandomTarget.pronounIdx]?.label })"
-                      class="w-full h-[26px] px-2 py-1 text-xs text-center rounded-lg border font-medium transition-all text-gray-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-white focus:border-white"
-                      :class="{
-                        'bg-white dark:bg-[#121824] border-white ring-2 ring-white': !randomTestStatus && !isHintActive(randomKey),
-                        'bg-emerald-50 dark:bg-emerald-950/40 border-emerald-500 !text-emerald-500 font-bold ring-2 ring-white': isHintActive(randomKey),
-                        'bg-emerald-50 dark:bg-emerald-950/40 border-emerald-500 ring-2 ring-emerald-500 text-emerald-800 dark:text-emerald-200 font-bold cursor-pointer': !isHintActive(randomKey) && randomTestStatus === 'correct',
-                        'bg-rose-50 dark:bg-rose-950/40 border-rose-500 ring-2 ring-rose-500 text-rose-800 dark:text-rose-200 font-bold': !isHintActive(randomKey) && randomTestStatus === 'incorrect'
-                      }"
+                      class="w-full text-xs text-center rounded-lg border font-medium transition-all text-gray-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-white focus:border-white"
+                      :class="[
+                        isCompoundTense(tense.key) ? 'h-[28px] px-1.5 py-1' : 'h-[26px] px-2 py-1',
+                        {
+                          'bg-white dark:bg-[#121824] border-white ring-2 ring-white': !randomTestStatus && !isHintActive(randomKey),
+                          'bg-emerald-50 dark:bg-emerald-950/40 border-emerald-500 !text-emerald-500 font-bold ring-2 ring-white': isHintActive(randomKey),
+                          'bg-emerald-50 dark:bg-emerald-950/40 border-emerald-500 ring-2 ring-emerald-500 text-emerald-800 dark:text-emerald-200 font-bold cursor-pointer': !isHintActive(randomKey) && randomTestStatus === 'correct',
+                          'bg-rose-50 dark:bg-rose-950/40 border-rose-500 ring-2 ring-rose-500 text-rose-800 dark:text-rose-200 font-bold': !isHintActive(randomKey) && randomTestStatus === 'incorrect'
+                        }
+                      ]"
                     />
                   </div>
 
@@ -3312,12 +3723,15 @@ onUnmounted(() => {
                     v-else
                     type="button"
                     @click.stop="handleDashCellClick(getCellKey(currentRandomTarget.verb.verb, tense.key, p.idx), ((currentRandomTarget.verb as any)[tense.key] || [])[p.idx])"
-                    class="w-full max-w-[130px] h-[26px] px-2.5 py-0.5 text-xs rounded-lg font-bold select-none font-mono inline-flex items-center justify-center cursor-pointer bg-gray-100/90 dark:bg-gray-800/80 border border-gray-200/80 dark:border-gray-700/80"
-                    :class="isPeeking
-                      ? (peekFading ? 'text-amber-500 dark:text-amber-400 italic opacity-0' : 'text-amber-500 dark:text-amber-400 italic opacity-100')
-                      : isMobileCellRevealed(getCellKey(currentRandomTarget.verb.verb, tense.key, p.idx))
-                        ? 'text-gray-900 dark:text-white opacity-100'
-                        : 'text-gray-400 dark:text-gray-500 hover:bg-gray-200/60 dark:hover:bg-gray-700/60 opacity-100'"
+                    class="w-full text-xs leading-tight rounded-lg font-bold select-none font-mono inline-flex items-center justify-center cursor-pointer bg-gray-100/90 dark:bg-gray-800/80 border border-gray-200/80 dark:border-gray-700/80"
+                    :class="[
+                      isCompoundTense(tense.key) ? 'min-h-[28px] px-1.5 py-1' : 'max-w-[130px] h-[26px] px-2.5 py-0.5',
+                      isPeeking
+                        ? 'text-amber-500 dark:text-amber-400 italic'
+                        : isMobileCellRevealed(getCellKey(currentRandomTarget.verb.verb, tense.key, p.idx))
+                          ? 'text-gray-900 dark:text-white'
+                          : 'text-gray-400 dark:text-gray-500 hover:bg-gray-200/60 dark:hover:bg-gray-700/60'
+                    ]"
                   >
                     {{ (isPeeking || isMobileCellRevealed(getCellKey(currentRandomTarget.verb.verb, tense.key, p.idx))) ? ((((currentRandomTarget.verb as any)[tense.key] || [])[p.idx] || '—').split('/')[0].trim()) : '---' }}
                   </button>
@@ -3326,6 +3740,19 @@ onUnmounted(() => {
             </tbody>
           </table>
         </div>
+        <!-- External Links Footer -->
+        <div class="px-3 sm:px-5 py-2 border-t border-gray-200 dark:border-gray-700 bg-gray-50/50 dark:bg-[#151d2c]/60 flex items-center flex-wrap gap-3 text-xs">
+          <span class="font-mono uppercase text-[10px] font-bold tracking-wider text-gray-500 dark:text-gray-400 select-none">Links:</span>
+          <a
+            :href="`https://conjugator.reverso.net/conjugation-italian-verb-${encodeURIComponent(currentRandomTarget.verb.verb)}.html`"
+            target="_blank"
+            rel="noopener noreferrer"
+            @click.stop
+            class="font-semibold !text-gray-700 dark:!text-gray-200 hover:!text-gray-900 dark:hover:!text-white hover:underline inline-flex items-center gap-1 transition-colors"
+          >
+            Reverso ↗
+          </a>
+        </div>
       </div>
     </div>
   </div>
@@ -3333,28 +3760,77 @@ onUnmounted(() => {
     <!-- Empty State -->
     <div
       v-else-if="filteredVerbList.length === 0"
-      class="text-center py-16 bg-white dark:bg-[#182030] rounded-2xl border-2 border-gray-200 dark:border-gray-700 p-8 space-y-3"
+      class="text-center py-16 bg-white dark:bg-[#182030] rounded-2xl border-2 border-gray-200 dark:border-gray-700 p-8 space-y-4"
     >
       <p v-if="isSearching" class="text-gray-700 dark:text-gray-300 font-bold text-base">
         No verbs or conjugations found matching "<span class="text-[#194d19] dark:text-[#4ade80] font-extrabold">{{ searchQuery }}</span>"
       </p>
       <p v-else class="text-gray-700 dark:text-gray-300 font-bold text-base">No verbs selected.</p>
-      <button
-        v-if="isSearching"
-        type="button"
-        @click="clearSearch"
-        class="px-4 py-2 rounded-xl text-xs font-bold bg-[#194d19] text-white hover:bg-[#133b13] cursor-pointer"
+
+      <!-- Request buttons for unmatched search tokens (members & admins only) -->
+      <div
+        v-if="isSearching && canRequestVerb && unmatchedSearchTokens.length > 0"
+        class="flex flex-wrap items-center justify-center gap-2 pt-1"
       >
-        Clear Search
-      </button>
-      <button
-        v-else
-        type="button"
-        @click="selectedVerbs = verbs.map(v => v.verb)"
-        class="text-xs font-bold text-[#194d19] dark:text-[#4ade80] underline cursor-pointer"
-      >
-        Select All Verbs
-      </button>
+        <div
+          v-for="token in unmatchedSearchTokens"
+          :key="token"
+          class="inline-flex flex-col items-center gap-1"
+        >
+          <button
+            type="button"
+            :disabled="verbRequestStates[getVerbRequestKey(token)] === 'submitting' || verbRequestStates[getVerbRequestKey(token)] === 'requested'"
+            @click="requestVerbAddition(token)"
+            class="px-3.5 py-2 rounded-xl text-xs font-bold border transition-colors cursor-pointer inline-flex items-center gap-1.5 disabled:opacity-70 disabled:cursor-not-allowed"
+            :class="verbRequestStates[getVerbRequestKey(token)] === 'requested'
+              ? 'bg-emerald-950/30 border-emerald-600 text-emerald-400'
+              : 'bg-gray-100 dark:bg-gray-800 hover:bg-gray-200 dark:hover:bg-gray-700 text-gray-900 dark:text-white border-gray-300 dark:border-gray-600'"
+          >
+            <ArrowPathIcon
+              v-if="verbRequestStates[getVerbRequestKey(token)] === 'submitting'"
+              class="w-3.5 h-3.5 animate-spin shrink-0"
+            />
+            <CheckIcon
+              v-else-if="verbRequestStates[getVerbRequestKey(token)] === 'requested'"
+              class="w-3.5 h-3.5 shrink-0"
+            />
+            <span v-if="verbRequestStates[getVerbRequestKey(token)] === 'submitting'">
+              Requesting "{{ token }}"...
+            </span>
+            <span v-else-if="verbRequestStates[getVerbRequestKey(token)] === 'requested'">
+              Requested "{{ token }}"
+            </span>
+            <span v-else>
+              Request that "{{ token }}" be added
+            </span>
+          </button>
+          <span
+            v-if="verbRequestStates[getVerbRequestKey(token)] === 'error'"
+            class="text-[11px] text-rose-500 dark:text-rose-400 font-semibold"
+          >
+            {{ verbRequestErrors[getVerbRequestKey(token)] || 'Request failed' }}
+          </span>
+        </div>
+      </div>
+
+      <div>
+        <button
+          v-if="isSearching"
+          type="button"
+          @click="clearSearch"
+          class="px-4 py-2 rounded-xl text-xs font-bold bg-[#194d19] text-white hover:bg-[#133b13] cursor-pointer"
+        >
+          Clear Search
+        </button>
+        <button
+          v-else
+          type="button"
+          @click="selectedVerbs = verbs.map(v => v.verb)"
+          class="text-xs font-bold text-[#194d19] dark:text-[#4ade80] underline cursor-pointer"
+        >
+          Select All Verbs
+        </button>
+      </div>
     </div>
 
     <!-- Verb Tables: Vertically Stacked -->
@@ -3363,12 +3839,55 @@ onUnmounted(() => {
       class="space-y-3 sm:space-y-8 transition-all duration-200"
       :class="!hasLoadedState ? 'blur-[3px] opacity-40 pointer-events-none select-none' : ''"
     >
+      <!-- Unmatched tokens bar when multi-verb search has partial matches (members & admins only) -->
+      <div
+        v-if="isSearching && canRequestVerb && unmatchedSearchTokens.length > 0"
+        class="p-3 rounded-xl bg-white dark:bg-[#182030] border border-gray-200 dark:border-gray-700 flex items-center flex-wrap gap-2 text-xs"
+      >
+        <span class="text-gray-600 dark:text-gray-400 font-semibold">Not found:</span>
+        <template v-for="token in unmatchedSearchTokens" :key="token">
+          <button
+            type="button"
+            :disabled="verbRequestStates[getVerbRequestKey(token)] === 'submitting' || verbRequestStates[getVerbRequestKey(token)] === 'requested'"
+            @click="requestVerbAddition(token)"
+            class="px-3 py-1 rounded-lg text-xs font-bold border transition-colors cursor-pointer inline-flex items-center gap-1.5 disabled:opacity-70 disabled:cursor-not-allowed"
+            :class="verbRequestStates[getVerbRequestKey(token)] === 'requested'
+              ? 'bg-emerald-950/30 border-emerald-600 text-emerald-400'
+              : 'bg-gray-100 dark:bg-gray-800 hover:bg-gray-200 dark:hover:bg-gray-700 text-gray-900 dark:text-white border-gray-300 dark:border-gray-600'"
+          >
+            <ArrowPathIcon
+              v-if="verbRequestStates[getVerbRequestKey(token)] === 'submitting'"
+              class="w-3.5 h-3.5 animate-spin shrink-0"
+            />
+            <CheckIcon
+              v-else-if="verbRequestStates[getVerbRequestKey(token)] === 'requested'"
+              class="w-3.5 h-3.5 shrink-0"
+            />
+            <span v-if="verbRequestStates[getVerbRequestKey(token)] === 'submitting'">
+              Requesting "{{ token }}"...
+            </span>
+            <span v-else-if="verbRequestStates[getVerbRequestKey(token)] === 'requested'">
+              Requested "{{ token }}"
+            </span>
+            <span v-else>
+              Request that "{{ token }}" be added
+            </span>
+          </button>
+          <span
+            v-if="verbRequestStates[getVerbRequestKey(token)] === 'error'"
+            class="text-[11px] text-rose-500 dark:text-rose-400 font-semibold"
+          >
+            {{ verbRequestErrors[getVerbRequestKey(token)] || 'Request failed' }}
+          </span>
+        </template>
+      </div>
+
       <!-- Active Words Title when 2+ words selected (hidden if all words are selected) -->
       <div
         v-if="!isSearching && selectedVerbs.length > 1 && selectedVerbs.length < verbs.length"
         :class="[activeVerbListTextClass, 'font-black tracking-wider text-center text-[#194d19] dark:text-[#4ade80] leading-snug']"
       >
-        <span v-if="activeExactGroupName" class="uppercase text-gray-900 dark:text-white">{{ activeExactGroupName }}: </span><span class="lowercase">{{ selectedVerbs.join(', ') }}</span>
+        <span v-if="activeExactGroupName" class="uppercase text-gray-900 dark:text-white">{{ activeExactGroupName }}: </span><span class="lowercase">{{ activeVerbDisplayNames.join(', ') }}</span>
       </div>
 
       <div
@@ -3380,28 +3899,40 @@ onUnmounted(() => {
       >
         <!-- Verb Header & Action Buttons (Mobile) -->
         <div class="px-3 sm:px-5 py-2.5 sm:py-4 border-b border-gray-200 dark:border-gray-700 bg-gray-50/70 dark:bg-[#151d2c] flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 sm:gap-4">
-          <div class="space-y-0.5">
+          <div class="flex items-baseline flex-wrap gap-x-2.5 gap-y-0.5 min-w-0">
             <h2
               v-if="isSearching && cellMatchesSearch(verb.verb)"
               @click.stop="openGoogleExamples(verb.verb, { verb: verb.verb, tenseKey: 'infinitive' })"
-              class="!mb-0 inline-block px-3.5 py-1 rounded-xl text-xl sm:text-2xl font-black border capitalize tracking-tight cursor-pointer"
+              class="!mb-0 inline-block px-3.5 py-1 rounded-xl text-xl sm:text-2xl font-black border tracking-tight cursor-pointer"
               :class="getSearchCellClass(verb.verb)"
               v-html="highlightText(verb.verb)"
             ></h2>
             <h2
               v-else
               @click.stop="openGoogleExamples(verb.verb, { verb: verb.verb, tenseKey: 'infinitive' })"
-              class="!mb-0 text-2xl font-black text-[#194d19] dark:text-[#4ade80] capitalize tracking-tight cursor-pointer hover:opacity-80 transition-opacity"
+              class="!mb-0 text-2xl font-black text-[#194d19] dark:text-[#4ade80] tracking-tight cursor-pointer hover:opacity-80 transition-opacity"
               title="Click for 3 examples using this verb as an infinitive"
             >
               {{ verb.verb }}
             </h2>
+            <button
+              v-if="verb.english"
+              type="button"
+              @click.stop="toggleEnglishReveal(verb.verb)"
+              class="text-sm sm:text-base font-medium cursor-pointer select-none text-left rounded px-1.5"
+              :class="isEnglishRevealed(verb.verb)
+                ? 'text-gray-500 dark:text-gray-400'
+                : 'bg-gray-900/8 dark:bg-white/8 hover:bg-gray-900/12 dark:hover:bg-white/12 text-transparent'"
+              :title="isEnglishRevealed(verb.verb) ? 'Click to hide English translation' : 'Click to reveal English translation'"
+            >
+              {{ verb.english }}
+            </button>
           </div>
 
           <div class="flex items-center justify-between sm:justify-end gap-2 w-full sm:w-auto">
             <!-- Study Mode Tense View Switcher (Standard / Past / Future) -->
             <div
-              v-if="!isTestMode && !isRandomTestMode && !isSearching"
+              v-if="showStudyTenseSwitcher"
               class="flex items-center gap-1 bg-gray-200/70 dark:bg-gray-800/80 p-0.5 rounded-lg border border-gray-300/70 dark:border-gray-700 shrink-0"
               @click.stop
             >
@@ -3464,7 +3995,10 @@ onUnmounted(() => {
         </div>
 
         <!-- Conjugation Table -->
-        <div>
+        <div
+          @touchstart.passive="handleVerbTouchStart"
+          @touchend.passive="handleVerbTouchEnd($event, verb.verb)"
+        >
           <!-- Mobile Row: GER[___] and PAR[___] on left, red pronoun text centered above verb column -->
           <div class="sm:hidden relative px-2.5 py-2 border-b border-gray-200 dark:border-gray-700 bg-gray-100/60 dark:bg-[#121824]/60 flex items-center justify-between gap-1.5">
             <!-- Left side: GER[___] and PAR[___] on one line -->
@@ -3482,8 +4016,7 @@ onUnmounted(() => {
                   <span
                     v-if="isCellPeeking(`input-${verb.verb}-gerund`, verb.verb)"
                     @click.stop="openGoogleExamples(verb.gerund, { verb: verb.verb, tenseKey: 'gerund', tenseLabel: 'Gerundio' })"
-                    class="min-w-[54px] h-[24px] px-1.5 py-0.5 text-[11px] border border-transparent font-mono font-bold select-none text-center inline-flex items-center justify-center transition-opacity duration-300 cursor-pointer"
-                    :class="peekFading ? 'text-amber-500 dark:text-amber-400 italic opacity-0' : 'text-amber-500 dark:text-amber-400 italic opacity-100'"
+                    class="min-w-[54px] h-[24px] px-1.5 py-0.5 text-[11px] border border-transparent font-mono font-bold select-none text-center inline-flex items-center justify-center cursor-pointer text-amber-500 dark:text-amber-400 italic"
                   >
                     {{ verb.gerund }}
                   </span>
@@ -3544,8 +4077,7 @@ onUnmounted(() => {
                   <span
                     v-if="isCellPeeking(`input-${verb.verb}-pastParticiple`, verb.verb)"
                     @click.stop="openGoogleExamples(verb.pastParticiple, { verb: verb.verb, tenseKey: 'pastParticiple', tenseLabel: 'Participio' })"
-                    class="min-w-[54px] h-[24px] px-1.5 py-0.5 text-[11px] border border-transparent font-mono font-bold select-none text-center inline-flex items-center justify-center transition-opacity duration-300 cursor-pointer"
-                    :class="peekFading ? 'text-amber-500 dark:text-amber-400 italic opacity-0' : 'text-amber-500 dark:text-amber-400 italic opacity-100'"
+                    class="min-w-[54px] h-[24px] px-1.5 py-0.5 text-[11px] border border-transparent font-mono font-bold select-none text-center inline-flex items-center justify-center cursor-pointer text-amber-500 dark:text-amber-400 italic"
                   >
                     {{ verb.pastParticiple }}
                   </span>
@@ -3597,7 +4129,7 @@ onUnmounted(() => {
             <!-- Right side: Pronoun text centered (or right-aligned in past/future) above verb column -->
             <div
               class="absolute inset-y-0 right-0 w-[58%] flex items-center pointer-events-none"
-              :class="!isTestMode && !isRandomTestMode && !isSearching && studyTenseMode !== 'standard'
+              :class="isPastOrFutureStudyView
                 ? 'justify-end pr-3'
                 : 'justify-center px-2'"
             >
@@ -3647,8 +4179,7 @@ onUnmounted(() => {
                           <span
                             v-if="isCellPeeking(`input-${verb.verb}-gerund`, verb.verb)"
                             @click.stop="openGoogleExamples(verb.gerund, { verb: verb.verb, tenseKey: 'gerund', tenseLabel: 'Gerundio' })"
-                            class="w-24 h-[24px] px-1.5 py-0.5 text-[11px] border border-transparent font-mono font-bold select-none text-center inline-flex items-center justify-center transition-opacity duration-300 cursor-pointer"
-                            :class="peekFading ? 'text-amber-500 dark:text-amber-400 italic opacity-0' : 'text-amber-500 dark:text-amber-400 italic opacity-100'"
+                            class="w-24 h-[24px] px-1.5 py-0.5 text-[11px] border border-transparent font-mono font-bold select-none text-center inline-flex items-center justify-center cursor-pointer text-amber-500 dark:text-amber-400 italic"
                           >
                             {{ verb.gerund }}
                           </span>
@@ -3713,8 +4244,7 @@ onUnmounted(() => {
                           <span
                             v-if="isCellPeeking(`input-${verb.verb}-pastParticiple`, verb.verb)"
                             @click.stop="openGoogleExamples(verb.pastParticiple, { verb: verb.verb, tenseKey: 'pastParticiple', tenseLabel: 'Participio' })"
-                            class="w-24 h-[24px] px-1.5 py-0.5 text-[11px] border border-transparent font-mono font-bold select-none text-center inline-flex items-center justify-center transition-opacity duration-300 cursor-pointer"
-                            :class="peekFading ? 'text-amber-500 dark:text-amber-400 italic opacity-0' : 'text-amber-500 dark:text-amber-400 italic opacity-100'"
+                            class="w-24 h-[24px] px-1.5 py-0.5 text-[11px] border border-transparent font-mono font-bold select-none text-center inline-flex items-center justify-center cursor-pointer text-amber-500 dark:text-amber-400 italic"
                           >
                             {{ verb.pastParticiple }}
                           </span>
@@ -3791,16 +4321,16 @@ onUnmounted(() => {
                 <tr
                   v-for="(tense, tenseIdx) in getStudyRowsForVerb(verb)"
                   :key="tense.key"
-                  class="hover:bg-gray-50/50 dark:hover:bg-gray-800/30 transition-colors"
+                  class="group transition-colors"
                   :class="getRowGroupBgClass(tense.key)"
                 >
                   <!-- Tense Name Left Column -->
                   <td
-                    class="py-2.5 px-3 sm:px-4 font-mono text-[10px] sm:text-[11px] uppercase font-bold w-[42%] sm:w-72"
+                    class="py-2.5 px-3 sm:px-4 font-mono text-[10px] sm:text-[11px] uppercase font-bold w-[42%] sm:w-72 transition-colors"
                     :class="[
                       getRowBorderClass(tense.key, tenseIdx),
-                      !getRowGroupBgClass(tense.key) ? 'bg-gray-50/30 dark:bg-[#151d2c]/30' : '',
-                      !isTestMode && !isRandomTestMode && !isSearching && studyTenseMode !== 'standard'
+                      !isRowTinted(tense.key) ? 'bg-gray-50/30 dark:bg-[#151d2c]/30 group-hover:bg-transparent dark:group-hover:bg-transparent' : '',
+                      isPastOrFutureStudyView
                         ? 'whitespace-normal sm:whitespace-nowrap leading-tight'
                         : 'whitespace-nowrap',
                       isTestMode && activeFocusedVerb === verb.verb && activeFocusedTenseKey === tense.key
@@ -3815,10 +4345,11 @@ onUnmounted(() => {
                   <td
                     v-for="p in getDisplayedPronounsForVerb(verb.verb)"
                     :key="p.idx"
-                    class="py-2 px-2 sm:px-3"
+                    class="py-2"
                     :class="[
                       getRowBorderClass(tense.key, tenseIdx),
-                      !isTestMode && !isRandomTestMode && !isSearching && studyTenseMode !== 'standard'
+                      isCompoundTense(tense.key) ? 'px-1 sm:px-1.5' : 'px-2 sm:px-3',
+                      isPastOrFutureStudyView
                         ? 'text-right pr-3 sm:text-center'
                         : 'text-center',
                       isMobile ? 'w-[58%]' : 'w-[58%] sm:w-[calc((100%-18rem)/6)]',
@@ -3841,12 +4372,16 @@ onUnmounted(() => {
                     </span>
 
                     <!-- Testing Input Mode -->
-                    <div v-else-if="isCellTested(tense.key, p.idx)" class="relative inline-block w-full max-w-[130px] h-[26px] text-center align-middle">
+                    <div
+                      v-else-if="isCellTested(tense.key, p.idx)"
+                      class="relative inline-block w-full text-center align-middle"
+                      :class="isCompoundTense(tense.key) ? 'min-h-[28px]' : 'max-w-[130px] h-[26px]'"
+                    >
                       <span
                         v-if="isCellPeeking(`input-${verb.verb}-${tense.key}-${p.idx}`, verb.verb)"
                         @click.stop="openGoogleExamples(((verb as any)[tense.key] || [])[p.idx], { verb: verb.verb, tenseKey: tense.key, tenseLabel: tense.label, pronounLabel: p.label })"
-                        class="w-full h-[26px] px-2 py-1 text-xs leading-[16px] border border-transparent font-medium select-none font-mono transition-opacity duration-300 inline-flex items-center justify-center cursor-pointer"
-                        :class="peekFading ? 'text-amber-500 dark:text-amber-400 italic opacity-0' : 'text-amber-500 dark:text-amber-400 italic opacity-100'"
+                        class="w-full min-h-[26px] py-1 text-xs leading-tight border border-transparent font-medium select-none font-mono inline-flex items-center justify-center cursor-pointer text-amber-500 dark:text-amber-400 italic"
+                        :class="isCompoundTense(tense.key) ? 'px-1' : 'px-2'"
                       >
                         {{ ((verb as any)[tense.key] || [])[p.idx] || '—' }}
                       </span>
@@ -3856,7 +4391,7 @@ onUnmounted(() => {
                           v-if="!isMobileCellRevealed(getCellKey(verb.verb, tense.key, p.idx))"
                           type="button"
                           @click.stop="revealMobileCell(getCellKey(verb.verb, tense.key, p.idx))"
-                          class="w-full h-[26px] px-2 py-0.5 text-xs font-mono font-bold rounded-lg border border-dashed border-[#194d19] dark:border-[#4ade80] cursor-pointer select-none active:scale-95"
+                          class="w-full min-h-[26px] px-2 py-0.5 text-xs leading-tight font-mono font-bold rounded-lg border border-dashed border-[#194d19] dark:border-[#4ade80] cursor-pointer select-none active:scale-95"
                           :class="userAnswers[getCellKey(verb.verb, tense.key, p.idx)]
                             ? (isHintActive(getCellKey(verb.verb, tense.key, p.idx)) ? 'text-emerald-500 dark:text-emerald-400' : 'text-gray-900 dark:text-white')
                             : 'text-gray-400 dark:text-gray-500 hover:text-[#194d19]'"
@@ -3867,7 +4402,7 @@ onUnmounted(() => {
                           v-else
                           type="button"
                           @click.stop="openGoogleExamples(((verb as any)[tense.key] || [])[p.idx], { verb: verb.verb, tenseKey: tense.key, tenseLabel: tense.label, pronounLabel: p.label })"
-                          class="w-full h-[26px] px-2.5 py-0.5 text-xs font-bold rounded-lg bg-gray-100/90 dark:bg-gray-800/80 border border-gray-200/80 dark:border-gray-700/80 text-gray-900 dark:text-white inline-flex items-center justify-center font-mono cursor-pointer hover:bg-gray-200/80 dark:hover:bg-gray-700/80 transition-colors"
+                          class="w-full min-h-[26px] px-2 py-1 text-xs leading-tight font-bold rounded-lg bg-gray-100/90 dark:bg-gray-800/80 border border-gray-200/80 dark:border-gray-700/80 text-gray-900 dark:text-white inline-flex items-center justify-center font-mono cursor-pointer hover:bg-gray-200/80 dark:hover:bg-gray-700/80 transition-colors"
                           title="Click for 3 example sentences"
                         >
                           {{ (((verb as any)[tense.key] || [])[p.idx] || '—').split('/')[0].trim() }}
@@ -3885,13 +4420,16 @@ onUnmounted(() => {
                         @blur="handleBlur(verb, tense.key, p.idx, $event)"
                         @focus="handleCellFocus"
                         @click="handleCellClick($event, ((verb as any)[tense.key] || [])[p.idx], answerStatuses[getCellKey(verb.verb, tense.key, p.idx)] === 'correct', { verb: verb.verb, tenseKey: tense.key, tenseLabel: tense.label, pronounLabel: p.label })"
-                        class="w-full h-[26px] px-2 py-1 text-xs text-center rounded-lg border font-medium focus:outline-none focus:ring-2 focus:ring-white focus:border-white transition-all text-gray-900 dark:text-white"
-                        :class="{
-                          'bg-white dark:bg-[#121824] border-gray-300 dark:border-gray-600': !answerStatuses[getCellKey(verb.verb, tense.key, p.idx)] && !isHintActive(getCellKey(verb.verb, tense.key, p.idx)),
-                          'bg-emerald-50 dark:bg-emerald-950/40 border-emerald-500 !text-emerald-500 font-bold': isHintActive(getCellKey(verb.verb, tense.key, p.idx)),
-                          'bg-emerald-50 dark:bg-emerald-950/40 border-emerald-500 text-emerald-800 dark:text-emerald-200 font-bold cursor-pointer': !isHintActive(getCellKey(verb.verb, tense.key, p.idx)) && answerStatuses[getCellKey(verb.verb, tense.key, p.idx)] === 'correct',
-                          'bg-rose-50 dark:bg-rose-950/40 border-rose-500 text-rose-800 dark:text-rose-200 font-bold': !isHintActive(getCellKey(verb.verb, tense.key, p.idx)) && answerStatuses[getCellKey(verb.verb, tense.key, p.idx)] === 'incorrect'
-                        }"
+                        class="w-full text-xs text-center rounded-lg border font-medium focus:outline-none focus:ring-2 focus:ring-white focus:border-white transition-all text-gray-900 dark:text-white"
+                        :class="[
+                          isCompoundTense(tense.key) ? 'h-[28px] px-1.5 py-1' : 'h-[26px] px-2 py-1',
+                          {
+                            'bg-white dark:bg-[#121824] border-gray-300 dark:border-gray-600': !answerStatuses[getCellKey(verb.verb, tense.key, p.idx)] && !isHintActive(getCellKey(verb.verb, tense.key, p.idx)),
+                            'bg-emerald-50 dark:bg-emerald-950/40 border-emerald-500 !text-emerald-500 font-bold': isHintActive(getCellKey(verb.verb, tense.key, p.idx)),
+                            'bg-emerald-50 dark:bg-emerald-950/40 border-emerald-500 text-emerald-800 dark:text-emerald-200 font-bold cursor-pointer': !isHintActive(getCellKey(verb.verb, tense.key, p.idx)) && answerStatuses[getCellKey(verb.verb, tense.key, p.idx)] === 'correct',
+                            'bg-rose-50 dark:bg-rose-950/40 border-rose-500 text-rose-800 dark:text-rose-200 font-bold': !isHintActive(getCellKey(verb.verb, tense.key, p.idx)) && answerStatuses[getCellKey(verb.verb, tense.key, p.idx)] === 'incorrect'
+                          }
+                        ]"
                       />
                     </div>
 
@@ -3900,12 +4438,15 @@ onUnmounted(() => {
                       v-else-if="isCellHidden(tense.key, p.idx)"
                       type="button"
                       @click.stop="handleDashCellClick(getCellKey(verb.verb, tense.key, p.idx), ((verb as any)[tense.key] || [])[p.idx], { verb: verb.verb, tenseKey: tense.key, tenseLabel: tense.label, pronounLabel: p.label })"
-                      class="w-full max-w-[130px] h-[26px] px-2.5 py-0.5 text-xs rounded-lg font-bold select-none font-mono inline-flex items-center justify-center cursor-pointer bg-gray-100/90 dark:bg-gray-800/80 border border-gray-200/80 dark:border-gray-700/80"
-                      :class="isVerbPeeking(verb.verb)
-                        ? (peekFading ? 'text-amber-500 dark:text-amber-400 italic opacity-0' : 'text-amber-500 dark:text-amber-400 italic opacity-100')
-                        : isMobileCellRevealed(getCellKey(verb.verb, tense.key, p.idx))
-                          ? 'text-gray-900 dark:text-white opacity-100'
-                          : 'text-gray-400 dark:text-gray-500 hover:bg-gray-200/80 dark:hover:bg-gray-700/80 opacity-100'"
+                      class="w-full text-xs leading-tight rounded-lg font-bold select-none font-mono inline-flex items-center justify-center cursor-pointer bg-gray-100/90 dark:bg-gray-800/80 border border-gray-200/80 dark:border-gray-700/80"
+                      :class="[
+                        isCompoundTense(tense.key) ? 'min-h-[28px] px-1.5 py-1' : 'max-w-[130px] h-[26px] px-2.5 py-0.5',
+                        isVerbPeeking(verb.verb)
+                          ? 'text-amber-500 dark:text-amber-400 italic'
+                          : isMobileCellRevealed(getCellKey(verb.verb, tense.key, p.idx))
+                            ? 'text-gray-900 dark:text-white'
+                            : 'text-gray-400 dark:text-gray-500 hover:bg-gray-200/80 dark:hover:bg-gray-700/80'
+                      ]"
                     >
                       {{ (isVerbPeeking(verb.verb) || isMobileCellRevealed(getCellKey(verb.verb, tense.key, p.idx))) ? ((((verb as any)[tense.key] || [])[p.idx] || '—').split('/')[0].trim()) : '---' }}
                     </button>
@@ -3914,8 +4455,13 @@ onUnmounted(() => {
                     <span
                       v-else
                       @click.stop="openGoogleExamples(tense.forms[p.idx], { verb: verb.verb, tenseKey: tense.key, tenseLabel: tense.label, pronounLabel: p.label })"
-                      class="inline-block px-1.5 pt-[1px] pb-[3px] sm:px-3 sm:pt-[3px] sm:pb-[5px] rounded-md sm:rounded-xl text-[11px] sm:text-xs font-bold border min-w-[50px] sm:min-w-[90px] text-center cursor-pointer"
-                      :class="getSearchCellClass(tense.forms[p.idx])"
+                      class="rounded-md sm:rounded-xl text-[11px] sm:text-xs font-bold border text-center cursor-pointer"
+                      :class="[
+                        isCompoundTense(tense.key)
+                          ? 'inline-flex items-center justify-center w-full min-h-[28px] px-1.5 py-1 sm:px-2 sm:py-1.5 leading-tight'
+                          : 'inline-block px-1.5 pt-[1px] pb-[3px] sm:px-3 sm:pt-[3px] sm:pb-[5px] min-w-[50px] sm:min-w-[90px]',
+                        getSearchCellClass(tense.forms[p.idx])
+                      ]"
                       v-html="highlightText(tense.forms[p.idx] || '—')"
                     >
                     </span>
@@ -3924,6 +4470,20 @@ onUnmounted(() => {
               </tbody>
             </table>
           </div>
+        </div>
+
+        <!-- External Links Footer -->
+        <div class="px-3 sm:px-5 py-2 border-t border-gray-200 dark:border-gray-700 bg-gray-50/50 dark:bg-[#151d2c]/60 flex items-center flex-wrap gap-3 text-xs">
+          <span class="font-mono uppercase text-[10px] font-bold tracking-wider text-gray-500 dark:text-gray-400 select-none">Links:</span>
+          <a
+            :href="`https://conjugator.reverso.net/conjugation-italian-verb-${encodeURIComponent(verb.verb)}.html`"
+            target="_blank"
+            rel="noopener noreferrer"
+            @click.stop
+            class="font-semibold !text-gray-700 dark:!text-gray-200 hover:!text-gray-900 dark:hover:!text-white hover:underline inline-flex items-center gap-1 transition-colors"
+          >
+            Reverso ↗
+          </a>
         </div>
       </div>
     </div>

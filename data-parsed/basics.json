@@ -1179,12 +1179,12 @@
   },
   {
     "id": "question-words",
-    "title": "Question Words",
+    "title": "Question words",
     "titles": {
-      "en": "Question Words",
-      "fr": "Mots Interrogatifs",
-      "es": "Palabras Interrogativas",
-      "it": "Parole Interrogative",
+      "en": "Question words",
+      "fr": "Mots interrogatifs",
+      "es": "Palabras interrogativas",
+      "it": "Parole interrogative",
       "nl": "Vraagwoorden"
     },
     "items": [
@@ -1267,9 +1267,9 @@
     "title": "Weekdays",
     "titles": {
       "en": "Weekdays",
-      "fr": "Jours de la Semaine",
-      "es": "Días de la Semana",
-      "it": "Giorni Della Settimana",
+      "fr": "Jours de la semaine",
+      "es": "Días de la semana",
+      "it": "Giorni della settimana",
       "nl": "Weekdagen"
     },
     "items": [
@@ -1442,12 +1442,12 @@
   },
   {
     "id": "time-expressions",
-    "title": "Time Expressions",
+    "title": "Time expressions",
     "titles": {
-      "en": "Time Expressions",
-      "fr": "Expressions de Temps",
-      "es": "Expresiones de Tiempo",
-      "it": "Espressioni Di Tempo",
+      "en": "Time expressions",
+      "fr": "Expressions de temps",
+      "es": "Expresiones de tiempo",
+      "it": "Espressioni di tempo",
       "nl": "Tijduitdrukkingen"
     },
     "items": [
@@ -2224,13 +2224,13 @@
   },
   {
     "id": "food-and-drink",
-    "title": "Food and Drink",
+    "title": "Food and drink",
     "titles": {
-      "en": "Food and Drink",
-      "fr": "Nourriture et Boissons",
-      "es": "Comida y Bebida",
-      "it": "Cibo e Bevande",
-      "nl": "Eten en Drinken"
+      "en": "Food and drink",
+      "fr": "Nourriture et boissons",
+      "es": "Comida y bebida",
+      "it": "Cibo e bevande",
+      "nl": "Eten en drinken"
     },
     "items": [
       {
@@ -2615,7 +2615,7 @@
       "en": "Weather",
       "fr": "Météo",
       "es": "Clima",
-      "it": "Tempo Meteorologico",
+      "it": "Tempo meteorologico",
       "nl": "Weer"
     },
     "items": [
@@ -4078,7 +4078,7 @@
       "fr": "Adjectifs",
       "es": "Adjectivos",
       "it": "Aggettivi",
-      "nl": "Bijvoeglijke Naamwoorden"
+      "nl": "Bijvoeglijke naamwoorden"
     },
     "items": [
       {
@@ -5282,7 +5282,7 @@
       "en": "Starters",
       "fr": "Amorces",
       "es": "Iniciadores",
-      "it": "Frasi Introduttive",
+      "it": "Frasi introduttive",
       "nl": "Startzinnen"
     },
     "items": [
