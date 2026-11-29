@@ -122,35 +122,40 @@
 		
 		----------------------------------
 		
-	- ,, langlearn004
+	- x langlearn004
 		----------------------------------
 		## flashcard page
 		
-		- manage section
+		- x manage section
 			- if user has selected a tag group that only has one item, and then edits that card removing it from the tag group, then reload the page and go to another tag group since that tag group no longer exists
 			- when searching and showing resolves with highlight, make the highlight such that it does not create any false spacing between the letters, just highlight the letters in the word and keep all the letters with normal spacing
-		- put manage/learn in localstorage
+		- x put manage/learn in localstorage
 		
 		## Tags page
 		
-		- when user clicks on a language at the top, the screen redraws
+		- x when user clicks on a language at the top, the screen redraws
 			- just switch the language as before
-		- the same happens when clicking on a tag
-		- after moving the item up or down with the arrow keys, give that item a slight pulse to show the user which one was moved
-		- if user edits flashcard and removes it from a tag group that then no longer has any items, then refresh the page back to the menu NOT showing that tag group anymore since it no longer exists
-		- in test mode
+		- x the same happens when clicking on a tag
+		- x after moving the item up or down with the arrow keys, give that item a slight pulse to show the user which one was moved
+		- x if user edits flashcard and removes it from a tag group that then no longer has any items, then refresh the page back to the menu NOT showing that tag group anymore since it no longer exists
+		- x in test mode
 			- regardless of how long the text is, when hidden, show only one bar, then when expanded show the hold text, but toggling again, show only one dim bar
 		----------------------------------
 		
 		
-	- ,, langlearn004
+	- x langlearn005
 		----------------------------------
 		## flashcards
 		
-		- manage
+		- x manage
 			- when editing a flashcard, if the user clicks a tag button, do not immediately save the card
 				- wait until the user clicks save
 				- if the user clicks "X" or "clear", then the tag should not be changed
-		- 
+		
+		## tags
+		
+		- x list in menu alphabetically
+		- x if user created a new tag, when they go back to the menu, make sure that new tag is displayed
+		
 		----------------------------------
 		
