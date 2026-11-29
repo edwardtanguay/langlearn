@@ -131,10 +131,23 @@ function closeModal() {
 
 function handleModalCardUpdated(updated: EditModalFlashcard) {
   const idx = cards.value.findIndex(c => c.id === updated.id)
-  if (idx !== -1) {
+  const stillHasCurrentTag =
+    !props.selectedTag ||
+    !updated.tags ||
+    updated.tags.some(t => t.tag.abbreviation === props.selectedTag)
+
+  if (!stillHasCurrentTag) {
+    if (idx !== -1) {
+      cards.value = cards.value.filter(c => c.id !== updated.id)
+    }
+    emit('card-updated', updated as Flashcard)
+  } else if (idx !== -1) {
     cards.value[idx] = { ...cards.value[idx]!, ...(updated as Flashcard) }
     emit('card-updated', cards.value[idx]!)
   } else {
+    if (props.selectedTag) {
+      cards.value = [updated as Flashcard, ...cards.value]
+    }
     emit('card-updated', updated as Flashcard)
   }
 }
@@ -202,7 +215,7 @@ function highlightSearch(text: string): string {
   const regex = new RegExp(`(${escapedTerms.join('|')})`, 'gi')
   return safe.replace(
     regex,
-    '<mark class="bg-amber-400/35 text-amber-100 rounded-xs px-0.5">$1</mark>'
+    '<mark class="bg-amber-400/35 text-amber-100 rounded-[2px]">$1</mark>'
   )
 }
 </script>

@@ -62,7 +62,25 @@ const isSearchPending = ref(false)
 const isInitialLoading = useState('isInitialLoading', () => true)
 
 // Submenu tab: Learn vs Manage
-const activeSubTab = ref<'learn' | 'browse'>(route.query.tab === 'browse' || route.query.tab === 'manage' ? 'browse' : 'learn')
+const SUBTAB_STORAGE_KEY = 'langlearn_flashcards_subtab'
+const activeSubTab = ref<'learn' | 'browse'>(
+  route.query.tab === 'browse' || route.query.tab === 'manage'
+    ? 'browse'
+    : route.query.tab === 'learn'
+      ? 'learn'
+      : 'learn'
+)
+
+function setActiveSubTab(tab: 'learn' | 'browse') {
+  activeSubTab.value = tab
+  if (import.meta.client) {
+    try {
+      localStorage.setItem(SUBTAB_STORAGE_KEY, tab)
+    } catch {
+      // Ignore storage errors
+    }
+  }
+}
 
 // Batch Testing State & Strategies
 type StrategyId = 'all' | 'last_imported' | 'most_important' | 'review_learned'
@@ -1570,6 +1588,16 @@ async function fetchUserSettings() {
 }
 
 onMounted(async () => {
+  if (import.meta.client && !route.params.id && !route.query.tab) {
+    try {
+      const savedTab = localStorage.getItem(SUBTAB_STORAGE_KEY)
+      if (savedTab === 'learn' || savedTab === 'browse') {
+        activeSubTab.value = savedTab
+      }
+    } catch {
+      // Ignore storage errors
+    }
+  }
   window.addEventListener('keydown', handleGlobalKeyDown)
   document.addEventListener('click', handleClickOutsideDropdowns)
   if (loggedIn.value) {
@@ -1614,6 +1642,18 @@ function handleBrowseCardDeleted(cardId: string) {
   fetchBatchLanguages()
 }
 
+async function handleBrowseTagsChanged() {
+  await fetchTags()
+  if (selectedTag.value && !availableTags.value.some(t => t.abbreviation === selectedTag.value)) {
+    const nextTag = sortedTagGroups.value[0]
+    if (nextTag) {
+      selectTagOption(nextTag.abbreviation)
+    } else {
+      selectStrategyOption('last_imported')
+    }
+  }
+}
+
 onBeforeUnmount(() => {
   window.removeEventListener('keydown', handleGlobalKeyDown)
   document.removeEventListener('click', handleClickOutsideDropdowns)
@@ -1634,7 +1674,7 @@ onBeforeUnmount(() => {
           <div class="inline-flex items-center rounded-lg bg-gray-100 dark:bg-gray-800/80 border border-gray-200 dark:border-gray-700/80 p-0.5 gap-0.5">
             <button
               type="button"
-              @click="activeSubTab = 'learn'"
+              @click="setActiveSubTab('learn')"
               class="px-4 py-0.5 text-xs font-semibold rounded-md transition-colors cursor-pointer"
               :class="activeSubTab === 'learn'
                 ? 'bg-white dark:bg-gray-900 text-gray-900 dark:text-white shadow-xs'
@@ -1644,7 +1684,7 @@ onBeforeUnmount(() => {
             </button>
             <button
               type="button"
-              @click="activeSubTab = 'browse'"
+              @click="setActiveSubTab('browse')"
               class="px-4 py-0.5 text-xs font-semibold rounded-md transition-colors cursor-pointer"
               :class="activeSubTab === 'browse'
                 ? 'bg-white dark:bg-gray-900 text-gray-900 dark:text-white shadow-xs'
@@ -1826,7 +1866,7 @@ onBeforeUnmount(() => {
           :all-tags="allTags"
           @card-updated="handleBrowseCardUpdated"
           @card-deleted="handleBrowseCardDeleted"
-          @tags-changed="fetchTags"
+          @tags-changed="handleBrowseTagsChanged"
         />
 
         <!-- Active Practice Area (Learn View) -->

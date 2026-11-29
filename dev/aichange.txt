@@ -141,3 +141,16 @@
 		- in test mode
 			- regardless of how long the text is, when hidden, show only one bar, then when expanded show the hold text, but toggling again, show only one dim bar
 		----------------------------------
+		
+		
+	- ,, langlearn004
+		----------------------------------
+		## flashcards
+		
+		- manage
+			- when editing a flashcard, if the user clicks a tag button, do not immediately save the card
+				- wait until the user clicks save
+				- if the user clicks "X" or "clear", then the tag should not be changed
+		- 
+		----------------------------------
+		

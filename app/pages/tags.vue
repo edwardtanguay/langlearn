@@ -11,7 +11,6 @@ useHead({
 })
 
 const route = useRoute()
-const router = useRouter()
 
 const config = useRuntimeConfig()
 const isBypass = config.public.bypassAuth
@@ -84,6 +83,8 @@ let permalinkCopyTimer: ReturnType<typeof setTimeout> | null = null
 // Track cards currently saving rank swap or modal edits
 const movingCardIds = ref<Record<string, boolean>>({})
 const savingCardIds = ref<Record<string, boolean>>({})
+const pulsingCardId = ref<string | null>(null)
+let pulseTimer: ReturnType<typeof setTimeout> | null = null
 
 // Shared Edit Modal state
 const activeModalCard = ref<Flashcard | null>(null)
@@ -148,14 +149,17 @@ function persistSelection() {
 }
 
 function syncUrlQuery() {
-  const query: Record<string, string> = {}
+  if (!import.meta.client) return
+  const url = new URL(window.location.href)
+  url.searchParams.delete('tag')
+  url.searchParams.delete('lang')
   if (selectedTag.value) {
-    query.tag = selectedTag.value
+    url.searchParams.set('tag', selectedTag.value)
     if (selectedLanguageFilter.value) {
-      query.lang = selectedLanguageFilter.value
+      url.searchParams.set('lang', selectedLanguageFilter.value)
     }
   }
-  router.replace({ query })
+  window.history.replaceState(window.history.state, '', `${url.pathname}${url.search}${url.hash}`)
 }
 
 async function copyPermalink() {
@@ -286,6 +290,11 @@ function handleModalCardUpdated(updated: EditModalFlashcard) {
   if (!stillHasCurrentTag) {
     if (idx !== -1) {
       tagCards.value = tagCards.value.filter(c => c.id !== updated.id)
+      if (selectedLanguageFilter.value && filteredTagCards.value.length === 0 && tagCards.value.length > 0) {
+        selectedLanguageFilter.value = null
+        persistSelection()
+        syncUrlQuery()
+      }
     }
   } else if (idx !== -1) {
     tagCards.value[idx] = { ...tagCards.value[idx]!, ...(updated as Flashcard) }
@@ -301,6 +310,26 @@ function handleModalCardParked(parked: EditModalFlashcard) {
 
 function handleModalCardDeleted(cardId: string) {
   tagCards.value = tagCards.value.filter(c => c.id !== cardId)
+  if (selectedLanguageFilter.value && filteredTagCards.value.length === 0 && tagCards.value.length > 0) {
+    selectedLanguageFilter.value = null
+    persistSelection()
+    syncUrlQuery()
+  }
+}
+
+async function handleTagsChanged() {
+  await fetchTags(true)
+  if (selectedTag.value) {
+    const tagStillExists = sortedTags.value.some(t => t.abbreviation === selectedTag.value)
+    if (!tagStillExists) {
+      activeModalCard.value = null
+      clearSelectedTag()
+    } else if (selectedLanguageFilter.value && filteredTagCards.value.length === 0) {
+      selectedLanguageFilter.value = null
+      persistSelection()
+      syncUrlQuery()
+    }
+  }
 }
 
 function handleModalCardDeleteReverted(card: EditModalFlashcard) {
@@ -343,6 +372,18 @@ async function moveCard(visibleIndex: number, direction: 'up' | 'down') {
   updatedList[fullIdxA] = cardB
   updatedList[fullIdxB] = cardA
   tagCards.value = updatedList
+
+  // Trigger a subtle pulse on the moved card
+  pulsingCardId.value = null
+  if (import.meta.client) {
+    requestAnimationFrame(() => {
+      pulsingCardId.value = cardA.id
+      if (pulseTimer) clearTimeout(pulseTimer)
+      pulseTimer = setTimeout(() => {
+        pulsingCardId.value = null
+      }, 520)
+    })
+  }
 
   movingCardIds.value[cardA.id] = true
   movingCardIds.value[cardB.id] = true
@@ -420,6 +461,7 @@ onMounted(async () => {
 
 onBeforeUnmount(() => {
   if (permalinkCopyTimer) clearTimeout(permalinkCopyTimer)
+  if (pulseTimer) clearTimeout(pulseTimer)
 })
 </script>
 
@@ -585,6 +627,7 @@ onBeforeUnmount(() => {
               <!-- Card Panel with Straight Vertical Language Bar & Dark Language Background -->
               <div
                 class="flex-1 min-w-0 flex items-stretch overflow-hidden rounded-r-xl rounded-l-none border border-l-0 border-white/10"
+                :class="pulsingCardId === card.id ? 'tag-card-moved-pulse' : ''"
                 :style="{
                   backgroundColor: `color-mix(in srgb, ${getLanguageColor(card.backLanguage)} 18%, #111827)`
                 }"
@@ -613,8 +656,11 @@ onBeforeUnmount(() => {
                     :title="viewMode === 'test' ? (isCardRevealed(card.id) ? 'Click to hide' : 'Click to reveal') : undefined"
                   >
                     <span
-                      :class="!isCardRevealed(card.id) ? 'bg-white/15 text-transparent select-none rounded px-1.5 py-0.5 box-decoration-clone' : ''"
-                    >
+                      v-if="!isCardRevealed(card.id)"
+                      class="inline-block h-4 w-36 sm:w-44 rounded bg-white/15 align-middle select-none"
+                      aria-hidden="true"
+                    />
+                    <span v-else>
                       {{ stripStars(card.back) }}
                     </span>
                     <div
@@ -683,10 +729,27 @@ onBeforeUnmount(() => {
         @card-parked="handleModalCardParked"
         @card-deleted="handleModalCardDeleted"
         @card-delete-reverted="handleModalCardDeleteReverted"
-        @tags-changed="fetchTags(true)"
+        @tags-changed="handleTagsChanged"
         @saving-change="handleModalSavingChange"
         @error="(msg) => { errorMessage = msg }"
       />
     </ClientOnly>
   </div>
 </template>
+
+<style scoped>
+@keyframes tagCardMovedPulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(255, 255, 255, 0.35);
+    filter: brightness(1.32);
+  }
+  100% {
+    box-shadow: 0 0 0 6px rgba(255, 255, 255, 0);
+    filter: brightness(1);
+  }
+}
+
+.tag-card-moved-pulse {
+  animation: tagCardMovedPulse 500ms ease-out;
+}
+</style>
