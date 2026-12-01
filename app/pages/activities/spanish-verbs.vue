@@ -228,7 +228,7 @@ function triggerMobileSwipeFeedback(dir: 'left' | 'right') {
     mobileSwipeDir.value = dir
     mobileSwipeTimer = setTimeout(() => {
       mobileSwipeDir.value = null
-    }, 200)
+    }, 220)
   })
 }
 
@@ -4172,11 +4172,16 @@ onUnmounted(() => {
               <template v-else>
                 <span
                   class="inline-flex items-center gap-1 font-mono text-[10px] uppercase font-bold text-[#be185d] dark:text-[#f43f5e]"
-                  :class="mobileSwipeDir === 'left' ? 'animate-mobile-swipe-left' : mobileSwipeDir === 'right' ? 'animate-mobile-swipe-right' : ''"
                 >
-                  <span class="opacity-45 text-[9px] leading-none">‹</span>
-                  <span>{{ getVerbMobilePronoun(verb.verb).label }}</span>
-                  <span class="opacity-45 text-[9px] leading-none">›</span>
+                  <span
+                    class="text-[9px] leading-none"
+                    :class="mobileSwipeDir === 'right' ? 'animate-mobile-chevron-flash' : 'opacity-45'"
+                  >‹</span>
+                  <span :class="mobileSwipeDir ? 'animate-mobile-swipe-fade' : ''">{{ getVerbMobilePronoun(verb.verb).label }}</span>
+                  <span
+                    class="text-[9px] leading-none"
+                    :class="mobileSwipeDir === 'left' ? 'animate-mobile-chevron-flash' : 'opacity-45'"
+                  >›</span>
                 </span>
                 <span class="inline-flex items-start gap-1.5">
                   <span
@@ -4414,8 +4419,7 @@ onUnmounted(() => {
                       getRowBorderClass(tense.key, tenseIdx),
                       isMobile ? 'w-[58%]' : (hasMultiWordForms(verb) ? 'w-[58%] sm:w-auto sm:min-w-[105px]' : 'w-[58%] sm:w-[calc((100%-18rem)/6)]'),
                       p.idx !== getVerbMobilePronounIdx(verb.verb) ? 'hidden sm:table-cell' : '',
-                      isMobile && mobileSwipeDir === 'left' ? 'animate-mobile-swipe-left' : '',
-                      isMobile && mobileSwipeDir === 'right' ? 'animate-mobile-swipe-right' : '',
+                      isMobile && mobileSwipeDir ? 'animate-mobile-swipe-fade' : '',
                       { 'border-r border-dotted border-gray-300 dark:border-gray-600': !isMobile && p.idx === 2 }
                     ]"
                   >
@@ -4772,33 +4776,31 @@ onUnmounted(() => {
   animation: pulse-bright 2s ease-in-out infinite;
 }
 
-@keyframes mobile-swipe-in-left {
+@keyframes mobile-swipe-fade-in {
   0% {
-    opacity: 0.45;
-    transform: translateX(12px);
+    opacity: 0.35;
   }
   100% {
     opacity: 1;
-    transform: translateX(0);
   }
 }
 
-@keyframes mobile-swipe-in-right {
+@keyframes mobile-chevron-flash {
   0% {
-    opacity: 0.45;
-    transform: translateX(-12px);
+    opacity: 1;
+    text-shadow: 0 0 6px currentColor;
   }
   100% {
-    opacity: 1;
-    transform: translateX(0);
+    opacity: 0.45;
+    text-shadow: none;
   }
 }
 
-.animate-mobile-swipe-left {
-  animation: mobile-swipe-in-left 180ms cubic-bezier(0.22, 1, 0.36, 1) both;
+.animate-mobile-swipe-fade {
+  animation: mobile-swipe-fade-in 200ms ease-out both;
 }
 
-.animate-mobile-swipe-right {
-  animation: mobile-swipe-in-right 180ms cubic-bezier(0.22, 1, 0.36, 1) both;
+.animate-mobile-chevron-flash {
+  animation: mobile-chevron-flash 200ms ease-out both;
 }
 </style>
