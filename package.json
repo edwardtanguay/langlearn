@@ -39,6 +39,7 @@
     "zod": "^4.3.6"
   },
   "devDependencies": {
+    "@iconify-json/lucide": "^1.2.162",
     "baseline-browser-mapping": "^2.9.19",
     "prisma": "^7.8.0",
     "vitest": "^4.0.18"

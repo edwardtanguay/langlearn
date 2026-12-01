@@ -72,12 +72,42 @@ const languageBreakdown = computed(() => {
   return breakdown
 })
 
+const tagBreakdown = computed(() => {
+  if (!previewResult.value?.willImport) return [] as Array<{ tag: string; key: string; count: number }>
+  const counts = new Map<string, { tag: string; count: number }>()
+  for (const card of previewResult.value.willImport) {
+    const seenOnCard = new Set<string>()
+    for (const rawTag of (card.tags || [])) {
+      const trimmed = rawTag.trim()
+      if (!trimmed) continue
+      const key = trimmed.toLowerCase()
+      if (seenOnCard.has(key)) continue
+      seenOnCard.add(key)
+      const existing = counts.get(key)
+      if (existing) {
+        existing.count += 1
+      } else {
+        counts.set(key, { tag: trimmed, count: 1 })
+      }
+    }
+  }
+  return Array.from(counts.entries())
+    .map(([key, val]) => ({ key, tag: val.tag, count: val.count }))
+    .sort((a, b) => b.count - a.count || a.tag.localeCompare(b.tag))
+})
+
 const selectedImportFilter = ref<string>('all')
 
 const filteredWillImport = computed(() => {
   if (!previewResult.value?.willImport) return []
   if (selectedImportFilter.value === 'skip') return []
   if (selectedImportFilter.value === 'all') return previewResult.value.willImport
+  if (selectedImportFilter.value.startsWith('tag:')) {
+    const targetTag = selectedImportFilter.value.slice(4)
+    return previewResult.value.willImport.filter(card =>
+      (card.tags || []).some(t => t.trim().toLowerCase() === targetTag)
+    )
+  }
   return previewResult.value.willImport.filter(card => {
     const lang = (card.backLanguage || card.frontLanguage || '').toLowerCase()
     return lang === selectedImportFilter.value
@@ -492,6 +522,19 @@ onBeforeUnmount(() => {
                 }"
               >
                 {{ count }} {{ lang.toUpperCase() }}
+              </button>
+              <button
+                v-for="item in tagBreakdown"
+                :key="'tag-' + item.key"
+                type="button"
+                @click="selectedImportFilter = 'tag:' + item.key"
+                class="px-3.5 py-1.5 rounded-xl text-xs font-bold transition-all cursor-pointer border inline-flex items-center gap-1"
+                :class="selectedImportFilter === 'tag:' + item.key
+                  ? 'bg-gray-200/90 dark:bg-gray-800 text-gray-900 dark:text-white border-gray-500 dark:border-gray-400 shadow-md ring-2 ring-gray-400/30'
+                  : 'bg-gray-100 dark:bg-gray-900/60 text-gray-600 dark:text-gray-300 border-gray-200 dark:border-gray-700 hover:text-gray-900 dark:hover:text-white'"
+              >
+                <span>{{ item.count }}</span>
+                <span class="opacity-60">#</span><span>{{ item.tag }}</span>
               </button>
               <button
                 v-if="previewResult.willNotImport.length > 0"

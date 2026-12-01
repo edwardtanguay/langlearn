@@ -66,6 +66,9 @@ importers:
         specifier: ^4.3.6
         version: 4.4.3
     devDependencies:
+      '@iconify-json/lucide':
+        specifier: ^1.2.162
+        version: 1.2.162
       baseline-browser-mapping:
         specifier: ^2.9.19
         version: 2.10.43
@@ -643,6 +646,9 @@ packages:
     engines: {node: '>=18.14.1'}
     peerDependencies:
       hono: ^4
+
+  '@iconify-json/lucide@1.2.162':
+    resolution: {integrity: sha512-j3aI5VOvgf/qzKHDG8/UVnQSl9Id6FhZ/PoN8DpYAiRQwUM7r3z69lJCpniRivsz1LAoWYJVI5OIBmw9GmHNrQ==}
 
   '@iconify/collections@1.0.712':
     resolution: {integrity: sha512-d7crugjo1KBMPizxl1U2X05Z3FpXg7rZ741ArykIrphHPtlYz2cet78JhhMleUZgkrt7y4TsteDjZFxg9YQsEw==}
@@ -5877,6 +5883,10 @@ snapshots:
   '@hono/node-server@1.19.11(hono@4.12.31)':
     dependencies:
       hono: 4.12.31
+
+  '@iconify-json/lucide@1.2.162':
+    dependencies:
+      '@iconify/types': 2.0.0
 
   '@iconify/collections@1.0.712':
     dependencies:

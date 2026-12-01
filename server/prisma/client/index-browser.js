@@ -132,7 +132,9 @@ exports.Prisma.UserScalarFieldEnum = {
   sourceLanguage: 'sourceLanguage',
   showSourceLanguageMaterials: 'showSourceLanguageMaterials',
   targetLanguages: 'targetLanguages',
-  isCommunity: 'isCommunity'
+  isCommunity: 'isCommunity',
+  switchedToPrivateNotice: 'switchedToPrivateNotice',
+  switchedToPrivateModalPending: 'switchedToPrivateModalPending'
 };
 
 exports.Prisma.LinkScalarFieldEnum = {

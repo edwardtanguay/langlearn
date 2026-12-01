@@ -7,6 +7,7 @@ export const useCurrentUser = () => {
   const loggedIn = computed(() => isBypass.value ? true : (auth?.loggedIn ?? false))
   const userRole = useState<string>('currentUserRole', () => 'unknownUser')
   const userPoints = useState<number>('currentUserPoints', () => 0)
+  const switchedToPrivateModalPending = useState<boolean>('switchedToPrivateModalPending', () => false)
   const isAuthResolved = useState<boolean>('isAuthResolved', () => false)
 
   const isAdmin = computed(() => Boolean(loggedIn.value && userRole.value === 'admin'))
@@ -17,15 +18,17 @@ export const useCurrentUser = () => {
     if (!loggedIn.value) {
       userRole.value = 'unknownUser'
       userPoints.value = 0
+      switchedToPrivateModalPending.value = false
       isAuthResolved.value = true
       return 'unknownUser'
     }
     try {
       const headers = useRequestHeaders(['cookie'])
-      const data = await $fetch<{ role: string; points?: number }>('/api/user/me', { headers })
+      const data = await $fetch<{ role: string; points?: number; switchedToPrivateModalPending?: boolean }>('/api/user/me', { headers })
       if (data?.role) {
         userRole.value = data.role
         userPoints.value = data.points ?? 0
+        switchedToPrivateModalPending.value = Boolean(data.switchedToPrivateModalPending)
         isAuthResolved.value = true
         return data.role
       }
@@ -41,6 +44,7 @@ export const useCurrentUser = () => {
     loggedIn,
     userRole,
     userPoints,
+    switchedToPrivateModalPending,
     isAdmin,
     isMember,
     isUnknownUser,

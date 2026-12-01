@@ -840,3 +840,41 @@
 		
 		----------------------------------
 				
+				
+- x lla001
+		----------------------------------
+		## activities
+		
+		- remove the drag and drop from the image activity completely, it doesn't make sense anymore
+			- and of course remove the note to "drag and drop" on the image section
+		
+		## activity "sardegnadieda"
+		
+		- add an image that explains simply when to use "di" and when to use "da" so it is understandable at a glance
+			- make it serious and helpful
+			- no cartoons or exaggerations
+			- use the 1970s style 
+		----------------------------------
+	- x lla002
+		----------------------------------
+		## sardegnadieda
+		
+		- you seem to have made a third super big graphic on this activity, please delete it
+		
+		## diariobiologomarino
+		
+		- give the image "mappadelgirodelmondo" a readable title
+		----------------------------------
+	- .. lla003
+		----------------------------------
+		## all activities
+		
+		- fix all image sections so maps are shown first
+			- update the "npm run pd" script so that it always makes sure maps are listed before e.g. photos, grammar exercises and everything else
+		- check all titles of graphics for accuracy
+			- make them all consistently puncuated
+			- display the titles in full on the thumbnails, even if this makes the graphic higher
+		
+		
+		----------------------------------
+						

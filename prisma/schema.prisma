@@ -25,6 +25,8 @@ model User {
   showSourceLanguageMaterials   Boolean                 @default(false)
   targetLanguages               String?                 @default("[]")
   isCommunity                   Boolean                 @default(false)
+  switchedToPrivateNotice       Boolean                 @default(false)
+  switchedToPrivateModalPending Boolean                 @default(false)
   flashcards            Flashcard[]
   activities            UserFlashcardActivity[]
   flashcardBatches      UserFlashcardBatch[]

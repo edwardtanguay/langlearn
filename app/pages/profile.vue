@@ -13,7 +13,7 @@ useHead({
 const route = useRoute()
 const router = useRouter()
 const { isSunMode, toggleSunMode } = useSunMode()
-const { loggedIn, isAdmin, userRole } = useCurrentUser()
+const { loggedIn, isAdmin, userRole, switchedToPrivateModalPending } = useCurrentUser()
 
 const config = useRuntimeConfig()
 const isBypass = computed(() => Boolean(config.public.bypassAuth))
@@ -94,16 +94,27 @@ const showSourceLanguageMaterials = ref(Boolean(meData.value?.showSourceLanguage
 const isSavingShowSource = ref(false)
 const isCommunity = ref(Boolean(meData.value?.isCommunity))
 const isSavingCommunity = ref(false)
+const switchedToPrivateNotice = ref(Boolean(meData.value?.switchedToPrivateNotice))
 
 watch(() => meData.value?.isCommunity, (newVal) => {
   if (newVal !== undefined) isCommunity.value = Boolean(newVal)
 })
 
+watch(() => meData.value?.switchedToPrivateNotice, (newVal) => {
+  if (newVal !== undefined) switchedToPrivateNotice.value = Boolean(newVal)
+})
+
 const toggleCommunityMode = async () => {
   const prev = isCommunity.value
+  const prevNotice = switchedToPrivateNotice.value
   const next = !prev
   isCommunity.value = next
-  if (meData.value) meData.value.isCommunity = next
+  switchedToPrivateNotice.value = false
+  switchedToPrivateModalPending.value = false
+  if (meData.value) {
+    meData.value.isCommunity = next
+    meData.value.switchedToPrivateNotice = false
+  }
   isSavingCommunity.value = true
   try {
     await $fetch('/api/user/profile', {
@@ -113,9 +124,84 @@ const toggleCommunityMode = async () => {
   } catch (err) {
     console.error('Failed to update community mode:', err)
     isCommunity.value = prev
-    if (meData.value) meData.value.isCommunity = prev
+    switchedToPrivateNotice.value = prevNotice
+    if (meData.value) {
+      meData.value.isCommunity = prev
+      meData.value.switchedToPrivateNotice = prevNotice
+    }
   } finally {
     isSavingCommunity.value = false
+  }
+}
+
+interface AdminCommunityUser {
+  id: string
+  firstName: string
+  points: number
+  isCommunity: boolean
+}
+
+const adminUsers = ref<AdminCommunityUser[]>([])
+const isLoadingAdminUsers = ref(false)
+const savingAdminUserIds = ref<Record<string, boolean>>({})
+
+const sortedAdminUsers = computed(() => {
+  return [...adminUsers.value].sort((a, b) => {
+    if (a.isCommunity !== b.isCommunity) return a.isCommunity ? -1 : 1
+    if (a.points !== b.points) return b.points - a.points
+    return a.firstName.localeCompare(b.firstName)
+  })
+})
+
+const fetchAdminUsers = async () => {
+  if (!isAdmin.value) return
+  isLoadingAdminUsers.value = true
+  try {
+    const res = await $fetch<AdminCommunityUser[]>('/api/admin/users/community')
+    adminUsers.value = res || []
+  } catch (err) {
+    console.error('Failed to load admin users list:', err)
+  } finally {
+    isLoadingAdminUsers.value = false
+  }
+}
+
+watch(isAdmin, (val) => {
+  if (val && adminUsers.value.length === 0) {
+    fetchAdminUsers()
+  }
+}, { immediate: true })
+
+const toggleAdminUserCommunity = async (targetUser: AdminCommunityUser) => {
+  if (savingAdminUserIds.value[targetUser.id]) return
+  const prev = targetUser.isCommunity
+  const next = !prev
+  // Optimistic update
+  targetUser.isCommunity = next
+  if (meData.value && targetUser.id === meData.value.id) {
+    isCommunity.value = next
+    meData.value.isCommunity = next
+    if (next) {
+      switchedToPrivateNotice.value = false
+      meData.value.switchedToPrivateNotice = false
+    }
+  }
+  savingAdminUserIds.value[targetUser.id] = true
+  try {
+    await $fetch(`/api/admin/users/${targetUser.id}/community`, {
+      method: 'POST',
+      body: { isCommunity: next }
+    })
+  } catch (err) {
+    console.error('Failed to update user community status:', err)
+    // Revert on error
+    targetUser.isCommunity = prev
+    if (meData.value && targetUser.id === meData.value.id) {
+      isCommunity.value = prev
+      meData.value.isCommunity = prev
+    }
+  } finally {
+    delete savingAdminUserIds.value[targetUser.id]
   }
 }
 
@@ -669,6 +755,12 @@ const handleSaveGroupSize = async () => {
               </span>
             </button>
           </div>
+          <p
+            v-if="switchedToPrivateNotice"
+            class="text-xs text-amber-700 dark:text-amber-300 bg-amber-50 dark:bg-amber-950/40 border border-amber-200 dark:border-amber-800/70 rounded-xl px-3.5 py-2.5 leading-relaxed"
+          >
+            Because of lack of activity, your status was switched from community to private. You can switch it back at any time on your profile page.
+          </p>
           <p class="text-xs text-gray-500 dark:text-gray-400 leading-relaxed">
             When switched to Community, your first name will be shown on the leader board which is public, and other community users will be able to import your flashcards, and you will be able to import other community users' flashcards.
           </p>
@@ -794,6 +886,62 @@ const handleSaveGroupSize = async () => {
           <p class="text-xs text-gray-400 dark:text-gray-500 italic">
             all changes on this page are saved immediately
           </p>
+        </div>
+
+        <!-- Admin Users Visibility List -->
+        <div v-if="isAdmin" class="border-t border-gray-100 dark:border-gray-800 pt-6 space-y-3">
+          <div class="flex items-center justify-between">
+            <h2 class="text-sm font-semibold text-gray-900 dark:text-white">Users</h2>
+            <span class="text-xs text-gray-500 dark:text-gray-400 font-mono">
+              {{ adminUsers.length }}
+            </span>
+          </div>
+
+          <div v-if="isLoadingAdminUsers" class="py-6 flex justify-center">
+            <div class="w-5 h-5 border-2 border-gray-400 border-t-transparent rounded-full animate-spin"></div>
+          </div>
+
+          <div v-else-if="sortedAdminUsers.length > 0" class="divide-y divide-gray-100 dark:divide-gray-800 rounded-xl border border-gray-100 dark:border-gray-800 overflow-hidden">
+            <div
+              v-for="u in sortedAdminUsers"
+              :key="u.id"
+              class="flex items-center justify-between gap-3 px-3.5 py-2.5 bg-gray-50/50 dark:bg-gray-900/40"
+            >
+              <div class="flex items-center gap-3 min-w-0">
+                <span class="text-sm font-semibold text-gray-900 dark:text-white truncate">
+                  {{ u.firstName }}
+                </span>
+                <span class="text-xs font-mono text-gray-500 dark:text-gray-400 shrink-0">
+                  {{ u.points.toLocaleString() }} pts
+                </span>
+                <span
+                  v-if="savingAdminUserIds[u.id]"
+                  class="w-3.5 h-3.5 border-2 border-gray-400 border-t-transparent rounded-full animate-spin shrink-0"
+                ></span>
+              </div>
+
+              <button
+                type="button"
+                @click="toggleAdminUserCommunity(u)"
+                :disabled="Boolean(savingAdminUserIds[u.id])"
+                class="inline-flex items-center gap-2 px-2.5 py-1 rounded-xl border text-xs font-bold transition-colors cursor-pointer disabled:opacity-60 shrink-0"
+                :class="u.isCommunity
+                  ? 'bg-emerald-600/15 border-emerald-500/40 text-emerald-700 dark:text-emerald-300'
+                  : 'bg-gray-100 dark:bg-gray-800 border-gray-200 dark:border-gray-700 text-gray-700 dark:text-gray-300'"
+              >
+                <span>{{ u.isCommunity ? 'Community' : 'Private' }}</span>
+                <span
+                  class="w-7 h-4 rounded-full relative transition-colors inline-block"
+                  :class="u.isCommunity ? 'bg-emerald-500' : 'bg-gray-400 dark:bg-gray-600'"
+                >
+                  <span
+                    class="absolute top-0.5 w-3 h-3 rounded-full bg-white transition-transform"
+                    :class="u.isCommunity ? 'left-3.5' : 'left-0.5'"
+                  ></span>
+                </span>
+              </button>
+            </div>
+          </div>
         </div>
       </div>
 

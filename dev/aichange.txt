@@ -8,45 +8,55 @@
 		
 		
 - %%language-learning-activities
-	- x lla001
-		----------------------------------
-		## activities
-		
-		- remove the drag and drop from the image activity completely, it doesn't make sense anymore
-			- and of course remove the note to "drag and drop" on the image section
-		
-		## activity "sardegnadieda"
-		
-		- add an image that explains simply when to use "di" and when to use "da" so it is understandable at a glance
-			- make it serious and helpful
-			- no cartoons or exaggerations
-			- use the 1970s style 
-		----------------------------------
-	- x lla002
-		----------------------------------
-		## sardegnadieda
-		
-		- you seem to have made a third super big graphic on this activity, please delete it
-		
-		## diariobiologomarino
-		
-		- give the image "mappadelgirodelmondo" a readable title
-		----------------------------------
-	- .. lla003
-		----------------------------------
-		## all activities
-		
-		- fix all image sections so maps are shown first
-			- update the "npm run pd" script so that it always makes sure maps are listed before e.g. photos, grammar exercises and everything else
-		- check all titles of graphics for accuracy
-			- make them all consistently puncuated
-			- display the titles in full on the thumbnails, even if this makes the graphic higher
-		
-		
-		----------------------------------
-		
+	
 	
 
  
  
 - %%langlearn
+	- .. changes001
+		----------------------------------
+		## import page
+		
+		- put the tag buttons right-aligned
+		- make the "unselected" look of "14 to import" so it look slike "4 #class"
+		- on the tag buttons, change from "4 # class" to "4 #class"
+		
+		## tags page
+		
+		- when searching
+			- display in the results automatically in "show" mode 
+			- highlight words that are found with a subtle background color just enough so the user can see where the text was found in each item
+				- make sure there is not abnormal space between letters 			
+			- resetting the search brings the user back to the state where they were when they searched, e.g. in test mode with certain items open, others not, etc.
+			- on the right inside the search box
+				- remove the little number 
+				- put the "x" is in an area with a subtle background which makes the area there larger for clicking
+		- swap the color/italics styles of source and target phrases
+		- test mode
+			- allow clicking anywhere on the flashcard to toggle it
+		- mobile
+			- restructure the top header
+				- first line centered with three items: #class (59)  |  Show/Text  |  Permalink
+				- second line: search (fine as is)
+				- third line: centered language buttons
+		- when showing all tags
+			- the higher the number, the lower the opacity
+				- but all are visible
+				- none are too bright				
+		
+		## profile page
+		
+		- figure out why there are two users "Edward"/"Edward" and two users "Hanner"/"HANNER" and delete the one that should not be there (but ask first, in no case should you delete "Edward" with 1000+ points)
+		
+		## verbs page
+		
+		- one desktop in mobile view, allow CTRL-(rightarrow) and CTRL-(leftarrow) move the pronouns right and life (as swipe on mobile)
+		- on mobile
+			- when searching there are now little lights under e.g. "IO": change these lights so:
+				- they are all the same size (round dots), even the current one
+				- the color of where the found items are is bright green (Italian)
+				- the current one has a tiny are under it pointing up (or if too small to make an arrow, a think line)
+		
+		
+		----------------------------------

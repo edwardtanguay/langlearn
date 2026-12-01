@@ -2608,6 +2608,8 @@ export namespace Prisma {
     showSourceLanguageMaterials: boolean | null
     targetLanguages: string | null
     isCommunity: boolean | null
+    switchedToPrivateNotice: boolean | null
+    switchedToPrivateModalPending: boolean | null
   }
 
   export type UserMaxAggregateOutputType = {
@@ -2626,6 +2628,8 @@ export namespace Prisma {
     showSourceLanguageMaterials: boolean | null
     targetLanguages: string | null
     isCommunity: boolean | null
+    switchedToPrivateNotice: boolean | null
+    switchedToPrivateModalPending: boolean | null
   }
 
   export type UserCountAggregateOutputType = {
@@ -2644,6 +2648,8 @@ export namespace Prisma {
     showSourceLanguageMaterials: number
     targetLanguages: number
     isCommunity: number
+    switchedToPrivateNotice: number
+    switchedToPrivateModalPending: number
     _all: number
   }
 
@@ -2678,6 +2684,8 @@ export namespace Prisma {
     showSourceLanguageMaterials?: true
     targetLanguages?: true
     isCommunity?: true
+    switchedToPrivateNotice?: true
+    switchedToPrivateModalPending?: true
   }
 
   export type UserMaxAggregateInputType = {
@@ -2696,6 +2704,8 @@ export namespace Prisma {
     showSourceLanguageMaterials?: true
     targetLanguages?: true
     isCommunity?: true
+    switchedToPrivateNotice?: true
+    switchedToPrivateModalPending?: true
   }
 
   export type UserCountAggregateInputType = {
@@ -2714,6 +2724,8 @@ export namespace Prisma {
     showSourceLanguageMaterials?: true
     targetLanguages?: true
     isCommunity?: true
+    switchedToPrivateNotice?: true
+    switchedToPrivateModalPending?: true
     _all?: true
   }
 
@@ -2819,6 +2831,8 @@ export namespace Prisma {
     showSourceLanguageMaterials: boolean
     targetLanguages: string | null
     isCommunity: boolean
+    switchedToPrivateNotice: boolean
+    switchedToPrivateModalPending: boolean
     _count: UserCountAggregateOutputType | null
     _avg: UserAvgAggregateOutputType | null
     _sum: UserSumAggregateOutputType | null
@@ -2856,6 +2870,8 @@ export namespace Prisma {
     showSourceLanguageMaterials?: boolean
     targetLanguages?: boolean
     isCommunity?: boolean
+    switchedToPrivateNotice?: boolean
+    switchedToPrivateModalPending?: boolean
     flashcards?: boolean | User$flashcardsArgs<ExtArgs>
     activities?: boolean | User$activitiesArgs<ExtArgs>
     flashcardBatches?: boolean | User$flashcardBatchesArgs<ExtArgs>
@@ -2883,6 +2899,8 @@ export namespace Prisma {
     showSourceLanguageMaterials?: boolean
     targetLanguages?: boolean
     isCommunity?: boolean
+    switchedToPrivateNotice?: boolean
+    switchedToPrivateModalPending?: boolean
   }, ExtArgs["result"]["user"]>
 
   export type UserSelectUpdateManyAndReturn<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = $Extensions.GetSelect<{
@@ -2901,6 +2919,8 @@ export namespace Prisma {
     showSourceLanguageMaterials?: boolean
     targetLanguages?: boolean
     isCommunity?: boolean
+    switchedToPrivateNotice?: boolean
+    switchedToPrivateModalPending?: boolean
   }, ExtArgs["result"]["user"]>
 
   export type UserSelectScalar = {
@@ -2919,9 +2939,11 @@ export namespace Prisma {
     showSourceLanguageMaterials?: boolean
     targetLanguages?: boolean
     isCommunity?: boolean
+    switchedToPrivateNotice?: boolean
+    switchedToPrivateModalPending?: boolean
   }
 
-  export type UserOmit<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = $Extensions.GetOmit<"id" | "firstName" | "lastName" | "email" | "role" | "points" | "minutesToTestAgain" | "dailyTakeGoal" | "testingGroupSize" | "lastFlashcardStrategy" | "lastFlashcardLanguage" | "sourceLanguage" | "showSourceLanguageMaterials" | "targetLanguages" | "isCommunity", ExtArgs["result"]["user"]>
+  export type UserOmit<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = $Extensions.GetOmit<"id" | "firstName" | "lastName" | "email" | "role" | "points" | "minutesToTestAgain" | "dailyTakeGoal" | "testingGroupSize" | "lastFlashcardStrategy" | "lastFlashcardLanguage" | "sourceLanguage" | "showSourceLanguageMaterials" | "targetLanguages" | "isCommunity" | "switchedToPrivateNotice" | "switchedToPrivateModalPending", ExtArgs["result"]["user"]>
   export type UserInclude<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
     flashcards?: boolean | User$flashcardsArgs<ExtArgs>
     activities?: boolean | User$activitiesArgs<ExtArgs>
@@ -2964,6 +2986,8 @@ export namespace Prisma {
       showSourceLanguageMaterials: boolean
       targetLanguages: string | null
       isCommunity: boolean
+      switchedToPrivateNotice: boolean
+      switchedToPrivateModalPending: boolean
     }, ExtArgs["result"]["user"]>
     composites: {}
   }
@@ -3410,6 +3434,8 @@ export namespace Prisma {
     readonly showSourceLanguageMaterials: FieldRef<"User", 'Boolean'>
     readonly targetLanguages: FieldRef<"User", 'String'>
     readonly isCommunity: FieldRef<"User", 'Boolean'>
+    readonly switchedToPrivateNotice: FieldRef<"User", 'Boolean'>
+    readonly switchedToPrivateModalPending: FieldRef<"User", 'Boolean'>
   }
     
 
@@ -22044,7 +22070,9 @@ export namespace Prisma {
     sourceLanguage: 'sourceLanguage',
     showSourceLanguageMaterials: 'showSourceLanguageMaterials',
     targetLanguages: 'targetLanguages',
-    isCommunity: 'isCommunity'
+    isCommunity: 'isCommunity',
+    switchedToPrivateNotice: 'switchedToPrivateNotice',
+    switchedToPrivateModalPending: 'switchedToPrivateModalPending'
   };
 
   export type UserScalarFieldEnum = (typeof UserScalarFieldEnum)[keyof typeof UserScalarFieldEnum]
@@ -22350,6 +22378,8 @@ export namespace Prisma {
     showSourceLanguageMaterials?: BoolFilter<"User"> | boolean
     targetLanguages?: StringNullableFilter<"User"> | string | null
     isCommunity?: BoolFilter<"User"> | boolean
+    switchedToPrivateNotice?: BoolFilter<"User"> | boolean
+    switchedToPrivateModalPending?: BoolFilter<"User"> | boolean
     flashcards?: FlashcardListRelationFilter
     activities?: UserFlashcardActivityListRelationFilter
     flashcardBatches?: UserFlashcardBatchListRelationFilter
@@ -22376,6 +22406,8 @@ export namespace Prisma {
     showSourceLanguageMaterials?: SortOrder
     targetLanguages?: SortOrderInput | SortOrder
     isCommunity?: SortOrder
+    switchedToPrivateNotice?: SortOrder
+    switchedToPrivateModalPending?: SortOrder
     flashcards?: FlashcardOrderByRelationAggregateInput
     activities?: UserFlashcardActivityOrderByRelationAggregateInput
     flashcardBatches?: UserFlashcardBatchOrderByRelationAggregateInput
@@ -22405,6 +22437,8 @@ export namespace Prisma {
     showSourceLanguageMaterials?: BoolFilter<"User"> | boolean
     targetLanguages?: StringNullableFilter<"User"> | string | null
     isCommunity?: BoolFilter<"User"> | boolean
+    switchedToPrivateNotice?: BoolFilter<"User"> | boolean
+    switchedToPrivateModalPending?: BoolFilter<"User"> | boolean
     flashcards?: FlashcardListRelationFilter
     activities?: UserFlashcardActivityListRelationFilter
     flashcardBatches?: UserFlashcardBatchListRelationFilter
@@ -22431,6 +22465,8 @@ export namespace Prisma {
     showSourceLanguageMaterials?: SortOrder
     targetLanguages?: SortOrderInput | SortOrder
     isCommunity?: SortOrder
+    switchedToPrivateNotice?: SortOrder
+    switchedToPrivateModalPending?: SortOrder
     _count?: UserCountOrderByAggregateInput
     _avg?: UserAvgOrderByAggregateInput
     _max?: UserMaxOrderByAggregateInput
@@ -22457,6 +22493,8 @@ export namespace Prisma {
     showSourceLanguageMaterials?: BoolWithAggregatesFilter<"User"> | boolean
     targetLanguages?: StringNullableWithAggregatesFilter<"User"> | string | null
     isCommunity?: BoolWithAggregatesFilter<"User"> | boolean
+    switchedToPrivateNotice?: BoolWithAggregatesFilter<"User"> | boolean
+    switchedToPrivateModalPending?: BoolWithAggregatesFilter<"User"> | boolean
   }
 
   export type LinkWhereInput = {
@@ -23627,6 +23665,8 @@ export namespace Prisma {
     showSourceLanguageMaterials?: boolean
     targetLanguages?: string | null
     isCommunity?: boolean
+    switchedToPrivateNotice?: boolean
+    switchedToPrivateModalPending?: boolean
     flashcards?: FlashcardCreateNestedManyWithoutOwnerInput
     activities?: UserFlashcardActivityCreateNestedManyWithoutUserInput
     flashcardBatches?: UserFlashcardBatchCreateNestedManyWithoutUserInput
@@ -23653,6 +23693,8 @@ export namespace Prisma {
     showSourceLanguageMaterials?: boolean
     targetLanguages?: string | null
     isCommunity?: boolean
+    switchedToPrivateNotice?: boolean
+    switchedToPrivateModalPending?: boolean
     flashcards?: FlashcardUncheckedCreateNestedManyWithoutOwnerInput
     activities?: UserFlashcardActivityUncheckedCreateNestedManyWithoutUserInput
     flashcardBatches?: UserFlashcardBatchUncheckedCreateNestedManyWithoutUserInput
@@ -23679,6 +23721,8 @@ export namespace Prisma {
     showSourceLanguageMaterials?: BoolFieldUpdateOperationsInput | boolean
     targetLanguages?: NullableStringFieldUpdateOperationsInput | string | null
     isCommunity?: BoolFieldUpdateOperationsInput | boolean
+    switchedToPrivateNotice?: BoolFieldUpdateOperationsInput | boolean
+    switchedToPrivateModalPending?: BoolFieldUpdateOperationsInput | boolean
     flashcards?: FlashcardUpdateManyWithoutOwnerNestedInput
     activities?: UserFlashcardActivityUpdateManyWithoutUserNestedInput
     flashcardBatches?: UserFlashcardBatchUpdateManyWithoutUserNestedInput
@@ -23705,6 +23749,8 @@ export namespace Prisma {
     showSourceLanguageMaterials?: BoolFieldUpdateOperationsInput | boolean
     targetLanguages?: NullableStringFieldUpdateOperationsInput | string | null
     isCommunity?: BoolFieldUpdateOperationsInput | boolean
+    switchedToPrivateNotice?: BoolFieldUpdateOperationsInput | boolean
+    switchedToPrivateModalPending?: BoolFieldUpdateOperationsInput | boolean
     flashcards?: FlashcardUncheckedUpdateManyWithoutOwnerNestedInput
     activities?: UserFlashcardActivityUncheckedUpdateManyWithoutUserNestedInput
     flashcardBatches?: UserFlashcardBatchUncheckedUpdateManyWithoutUserNestedInput
@@ -23731,6 +23777,8 @@ export namespace Prisma {
     showSourceLanguageMaterials?: boolean
     targetLanguages?: string | null
     isCommunity?: boolean
+    switchedToPrivateNotice?: boolean
+    switchedToPrivateModalPending?: boolean
   }
 
   export type UserUpdateManyMutationInput = {
@@ -23749,6 +23797,8 @@ export namespace Prisma {
     showSourceLanguageMaterials?: BoolFieldUpdateOperationsInput | boolean
     targetLanguages?: NullableStringFieldUpdateOperationsInput | string | null
     isCommunity?: BoolFieldUpdateOperationsInput | boolean
+    switchedToPrivateNotice?: BoolFieldUpdateOperationsInput | boolean
+    switchedToPrivateModalPending?: BoolFieldUpdateOperationsInput | boolean
   }
 
   export type UserUncheckedUpdateManyInput = {
@@ -23767,6 +23817,8 @@ export namespace Prisma {
     showSourceLanguageMaterials?: BoolFieldUpdateOperationsInput | boolean
     targetLanguages?: NullableStringFieldUpdateOperationsInput | string | null
     isCommunity?: BoolFieldUpdateOperationsInput | boolean
+    switchedToPrivateNotice?: BoolFieldUpdateOperationsInput | boolean
+    switchedToPrivateModalPending?: BoolFieldUpdateOperationsInput | boolean
   }
 
   export type LinkCreateInput = {
@@ -25145,6 +25197,8 @@ export namespace Prisma {
     showSourceLanguageMaterials?: SortOrder
     targetLanguages?: SortOrder
     isCommunity?: SortOrder
+    switchedToPrivateNotice?: SortOrder
+    switchedToPrivateModalPending?: SortOrder
   }
 
   export type UserAvgOrderByAggregateInput = {
@@ -25170,6 +25224,8 @@ export namespace Prisma {
     showSourceLanguageMaterials?: SortOrder
     targetLanguages?: SortOrder
     isCommunity?: SortOrder
+    switchedToPrivateNotice?: SortOrder
+    switchedToPrivateModalPending?: SortOrder
   }
 
   export type UserMinOrderByAggregateInput = {
@@ -25188,6 +25244,8 @@ export namespace Prisma {
     showSourceLanguageMaterials?: SortOrder
     targetLanguages?: SortOrder
     isCommunity?: SortOrder
+    switchedToPrivateNotice?: SortOrder
+    switchedToPrivateModalPending?: SortOrder
   }
 
   export type UserSumOrderByAggregateInput = {
@@ -27941,6 +27999,8 @@ export namespace Prisma {
     showSourceLanguageMaterials?: boolean
     targetLanguages?: string | null
     isCommunity?: boolean
+    switchedToPrivateNotice?: boolean
+    switchedToPrivateModalPending?: boolean
     flashcards?: FlashcardCreateNestedManyWithoutOwnerInput
     activities?: UserFlashcardActivityCreateNestedManyWithoutUserInput
     flashcardBatches?: UserFlashcardBatchCreateNestedManyWithoutUserInput
@@ -27966,6 +28026,8 @@ export namespace Prisma {
     showSourceLanguageMaterials?: boolean
     targetLanguages?: string | null
     isCommunity?: boolean
+    switchedToPrivateNotice?: boolean
+    switchedToPrivateModalPending?: boolean
     flashcards?: FlashcardUncheckedCreateNestedManyWithoutOwnerInput
     activities?: UserFlashcardActivityUncheckedCreateNestedManyWithoutUserInput
     flashcardBatches?: UserFlashcardBatchUncheckedCreateNestedManyWithoutUserInput
@@ -28069,6 +28131,8 @@ export namespace Prisma {
     showSourceLanguageMaterials?: BoolFieldUpdateOperationsInput | boolean
     targetLanguages?: NullableStringFieldUpdateOperationsInput | string | null
     isCommunity?: BoolFieldUpdateOperationsInput | boolean
+    switchedToPrivateNotice?: BoolFieldUpdateOperationsInput | boolean
+    switchedToPrivateModalPending?: BoolFieldUpdateOperationsInput | boolean
     flashcards?: FlashcardUpdateManyWithoutOwnerNestedInput
     activities?: UserFlashcardActivityUpdateManyWithoutUserNestedInput
     flashcardBatches?: UserFlashcardBatchUpdateManyWithoutUserNestedInput
@@ -28094,6 +28158,8 @@ export namespace Prisma {
     showSourceLanguageMaterials?: BoolFieldUpdateOperationsInput | boolean
     targetLanguages?: NullableStringFieldUpdateOperationsInput | string | null
     isCommunity?: BoolFieldUpdateOperationsInput | boolean
+    switchedToPrivateNotice?: BoolFieldUpdateOperationsInput | boolean
+    switchedToPrivateModalPending?: BoolFieldUpdateOperationsInput | boolean
     flashcards?: FlashcardUncheckedUpdateManyWithoutOwnerNestedInput
     activities?: UserFlashcardActivityUncheckedUpdateManyWithoutUserNestedInput
     flashcardBatches?: UserFlashcardBatchUncheckedUpdateManyWithoutUserNestedInput
@@ -28119,6 +28185,8 @@ export namespace Prisma {
     showSourceLanguageMaterials?: boolean
     targetLanguages?: string | null
     isCommunity?: boolean
+    switchedToPrivateNotice?: boolean
+    switchedToPrivateModalPending?: boolean
     activities?: UserFlashcardActivityCreateNestedManyWithoutUserInput
     flashcardBatches?: UserFlashcardBatchCreateNestedManyWithoutUserInput
     versionItems?: VersionItemCreateNestedManyWithoutStartedByUserInput
@@ -28144,6 +28212,8 @@ export namespace Prisma {
     showSourceLanguageMaterials?: boolean
     targetLanguages?: string | null
     isCommunity?: boolean
+    switchedToPrivateNotice?: boolean
+    switchedToPrivateModalPending?: boolean
     activities?: UserFlashcardActivityUncheckedCreateNestedManyWithoutUserInput
     flashcardBatches?: UserFlashcardBatchUncheckedCreateNestedManyWithoutUserInput
     versionItems?: VersionItemUncheckedCreateNestedManyWithoutStartedByUserInput
@@ -28327,6 +28397,8 @@ export namespace Prisma {
     showSourceLanguageMaterials?: BoolFieldUpdateOperationsInput | boolean
     targetLanguages?: NullableStringFieldUpdateOperationsInput | string | null
     isCommunity?: BoolFieldUpdateOperationsInput | boolean
+    switchedToPrivateNotice?: BoolFieldUpdateOperationsInput | boolean
+    switchedToPrivateModalPending?: BoolFieldUpdateOperationsInput | boolean
     activities?: UserFlashcardActivityUpdateManyWithoutUserNestedInput
     flashcardBatches?: UserFlashcardBatchUpdateManyWithoutUserNestedInput
     versionItems?: VersionItemUpdateManyWithoutStartedByUserNestedInput
@@ -28352,6 +28424,8 @@ export namespace Prisma {
     showSourceLanguageMaterials?: BoolFieldUpdateOperationsInput | boolean
     targetLanguages?: NullableStringFieldUpdateOperationsInput | string | null
     isCommunity?: BoolFieldUpdateOperationsInput | boolean
+    switchedToPrivateNotice?: BoolFieldUpdateOperationsInput | boolean
+    switchedToPrivateModalPending?: BoolFieldUpdateOperationsInput | boolean
     activities?: UserFlashcardActivityUncheckedUpdateManyWithoutUserNestedInput
     flashcardBatches?: UserFlashcardBatchUncheckedUpdateManyWithoutUserNestedInput
     versionItems?: VersionItemUncheckedUpdateManyWithoutStartedByUserNestedInput
@@ -28487,6 +28561,8 @@ export namespace Prisma {
     showSourceLanguageMaterials?: boolean
     targetLanguages?: string | null
     isCommunity?: boolean
+    switchedToPrivateNotice?: boolean
+    switchedToPrivateModalPending?: boolean
     flashcards?: FlashcardCreateNestedManyWithoutOwnerInput
     flashcardBatches?: UserFlashcardBatchCreateNestedManyWithoutUserInput
     versionItems?: VersionItemCreateNestedManyWithoutStartedByUserInput
@@ -28512,6 +28588,8 @@ export namespace Prisma {
     showSourceLanguageMaterials?: boolean
     targetLanguages?: string | null
     isCommunity?: boolean
+    switchedToPrivateNotice?: boolean
+    switchedToPrivateModalPending?: boolean
     flashcards?: FlashcardUncheckedCreateNestedManyWithoutOwnerInput
     flashcardBatches?: UserFlashcardBatchUncheckedCreateNestedManyWithoutUserInput
     versionItems?: VersionItemUncheckedCreateNestedManyWithoutStartedByUserInput
@@ -28600,6 +28678,8 @@ export namespace Prisma {
     showSourceLanguageMaterials?: BoolFieldUpdateOperationsInput | boolean
     targetLanguages?: NullableStringFieldUpdateOperationsInput | string | null
     isCommunity?: BoolFieldUpdateOperationsInput | boolean
+    switchedToPrivateNotice?: BoolFieldUpdateOperationsInput | boolean
+    switchedToPrivateModalPending?: BoolFieldUpdateOperationsInput | boolean
     flashcards?: FlashcardUpdateManyWithoutOwnerNestedInput
     flashcardBatches?: UserFlashcardBatchUpdateManyWithoutUserNestedInput
     versionItems?: VersionItemUpdateManyWithoutStartedByUserNestedInput
@@ -28625,6 +28705,8 @@ export namespace Prisma {
     showSourceLanguageMaterials?: BoolFieldUpdateOperationsInput | boolean
     targetLanguages?: NullableStringFieldUpdateOperationsInput | string | null
     isCommunity?: BoolFieldUpdateOperationsInput | boolean
+    switchedToPrivateNotice?: BoolFieldUpdateOperationsInput | boolean
+    switchedToPrivateModalPending?: BoolFieldUpdateOperationsInput | boolean
     flashcards?: FlashcardUncheckedUpdateManyWithoutOwnerNestedInput
     flashcardBatches?: UserFlashcardBatchUncheckedUpdateManyWithoutUserNestedInput
     versionItems?: VersionItemUncheckedUpdateManyWithoutStartedByUserNestedInput
@@ -28878,6 +28960,8 @@ export namespace Prisma {
     showSourceLanguageMaterials?: boolean
     targetLanguages?: string | null
     isCommunity?: boolean
+    switchedToPrivateNotice?: boolean
+    switchedToPrivateModalPending?: boolean
     flashcards?: FlashcardCreateNestedManyWithoutOwnerInput
     activities?: UserFlashcardActivityCreateNestedManyWithoutUserInput
     flashcardBatches?: UserFlashcardBatchCreateNestedManyWithoutUserInput
@@ -28903,6 +28987,8 @@ export namespace Prisma {
     showSourceLanguageMaterials?: boolean
     targetLanguages?: string | null
     isCommunity?: boolean
+    switchedToPrivateNotice?: boolean
+    switchedToPrivateModalPending?: boolean
     flashcards?: FlashcardUncheckedCreateNestedManyWithoutOwnerInput
     activities?: UserFlashcardActivityUncheckedCreateNestedManyWithoutUserInput
     flashcardBatches?: UserFlashcardBatchUncheckedCreateNestedManyWithoutUserInput
@@ -28944,6 +29030,8 @@ export namespace Prisma {
     showSourceLanguageMaterials?: BoolFieldUpdateOperationsInput | boolean
     targetLanguages?: NullableStringFieldUpdateOperationsInput | string | null
     isCommunity?: BoolFieldUpdateOperationsInput | boolean
+    switchedToPrivateNotice?: BoolFieldUpdateOperationsInput | boolean
+    switchedToPrivateModalPending?: BoolFieldUpdateOperationsInput | boolean
     flashcards?: FlashcardUpdateManyWithoutOwnerNestedInput
     activities?: UserFlashcardActivityUpdateManyWithoutUserNestedInput
     flashcardBatches?: UserFlashcardBatchUpdateManyWithoutUserNestedInput
@@ -28969,6 +29057,8 @@ export namespace Prisma {
     showSourceLanguageMaterials?: BoolFieldUpdateOperationsInput | boolean
     targetLanguages?: NullableStringFieldUpdateOperationsInput | string | null
     isCommunity?: BoolFieldUpdateOperationsInput | boolean
+    switchedToPrivateNotice?: BoolFieldUpdateOperationsInput | boolean
+    switchedToPrivateModalPending?: BoolFieldUpdateOperationsInput | boolean
     flashcards?: FlashcardUncheckedUpdateManyWithoutOwnerNestedInput
     activities?: UserFlashcardActivityUncheckedUpdateManyWithoutUserNestedInput
     flashcardBatches?: UserFlashcardBatchUncheckedUpdateManyWithoutUserNestedInput
@@ -28994,6 +29084,8 @@ export namespace Prisma {
     showSourceLanguageMaterials?: boolean
     targetLanguages?: string | null
     isCommunity?: boolean
+    switchedToPrivateNotice?: boolean
+    switchedToPrivateModalPending?: boolean
     flashcards?: FlashcardCreateNestedManyWithoutOwnerInput
     activities?: UserFlashcardActivityCreateNestedManyWithoutUserInput
     flashcardBatches?: UserFlashcardBatchCreateNestedManyWithoutUserInput
@@ -29019,6 +29111,8 @@ export namespace Prisma {
     showSourceLanguageMaterials?: boolean
     targetLanguages?: string | null
     isCommunity?: boolean
+    switchedToPrivateNotice?: boolean
+    switchedToPrivateModalPending?: boolean
     flashcards?: FlashcardUncheckedCreateNestedManyWithoutOwnerInput
     activities?: UserFlashcardActivityUncheckedCreateNestedManyWithoutUserInput
     flashcardBatches?: UserFlashcardBatchUncheckedCreateNestedManyWithoutUserInput
@@ -29060,6 +29154,8 @@ export namespace Prisma {
     showSourceLanguageMaterials?: BoolFieldUpdateOperationsInput | boolean
     targetLanguages?: NullableStringFieldUpdateOperationsInput | string | null
     isCommunity?: BoolFieldUpdateOperationsInput | boolean
+    switchedToPrivateNotice?: BoolFieldUpdateOperationsInput | boolean
+    switchedToPrivateModalPending?: BoolFieldUpdateOperationsInput | boolean
     flashcards?: FlashcardUpdateManyWithoutOwnerNestedInput
     activities?: UserFlashcardActivityUpdateManyWithoutUserNestedInput
     flashcardBatches?: UserFlashcardBatchUpdateManyWithoutUserNestedInput
@@ -29085,6 +29181,8 @@ export namespace Prisma {
     showSourceLanguageMaterials?: BoolFieldUpdateOperationsInput | boolean
     targetLanguages?: NullableStringFieldUpdateOperationsInput | string | null
     isCommunity?: BoolFieldUpdateOperationsInput | boolean
+    switchedToPrivateNotice?: BoolFieldUpdateOperationsInput | boolean
+    switchedToPrivateModalPending?: BoolFieldUpdateOperationsInput | boolean
     flashcards?: FlashcardUncheckedUpdateManyWithoutOwnerNestedInput
     activities?: UserFlashcardActivityUncheckedUpdateManyWithoutUserNestedInput
     flashcardBatches?: UserFlashcardBatchUncheckedUpdateManyWithoutUserNestedInput
@@ -29110,6 +29208,8 @@ export namespace Prisma {
     showSourceLanguageMaterials?: boolean
     targetLanguages?: string | null
     isCommunity?: boolean
+    switchedToPrivateNotice?: boolean
+    switchedToPrivateModalPending?: boolean
     flashcards?: FlashcardCreateNestedManyWithoutOwnerInput
     activities?: UserFlashcardActivityCreateNestedManyWithoutUserInput
     flashcardBatches?: UserFlashcardBatchCreateNestedManyWithoutUserInput
@@ -29135,6 +29235,8 @@ export namespace Prisma {
     showSourceLanguageMaterials?: boolean
     targetLanguages?: string | null
     isCommunity?: boolean
+    switchedToPrivateNotice?: boolean
+    switchedToPrivateModalPending?: boolean
     flashcards?: FlashcardUncheckedCreateNestedManyWithoutOwnerInput
     activities?: UserFlashcardActivityUncheckedCreateNestedManyWithoutUserInput
     flashcardBatches?: UserFlashcardBatchUncheckedCreateNestedManyWithoutUserInput
@@ -29176,6 +29278,8 @@ export namespace Prisma {
     showSourceLanguageMaterials?: BoolFieldUpdateOperationsInput | boolean
     targetLanguages?: NullableStringFieldUpdateOperationsInput | string | null
     isCommunity?: BoolFieldUpdateOperationsInput | boolean
+    switchedToPrivateNotice?: BoolFieldUpdateOperationsInput | boolean
+    switchedToPrivateModalPending?: BoolFieldUpdateOperationsInput | boolean
     flashcards?: FlashcardUpdateManyWithoutOwnerNestedInput
     activities?: UserFlashcardActivityUpdateManyWithoutUserNestedInput
     flashcardBatches?: UserFlashcardBatchUpdateManyWithoutUserNestedInput
@@ -29201,6 +29305,8 @@ export namespace Prisma {
     showSourceLanguageMaterials?: BoolFieldUpdateOperationsInput | boolean
     targetLanguages?: NullableStringFieldUpdateOperationsInput | string | null
     isCommunity?: BoolFieldUpdateOperationsInput | boolean
+    switchedToPrivateNotice?: BoolFieldUpdateOperationsInput | boolean
+    switchedToPrivateModalPending?: BoolFieldUpdateOperationsInput | boolean
     flashcards?: FlashcardUncheckedUpdateManyWithoutOwnerNestedInput
     activities?: UserFlashcardActivityUncheckedUpdateManyWithoutUserNestedInput
     flashcardBatches?: UserFlashcardBatchUncheckedUpdateManyWithoutUserNestedInput
@@ -29226,6 +29332,8 @@ export namespace Prisma {
     showSourceLanguageMaterials?: boolean
     targetLanguages?: string | null
     isCommunity?: boolean
+    switchedToPrivateNotice?: boolean
+    switchedToPrivateModalPending?: boolean
     flashcards?: FlashcardCreateNestedManyWithoutOwnerInput
     activities?: UserFlashcardActivityCreateNestedManyWithoutUserInput
     versionItems?: VersionItemCreateNestedManyWithoutStartedByUserInput
@@ -29251,6 +29359,8 @@ export namespace Prisma {
     showSourceLanguageMaterials?: boolean
     targetLanguages?: string | null
     isCommunity?: boolean
+    switchedToPrivateNotice?: boolean
+    switchedToPrivateModalPending?: boolean
     flashcards?: FlashcardUncheckedCreateNestedManyWithoutOwnerInput
     activities?: UserFlashcardActivityUncheckedCreateNestedManyWithoutUserInput
     versionItems?: VersionItemUncheckedCreateNestedManyWithoutStartedByUserInput
@@ -29292,6 +29402,8 @@ export namespace Prisma {
     showSourceLanguageMaterials?: BoolFieldUpdateOperationsInput | boolean
     targetLanguages?: NullableStringFieldUpdateOperationsInput | string | null
     isCommunity?: BoolFieldUpdateOperationsInput | boolean
+    switchedToPrivateNotice?: BoolFieldUpdateOperationsInput | boolean
+    switchedToPrivateModalPending?: BoolFieldUpdateOperationsInput | boolean
     flashcards?: FlashcardUpdateManyWithoutOwnerNestedInput
     activities?: UserFlashcardActivityUpdateManyWithoutUserNestedInput
     versionItems?: VersionItemUpdateManyWithoutStartedByUserNestedInput
@@ -29317,6 +29429,8 @@ export namespace Prisma {
     showSourceLanguageMaterials?: BoolFieldUpdateOperationsInput | boolean
     targetLanguages?: NullableStringFieldUpdateOperationsInput | string | null
     isCommunity?: BoolFieldUpdateOperationsInput | boolean
+    switchedToPrivateNotice?: BoolFieldUpdateOperationsInput | boolean
+    switchedToPrivateModalPending?: BoolFieldUpdateOperationsInput | boolean
     flashcards?: FlashcardUncheckedUpdateManyWithoutOwnerNestedInput
     activities?: UserFlashcardActivityUncheckedUpdateManyWithoutUserNestedInput
     versionItems?: VersionItemUncheckedUpdateManyWithoutStartedByUserNestedInput
@@ -29342,6 +29456,8 @@ export namespace Prisma {
     showSourceLanguageMaterials?: boolean
     targetLanguages?: string | null
     isCommunity?: boolean
+    switchedToPrivateNotice?: boolean
+    switchedToPrivateModalPending?: boolean
     flashcards?: FlashcardCreateNestedManyWithoutOwnerInput
     activities?: UserFlashcardActivityCreateNestedManyWithoutUserInput
     flashcardBatches?: UserFlashcardBatchCreateNestedManyWithoutUserInput
@@ -29367,6 +29483,8 @@ export namespace Prisma {
     showSourceLanguageMaterials?: boolean
     targetLanguages?: string | null
     isCommunity?: boolean
+    switchedToPrivateNotice?: boolean
+    switchedToPrivateModalPending?: boolean
     flashcards?: FlashcardUncheckedCreateNestedManyWithoutOwnerInput
     activities?: UserFlashcardActivityUncheckedCreateNestedManyWithoutUserInput
     flashcardBatches?: UserFlashcardBatchUncheckedCreateNestedManyWithoutUserInput
@@ -29408,6 +29526,8 @@ export namespace Prisma {
     showSourceLanguageMaterials?: BoolFieldUpdateOperationsInput | boolean
     targetLanguages?: NullableStringFieldUpdateOperationsInput | string | null
     isCommunity?: BoolFieldUpdateOperationsInput | boolean
+    switchedToPrivateNotice?: BoolFieldUpdateOperationsInput | boolean
+    switchedToPrivateModalPending?: BoolFieldUpdateOperationsInput | boolean
     flashcards?: FlashcardUpdateManyWithoutOwnerNestedInput
     activities?: UserFlashcardActivityUpdateManyWithoutUserNestedInput
     flashcardBatches?: UserFlashcardBatchUpdateManyWithoutUserNestedInput
@@ -29433,6 +29553,8 @@ export namespace Prisma {
     showSourceLanguageMaterials?: BoolFieldUpdateOperationsInput | boolean
     targetLanguages?: NullableStringFieldUpdateOperationsInput | string | null
     isCommunity?: BoolFieldUpdateOperationsInput | boolean
+    switchedToPrivateNotice?: BoolFieldUpdateOperationsInput | boolean
+    switchedToPrivateModalPending?: BoolFieldUpdateOperationsInput | boolean
     flashcards?: FlashcardUncheckedUpdateManyWithoutOwnerNestedInput
     activities?: UserFlashcardActivityUncheckedUpdateManyWithoutUserNestedInput
     flashcardBatches?: UserFlashcardBatchUncheckedUpdateManyWithoutUserNestedInput

@@ -179,6 +179,7 @@ function prevVerbMobilePronoun(verbName?: string) {
   for (const v of verbs) {
     verbMobilePronounIdx.value[v.verb] = nextIdx
   }
+  triggerMobileSwipeFeedback('right')
 }
 
 function nextVerbMobilePronoun(verbName?: string) {
@@ -189,6 +190,7 @@ function nextVerbMobilePronoun(verbName?: string) {
   for (const v of verbs) {
     verbMobilePronounIdx.value[v.verb] = nextIdx
   }
+  triggerMobileSwipeFeedback('left')
 }
 
 function prevMobilePronoun() {
@@ -204,6 +206,19 @@ function nextMobilePronoun() {
 // Mobile horizontal swipe gesture for switching pronouns
 const touchStartX = ref(0)
 const touchStartY = ref(0)
+const mobileSwipeDir = ref<'left' | 'right' | null>(null)
+let mobileSwipeTimer: ReturnType<typeof setTimeout> | null = null
+
+function triggerMobileSwipeFeedback(dir: 'left' | 'right') {
+  mobileSwipeDir.value = null
+  if (mobileSwipeTimer) clearTimeout(mobileSwipeTimer)
+  nextTick(() => {
+    mobileSwipeDir.value = dir
+    mobileSwipeTimer = setTimeout(() => {
+      mobileSwipeDir.value = null
+    }, 200)
+  })
+}
 
 function handleMobileTouchStart(event: TouchEvent) {
   if (!isMobile.value || event.touches.length !== 1) return
@@ -1025,8 +1040,44 @@ function resumePausedTests() {
   }
 }
 
-function clearSearch() {
+function getMatchingPronounIndicesForVerb(verb: SpanishVerb): number[] {
+  if (!isSearching.value) return []
+  const rows = getStudyRowsForVerb(verb)
+  const matched: number[] = []
+  for (let pIdx = 0; pIdx < PRONOUNS.length; pIdx++) {
+    if (rows.some(row => cellMatchesSearch(row.forms[pIdx]))) {
+      matched.push(pIdx)
+    }
+  }
+  return matched
+}
+
+watch([searchQuery, studyTenseMode], () => {
+  if (!isSearching.value) return
+  for (const verb of searchMatchingVerbs.value) {
+    const matchingIndices = getMatchingPronounIndicesForVerb(verb)
+    if (matchingIndices.length > 0) {
+      const currIdx = getVerbMobilePronounIdx(verb.verb)
+      if (!matchingIndices.includes(currIdx)) {
+        verbMobilePronounIdx.value[verb.verb] = matchingIndices[0]!
+      }
+    }
+  }
+})
+
+function clearSearch(focusInput = false) {
   searchQuery.value = ''
+  if (focusInput) {
+    isSearchActiveOrFocused.value = true
+    nextTick(() => {
+      const targetId = isMobile.value ? 'verb-search-input-mobile' : 'verb-search-input'
+      const el = (document.getElementById(targetId) || document.getElementById('verb-search-input') || document.getElementById('verb-search-input-mobile')) as HTMLInputElement | null
+      if (el) {
+        el.focus()
+      }
+    })
+    return
+  }
   isSearchActiveOrFocused.value = false
   resumePausedTests()
 }
@@ -3264,14 +3315,14 @@ onUnmounted(() => {
         :key="token"
         class="inline-flex flex-wrap items-center gap-2"
       >
-        <button
+          <button
           type="button"
           :disabled="verbRequestStatus[getVerbRequestKey(token)] === 'saving' || verbRequestStatus[getVerbRequestKey(token)] === 'requested'"
           @click="requestVerbToBeAdded(token)"
-          class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold border transition-colors cursor-pointer disabled:opacity-70 disabled:cursor-default"
+          class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-bold border transition-colors cursor-pointer disabled:opacity-70 disabled:cursor-default"
           :class="verbRequestStatus[getVerbRequestKey(token)] === 'requested'
             ? 'bg-emerald-50 dark:bg-emerald-950/40 text-emerald-700 dark:text-emerald-300 border-emerald-400 dark:border-emerald-700'
-            : 'bg-gray-100 dark:bg-gray-800 text-gray-800 dark:text-white border-gray-300 dark:border-gray-600 hover:bg-gray-200 dark:hover:bg-gray-700'"
+            : 'bg-[#be185d] hover:bg-[#a2134e] text-white border-[#be185d]'"
         >
           <ArrowPathIcon
             v-if="verbRequestStatus[getVerbRequestKey(token)] === 'saving'"
@@ -3817,8 +3868,8 @@ onUnmounted(() => {
       <button
         v-if="isSearching"
         type="button"
-        @click="clearSearch"
-        class="px-4 py-2 rounded-xl text-xs font-bold bg-[#be185d] text-white hover:bg-[#a2134e] cursor-pointer"
+        @click="clearSearch(true)"
+        class="px-3.5 py-2 rounded-xl text-xs font-bold border transition-colors bg-gray-100 dark:bg-gray-800 hover:bg-gray-200 dark:hover:bg-gray-700 text-gray-900 dark:text-white border-gray-300 dark:border-gray-600 cursor-pointer"
       >
         Clear Search
       </button>
@@ -4082,23 +4133,41 @@ onUnmounted(() => {
               </div>
             </div>
 
-            <!-- Right side: Red pronoun text centered (or right-aligned in past/future) above verb column -->
+            <!-- Right side: Pronoun text + subtle swipe cue & pagination dots above verb column -->
             <div
-              class="absolute inset-y-0 right-0 w-[58%] flex items-center pointer-events-none"
+              class="absolute inset-y-0 right-0 w-[58%] flex flex-col items-center justify-center pointer-events-none gap-0.5"
               :class="((!isTestMode && !isRandomTestMode) || isSearching) && studyTenseMode !== 'standard'
-                ? 'justify-end pr-3'
-                : 'justify-center px-2'"
+                ? 'items-end pr-3'
+                : 'items-center px-2'"
             >
               <span
                 v-if="isPageLoading"
                 class="inline-block h-3.5 w-8 rounded bg-gray-200/80 dark:bg-gray-700/60 animate-pulse"
               ></span>
-              <span
-                v-else
-                class="font-mono text-[10px] uppercase font-bold text-[#be185d] dark:text-[#f43f5e] inline-block"
-              >
-                {{ getVerbMobilePronoun(verb.verb).label }}
-              </span>
+              <template v-else>
+                <span
+                  class="inline-flex items-center gap-1 font-mono text-[10px] uppercase font-bold text-[#be185d] dark:text-[#f43f5e]"
+                  :class="mobileSwipeDir === 'left' ? 'animate-mobile-swipe-left' : mobileSwipeDir === 'right' ? 'animate-mobile-swipe-right' : ''"
+                >
+                  <span class="opacity-45 text-[9px] leading-none">‹</span>
+                  <span>{{ getVerbMobilePronoun(verb.verb).label }}</span>
+                  <span class="opacity-45 text-[9px] leading-none">›</span>
+                </span>
+                <span class="inline-flex items-center gap-1">
+                  <span
+                    v-for="dotIdx in PRONOUNS.length"
+                    :key="dotIdx - 1"
+                    class="h-1 rounded-full transition-all duration-200"
+                    :class="[
+                      getVerbMobilePronounIdx(verb.verb) === dotIdx - 1
+                        ? 'w-2.5 bg-[#be185d] dark:bg-[#f43f5e]'
+                        : getMatchingPronounIndicesForVerb(verb).includes(dotIdx - 1)
+                          ? 'w-1.5 bg-amber-400'
+                          : 'w-1 bg-gray-400/45 dark:bg-gray-500/45'
+                    ]"
+                  />
+                </span>
+              </template>
             </div>
 
             <!-- Far right (Full Testing): Technical revealed percentage -->
@@ -4160,7 +4229,7 @@ onUnmounted(() => {
                             :class="{
                               'bg-white dark:bg-[#121824] border-gray-300 dark:border-gray-600': !answerStatuses[getCellKey(verb.verb, 'gerund', 0)] && !isHintActive(getCellKey(verb.verb, 'gerund', 0)),
                               'bg-emerald-50 dark:bg-emerald-950/40 border-emerald-500 !text-emerald-500 font-bold': isHintActive(getCellKey(verb.verb, 'gerund', 0)),
-                              'bg-emerald-50 dark:bg-emerald-950/40 border-emerald-500 text-emerald-800 dark:text-emerald-200 font-bold': !isHintActive(getCellKey(verb.verb, 'gerund', 0)) && answerStatuses[getCellKey(verb.verb, 'gerund', 0)] === 'correct',
+                              'bg-emerald-50 dark:bg-emerald-950/40 border-emerald-500 text-emerald-800 dark:text-emerald-200 font-bold cursor-pointer': !isHintActive(getCellKey(verb.verb, 'gerund', 0)) && answerStatuses[getCellKey(verb.verb, 'gerund', 0)] === 'correct',
                               'bg-rose-50 dark:bg-rose-950/40 border-rose-500 text-rose-800 dark:text-rose-200 font-bold': !isHintActive(getCellKey(verb.verb, 'gerund', 0)) && answerStatuses[getCellKey(verb.verb, 'gerund', 0)] === 'incorrect'
                             }"
                           />
@@ -4225,7 +4294,7 @@ onUnmounted(() => {
                             :class="{
                               'bg-white dark:bg-[#121824] border-gray-300 dark:border-gray-600': !answerStatuses[getCellKey(verb.verb, 'pastParticiple', 0)] && !isHintActive(getCellKey(verb.verb, 'pastParticiple', 0)),
                               'bg-emerald-50 dark:bg-emerald-950/40 border-emerald-500 !text-emerald-500 font-bold': isHintActive(getCellKey(verb.verb, 'pastParticiple', 0)),
-                              'bg-emerald-50 dark:bg-emerald-950/40 border-emerald-500 text-emerald-800 dark:text-emerald-200 font-bold': !isHintActive(getCellKey(verb.verb, 'pastParticiple', 0)) && answerStatuses[getCellKey(verb.verb, 'pastParticiple', 0)] === 'correct',
+                              'bg-emerald-50 dark:bg-emerald-950/40 border-emerald-500 text-emerald-800 dark:text-emerald-200 font-bold cursor-pointer': !isHintActive(getCellKey(verb.verb, 'pastParticiple', 0)) && answerStatuses[getCellKey(verb.verb, 'pastParticiple', 0)] === 'correct',
                               'bg-rose-50 dark:bg-rose-950/40 border-rose-500 text-rose-800 dark:text-rose-200 font-bold': !isHintActive(getCellKey(verb.verb, 'pastParticiple', 0)) && answerStatuses[getCellKey(verb.verb, 'pastParticiple', 0)] === 'incorrect'
                             }"
                           />
@@ -4309,14 +4378,13 @@ onUnmounted(() => {
                   <td
                     v-for="p in getDisplayedPronounsForVerb(verb.verb)"
                     :key="p.idx"
-                    class="py-2 px-2 sm:px-3"
+                    class="py-2 px-1 sm:px-1.5 text-center"
                     :class="[
                       getRowBorderClass(tense.key, tenseIdx),
-                      isPastOrFutureStudyView
-                        ? 'text-right pr-3 sm:text-center'
-                        : 'text-center',
                       isMobile ? 'w-[58%]' : (hasMultiWordForms(verb) ? 'w-[58%] sm:w-auto sm:min-w-[105px]' : 'w-[58%] sm:w-[calc((100%-18rem)/6)]'),
                       p.idx !== getVerbMobilePronounIdx(verb.verb) ? 'hidden sm:table-cell' : '',
+                      isMobile && mobileSwipeDir === 'left' ? 'animate-mobile-swipe-left' : '',
+                      isMobile && mobileSwipeDir === 'right' ? 'animate-mobile-swipe-right' : '',
                       { 'border-r border-dotted border-gray-300 dark:border-gray-600': !isMobile && p.idx === 2 }
                     ]"
                   >
@@ -4414,10 +4482,10 @@ onUnmounted(() => {
                       <span
                         v-else
                         @click.stop="openGoogleExamples(tense.forms[p.idx], { verb: verb.verb, tenseKey: tense.key, tenseLabel: tense.label, pronounLabel: p.label })"
-                        class="inline-block px-1.5 pt-[1px] pb-[3px] sm:px-2.5 sm:pt-[3px] sm:pb-[5px] rounded-md sm:rounded-xl text-[11px] sm:text-xs font-bold border min-w-[50px] sm:min-w-[90px] text-center cursor-pointer"
+                        class="inline-flex items-center justify-center w-full min-h-[28px] px-1.5 py-1 sm:px-2 sm:py-1.5 leading-tight rounded-md sm:rounded-xl text-[11px] sm:text-xs font-bold border text-center cursor-pointer"
                         :class="[
                           getSearchCellClass(tense.forms[p.idx]),
-                          tense.forms[p.idx]?.includes(' ') ? 'whitespace-normal sm:whitespace-nowrap leading-snug' : 'whitespace-nowrap'
+                          tense.forms[p.idx]?.includes(' ') ? 'whitespace-normal sm:whitespace-nowrap' : 'whitespace-nowrap'
                         ]"
                         v-html="highlightText(tense.forms[p.idx] || '—')"
                       >
@@ -4671,5 +4739,35 @@ onUnmounted(() => {
 
 .animate-pulse-bright {
   animation: pulse-bright 2s ease-in-out infinite;
+}
+
+@keyframes mobile-swipe-in-left {
+  0% {
+    opacity: 0.45;
+    transform: translateX(12px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes mobile-swipe-in-right {
+  0% {
+    opacity: 0.45;
+    transform: translateX(-12px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.animate-mobile-swipe-left {
+  animation: mobile-swipe-in-left 180ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-mobile-swipe-right {
+  animation: mobile-swipe-in-right 180ms cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 </style>
