@@ -1675,7 +1675,7 @@
       "conoscevi",
       "conosceva",
       "conoscevamo",
-      "conoscevavate",
+      "conoscevate",
       "conoscevano"
     ],
     "passatoProssimo": [
@@ -5844,5 +5844,400 @@
     ],
     "gerund": "ricevendo",
     "pastParticiple": "ricevuto"
+  },
+  {
+    "verb": "pilotare",
+    "kind": "regular",
+    "english": "to pilot, to steer",
+    "presente": [
+      "piloto",
+      "piloti",
+      "pilota",
+      "pilotiamo",
+      "pilotate",
+      "pilotano"
+    ],
+    "imperfetto": [
+      "pilotavo",
+      "pilotavi",
+      "pilotava",
+      "pilotavamo",
+      "pilotavate",
+      "pilotavano"
+    ],
+    "passatoProssimo": [
+      "ho pilotato",
+      "hai pilotato",
+      "ha pilotato",
+      "abbiamo pilotato",
+      "avete pilotato",
+      "hanno pilotato"
+    ],
+    "passatoRemoto": [
+      "pilotai",
+      "pilotasti",
+      "pilotò",
+      "pilotammo",
+      "pilotaste",
+      "pilotarono"
+    ],
+    "futuro": [
+      "piloterò",
+      "piloterai",
+      "piloterà",
+      "piloteremo",
+      "piloterete",
+      "piloteranno"
+    ],
+    "condizionale": [
+      "piloterei",
+      "piloteresti",
+      "piloterebbe",
+      "piloteremmo",
+      "pilotereste",
+      "piloterebbero"
+    ],
+    "congiuntivoPresente": [
+      "piloti",
+      "piloti",
+      "piloti",
+      "pilotiamo",
+      "pilotiate",
+      "pilotino"
+    ],
+    "congiuntivoImperfetto": [
+      "pilotassi",
+      "pilotassi",
+      "pilotasse",
+      "pilotassimo",
+      "pilotaste",
+      "pilotassero"
+    ],
+    "imperativo": [
+      "*",
+      "pilota",
+      "piloti",
+      "pilotiamo",
+      "pilotate",
+      "pilotino"
+    ],
+    "gerund": "pilotando",
+    "pastParticiple": "pilotato"
+  },
+  {
+    "verb": "provenire",
+    "kind": "irregular",
+    "english": "to come from, to originate from",
+    "presente": [
+      "provengo",
+      "provieni",
+      "proviene",
+      "proveniamo",
+      "provenite",
+      "provengono"
+    ],
+    "imperfetto": [
+      "provenivo",
+      "provenivi",
+      "proveniva",
+      "provenivamo",
+      "provenivate",
+      "provenivano"
+    ],
+    "passatoProssimo": [
+      "sono provenuto",
+      "sei provenuto",
+      "è provenuto",
+      "siamo provenuti",
+      "siete provenuti",
+      "sono provenuti"
+    ],
+    "passatoRemoto": [
+      "provenni",
+      "provenisti",
+      "provenne",
+      "provenimmo",
+      "proveniste",
+      "provennero"
+    ],
+    "futuro": [
+      "proverrò",
+      "proverrai",
+      "proverrà",
+      "proverremo",
+      "proverrete",
+      "proverranno"
+    ],
+    "condizionale": [
+      "proverrei",
+      "proverresti",
+      "proverrebbe",
+      "proverremmo",
+      "proverreste",
+      "proverebbero"
+    ],
+    "congiuntivoPresente": [
+      "provenga",
+      "provenga",
+      "provenga",
+      "proveniamo",
+      "proveniate",
+      "provengano"
+    ],
+    "congiuntivoImperfetto": [
+      "provenissi",
+      "provenissi",
+      "provenisse",
+      "provenissimo",
+      "proveniste",
+      "provenissero"
+    ],
+    "imperativo": [
+      "*",
+      "provieni",
+      "provenga",
+      "proveniamo",
+      "provenite",
+      "provengano"
+    ],
+    "gerund": "provenendo",
+    "pastParticiple": "provenuto"
+  },
+  {
+    "verb": "camminare",
+    "kind": "regular",
+    "english": "to walk",
+    "presente": [
+      "cammino",
+      "cammini",
+      "cammina",
+      "camminiamo",
+      "camminate",
+      "camminano"
+    ],
+    "imperfetto": [
+      "camminavo",
+      "camminavi",
+      "camminava",
+      "camminavamo",
+      "camminavate",
+      "camminavano"
+    ],
+    "passatoProssimo": [
+      "ho camminato",
+      "hai camminato",
+      "ha camminato",
+      "abbiamo camminato",
+      "avete camminato",
+      "hanno camminato"
+    ],
+    "passatoRemoto": [
+      "camminai",
+      "camminasti",
+      "camminò",
+      "camminammo",
+      "camminaste",
+      "camminarono"
+    ],
+    "futuro": [
+      "camminerò",
+      "camminerai",
+      "camminerà",
+      "cammineremo",
+      "camminerete",
+      "cammineranno"
+    ],
+    "condizionale": [
+      "camminerei",
+      "cammineresti",
+      "camminerebbe",
+      "cammineremmo",
+      "camminereste",
+      "camminerebbero"
+    ],
+    "congiuntivoPresente": [
+      "cammini",
+      "cammini",
+      "cammini",
+      "camminiamo",
+      "camminiate",
+      "camminino"
+    ],
+    "congiuntivoImperfetto": [
+      "camminassi",
+      "camminassi",
+      "camminasse",
+      "camminassimo",
+      "camminaste",
+      "camminassero"
+    ],
+    "imperativo": [
+      "*",
+      "cammina",
+      "cammini",
+      "camminiamo",
+      "camminate",
+      "camminino"
+    ],
+    "gerund": "camminando",
+    "pastParticiple": "camminato"
+  },
+  {
+    "verb": "creare",
+    "kind": "regular",
+    "english": "to create",
+    "presente": [
+      "creo",
+      "crei",
+      "crea",
+      "creiamo",
+      "create",
+      "creano"
+    ],
+    "imperfetto": [
+      "creavo",
+      "creavi",
+      "creava",
+      "creavamo",
+      "creavate",
+      "creavano"
+    ],
+    "passatoProssimo": [
+      "ho creato",
+      "hai creato",
+      "ha creato",
+      "abbiamo creato",
+      "avete creato",
+      "hanno creato"
+    ],
+    "passatoRemoto": [
+      "creai",
+      "creasti",
+      "creò",
+      "creammo",
+      "creaste",
+      "crearono"
+    ],
+    "futuro": [
+      "creerò",
+      "creerai",
+      "creerà",
+      "creeremo",
+      "creerete",
+      "creeranno"
+    ],
+    "condizionale": [
+      "creerei",
+      "creeresti",
+      "creerebbe",
+      "creeremmo",
+      "creereste",
+      "creerebbero"
+    ],
+    "congiuntivoPresente": [
+      "crei",
+      "crei",
+      "crei",
+      "creiamo",
+      "creiate",
+      "creino"
+    ],
+    "congiuntivoImperfetto": [
+      "creassi",
+      "creassi",
+      "creasse",
+      "creassimo",
+      "creaste",
+      "creassero"
+    ],
+    "imperativo": [
+      "*",
+      "crea",
+      "crei",
+      "creiamo",
+      "create",
+      "creino"
+    ],
+    "gerund": "creando",
+    "pastParticiple": "creato"
+  },
+  {
+    "verb": "apportare",
+    "kind": "regular",
+    "english": "to bring, to contribute, to make (changes)",
+    "presente": [
+      "apporto",
+      "apporti",
+      "apporta",
+      "apportiamo",
+      "apportate",
+      "apportano"
+    ],
+    "imperfetto": [
+      "apportavo",
+      "apportavi",
+      "apportava",
+      "apportavamo",
+      "apportavate",
+      "apportavano"
+    ],
+    "passatoProssimo": [
+      "ho apportato",
+      "hai apportato",
+      "ha apportato",
+      "abbiamo apportato",
+      "avete apportato",
+      "hanno apportato"
+    ],
+    "passatoRemoto": [
+      "apportai",
+      "apportasti",
+      "apportò",
+      "apportammo",
+      "apportaste",
+      "apportarono"
+    ],
+    "futuro": [
+      "apporterò",
+      "apporterai",
+      "apporterà",
+      "apporteremo",
+      "apporterete",
+      "apporteranno"
+    ],
+    "condizionale": [
+      "apporterei",
+      "apporteresti",
+      "apporterebbe",
+      "apporteremmo",
+      "apportereste",
+      "apporterebbero"
+    ],
+    "congiuntivoPresente": [
+      "apporti",
+      "apporti",
+      "apporti",
+      "apportiamo",
+      "apportiate",
+      "apportino"
+    ],
+    "congiuntivoImperfetto": [
+      "apportassi",
+      "apportassi",
+      "apportasse",
+      "apportassimo",
+      "apportaste",
+      "apportassero"
+    ],
+    "imperativo": [
+      "*",
+      "apporta",
+      "apporti",
+      "apportiamo",
+      "apportate",
+      "apportino"
+    ],
+    "gerund": "apportando",
+    "pastParticiple": "apportato"
   }
 ]

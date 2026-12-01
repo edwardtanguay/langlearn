@@ -89,11 +89,61 @@ let pulseTimer: ReturnType<typeof setTimeout> | null = null
 // Shared Edit Modal state
 const activeModalCard = ref<Flashcard | null>(null)
 
+// Search filter & mobile action bar state
+const searchQuery = ref('')
+const isSearchActive = computed(() => searchQuery.value.trim().length > 0)
+const openMobileMenuCardId = ref<string | null>(null)
+
+function toggleMobileMenu(cardId: string) {
+  openMobileMenuCardId.value = openMobileMenuCardId.value === cardId ? null : cardId
+}
+
 const sortedTags = computed(() =>
   tags.value
     .filter(t => (t._count?.flashcards ?? 0) > 0)
     .sort((a, b) => a.abbreviation.localeCompare(b.abbreviation, undefined, { sensitivity: 'base' }))
 )
+
+const tagCountRange = computed(() => {
+  const counts = sortedTags.value.map(t => t._count?.flashcards ?? 0)
+  if (counts.length === 0) return { min: 0, max: 0 }
+  return {
+    min: Math.min(...counts),
+    max: Math.max(...counts)
+  }
+})
+
+function getTagOpacity(count: number): number {
+  const { min, max } = tagCountRange.value
+  if (max <= min) return 0.7
+  const logMin = Math.log(min + 1)
+  const logMax = Math.log(max + 1)
+  const ratio = (Math.log(count + 1) - logMin) / (logMax - logMin)
+  return Number((0.3 + ratio * 0.65).toFixed(3))
+}
+
+function getHighlightedParts(text: string): Array<{ text: string; match: boolean }> {
+  const raw = text || ''
+  const q = searchQuery.value.trim()
+  if (!q || !raw) return [{ text: raw, match: false }]
+  const lowerRaw = raw.toLowerCase()
+  const lowerQ = q.toLowerCase()
+  const parts: Array<{ text: string; match: boolean }> = []
+  let cursor = 0
+  let idx = lowerRaw.indexOf(lowerQ, cursor)
+  while (idx !== -1) {
+    if (idx > cursor) {
+      parts.push({ text: raw.slice(cursor, idx), match: false })
+    }
+    parts.push({ text: raw.slice(idx, idx + q.length), match: true })
+    cursor = idx + q.length
+    idx = lowerRaw.indexOf(lowerQ, cursor)
+  }
+  if (cursor < raw.length) {
+    parts.push({ text: raw.slice(cursor), match: false })
+  }
+  return parts
+}
 
 const selectedTagObj = computed(() =>
   selectedTag.value ? sortedTags.value.find(t => t.abbreviation === selectedTag.value) ?? null : null
@@ -123,10 +173,22 @@ const tagLanguages = computed(() => {
 })
 
 const filteredTagCards = computed(() => {
-  if (!selectedLanguageFilter.value) return tagCards.value
-  return tagCards.value.filter(
-    c => (c.backLanguage || '').toLowerCase() === selectedLanguageFilter.value
-  )
+  let list = tagCards.value
+  if (selectedLanguageFilter.value) {
+    list = list.filter(
+      c => (c.backLanguage || '').toLowerCase() === selectedLanguageFilter.value
+    )
+  }
+  const q = searchQuery.value.trim().toLowerCase()
+  if (q) {
+    list = list.filter(c => {
+      const front = (c.front || '').toLowerCase()
+      const back = stripStars(c.back || '').toLowerCase()
+      const pron = (c.pronunciation || '').toLowerCase()
+      return front.includes(q) || back.includes(q) || pron.includes(q)
+    })
+  }
+  return list
 })
 
 let loadCardsReqId = 0
@@ -210,6 +272,8 @@ async function selectTag(abbreviation: string, initialLang: string | null = null
   selectedTag.value = abbreviation
   selectedLanguageFilter.value = initialLang ? initialLang.toLowerCase() : null
   revealedIds.value = new Set()
+  searchQuery.value = ''
+  openMobileMenuCardId.value = null
   persistSelection()
   syncUrlQuery()
 
@@ -264,11 +328,11 @@ function setViewMode(mode: 'show' | 'test') {
 }
 
 function isCardRevealed(cardId: string): boolean {
-  return viewMode.value === 'show' || revealedIds.value.has(cardId)
+  return isSearchActive.value || viewMode.value === 'show' || revealedIds.value.has(cardId)
 }
 
 function toggleReveal(cardId: string) {
-  if (viewMode.value !== 'test') return
+  if (isSearchActive.value || viewMode.value !== 'test') return
   const next = new Set(revealedIds.value)
   if (next.has(cardId)) {
     next.delete(cardId)
@@ -496,11 +560,14 @@ onBeforeUnmount(() => {
 </script>
 
 <template>
-  <div class="max-w-4xl mx-auto px-4 py-6 space-y-5">
+  <div class="max-w-4xl mx-auto px-0 sm:px-4 py-2 sm:py-6 space-y-2 sm:space-y-5">
     <ClientOnly>
-      <div v-if="loggedIn" class="space-y-4">
+      <div v-if="loggedIn" class="space-y-2 sm:space-y-4">
         <!-- Header -->
-        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+        <div
+          class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3"
+          :class="selectedTag ? 'hidden sm:flex' : ''"
+        >
           <div>
             <h1 class="text-2xl font-bold text-gray-900 dark:text-white">Tags</h1>
             <p class="text-xs text-gray-500 dark:text-gray-400 mt-0.5">
@@ -508,7 +575,7 @@ onBeforeUnmount(() => {
             </p>
           </div>
 
-          <!-- Upper right controls (visible when a tag is selected): Permalink + Show / Test Switch -->
+          <!-- Desktop upper right controls (visible when a tag is selected): Permalink + Show / Test Switch -->
           <div
             v-if="selectedTag"
             class="flex items-center gap-2 self-start sm:self-auto"
@@ -532,7 +599,7 @@ onBeforeUnmount(() => {
                 type="button"
                 @click="setViewMode('show')"
                 class="px-3.5 py-1 text-xs font-semibold rounded-md transition-colors cursor-pointer"
-                :class="viewMode === 'show'
+                :class="(isSearchActive || viewMode === 'show')
                   ? 'bg-white dark:bg-gray-900 text-gray-900 dark:text-white shadow-xs'
                   : 'text-gray-500 dark:text-gray-400 hover:text-gray-800 dark:hover:text-gray-200'"
               >
@@ -542,7 +609,7 @@ onBeforeUnmount(() => {
                 type="button"
                 @click="setViewMode('test')"
                 class="px-3.5 py-1 text-xs font-semibold rounded-md transition-colors cursor-pointer"
-                :class="viewMode === 'test'
+                :class="(!isSearchActive && viewMode === 'test')
                   ? 'bg-white dark:bg-gray-900 text-gray-900 dark:text-white shadow-xs'
                   : 'text-gray-500 dark:text-gray-400 hover:text-gray-800 dark:hover:text-gray-200'"
               >
@@ -560,8 +627,65 @@ onBeforeUnmount(() => {
           {{ errorMessage }}
         </div>
 
-        <!-- Tag Picker: no outline/box when a tag is selected -->
-        <div v-if="selectedTag && !isLoadingTags" class="flex items-center gap-2">
+        <!-- Mobile Top Header (Line 1): centered #tag (N) | Show/Test | Permalink -->
+        <div
+          v-if="selectedTag && !isLoadingTags"
+          class="flex sm:hidden items-center justify-center flex-wrap gap-2 px-1"
+        >
+          <button
+            type="button"
+            @click="clearSelectedTag"
+            class="px-2.5 py-1 rounded-xl text-xs font-semibold bg-gray-900 dark:bg-white text-white dark:text-gray-900 border border-gray-900 dark:border-white shadow-xs flex items-center gap-1 cursor-pointer"
+            title="Show all tags"
+          >
+            <span>#{{ selectedTag }}</span>
+            <span v-if="selectedTagObj" class="opacity-70 font-mono text-[11px]">({{ selectedTagObj._count?.flashcards ?? tagCards.length }})</span>
+          </button>
+
+          <span class="text-gray-300 dark:text-gray-700 select-none text-xs">|</span>
+
+          <div
+            class="inline-flex items-center rounded-lg bg-gray-100 dark:bg-gray-800/80 border border-gray-200 dark:border-gray-700/80 p-0.5 gap-0.5"
+          >
+            <button
+              type="button"
+              @click="setViewMode('show')"
+              class="px-2.5 py-0.5 text-xs font-semibold rounded-md transition-colors cursor-pointer"
+              :class="(isSearchActive || viewMode === 'show')
+                ? 'bg-white dark:bg-gray-900 text-gray-900 dark:text-white shadow-xs'
+                : 'text-gray-500 dark:text-gray-400 hover:text-gray-800 dark:hover:text-gray-200'"
+            >
+              Show
+            </button>
+            <button
+              type="button"
+              @click="setViewMode('test')"
+              class="px-2.5 py-0.5 text-xs font-semibold rounded-md transition-colors cursor-pointer"
+              :class="(!isSearchActive && viewMode === 'test')
+                ? 'bg-white dark:bg-gray-900 text-gray-900 dark:text-white shadow-xs'
+                : 'text-gray-500 dark:text-gray-400 hover:text-gray-800 dark:hover:text-gray-200'"
+            >
+              Test
+            </button>
+          </div>
+
+          <span class="text-gray-300 dark:text-gray-700 select-none text-xs">|</span>
+
+          <button
+            type="button"
+            @click="copyPermalink"
+            class="inline-flex items-center gap-1 px-2 py-1 rounded-lg text-xs font-medium text-gray-500 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white hover:bg-gray-100 dark:hover:bg-gray-800/80 transition-colors cursor-pointer"
+            title="Copy permalink to this view"
+          >
+            <svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13.19 8.688a4.5 4.5 0 011.242 7.244l-4.5 4.5a4.5 4.5 0 01-6.364-6.364l1.757-1.757m13.35-.622l1.757-1.757a4.5 4.5 0 00-6.364-6.364l-4.5 4.5a4.5 4.5 0 001.242 7.244" />
+            </svg>
+            <span>{{ permalinkCopied ? 'Copied!' : 'Permalink' }}</span>
+          </button>
+        </div>
+
+        <!-- Desktop Tag Picker: no outline/box when a tag is selected -->
+        <div v-if="selectedTag && !isLoadingTags" class="hidden sm:flex items-center gap-2">
           <button
             type="button"
             @click="clearSelectedTag"
@@ -593,7 +717,8 @@ onBeforeUnmount(() => {
               :key="tag.id"
               type="button"
               @click="selectTag(tag.abbreviation)"
-              class="px-3 py-1.5 rounded-xl text-xs font-semibold border transition-all cursor-pointer flex items-center gap-1.5 bg-gray-50 dark:bg-gray-800/80 text-gray-700 dark:text-gray-200 border-gray-200 dark:border-gray-700 hover:bg-gray-100 dark:hover:bg-gray-800"
+              class="px-3 py-1.5 rounded-xl text-xs font-semibold border transition-all cursor-pointer flex items-center gap-1.5 bg-gray-50 dark:bg-gray-800/80 text-gray-700 dark:text-gray-200 border-gray-200 dark:border-gray-700 hover:bg-gray-100 dark:hover:bg-gray-800 hover:!opacity-100"
+              :style="{ opacity: getTagOpacity(tag._count?.flashcards ?? 0) }"
             >
               <span>#{{ tag.abbreviation }}</span>
               <span class="opacity-70 font-mono text-[11px]">({{ tag._count?.flashcards ?? 0 }})</span>
@@ -602,11 +727,42 @@ onBeforeUnmount(() => {
         </div>
 
         <!-- Phrases List for Selected Tag -->
-        <div v-if="selectedTag" class="space-y-3">
+        <div v-if="selectedTag" class="space-y-2 sm:space-y-3">
+          <!-- Search Bar (immediate filtering within displayed phrases) -->
+          <div v-if="!isLoadingCards && tagCards.length > 0" class="relative">
+            <svg
+              class="w-4 h-4 text-gray-400 absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+            >
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M10.5 18a7.5 7.5 0 100-15 7.5 7.5 0 000 15z" />
+            </svg>
+            <input
+              v-model="searchQuery"
+              type="text"
+              placeholder="Search phrases..."
+              class="w-full pl-9 pr-12 py-1.5 sm:py-2 rounded-xl bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-800 text-xs sm:text-sm text-gray-900 dark:text-white placeholder-gray-400 dark:placeholder-gray-500 focus:outline-hidden focus:border-gray-400 dark:focus:border-gray-600 transition-colors"
+            />
+            <button
+              v-if="isSearchActive"
+              type="button"
+              @click="searchQuery = ''"
+              class="absolute right-1 top-1 bottom-1 px-2.5 flex items-center justify-center rounded-lg bg-gray-100 dark:bg-gray-800 hover:bg-gray-200 dark:hover:bg-gray-700 text-gray-500 dark:text-gray-300 hover:text-gray-900 dark:hover:text-white transition-colors cursor-pointer"
+              title="Clear search"
+              aria-label="Clear search"
+            >
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+              </svg>
+            </button>
+          </div>
+
           <!-- Subtle Language Filter Menu (only shown if >1 languages have cards in this tag) -->
           <div
             v-if="!isLoadingCards && tagLanguages.length > 1"
-            class="flex flex-wrap items-center gap-1.5 px-1"
+            class="flex flex-wrap items-center justify-center sm:justify-start gap-1.5 px-1"
           >
             <button
               v-for="lang in tagLanguages"
@@ -639,110 +795,164 @@ onBeforeUnmount(() => {
             </div>
           </div>
 
-          <!-- Empty Tag -->
+          <!-- Empty Tag / No Search Matches -->
           <div
             v-else-if="filteredTagCards.length === 0"
-            class="p-8 text-center bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-800 rounded-2xl text-sm text-gray-500 dark:text-gray-400"
+            class="p-6 sm:p-8 text-center bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-800 rounded-2xl text-xs sm:text-sm text-gray-500 dark:text-gray-400"
           >
-            No active phrases found for #{{ selectedTag }}.
+            <span v-if="isSearchActive">No phrases matching "{{ searchQuery.trim() }}" in #{{ selectedTag }}.</span>
+            <span v-else>No active phrases found for #{{ selectedTag }}.</span>
           </div>
 
           <!-- Phrase Rows -->
-          <div v-else class="space-y-2">
+          <div v-else class="space-y-1 sm:space-y-2">
             <div
               v-for="(card, index) in filteredTagCards"
               :key="card.id"
-              class="flex items-center gap-1.5"
+              class="space-y-1 sm:space-y-0"
             >
-              <!-- Card Panel with Straight Vertical Language Bar & Dark Language Background -->
-              <div
-                class="flex-1 min-w-0 flex items-stretch overflow-hidden rounded-r-xl rounded-l-none border border-l-0 border-white/10"
-                :class="pulsingCardId === card.id ? 'tag-card-moved-pulse' : ''"
-                :style="{
-                  backgroundColor: `color-mix(in srgb, ${getLanguageColor(card.backLanguage)} 18%, #111827)`
-                }"
-              >
-                <!-- Straight Vertical Language Color Bar -->
+              <div class="flex items-center gap-0.5 sm:gap-1.5">
+                <!-- Card Panel with Straight Vertical Language Bar & Dark Language Background -->
                 <div
-                  class="w-1.5 shrink-0 self-stretch"
-                  :style="{ backgroundColor: getLanguageColor(card.backLanguage) }"
-                />
-
-                <!-- Source (Left) & Target (Right) -->
-                <div class="flex-1 min-w-0 px-3.5 py-2.5 grid grid-cols-1 sm:grid-cols-2 gap-1.5 sm:gap-4 items-center">
-                  <div class="text-sm text-gray-100 font-medium break-words flex items-center gap-1.5">
-                    <span>{{ card.front }}</span>
-                    <span
-                      v-if="movingCardIds[card.id] || savingCardIds[card.id]"
-                      class="w-3 h-3 border-2 border-white/50 border-t-transparent rounded-full animate-spin shrink-0"
-                      title="Saving..."
-                    ></span>
-                  </div>
-
+                  @click="toggleReveal(card.id)"
+                  class="flex-1 min-w-0 flex items-stretch overflow-hidden rounded-r-md sm:rounded-r-xl rounded-l-none border border-l-0 border-white/10"
+                  :class="[
+                    pulsingCardId === card.id ? 'tag-card-moved-pulse' : '',
+                    !isSearchActive && viewMode === 'test' ? 'cursor-pointer' : ''
+                  ]"
+                  :title="!isSearchActive && viewMode === 'test' ? (isCardRevealed(card.id) ? 'Click to hide' : 'Click to reveal') : undefined"
+                  :style="{
+                    backgroundColor: `color-mix(in srgb, ${getLanguageColor(card.backLanguage)} 18%, #111827)`
+                  }"
+                >
+                  <!-- Straight Vertical Language Color Bar -->
                   <div
-                    @click="toggleReveal(card.id)"
-                    class="text-sm text-gray-100 break-words"
-                    :class="viewMode === 'test' ? 'cursor-pointer' : ''"
-                    :title="viewMode === 'test' ? (isCardRevealed(card.id) ? 'Click to hide' : 'Click to reveal') : undefined"
-                  >
-                    <span
-                      v-if="!isCardRevealed(card.id)"
-                      class="inline-block h-4 w-36 sm:w-44 rounded bg-white/15 align-middle select-none"
-                      aria-hidden="true"
-                    />
-                    <span v-else>
-                      {{ stripStars(card.back) }}
-                    </span>
-                    <div
-                      v-if="card.pronunciation && card.pronunciation.trim() && isCardRevealed(card.id)"
-                      class="text-yellow-400 text-xs mt-0.5 font-mono"
-                    >
-                      [{{ card.pronunciation }}]
+                    class="w-1 sm:w-1.5 shrink-0 self-stretch"
+                    :style="{ backgroundColor: getLanguageColor(card.backLanguage) }"
+                  />
+
+                  <!-- Source (Left/Top) & Target (Right/Bottom) -->
+                  <div class="flex-1 min-w-0 px-2 py-1 sm:px-3.5 sm:py-2.5 grid grid-cols-1 sm:grid-cols-2 gap-0 sm:gap-4 items-center">
+                    <div class="text-xs sm:text-sm text-gray-300/75 italic leading-snug break-words flex items-center gap-1.5">
+                      <span><template v-for="(part, pIdx) in getHighlightedParts(card.front)" :key="pIdx"><span v-if="part.match" class="bg-white/20 rounded-[2px]">{{ part.text }}</span><template v-else>{{ part.text }}</template></template></span>
+                      <span
+                        v-if="movingCardIds[card.id] || savingCardIds[card.id]"
+                        class="w-3 h-3 border-2 border-white/50 border-t-transparent rounded-full animate-spin shrink-0 not-italic"
+                        title="Saving..."
+                      ></span>
+                    </div>
+
+                    <div class="text-xs sm:text-sm text-white font-normal leading-snug break-words">
+                      <span
+                        v-if="!isCardRevealed(card.id)"
+                        class="inline-block relative select-none"
+                        aria-hidden="true"
+                      ><span class="invisible">X</span><span class="absolute left-0 top-1/2 -translate-y-1/2 h-3.5 sm:h-4 w-32 sm:w-44 rounded bg-white/15" /></span>
+                      <span v-else><template v-for="(part, pIdx) in getHighlightedParts(stripStars(card.back))" :key="pIdx"><span v-if="part.match" class="bg-white/20 rounded-[2px]">{{ part.text }}</span><template v-else>{{ part.text }}</template></template></span>
+                      <div
+                        v-if="card.pronunciation && card.pronunciation.trim() && isCardRevealed(card.id)"
+                        class="text-yellow-400 text-[11px] sm:text-xs mt-0.5 font-mono"
+                      >[<template v-for="(part, pIdx) in getHighlightedParts(card.pronunciation)" :key="pIdx"><span v-if="part.match" class="bg-white/20 rounded-[2px]">{{ part.text }}</span><template v-else>{{ part.text }}</template></template>]</div>
                     </div>
                   </div>
                 </div>
+
+                <!-- Mobile Vertical "..." Button -->
+                <button
+                  type="button"
+                  @click="toggleMobileMenu(card.id)"
+                  class="sm:hidden shrink-0 w-6 h-7 flex items-center justify-center rounded text-gray-400 hover:text-white active:bg-white/10 transition-colors cursor-pointer"
+                  :class="openMobileMenuCardId === card.id ? 'text-white bg-white/10' : ''"
+                  title="Actions"
+                  aria-label="Row actions"
+                >
+                  <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
+                    <circle cx="12" cy="5" r="1.75" />
+                    <circle cx="12" cy="12" r="1.75" />
+                    <circle cx="12" cy="19" r="1.75" />
+                  </svg>
+                </button>
+
+                <!-- Desktop Reorder Up / Down Solid Triangles -->
+                <div class="hidden sm:flex flex-col items-center justify-center shrink-0">
+                  <button
+                    type="button"
+                    @click="moveCard(index, 'up')"
+                    :disabled="isSearchActive || index === 0 || Boolean(movingCardIds[card.id])"
+                    class="w-7 h-6 flex items-center justify-center rounded-md bg-transparent border-0 text-gray-400 hover:text-white hover:bg-white/10 cursor-pointer disabled:opacity-20 disabled:hover:bg-transparent disabled:cursor-not-allowed transition-colors"
+                    title="Move up"
+                    aria-label="Move card up"
+                  >
+                    <svg class="w-3 h-3" viewBox="0 0 12 10" fill="currentColor">
+                      <polygon points="6,1 11,9 1,9" />
+                    </svg>
+                  </button>
+                  <button
+                    type="button"
+                    @click="moveCard(index, 'down')"
+                    :disabled="isSearchActive || index === filteredTagCards.length - 1 || Boolean(movingCardIds[card.id])"
+                    class="w-7 h-6 flex items-center justify-center rounded-md bg-transparent border-0 text-gray-400 hover:text-white hover:bg-white/10 cursor-pointer disabled:opacity-20 disabled:hover:bg-transparent disabled:cursor-not-allowed transition-colors"
+                    title="Move down"
+                    aria-label="Move card down"
+                  >
+                    <svg class="w-3 h-3" viewBox="0 0 12 10" fill="currentColor">
+                      <polygon points="1,1 11,1 6,9" />
+                    </svg>
+                  </button>
+                </div>
+
+                <!-- Desktop Edit Icon Button (outermost right) -->
+                <button
+                  type="button"
+                  @click="openEditModal(card)"
+                  class="hidden sm:inline-flex shrink-0 p-2 rounded-lg text-gray-400 hover:text-white hover:bg-white/10 transition-colors cursor-pointer"
+                  title="Edit flashcard"
+                  aria-label="Edit flashcard"
+                >
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M15.232 5.232l3.536 3.536m-2.036-5.036a2.5 2.5 0 113.536 3.536L6.5 21.036H3v-3.572L16.732 3.732z" />
+                  </svg>
+                </button>
               </div>
 
-              <!-- Reorder Up / Down Solid Triangles (generous click targets) -->
-              <div class="flex flex-col items-center justify-center shrink-0">
+              <!-- Mobile Inline Action Bar (Move Up / Move Down / Edit) -->
+              <div
+                v-if="openMobileMenuCardId === card.id"
+                class="sm:hidden flex items-center justify-end gap-1.5 px-2 py-1 rounded-md bg-gray-900/90 border border-white/10"
+              >
                 <button
                   type="button"
                   @click="moveCard(index, 'up')"
-                  :disabled="index === 0 || Boolean(movingCardIds[card.id])"
-                  class="w-7 h-6 flex items-center justify-center rounded-md bg-transparent border-0 text-gray-400 hover:text-white hover:bg-white/10 cursor-pointer disabled:opacity-20 disabled:hover:bg-transparent disabled:cursor-not-allowed transition-colors"
-                  title="Move up"
-                  aria-label="Move card up"
+                  :disabled="isSearchActive || index === 0 || Boolean(movingCardIds[card.id])"
+                  class="inline-flex items-center gap-1 px-2.5 py-1 rounded text-[11px] font-semibold text-gray-200 bg-white/5 hover:bg-white/15 disabled:opacity-25 disabled:cursor-not-allowed cursor-pointer"
                 >
-                  <svg class="w-3 h-3" viewBox="0 0 12 10" fill="currentColor">
+                  <svg class="w-2.5 h-2.5" viewBox="0 0 12 10" fill="currentColor">
                     <polygon points="6,1 11,9 1,9" />
                   </svg>
+                  <span>Up</span>
                 </button>
                 <button
                   type="button"
                   @click="moveCard(index, 'down')"
-                  :disabled="index === filteredTagCards.length - 1 || Boolean(movingCardIds[card.id])"
-                  class="w-7 h-6 flex items-center justify-center rounded-md bg-transparent border-0 text-gray-400 hover:text-white hover:bg-white/10 cursor-pointer disabled:opacity-20 disabled:hover:bg-transparent disabled:cursor-not-allowed transition-colors"
-                  title="Move down"
-                  aria-label="Move card down"
+                  :disabled="isSearchActive || index === filteredTagCards.length - 1 || Boolean(movingCardIds[card.id])"
+                  class="inline-flex items-center gap-1 px-2.5 py-1 rounded text-[11px] font-semibold text-gray-200 bg-white/5 hover:bg-white/15 disabled:opacity-25 disabled:cursor-not-allowed cursor-pointer"
                 >
-                  <svg class="w-3 h-3" viewBox="0 0 12 10" fill="currentColor">
+                  <svg class="w-2.5 h-2.5" viewBox="0 0 12 10" fill="currentColor">
                     <polygon points="1,1 11,1 6,9" />
                   </svg>
+                  <span>Down</span>
+                </button>
+                <button
+                  type="button"
+                  @click="openMobileMenuCardId = null; openEditModal(card)"
+                  class="inline-flex items-center gap-1 px-2.5 py-1 rounded text-[11px] font-semibold text-white bg-white/10 hover:bg-white/20 cursor-pointer"
+                >
+                  <svg class="w-3 h-3" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M15.232 5.232l3.536 3.536m-2.036-5.036a2.5 2.5 0 113.536 3.536L6.5 21.036H3v-3.572L16.732 3.732z" />
+                  </svg>
+                  <span>Edit</span>
                 </button>
               </div>
-
-              <!-- Edit Icon Button (outermost right) -->
-              <button
-                type="button"
-                @click="openEditModal(card)"
-                class="shrink-0 p-2 rounded-lg text-gray-400 hover:text-white hover:bg-white/10 transition-colors cursor-pointer"
-                title="Edit flashcard"
-                aria-label="Edit flashcard"
-              >
-                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M15.232 5.232l3.536 3.536m-2.036-5.036a2.5 2.5 0 113.536 3.536L6.5 21.036H3v-3.572L16.732 3.732z" />
-                </svg>
-              </button>
             </div>
           </div>
         </div>

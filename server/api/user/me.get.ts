@@ -19,6 +19,8 @@ export default defineEventHandler(async (event) => {
     sourceLanguage: dbUser?.sourceLanguage ?? 'en',
     showSourceLanguageMaterials: dbUser?.showSourceLanguageMaterials ?? false,
     isCommunity: dbUser?.isCommunity ?? false,
+    switchedToPrivateNotice: dbUser?.switchedToPrivateNotice ?? false,
+    switchedToPrivateModalPending: dbUser?.switchedToPrivateModalPending ?? false,
     targetLanguages: dbUser?.targetLanguages
       ? (typeof dbUser.targetLanguages === 'string' && dbUser.targetLanguages.startsWith('[')
           ? JSON.parse(dbUser.targetLanguages)

@@ -9609,9 +9609,181 @@
       ],
       "totalWords": 317,
       "totalFlashcards": 85
+    },
+    {
+      "date": "2026-11-30",
+      "sections": [
+        {
+          "id": "2026-11-30-sec-1",
+          "day": "2026-11-30",
+          "sectionIndex": 1,
+          "language": "it",
+          "rawText": "Ho molte cose [di;da] fare oggi. Ho fatto una liste per me con cinque elementi. Voglio vedere se [posso;riesco a] scrivere qui [attraversa di;durante il] giorno. Faccio [come asì;così]: non è importante per me se faccio [gli errori;errori], perché la cosa più importante è la fluidità. Però con questo voglio [adjutarre;anche dire] che voglio [parlare sempre;sempre parlare] [le frase;con frasi] che hanno [senze;senso]. Non voglio avere [fear che ho fatto un;paura di fare] errori, e non voglio [parlare senze sempre domandare le;continuamente fare] domande linguistiche, inveche voglio sempre parlare [sul;di] un tema. [Et metto;Metto] il mio timer [sul;su] cinque minuti, quindi devo scrivere qui per cinque minuti e dopo dove [correggiere;correggere] il mio testo.",
+          "bits": [
+            {
+              "type": "text",
+              "text": "Ho molte cose "
+            },
+            {
+              "type": "flashcard",
+              "id": "2026-11-30-sec-1-fc-1",
+              "incorrect": "di",
+              "correct": "da"
+            },
+            {
+              "type": "text",
+              "text": " fare oggi. Ho fatto una liste per me con cinque elementi. Voglio vedere se "
+            },
+            {
+              "type": "flashcard",
+              "id": "2026-11-30-sec-1-fc-2",
+              "incorrect": "posso",
+              "correct": "riesco a"
+            },
+            {
+              "type": "text",
+              "text": " scrivere qui "
+            },
+            {
+              "type": "flashcard",
+              "id": "2026-11-30-sec-1-fc-3",
+              "incorrect": "attraversa di",
+              "correct": "durante il"
+            },
+            {
+              "type": "text",
+              "text": " giorno. Faccio "
+            },
+            {
+              "type": "flashcard",
+              "id": "2026-11-30-sec-1-fc-4",
+              "incorrect": "come asì",
+              "correct": "così"
+            },
+            {
+              "type": "text",
+              "text": ": non è importante per me se faccio "
+            },
+            {
+              "type": "flashcard",
+              "id": "2026-11-30-sec-1-fc-5",
+              "incorrect": "gli errori",
+              "correct": "errori"
+            },
+            {
+              "type": "text",
+              "text": ", perché la cosa più importante è la fluidità. Però con questo voglio "
+            },
+            {
+              "type": "flashcard",
+              "id": "2026-11-30-sec-1-fc-6",
+              "incorrect": "adjutarre",
+              "correct": "anche dire"
+            },
+            {
+              "type": "text",
+              "text": " che voglio "
+            },
+            {
+              "type": "flashcard",
+              "id": "2026-11-30-sec-1-fc-7",
+              "incorrect": "parlare sempre",
+              "correct": "sempre parlare"
+            },
+            {
+              "type": "text",
+              "text": " "
+            },
+            {
+              "type": "flashcard",
+              "id": "2026-11-30-sec-1-fc-8",
+              "incorrect": "le frase",
+              "correct": "con frasi"
+            },
+            {
+              "type": "text",
+              "text": " che hanno "
+            },
+            {
+              "type": "flashcard",
+              "id": "2026-11-30-sec-1-fc-9",
+              "incorrect": "senze",
+              "correct": "senso"
+            },
+            {
+              "type": "text",
+              "text": ". Non voglio avere "
+            },
+            {
+              "type": "flashcard",
+              "id": "2026-11-30-sec-1-fc-10",
+              "incorrect": "fear che ho fatto un",
+              "correct": "paura di fare"
+            },
+            {
+              "type": "text",
+              "text": " errori, e non voglio "
+            },
+            {
+              "type": "flashcard",
+              "id": "2026-11-30-sec-1-fc-11",
+              "incorrect": "parlare senze sempre domandare le",
+              "correct": "continuamente fare"
+            },
+            {
+              "type": "text",
+              "text": " domande linguistiche, inveche voglio sempre parlare "
+            },
+            {
+              "type": "flashcard",
+              "id": "2026-11-30-sec-1-fc-12",
+              "incorrect": "sul",
+              "correct": "di"
+            },
+            {
+              "type": "text",
+              "text": " un tema. "
+            },
+            {
+              "type": "flashcard",
+              "id": "2026-11-30-sec-1-fc-13",
+              "incorrect": "Et metto",
+              "correct": "Metto"
+            },
+            {
+              "type": "text",
+              "text": " il mio timer "
+            },
+            {
+              "type": "flashcard",
+              "id": "2026-11-30-sec-1-fc-14",
+              "incorrect": "sul",
+              "correct": "su"
+            },
+            {
+              "type": "text",
+              "text": " cinque minuti, quindi devo scrivere qui per cinque minuti e dopo dove "
+            },
+            {
+              "type": "flashcard",
+              "id": "2026-11-30-sec-1-fc-15",
+              "incorrect": "correggiere",
+              "correct": "correggere"
+            },
+            {
+              "type": "text",
+              "text": " il mio testo."
+            }
+          ],
+          "flashcardsCount": 15,
+          "wordCount": 100
+        }
+      ],
+      "totalWords": 100,
+      "totalFlashcards": 15
     }
   ],
-  "totalSections": 49,
-  "totalWords": 5480,
-  "totalFlashcards": 874
+  "totalSections": 50,
+  "totalWords": 5580,
+  "totalFlashcards": 889
 }

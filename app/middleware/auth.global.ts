@@ -93,12 +93,14 @@ export default defineNuxtRouteMiddleware(async (to) => {
       .replace(/^\/flashcards+(\/|\?|$)/, '/flashcards$1')
       .replace(/^\/flashcard(\/|\?|$)/, '/flashcards$1')
       .replace(/^\/user(\/|\?|$)/, '/profile$1')
-    if (isUserAdmin) {
-      return navigateTo(targetUrl, { replace: true })
-    } else {
-      const targetBase = targetUrl.split('?')[0] || ''
-      if (isPathAllowedForMember(targetBase)) {
+    if (targetUrl && targetUrl !== to.fullPath && targetUrl !== to.path) {
+      if (isUserAdmin) {
         return navigateTo(targetUrl, { replace: true })
+      } else {
+        const targetBase = targetUrl.split('?')[0] || ''
+        if (isPathAllowedForMember(targetBase)) {
+          return navigateTo(targetUrl, { replace: true })
+        }
       }
     }
   }

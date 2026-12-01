@@ -33,6 +33,11 @@ export default defineEventHandler(async (event) => {
   }
   if (body.isCommunity !== undefined) {
     dataToUpdate.isCommunity = Boolean(body.isCommunity)
+    dataToUpdate.switchedToPrivateNotice = false
+    dataToUpdate.switchedToPrivateModalPending = false
+  }
+  if (body.dismissSwitchedToPrivateModal === true) {
+    dataToUpdate.switchedToPrivateModalPending = false
   }
 
   if (body.targetLanguages !== undefined) {
@@ -64,6 +69,8 @@ export default defineEventHandler(async (event) => {
       sourceLanguage: updatedUser.sourceLanguage,
       showSourceLanguageMaterials: updatedUser.showSourceLanguageMaterials,
       isCommunity: updatedUser.isCommunity,
+      switchedToPrivateNotice: updatedUser.switchedToPrivateNotice,
+      switchedToPrivateModalPending: updatedUser.switchedToPrivateModalPending,
       targetLanguages: updatedUser.targetLanguages ? JSON.parse(updatedUser.targetLanguages) : []
     }
   }

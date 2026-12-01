@@ -476,33 +476,72 @@ function getLanguageTextColor(langCode: string): string {
   return languageTextColors[code] || 'text-[#333388] dark:text-blue-400'
 }
 
-// Dropdown options showing: "Wed Sep 23 --> FR --> (2 unlearned)"
+const languageHexColors: Record<string, string> = {
+  fr: '#333388',
+  es: '#be185d',
+  it: '#194d19',
+  nl: '#d97706',
+  pl: '#b8b8b8',
+  de: '#7e4402',
+  ru: '#3f3f46',
+  is: '#06b6d4',
+  da: '#ff1493',
+  en: '#9333ea',
+  el: '#0d9488'
+}
+
+const languageBrightColors: Record<string, string> = {
+  fr: '#6366f1',
+  es: '#f43f5e',
+  it: '#22c55e',
+  nl: '#f59e0b',
+  pl: '#d4d4d8',
+  de: '#f97316',
+  ru: '#a1a1aa',
+  is: '#22d3ee',
+  da: '#f472b6',
+  en: '#a855f7',
+  el: '#14b8a6'
+}
+
+function getLanguageHexColor(langCode: string): string {
+  const code = (langCode || 'fr').toLowerCase()
+  return languageHexColors[code] || '#333388'
+}
+
+function getLanguageBrightColor(langCode: string): string {
+  const code = (langCode || 'fr').toLowerCase()
+  return languageBrightColors[code] || '#6366f1'
+}
+
+// Dropdown options showing: "Wed Sep 23 --> FR --> 5 of 20 completed"
 const sectionSelectItems = computed(() => {
   return queue.value.map(sec => {
     const learned = sec.learnedFlashcardIds?.length ?? (sec.isLearned ? sec.flashcardsCount : 0)
     const total = sec.flashcardsCount
     const unlearned = Math.max(0, total - learned)
+    const percent = total > 0 ? Math.round((learned / total) * 100) : 0
     const lang = (sec.language || 'fr').toUpperCase()
     const langColorClass = getLanguageTextColor(sec.language)
+    const langHexColor = getLanguageHexColor(sec.language)
+    const langBrightColor = getLanguageBrightColor(sec.language)
     const dateFormatted = formatDropdownDate(sec.day)
-    const isAllLearned = unlearned === 0
-    let statusText: string
-    if (total === 0) {
-      statusText = '(no flashcards)'
-    } else if (isAllLearned) {
-      statusText = `(${total} learned)`
-    } else {
-      statusText = `(${unlearned} unlearned)`
-    }
+    const isAllLearned = total > 0 && unlearned === 0
+    const statusText = total === 0
+      ? '(no flashcards)'
+      : `${learned} of ${total} completed`
     return {
       id: sec.id,
       isLearned: sec.isLearned,
       dateFormatted,
       lang,
       langColorClass,
+      langHexColor,
+      langBrightColor,
       learned,
       total,
       unlearned,
+      percent,
       isAllLearned,
       statusText,
       label: `${dateFormatted} → ${lang} → ${statusText}`,
@@ -763,39 +802,105 @@ onMounted(() => {
               item: 'p-0.5 data-[highlighted]:bg-gray-100 dark:data-[highlighted]:bg-gray-800/80 data-[state=checked]:ring-1 data-[state=checked]:ring-gray-400/60 dark:data-[state=checked]:ring-white/40',
               itemTrailing: 'hidden'
             }"
-            class="w-full sm:w-96 text-xs font-bold"
+            class="w-full sm:w-[27rem] text-xs font-bold"
           >
             <template #default>
               <span
                 v-if="currentSectionSelectItem"
-                class="flex items-center gap-1.5 truncate"
+                class="flex items-center justify-between gap-2 w-full min-w-0 pr-1"
                 :class="currentSectionSelectItem.langColorClass"
               >
-                <span class="font-medium">{{ currentSectionSelectItem.dateFormatted }}</span>
-                <ArrowRightIcon class="w-3.5 h-3.5 opacity-70 shrink-0" />
-                <span class="font-bold">{{ currentSectionSelectItem.lang }}</span>
-                <ArrowRightIcon class="w-3.5 h-3.5 opacity-70 shrink-0" />
-                <span class="font-bold transition-all">
-                  {{ currentSectionSelectItem.statusText }}
+                <span class="flex items-center gap-1.5 truncate">
+                  <span class="font-medium">{{ currentSectionSelectItem.dateFormatted }}</span>
+                  <ArrowRightIcon class="w-3.5 h-3.5 opacity-70 shrink-0" />
+                  <span class="font-bold">{{ currentSectionSelectItem.lang }}</span>
+                </span>
+                <span
+                  v-if="currentSectionSelectItem.total === 0"
+                  class="text-[11px] font-medium text-gray-500 dark:text-gray-400 shrink-0"
+                >
+                  (no flashcards)
+                </span>
+                <span
+                  v-else-if="currentSectionSelectItem.isAllLearned"
+                  class="inline-flex items-center justify-center gap-1 px-2.5 h-5 min-w-[8.5rem] rounded-full font-black text-[10px] font-mono shrink-0 shadow-xs border border-white/20"
+                  :style="{ backgroundColor: currentSectionSelectItem.langHexColor }"
+                >
+                  <span class="text-white drop-shadow-xs">{{ currentSectionSelectItem.learned }} of {{ currentSectionSelectItem.total }} completed</span>
+                  <svg class="w-3 h-3 text-white shrink-0 drop-shadow-xs" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2" />
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M8 12l2.5 2.5 5.5-5.5" />
+                  </svg>
+                </span>
+                <span
+                  v-else
+                  class="relative inline-flex items-center justify-center px-2.5 h-5 min-w-[8.5rem] bg-gray-200 dark:bg-gray-800 rounded-full overflow-hidden border border-gray-300/70 dark:border-gray-700/70 shrink-0"
+                >
+                  <span
+                    class="absolute inset-y-0 left-0 rounded-full transition-all duration-300 ease-out"
+                    :style="{
+                      width: `${currentSectionSelectItem.percent}%`,
+                      backgroundColor: `color-mix(in srgb, ${currentSectionSelectItem.langBrightColor} 35%, transparent)`
+                    }"
+                  ></span>
+                  <span
+                    class="relative z-10 text-[10px] font-mono font-bold drop-shadow-xs pointer-events-none"
+                    :class="currentSectionSelectItem.learned === 0 ? 'text-gray-700 dark:text-white' : 'text-yellow-600 dark:text-yellow-400'"
+                  >
+                    {{ currentSectionSelectItem.learned }} of {{ currentSectionSelectItem.total }} completed
+                  </span>
                 </span>
               </span>
             </template>
             <template #item-label="{ item }">
               <span
-                class="flex items-center gap-1.5 w-full px-2 py-1.5 -mx-1 rounded-md transition-colors"
+                class="flex items-center justify-between gap-2 w-full px-2 py-1.5 -mx-1 rounded-md transition-colors"
                 :class="[
                   item.langColorClass,
                   selectedFilter === 'all' && item.isAllLearned && item.total > 0
-                    ? 'opacity-45 bg-gray-200/60 dark:bg-black/35'
+                    ? 'opacity-60 bg-gray-200/60 dark:bg-black/35'
                     : ''
                 ]"
               >
-                <span class="font-medium">{{ item.dateFormatted }}</span>
-                <ArrowRightIcon class="w-3.5 h-3.5 opacity-70 shrink-0" />
-                <span class="font-bold">{{ item.lang }}</span>
-                <ArrowRightIcon class="w-3.5 h-3.5 opacity-70 shrink-0" />
-                <span class="text-[11px] font-bold transition-all">
-                  {{ item.statusText }}
+                <span class="flex items-center gap-1.5 truncate">
+                  <span class="font-medium">{{ item.dateFormatted }}</span>
+                  <ArrowRightIcon class="w-3.5 h-3.5 opacity-70 shrink-0" />
+                  <span class="font-bold">{{ item.lang }}</span>
+                </span>
+                <span
+                  v-if="item.total === 0"
+                  class="text-[11px] font-medium text-gray-500 dark:text-gray-400 shrink-0"
+                >
+                  (no flashcards)
+                </span>
+                <span
+                  v-else-if="item.isAllLearned"
+                  class="inline-flex items-center justify-center gap-1 px-2.5 h-5 min-w-[8.5rem] rounded-full font-black text-[10px] font-mono shrink-0 shadow-xs border border-white/20"
+                  :style="{ backgroundColor: item.langHexColor }"
+                >
+                  <span class="text-white drop-shadow-xs">{{ item.learned }} of {{ item.total }} completed</span>
+                  <svg class="w-3 h-3 text-white shrink-0 drop-shadow-xs" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2" />
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M8 12l2.5 2.5 5.5-5.5" />
+                  </svg>
+                </span>
+                <span
+                  v-else
+                  class="relative inline-flex items-center justify-center px-2.5 h-5 min-w-[8.5rem] bg-gray-200 dark:bg-gray-800 rounded-full overflow-hidden border border-gray-300/70 dark:border-gray-700/70 shrink-0"
+                >
+                  <span
+                    class="absolute inset-y-0 left-0 rounded-full transition-all duration-300 ease-out"
+                    :style="{
+                      width: `${item.percent}%`,
+                      backgroundColor: `color-mix(in srgb, ${item.langBrightColor} 35%, transparent)`
+                    }"
+                  ></span>
+                  <span
+                    class="relative z-10 text-[10px] font-mono font-bold drop-shadow-xs pointer-events-none"
+                    :class="item.learned === 0 ? 'text-gray-700 dark:text-white' : 'text-yellow-600 dark:text-yellow-400'"
+                  >
+                    {{ item.learned }} of {{ item.total }} completed
+                  </span>
                 </span>
               </span>
             </template>

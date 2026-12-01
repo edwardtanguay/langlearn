@@ -8,154 +8,86 @@
 		
 		
 - %%language-learning-activities
-		
+	
 	
 
  
  
 - %%langlearn
-	- x langlearn002
+	- x changes001
 		----------------------------------
-		## Flashcards 
+		## import page
 		
-		- x change "Browse" to "Manage"
-		- x on manage mode
-			- reduce the list to extreme minimum: left: source langage, right: target language (that's all)
-				- the goal is to fit as many flashcards on a page vertically as possible
-				- on far right just one edit button, which basically brings up what one sees when one flips a flashcard, so the user can change anything from rank (bar) to tags to editing the fields, etc.
-				- make it look technical here, with courier font since this a "manage" site
+		- x put the tag buttons right-aligned
+		- x make the "unselected" look of "14 to import" so it look slike "4 #class"
+		- x on the tag buttons, change from "4 # class" to "4 #class"
 		
-		## Correction Journal
+		## tags page
 		
-		- x in CTRL-Click modal, allow entering any decimal number, e.g. 4.92929
-		- x change he dropdown items, and what is in the dropdown before clicked from "background language color" to "text language color"
+		- when searching
+			- x display in the results automatically in "show" mode 
+			- x highlight words that are found with a subtle background color just enough so the user can see where the text was found in each item
+				- make sure there is not abnormal space between letters 			
+			- x resetting the search brings the user back to the state where they were when they searched, e.g. in test mode with certain items open, others not, etc.
+			- x on the right inside the search box
+				- x remove the little number 
+				- x put the "x" is in an area with a subtle background which makes the area there larger for clicking
+		- x swap the color/italics styles of source and target phrases
+		- x test mode
+			- allow clicking anywhere on the flashcard to toggle it
+		- x mobile
+			- restructure the top header
+				- first line centered with three items: #class (59)  |  Show/Text  |  Permalink
+				- second line: search (fine as is)
+				- third line: centered language buttons
+		- x when showing all tags
+			- the higher the number, the lower the opacity
+				- but all are visible
+				- none are too bright				
 		
-		## Verb pages
+		## profile page
 		
-		- x when hovering over the darker lines, there is a change in color between the left tense name and the "I" column, please make it all one color like the lighter rows
-		- x think of something other than the blur to cover up the meaning of the word in English
-			- the blur is hard to look at
-			- and make the toggle quick, no slow fading
-		- x if e.g. on Passato Prossimo, the word is so long that is splits on two lines, e.g. "abbiamo trovato", then make the cell larger so it fits in the cell
-			- you already to do this in e.g. "about to do (stare per)"
-		- x CTRL-Enter
-			- should show the words for one second and then go back to blank
-			- should not show the cell the cursor is currently in
+		- x figure out why there are two users "Edward"/"Edward" and two users "Hanner"/"HANNER" and delete the one that should not be there (but ask first, in no case should you delete "Edward" with 1000+ points)
 		
-		## Pronunciation page
+		## verbs page
 		
-		- x please make the French button the same style as the other buttons: not solid background but dark background with neon text and outline
-		- x when clicking on the buttons, the number is replaced with a text that has a different size than the number, e.g. sometimes the number is 1,2,3 digits
-			- instead: replace it with the same "ghost loading graphic" that is the same length as the number digits so that while loading, the buttons don't resize horizontally
-		- x put all buttons on one row
-			- under the buttons put the all/new/unlearned switch
+		- x one desktop in mobile view, allow CTRL-(rightarrow) and CTRL-(leftarrow) move the pronouns right and life (as swipe on mobile)
+		- x on mobile
+			- when searching there are now little lights under e.g. "IO": change these lights so:
+				- they are all the same size (round dots), even the current one
+				- the color of where the found items are is bright green (Italian)
+				- the current one has a tiny are under it pointing up (or if too small to make an arrow, a think line)
+		----------------------------------
+	- x changes002
+		----------------------------------
+		## tags page
+		
+		- x in testing mode
+			- mobile
+				- when toggling card, it moves up and down 1px, please keep it still
+		- x when showing all tags
+			- make the range of highlighting a bit brighter so that the highest numbers are a bit brighter and the lowest numbers a bit dimmer
 			
-		## Tags page
+		## verbs page
 		
-		- x remove completely the extra line "#class 32 phrases"
-		- x make the menu such that when a choice is clicked, that is all you see, please a subtle icon to go back to the menu where all are shown again
-		- x if there is a pronunciation, then show it under the text in yellow and []
-		- x replace the accordion-looking up/down arrow with solid up/down areas that are place to the right OUTSIDE the panel and without buttons, just the arrows to click, stacked on top of each other
-		- x change the curvy color on the left side to a bar of the language color
-			- the bar is bright language color, the background is dark language color
-		- x in text mode
-			- change it from blur to something else like just a light opacity bar, since the blur is hard to look at after awhile
-			- change on toggle, make it quick, no long fade, etc.
-		- x remove "Click the blurred side to reveal or hide "
-		- x where "#class 32 phrases" was, put a subtle menu of all languages that have cards
-			- clicking a language shows only those
-			- clicking the language again shows all
-			- if there is only one language, don't show it at all of course
-			
-		## Italian verbs page
-		
-		- when showing verbs for buttons Regular 1, Regular 2, Regular 3
-			- always list in this order -are, -ere, -ire
+		- x after searching, the little arrow under the dots is behind where it is pointing
+			- the user sees the pointer on "noi" and clicks CTRL->, he ends up on "tu" for instance
+			- so make sure after a search, you rest where the arrow THINKS it is, i.e. where the arrow is actually pointing
 		----------------------------------
-	- x langlearn003
+	- x changes003
 		----------------------------------
-		## Flashcards
+		## verbs page
 		
-		- on manage page
-			- x clicking edit should automatically go into the "edit" mode as if when looking at the back, the user had clicked "edit"
-				- then save goes back to the manage page
-			-x  when showing the edit form, under that only show
-				- rank bar
-				- [Park] [Delete]
-				- all the tags
-			- x at top remove everything on the line above the card except the "X" button on the top right
-			- x delete the whole bottom line "Delete flashcard" on left and "close" on right
-			- x both the "cancel" and the top-right "X" go back to the manage page
-			- x make the left side bar the dark langauge color, and the background color of the row the dark language color
-		- x add a dropdown option to the right dropdown: "All"
-			- so if "All langauges" is listed left and "All" right, then absolutely all flashcards are available
-		- x don't show the stars in the text on the right
-		- x also show all the text for each side
-		- x change the "[edit]" to an edit icon and put it outside the cell to the right
-		- x when searching, highlight the found text
-				
-		## Correction Journal
-		
-		- x change "Unlearned" in menu switch to white
-		- x remove the stats button for now
-		- x in the dropdown
-			- x change the Spanish color from pink to the standard red
-	
-		## Verb pages
-		
-		- x make the blank area next to the infinite a bit dimmer
-		- x on search now, the verb cells show words run together without spaces, e.g. "abbiamoavuto", make sure spaces are shown even when searching
-
-		## Tags page
-		
-		- x for the arrows on the right to move the items up and down, give them more "space to click" so they are easier to click
-		- x you can take the "<" out from the left side of the selected tag
-		- x also remove the outline at top
-		- x when a tag is selected, keep the subtitle above under "Tags"
-		- x also put an edit button on the side that works exactly like the edit button in "Flashcard Manage" so that users here can edit the flashcards, e.g. change tags, edit any mistakes in the text, etc.
-		- x don't show the stars in the right column
-		- x if there is a pronunciation note, don't show that as a dimmed bar when hiding the text, only show the bar for the text
-			- but when flipped, of course show the pronunciation note
-		- x save selection as in localstorage
-		- x also, reflect the state of the selectiosn (tag and language) in the URL so we can permalink here
-		- add a link icon and "permalink" in upper right to copy the permalink here
-		
+		- mobile
+			- when giving a visual cue when swiping on mobile or CTRL-> on desktop
+				- it flickers because it gets wider and a horizontal scrollbar blinks in 
+				- so change the visual cue so there is no movement
 		----------------------------------
-		
-	- x langlearn004
+	- x changes004
 		----------------------------------
-		## flashcard page
+		## verbs page
 		
-		- x manage section
-			- if user has selected a tag group that only has one item, and then edits that card removing it from the tag group, then reload the page and go to another tag group since that tag group no longer exists
-			- when searching and showing resolves with highlight, make the highlight such that it does not create any false spacing between the letters, just highlight the letters in the word and keep all the letters with normal spacing
-		- x put manage/learn in localstorage
-		
-		## Tags page
-		
-		- x when user clicks on a language at the top, the screen redraws
-			- just switch the language as before
-		- x the same happens when clicking on a tag
-		- x after moving the item up or down with the arrow keys, give that item a slight pulse to show the user which one was moved
-		- x if user edits flashcard and removes it from a tag group that then no longer has any items, then refresh the page back to the menu NOT showing that tag group anymore since it no longer exists
-		- x in test mode
-			- regardless of how long the text is, when hidden, show only one bar, then when expanded show the hold text, but toggling again, show only one dim bar
+		- mobile
+			- when giving a visual cue when swiping on mobile or CTRL-> on desktop
+				- everything works except: when CTRL-> circles around to "IO" then the "Imperativo" row becomes a couple pixels shorter in height; make it the same so that when the user circles through with swipe or CTRL->, the "Imperativo" row stays the same size
 		----------------------------------
-		
-		
-	- x langlearn005
-		----------------------------------
-		## flashcards
-		
-		- x manage
-			- when editing a flashcard, if the user clicks a tag button, do not immediately save the card
-				- wait until the user clicks save
-				- if the user clicks "X" or "clear", then the tag should not be changed
-		
-		## tags
-		
-		- x list in menu alphabetically
-		- x if user created a new tag, when they go back to the menu, make sure that new tag is displayed
-		
-		----------------------------------
-		

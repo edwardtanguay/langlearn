@@ -232,7 +232,7 @@
 		- pensando, pensato
 	- conoscere (irregular) = to know (a person), to meet
 		- conosco, conosci, conosce, conosciamo, conoscete, conoscono
-		- conoscevo, conoscevi, conosceva, conoscevamo, conoscevavate, conoscevano
+		- conoscevo, conoscevi, conosceva, conoscevamo, conoscevate, conoscevano
 		- ho conosciuto, hai conosciuto, ha conosciuto, abbiamo conosciuto, avete conosciuto, hanno conosciuto
 		- conobbi, conoscesti, conobbe, conoscemmo, conosceste, conobbero
 		- conoscerò, conoscerai, conoscerà, conosceremo, conoscerete, conosceranno
@@ -813,3 +813,58 @@
 		- ricevessi, ricevessi, ricevesse, ricevessimo, riceveste, ricevessero
 		- *, ricevi, riceva, riceviamo, ricevete, ricevano
 		- ricevendo, ricevuto
+	- pilotare (regular) = to pilot, to steer
+		- piloto, piloti, pilota, pilotiamo, pilotate, pilotano
+		- pilotavo, pilotavi, pilotava, pilotavamo, pilotavate, pilotavano
+		- ho pilotato, hai pilotato, ha pilotato, abbiamo pilotato, avete pilotato, hanno pilotato
+		- pilotai, pilotasti, pilotò, pilotammo, pilotaste, pilotarono
+		- piloterò, piloterai, piloterà, piloteremo, piloterete, piloteranno
+		- piloterei, piloteresti, piloterebbe, piloteremmo, pilotereste, piloterebbero
+		- piloti, piloti, piloti, pilotiamo, pilotiate, pilotino
+		- pilotassi, pilotassi, pilotasse, pilotassimo, pilotaste, pilotassero
+		- *, pilota, piloti, pilotiamo, pilotate, pilotino
+		- pilotando, pilotato
+	- provenire (irregular) = to come from, to originate from
+		- provengo, provieni, proviene, proveniamo, provenite, provengono
+		- provenivo, provenivi, proveniva, provenivamo, provenivate, provenivano
+		- sono provenuto, sei provenuto, è provenuto, siamo provenuti, siete provenuti, sono provenuti
+		- provenni, provenisti, provenne, provenimmo, proveniste, provennero
+		- proverrò, proverrai, proverrà, proverremo, proverrete, proverranno
+		- proverrei, proverresti, proverrebbe, proverremmo, proverreste, proverebbero
+		- provenga, provenga, provenga, proveniamo, proveniate, provengano
+		- provenissi, provenissi, provenisse, provenissimo, proveniste, provenissero
+		- *, provieni, provenga, proveniamo, provenite, provengano
+		- provenendo, provenuto
+	- camminare (regular) = to walk
+		- cammino, cammini, cammina, camminiamo, camminate, camminano
+		- camminavo, camminavi, camminava, camminavamo, camminavate, camminavano
+		- ho camminato, hai camminato, ha camminato, abbiamo camminato, avete camminato, hanno camminato
+		- camminai, camminasti, camminò, camminammo, camminaste, camminarono
+		- camminerò, camminerai, camminerà, cammineremo, camminerete, cammineranno
+		- camminerei, cammineresti, camminerebbe, cammineremmo, camminereste, camminerebbero
+		- cammini, cammini, cammini, camminiamo, camminiate, camminino
+		- camminassi, camminassi, camminasse, camminassimo, camminaste, camminassero
+		- *, cammina, cammini, camminiamo, camminate, camminino
+		- camminando, camminato
+	- creare (regular) = to create
+		- creo, crei, crea, creiamo, create, creano
+		- creavo, creavi, creava, creavamo, creavate, creavano
+		- ho creato, hai creato, ha creato, abbiamo creato, avete creato, hanno creato
+		- creai, creasti, creò, creammo, creaste, crearono
+		- creerò, creerai, creerà, creeremo, creerete, creeranno
+		- creerei, creeresti, creerebbe, creeremmo, creereste, creerebbero
+		- crei, crei, crei, creiamo, creiate, creino
+		- creassi, creassi, creasse, creassimo, creaste, creassero
+		- *, crea, crei, creiamo, create, creino
+		- creando, creato
+	- apportare (regular) = to bring, to contribute, to make (changes)
+		- apporto, apporti, apporta, apportiamo, apportate, apportano
+		- apportavo, apportavi, apportava, apportavamo, apportavate, apportavano
+		- ho apportato, hai apportato, ha apportato, abbiamo apportato, avete apportato, hanno apportato
+		- apportai, apportasti, apportò, apportammo, apportaste, apportarono
+		- apporterò, apporterai, apporterà, apporteremo, apporterete, apporteranno
+		- apporterei, apporteresti, apporterebbe, apporteremmo, apportereste, apporterebbero
+		- apporti, apporti, apporti, apportiamo, apportiate, apportino
+		- apportassi, apportassi, apportasse, apportassimo, apportaste, apportassero
+		- *, apporta, apporti, apportiamo, apportate, apportino
+		- apportando, apportato
