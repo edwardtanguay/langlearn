@@ -3786,7 +3786,7 @@ onUnmounted(() => {
                   <!-- Defective Form ('-') Displays 'n/a' in light grey -->
                   <span
                     v-if="(((currentRandomTarget.verb as any)[tense.key] || [])[p.idx]) === '-'"
-                    class="block py-1 text-xs font-mono select-none text-gray-400/60 dark:text-gray-600"
+                    class="inline-flex items-center justify-center w-full h-[26px] py-0.5 leading-tight border border-transparent align-middle text-xs font-mono select-none text-gray-400/60 dark:text-gray-600"
                   >
                     n/a
                   </span>
@@ -4432,7 +4432,8 @@ onUnmounted(() => {
                     <!-- Defective/Unavailable Form ('-' or '*') Displays 'n/a' in low opacity in all modes -->
                     <span
                       v-else-if="tense.forms[p.idx] === '-' || tense.forms[p.idx] === '*'"
-                      class="block py-1 text-xs font-mono select-none text-gray-400 dark:text-gray-500 opacity-35"
+                      class="inline-flex items-center justify-center w-full leading-tight border border-transparent text-xs font-mono select-none text-gray-400 dark:text-gray-500 opacity-35"
+                      :class="(isTestMode && !isSearching) ? 'h-[26px] py-0.5 align-middle' : 'min-h-[28px] px-1.5 py-1 sm:px-2 sm:py-1.5'"
                     >
                       n/a
                     </span>

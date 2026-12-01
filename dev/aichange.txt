@@ -58,7 +58,7 @@
 				- the color of where the found items are is bright green (Italian)
 				- the current one has a tiny are under it pointing up (or if too small to make an arrow, a think line)
 		----------------------------------
-	- ,, changes002
+	- x changes002
 		----------------------------------
 		## tags page
 		
@@ -73,4 +73,21 @@
 		- x after searching, the little arrow under the dots is behind where it is pointing
 			- the user sees the pointer on "noi" and clicks CTRL->, he ends up on "tu" for instance
 			- so make sure after a search, you rest where the arrow THINKS it is, i.e. where the arrow is actually pointing
+		----------------------------------
+	- x changes003
+		----------------------------------
+		## verbs page
+		
+		- mobile
+			- when giving a visual cue when swiping on mobile or CTRL-> on desktop
+				- it flickers because it gets wider and a horizontal scrollbar blinks in 
+				- so change the visual cue so there is no movement
+		----------------------------------
+	- x changes004
+		----------------------------------
+		## verbs page
+		
+		- mobile
+			- when giving a visual cue when swiping on mobile or CTRL-> on desktop
+				- everything works except: when CTRL-> circles around to "IO" then the "Imperativo" row becomes a couple pixels shorter in height; make it the same so that when the user circles through with swipe or CTRL->, the "Imperativo" row stays the same size
 		----------------------------------
