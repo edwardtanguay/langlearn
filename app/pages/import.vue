@@ -499,8 +499,8 @@ onBeforeUnmount(() => {
                 @click="selectedImportFilter = 'all'"
                 class="px-3.5 py-1.5 rounded-xl text-xs font-bold transition-all cursor-pointer border"
                 :class="selectedImportFilter === 'all'
-                  ? 'bg-gray-200/90 dark:bg-gray-800 text-gray-700 dark:text-gray-300 border-gray-400 dark:border-gray-600 shadow-md ring-2 ring-gray-400/30'
-                  : 'bg-gray-100 dark:bg-gray-900/60 text-gray-400 dark:text-gray-500 border-gray-200 dark:border-gray-800 hover:text-gray-600 dark:hover:text-gray-300'"
+                  ? 'bg-gray-200/90 dark:bg-gray-800 text-gray-900 dark:text-white border-gray-500 dark:border-gray-400 shadow-md ring-2 ring-gray-400/30'
+                  : 'bg-gray-100 dark:bg-gray-900/60 text-gray-600 dark:text-gray-300 border-gray-200 dark:border-gray-700 hover:text-gray-900 dark:hover:text-white'"
               >
                 {{ previewResult.willImport.length }} to import
               </button>
@@ -524,19 +524,6 @@ onBeforeUnmount(() => {
                 {{ count }} {{ lang.toUpperCase() }}
               </button>
               <button
-                v-for="item in tagBreakdown"
-                :key="'tag-' + item.key"
-                type="button"
-                @click="selectedImportFilter = 'tag:' + item.key"
-                class="px-3.5 py-1.5 rounded-xl text-xs font-bold transition-all cursor-pointer border inline-flex items-center gap-1"
-                :class="selectedImportFilter === 'tag:' + item.key
-                  ? 'bg-gray-200/90 dark:bg-gray-800 text-gray-900 dark:text-white border-gray-500 dark:border-gray-400 shadow-md ring-2 ring-gray-400/30'
-                  : 'bg-gray-100 dark:bg-gray-900/60 text-gray-600 dark:text-gray-300 border-gray-200 dark:border-gray-700 hover:text-gray-900 dark:hover:text-white'"
-              >
-                <span>{{ item.count }}</span>
-                <span class="opacity-60">#</span><span>{{ item.tag }}</span>
-              </button>
-              <button
                 v-if="previewResult.willNotImport.length > 0"
                 type="button"
                 @click="selectedImportFilter = 'skip'"
@@ -547,6 +534,21 @@ onBeforeUnmount(() => {
               >
                 {{ previewResult.willNotImport.length }} to skip
               </button>
+              <div v-if="tagBreakdown.length > 0" class="ml-auto flex flex-wrap items-center justify-end gap-2">
+                <button
+                  v-for="item in tagBreakdown"
+                  :key="'tag-' + item.key"
+                  type="button"
+                  @click="selectedImportFilter = 'tag:' + item.key"
+                  class="px-3.5 py-1.5 rounded-xl text-xs font-bold transition-all cursor-pointer border inline-flex items-center gap-1"
+                  :class="selectedImportFilter === 'tag:' + item.key
+                    ? 'bg-gray-200/90 dark:bg-gray-800 text-gray-900 dark:text-white border-gray-500 dark:border-gray-400 shadow-md ring-2 ring-gray-400/30'
+                    : 'bg-gray-100 dark:bg-gray-900/60 text-gray-600 dark:text-gray-300 border-gray-200 dark:border-gray-700 hover:text-gray-900 dark:hover:text-white'"
+                >
+                  <span>{{ item.count }}</span>
+                  <span><span class="opacity-60">#</span>{{ item.tag }}</span>
+                </button>
+              </div>
             </div>
 
             <!-- (3) Cards that WILL NOT be imported -->

@@ -14,49 +14,64 @@
  
  
 - %%langlearn
-	- .. changes001
+	- x changes001
 		----------------------------------
 		## import page
 		
-		- put the tag buttons right-aligned
-		- make the "unselected" look of "14 to import" so it look slike "4 #class"
-		- on the tag buttons, change from "4 # class" to "4 #class"
+		- x put the tag buttons right-aligned
+		- x make the "unselected" look of "14 to import" so it look slike "4 #class"
+		- x on the tag buttons, change from "4 # class" to "4 #class"
 		
 		## tags page
 		
 		- when searching
-			- display in the results automatically in "show" mode 
-			- highlight words that are found with a subtle background color just enough so the user can see where the text was found in each item
+			- x display in the results automatically in "show" mode 
+			- x highlight words that are found with a subtle background color just enough so the user can see where the text was found in each item
 				- make sure there is not abnormal space between letters 			
-			- resetting the search brings the user back to the state where they were when they searched, e.g. in test mode with certain items open, others not, etc.
-			- on the right inside the search box
-				- remove the little number 
-				- put the "x" is in an area with a subtle background which makes the area there larger for clicking
-		- swap the color/italics styles of source and target phrases
-		- test mode
+			- x resetting the search brings the user back to the state where they were when they searched, e.g. in test mode with certain items open, others not, etc.
+			- x on the right inside the search box
+				- x remove the little number 
+				- x put the "x" is in an area with a subtle background which makes the area there larger for clicking
+		- x swap the color/italics styles of source and target phrases
+		- x test mode
 			- allow clicking anywhere on the flashcard to toggle it
-		- mobile
+		- x mobile
 			- restructure the top header
 				- first line centered with three items: #class (59)  |  Show/Text  |  Permalink
 				- second line: search (fine as is)
 				- third line: centered language buttons
-		- when showing all tags
+		- x when showing all tags
 			- the higher the number, the lower the opacity
 				- but all are visible
 				- none are too bright				
 		
 		## profile page
 		
-		- figure out why there are two users "Edward"/"Edward" and two users "Hanner"/"HANNER" and delete the one that should not be there (but ask first, in no case should you delete "Edward" with 1000+ points)
+		- x figure out why there are two users "Edward"/"Edward" and two users "Hanner"/"HANNER" and delete the one that should not be there (but ask first, in no case should you delete "Edward" with 1000+ points)
 		
 		## verbs page
 		
-		- one desktop in mobile view, allow CTRL-(rightarrow) and CTRL-(leftarrow) move the pronouns right and life (as swipe on mobile)
-		- on mobile
+		- x one desktop in mobile view, allow CTRL-(rightarrow) and CTRL-(leftarrow) move the pronouns right and life (as swipe on mobile)
+		- x on mobile
 			- when searching there are now little lights under e.g. "IO": change these lights so:
 				- they are all the same size (round dots), even the current one
 				- the color of where the found items are is bright green (Italian)
 				- the current one has a tiny are under it pointing up (or if too small to make an arrow, a think line)
+		----------------------------------
+	- ,, changes001
+		----------------------------------
+		## tags page
 		
+		- in testing mode
+			- mobile
+				- when toggling card, it moves up and down 1px, please keep it still
+		- when showing all tags
+			- make the range of highlighting a bit brighter so that the highest numbers are a bit brighter and the lowest numbers a bit dimmer
+			
+		## verbs page
 		
+		- after searching, the little arrow under the dots is behind where it is pointing
+			- the user sees the pointer on "noi" and clicks CTRL->, he ends up on "tu" for instance
+			- so make sure after a search, you rest where the arrow THINKS it is, i.e. where the arrow is actually pointing
+			
 		----------------------------------

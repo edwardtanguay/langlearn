@@ -8,6 +8,7 @@ export default defineEventHandler(async (event) => {
     select: {
       id: true,
       firstName: true,
+      email: true,
       points: true,
       isCommunity: true
     },
@@ -21,6 +22,7 @@ export default defineEventHandler(async (event) => {
   return users.map(u => ({
     id: u.id,
     firstName: u.firstName || 'User',
+    email: u.email || '',
     points: u.points ?? 0,
     isCommunity: Boolean(u.isCommunity)
   }))

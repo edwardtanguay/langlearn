@@ -2574,6 +2574,16 @@ function handleRandomGlobalKeyDown(e: KeyboardEvent) {
 }
 
 function handleGlobalKeyDown(e: KeyboardEvent) {
+  if (isMobile.value && (e.ctrlKey || e.metaKey) && (e.key === 'ArrowRight' || e.key === 'ArrowLeft')) {
+    if (isIdeaBoxOpen.value) return
+    e.preventDefault()
+    if (e.key === 'ArrowRight') {
+      nextMobilePronoun()
+    } else {
+      prevMobilePronoun()
+    }
+    return
+  }
   if (isTypingInExternalInput(e.target)) return
   if ((e.ctrlKey || e.metaKey) && e.key === 'Enter') {
     e.preventDefault()
@@ -4153,19 +4163,25 @@ onUnmounted(() => {
                   <span>{{ getVerbMobilePronoun(verb.verb).label }}</span>
                   <span class="opacity-45 text-[9px] leading-none">›</span>
                 </span>
-                <span class="inline-flex items-center gap-1">
+                <span class="inline-flex items-start gap-1.5">
                   <span
                     v-for="dotIdx in PRONOUNS.length"
                     :key="dotIdx - 1"
-                    class="h-1 rounded-full transition-all duration-200"
-                    :class="[
-                      getVerbMobilePronounIdx(verb.verb) === dotIdx - 1
-                        ? 'w-2.5 bg-[#be185d] dark:bg-[#f43f5e]'
-                        : getMatchingPronounIndicesForVerb(verb).includes(dotIdx - 1)
-                          ? 'w-1.5 bg-amber-400'
-                          : 'w-1 bg-gray-400/45 dark:bg-gray-500/45'
-                    ]"
-                  />
+                    class="inline-flex flex-col items-center gap-[2px]"
+                  >
+                    <span
+                      class="w-1.5 h-1.5 rounded-full transition-colors duration-200"
+                      :class="getMatchingPronounIndicesForVerb(verb).includes(dotIdx - 1)
+                        ? 'bg-[#dc2626] dark:bg-[#ef4444]'
+                        : 'bg-gray-400/45 dark:bg-gray-500/45'"
+                    />
+                    <span
+                      class="w-0 h-0 border-l-[3px] border-r-[3px] border-b-[4px] border-l-transparent border-r-transparent transition-opacity duration-200"
+                      :class="getVerbMobilePronounIdx(verb.verb) === dotIdx - 1
+                        ? 'border-b-gray-700 dark:border-b-white opacity-100'
+                        : 'border-b-transparent opacity-0'"
+                    />
+                  </span>
                 </span>
               </template>
             </div>

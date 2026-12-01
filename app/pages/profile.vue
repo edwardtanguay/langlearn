@@ -137,6 +137,7 @@ const toggleCommunityMode = async () => {
 interface AdminCommunityUser {
   id: string
   firstName: string
+  email: string
   points: number
   isCommunity: boolean
 }
@@ -907,17 +908,22 @@ const handleSaveGroupSize = async () => {
               :key="u.id"
               class="flex items-center justify-between gap-3 px-3.5 py-2.5 bg-gray-50/50 dark:bg-gray-900/40"
             >
-              <div class="flex items-center gap-3 min-w-0">
-                <span class="text-sm font-semibold text-gray-900 dark:text-white truncate">
-                  {{ u.firstName }}
+              <div class="flex flex-col min-w-0">
+                <div class="flex items-center gap-3 min-w-0">
+                  <span class="text-sm font-semibold text-gray-900 dark:text-white truncate">
+                    {{ u.firstName }}
+                  </span>
+                  <span class="text-xs font-mono text-gray-500 dark:text-gray-400 shrink-0">
+                    {{ u.points.toLocaleString() }} pts
+                  </span>
+                  <span
+                    v-if="savingAdminUserIds[u.id]"
+                    class="w-3.5 h-3.5 border-2 border-gray-400 border-t-transparent rounded-full animate-spin shrink-0"
+                  ></span>
+                </div>
+                <span v-if="u.email" class="text-[11px] text-gray-500 dark:text-gray-400 truncate">
+                  {{ u.email }}
                 </span>
-                <span class="text-xs font-mono text-gray-500 dark:text-gray-400 shrink-0">
-                  {{ u.points.toLocaleString() }} pts
-                </span>
-                <span
-                  v-if="savingAdminUserIds[u.id]"
-                  class="w-3.5 h-3.5 border-2 border-gray-400 border-t-transparent rounded-full animate-spin shrink-0"
-                ></span>
               </div>
 
               <button
