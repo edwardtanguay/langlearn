@@ -119,7 +119,7 @@ function getTagOpacity(count: number): number {
   const logMin = Math.log(min + 1)
   const logMax = Math.log(max + 1)
   const ratio = (Math.log(count + 1) - logMin) / (logMax - logMin)
-  return Number((0.4 + ratio * 0.45).toFixed(3))
+  return Number((0.3 + ratio * 0.65).toFixed(3))
 }
 
 function getHighlightedParts(text: string): Array<{ text: string; match: boolean }> {
@@ -845,9 +845,9 @@ onBeforeUnmount(() => {
                     <div class="text-xs sm:text-sm text-white font-normal leading-snug break-words">
                       <span
                         v-if="!isCardRevealed(card.id)"
-                        class="inline-block h-3.5 sm:h-4 w-32 sm:w-44 rounded bg-white/15 align-middle select-none"
+                        class="inline-block relative select-none"
                         aria-hidden="true"
-                      />
+                      ><span class="invisible">X</span><span class="absolute left-0 top-1/2 -translate-y-1/2 h-3.5 sm:h-4 w-32 sm:w-44 rounded bg-white/15" /></span>
                       <span v-else><template v-for="(part, pIdx) in getHighlightedParts(stripStars(card.back))" :key="pIdx"><span v-if="part.match" class="bg-white/20 rounded-[2px]">{{ part.text }}</span><template v-else>{{ part.text }}</template></template></span>
                       <div
                         v-if="card.pronunciation && card.pronunciation.trim() && isCardRevealed(card.id)"

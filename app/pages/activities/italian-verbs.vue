@@ -264,9 +264,21 @@ function blurActiveSearchInput() {
   }
 }
 
+function getEffectiveCurrentMobilePronounIdx(verbName?: string): number {
+  if (verbName) return getVerbMobilePronounIdx(verbName)
+  const visibleList = isSearching.value ? searchMatchingVerbs.value : filteredVerbList.value
+  if (activeStudyVerb.value && visibleList.some(v => v.verb === activeStudyVerb.value)) {
+    return getVerbMobilePronounIdx(activeStudyVerb.value)
+  }
+  if (visibleList.length > 0) {
+    return getVerbMobilePronounIdx(visibleList[0]!.verb)
+  }
+  return currentMobilePronounIdx.value
+}
+
 function prevVerbMobilePronoun(verbName?: string) {
   blurActiveSearchInput()
-  const curr = verbName ? getVerbMobilePronounIdx(verbName) : currentMobilePronounIdx.value
+  const curr = getEffectiveCurrentMobilePronounIdx(verbName)
   const nextIdx = (curr - 1 + PRONOUNS.length) % PRONOUNS.length
   currentMobilePronounIdx.value = nextIdx
   for (const v of verbs) {
@@ -277,7 +289,7 @@ function prevVerbMobilePronoun(verbName?: string) {
 
 function nextVerbMobilePronoun(verbName?: string) {
   blurActiveSearchInput()
-  const curr = verbName ? getVerbMobilePronounIdx(verbName) : currentMobilePronounIdx.value
+  const curr = getEffectiveCurrentMobilePronounIdx(verbName)
   const nextIdx = (curr + 1) % PRONOUNS.length
   currentMobilePronounIdx.value = nextIdx
   for (const v of verbs) {
@@ -1052,6 +1064,9 @@ watch([searchQuery, studyTenseMode], () => {
         verbMobilePronounIdx.value[verb.verb] = matchingIndices[0]!
       }
     }
+  }
+  if (searchMatchingVerbs.value.length > 0) {
+    currentMobilePronounIdx.value = getVerbMobilePronounIdx(searchMatchingVerbs.value[0]!.verb)
   }
 })
 

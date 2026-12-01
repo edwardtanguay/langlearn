@@ -58,20 +58,19 @@
 				- the color of where the found items are is bright green (Italian)
 				- the current one has a tiny are under it pointing up (or if too small to make an arrow, a think line)
 		----------------------------------
-	- ,, changes001
+	- ,, changes002
 		----------------------------------
 		## tags page
 		
-		- in testing mode
+		- x in testing mode
 			- mobile
 				- when toggling card, it moves up and down 1px, please keep it still
-		- when showing all tags
+		- x when showing all tags
 			- make the range of highlighting a bit brighter so that the highest numbers are a bit brighter and the lowest numbers a bit dimmer
 			
 		## verbs page
 		
-		- after searching, the little arrow under the dots is behind where it is pointing
+		- x after searching, the little arrow under the dots is behind where it is pointing
 			- the user sees the pointer on "noi" and clicks CTRL->, he ends up on "tu" for instance
 			- so make sure after a search, you rest where the arrow THINKS it is, i.e. where the arrow is actually pointing
-			
 		----------------------------------
