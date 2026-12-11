@@ -877,4 +877,585 @@
 		
 		
 		----------------------------------
-						
+							- x changes001
+		----------------------------------
+		## import page
+		
+		- x put the tag buttons right-aligned
+		- x make the "unselected" look of "14 to import" so it look slike "4 #class"
+		- x on the tag buttons, change from "4 # class" to "4 #class"
+		
+		## tags page
+		
+		- when searching
+			- x display in the results automatically in "show" mode 
+			- x highlight words that are found with a subtle background color just enough so the user can see where the text was found in each item
+				- make sure there is not abnormal space between letters 			
+			- x resetting the search brings the user back to the state where they were when they searched, e.g. in test mode with certain items open, others not, etc.
+			- x on the right inside the search box
+				- x remove the little number 
+				- x put the "x" is in an area with a subtle background which makes the area there larger for clicking
+		- x swap the color/italics styles of source and target phrases
+		- x test mode
+			- allow clicking anywhere on the flashcard to toggle it
+		- x mobile
+			- restructure the top header
+				- first line centered with three items: #class (59)  |  Show/Text  |  Permalink
+				- second line: search (fine as is)
+				- third line: centered language buttons
+		- x when showing all tags
+			- the higher the number, the lower the opacity
+				- but all are visible
+				- none are too bright				
+		
+		## profile page
+		
+		- x figure out why there are two users "Edward"/"Edward" and two users "Hanner"/"HANNER" and delete the one that should not be there (but ask first, in no case should you delete "Edward" with 1000+ points)
+		
+		## verbs page
+		
+		- x one desktop in mobile view, allow CTRL-(rightarrow) and CTRL-(leftarrow) move the pronouns right and life (as swipe on mobile)
+		- x on mobile
+			- when searching there are now little lights under e.g. "IO": change these lights so:
+				- they are all the same size (round dots), even the current one
+				- the color of where the found items are is bright green (Italian)
+				- the current one has a tiny are under it pointing up (or if too small to make an arrow, a think line)
+		----------------------------------
+	- x changes002
+		----------------------------------
+		## tags page
+		
+		- x in testing mode
+			- mobile
+				- when toggling card, it moves up and down 1px, please keep it still
+		- x when showing all tags
+			- make the range of highlighting a bit brighter so that the highest numbers are a bit brighter and the lowest numbers a bit dimmer
+			
+		## verbs page
+		
+		- x after searching, the little arrow under the dots is behind where it is pointing
+			- the user sees the pointer on "noi" and clicks CTRL->, he ends up on "tu" for instance
+			- so make sure after a search, you rest where the arrow THINKS it is, i.e. where the arrow is actually pointing
+		----------------------------------
+	- x changes003
+		----------------------------------
+		## verbs page
+		
+		- mobile
+			- when giving a visual cue when swiping on mobile or CTRL-> on desktop
+				- it flickers because it gets wider and a horizontal scrollbar blinks in 
+				- so change the visual cue so there is no movement
+		----------------------------------
+	- x changes004
+		----------------------------------
+		## verbs page
+		
+		- mobile
+			- when giving a visual cue when swiping on mobile or CTRL-> on desktop
+				- everything works except: when CTRL-> circles around to "IO" then the "Imperativo" row becomes a couple pixels shorter in height; make it the same so that when the user circles through with swipe or CTRL->, the "Imperativo" row stays the same size
+		----------------------------------
+
+
+	- .. changes001
+		----------------------------------
+		## dates on activities
+		
+		- currently it there are two activities with "2026-12-02"
+			- it should never be the case that two activities have the same date
+			- if a user creates an activity on a day for which an activity already exists, then set the date for the newly created activity to a day after the latest date of any activity
+			- make this change on the current activities and put this rule in the create-activity skill
+		
+		----------------------------------
+	
+	
+
+ 
+ 
+ 
+scorso
+	- .. changes001
+		----------------------------------
+		## fix these problems
+		
+		- x when I click on the vocabulary words, they don't show a popup modal
+		
+		## improve items
+		
+		- x create another map exactly like the first one but with more 1970s flavor, and with more detail that shows the main sites of Milano so someone can quickly get oriented with it
+		
+		## add
+		
+		- x create an appropriate icon for this activity
+		
+misteromilano
+Esselunga Viale Papiniano
+Darsena	(Piazza XXXIV Maggio)
+		
+		----------------------------------
+fortuno
+cosi le parole fluisicono		
+		
+		
+		
+		
+		
+	- .. changes001
+		----------------------------------
+		## Notes on images in import.dpod.txt
+		
+		- when searching prefer full matches over partial matches, if match keyword is "aosta" then prefer "Aosta" over "Valle d'Aosta", regardless of which comes first
+		
+		## Create feature "Language Improvments"
+		
+		- this is the page "improve\index.html"
+		- overview: 
+			- this page shows a list of user initials e.g. "khe" and "edward-it", "edward-es" etc.
+				- the idea is that this page is easy-access (no login required)
+				- but the privacy of the users is encourages a bit, e.g. nobody knows who "khe" is
+				- and it doesn't matter to me, so my users are "edward-" plus the language e.g. "it" for Italian
+			- under each name are dates when the person had a class or tandem and notes were take on their errors
+				- dates are listed in ISO 8601 format e.g. 2026-12-07
+				- and under date are three categories:
+					- corrections
+					- vocabulary
+					- pronunciation
+			- the data for all of this content are in files here:
+				- data\improvements
+					- e.g. khe-2026-10-21.dpod.spc.txt is for user "khe" and date "2026-10-21"
+			- extend the "npm run pd" script so that it
+				- parses all files in data\improvements into a JavaScript object saved in improve\index.html so that the data can be displayed
+			- the JavaScript object structure
+				- an array of users
+				- inside each user an array of dates
+				- inside each date, the three areas "corrections", "vocabulary" and "pronunciation"
+				- and inside that you need simply "front" and "back"
+					- "front" is what you show, and the user can click it to toggle the "show" text
+			- title of the page is "Language Improvements"
+			- descriptoin of page is a short sentence (English) about how these are notes taken during language tandems and classes to capture errors and mistakes in a way that the learner and learn from them here
+		
+		
+		----------------------------------		
+		
+		
+	- x changes001
+		----------------------------------
+		## improve page
+		
+		- change title to "Language Improvement Notes"
+		- remove "Learner:"
+		- remove the (2) on every users' button
+		- remove the whole bar "1 / 35 learned ... Reset learned"
+		- on main page, only show the users
+		- when a user button is clicked
+			- show list of dates (even if there is only one)
+			- when date button is clicked, show three sections for that date
+				- corrections, vocabulary, pronunciation all open they list the items in each
+				- if there are no items for a section, don't show the section title
+		- as user clickes through, show a clickable breacrumb at top:
+			- Users > edwardit > 2026-12-08
+		- make each page (user or user/date) have a permalink
+		----------------------------------
+	- x changes002
+		----------------------------------
+		## improve page
+		
+		- make bread crumb look like screenshot, but more blue than purple
+		- remove the "show all/hide all" button
+		- when date view opens up, show sections as close
+			- show section more as a bar, but subtle (e.g. dark grey in dark mode)
+			- remove the "show" from the cards
+		----------------------------------
+	- x changes003
+		----------------------------------
+		## improve page
+		
+		- change color of "Users" in breadcrumbs to subtle (dark grey in darkmode)
+		- change colors of users to their target language (get this from the agents.md, e.g. Italian green, English purple, Spanish red)
+			- you will find this information in data\improve\_config.txt (have "npm run pd" read it everytime, and save it in the JavaScript object that is generated)
+		- note that we changed the directory from improvements to improve
+		----------------------------------
+	- x changes004
+		----------------------------------
+		## improve page
+		
+		- make non-chosen items (users, dates) 
+			- be flat on the left side until they are in the breadcrumb bar
+			- the same height as the "users" bar above so it looks like they will fit up on the breadcrumb bar
+		- make sure text in all buttons is vertically centered
+		----------------------------------
+	- x changes005
+		----------------------------------
+		## improve page
+		
+		- on main page, don't show "Users" button, i.e. no breadcrumb at all
+		- only after clicking on a user, should the breadcrumb show as "Users > khe"
+		- make unchose user boxes rectangles (remove chevron)
+		----------------------------------
+	- x changes006
+		----------------------------------
+		## improve page
+		
+		- make the date labels ALWAYS rectangles even when on breadcrumb since they are then the last item
+		- on main page showing users, list users under target language names, e.g. a column of "Italian" (small font) and under it edwardit, then a "English" column and under it "khe"
+		----------------------------------
+	- x changes007
+		----------------------------------
+		## improve page
+		
+		- in breadcrumb bar, the spaces between the blocks should look exactly the same, i.e. from users>edwardit and edwardit>2026-12-08
+		- the date block should have on the right the same rounded corners as users has on the left
+		- when opening up a category
+			- items should be intented so they look like they are "under the category title"
+		- on the category title
+			- instead of 20, show 3 of 20 on the background of a range that fills from left to write, so if 20 of 20 it would be full, if 10 of 20 half way, etc.
+		----------------------------------
+	- x changes008
+		----------------------------------
+		## improve page
+		
+		- on main "choose user" page, put the breadcrumb at the top, make "users" grey, and fill in the breadcrumb bar to the right with a lighter grey; this should give the user the feeling that they click a user and it "jumps up and sticks" to the bar that is already there
+		- when you have a note such as "NOTE: we have been here for two weeks" means "we are still here" then:
+			- write left "NOTE:"
+			- indent multiple lines to the right of it so the second line doesn't wrap under "note"
+		- we need a way on the "corrections" flashcards that the first text is WRONG and the second text is RIGHT
+			- normally one can do this with red and green colored text
+			- but the problem is that in this site, green means "Italian" and red means "Spanish"
+			- so find some way to indicate "wrong" and "right" without confusing the user 
+		----------------------------------
+	- x changes009
+		----------------------------------
+		## improve page
+		
+		- the grey bar to the right on the users select page looks good, please keep it even after clicking the other buttons
+		- in general, please reduce any "movement on hover", perhaps a light color hue change, but it is currently too busy
+		- on the flashcards, make the "wrong" text and the "correct" text the same size but make the "wrong" text italic
+			- is there such a thing as a "wrong looking font" that you can use and a "right looking font" to give the read ever more cues that these texts are right and wrong? e.g. the font you have for "right" currently is good
+		- when listing all the dates, somehow indicate how "finished" each is, e.g. can you "fill up the block" with a light, nuanced hue as you do the progress bar that says "7 of 20"?
+		----------------------------------
+	- x changes010
+		----------------------------------
+		## improve page
+		
+		- when flashcard is marked "learned" do not show any extra notes anymore such as "NOTE: "we have been..."
+		- reduce the style of "learned flashcard" so that it is not so green, since this "very green" communicates "Italian" and we want to only communicate "learned", perhaps with some green but not so much
+		- when showing date, show current percentage learned (from 0% to 100%) at far right of breadcrumb bar, small and subtle
+		- when showing user, show current percentage learned (from 0% to 100%) at far right of breadcrumb bar, small and subtle
+		- when pressing "reset progress", don't show a browser modal but a custom, professional looking "are you sure?" but make sure it is not possible to click twice on "reset progress" and end up clicking "reset progress" and then "yes"
+		----------------------------------
+	- .. changes011
+		----------------------------------
+		## improve page
+		
+		- x when flashcard is marked learned, reduce the "big green check mark" so that it is not so green, which suggests "italian", perhaps a very dark green
+		- x on my smartphone when I click on the flashcards, there is a bright light blue flash, please suppress that
+		- x the outline around an open (blue) and focused (white) flashcard is too bright, please tune those down
+		make the percentage infos on the right side of the breadcrumb bar larger so they are more readable
+		- x on mobile view, make the permalink icon also in a circle as on computer view
+		- x give the category headers (e.g. "Corrections") a bit of color, perhaps a very reduced hue color of the language
+		- x on all pages of the ACTIVITY are (main listing and single activity), make a subtle link called "notes (icon)" the icon being a notebook icon or paper, which goes to the /improve page
+		- x on every page of the /notes pages, have subtle links that goes to "activities"
+		- x rename the /improve directory to /notes and rename everything necessary
+		- x on mobile, put the light/dark icon up to the right of the permalink icon
+		- x when a category is 100% learned, put a small green checkmark on the left of the title
+		- x when flashcards is open
+			- put the checkmark on the bottom parallel to the correct version
+			- put two icons to the left of the checkmark (just a large, easy to click)
+				- 3 examples of the (correct) phrase
+				- lookup in Google
+				- (choose appropriate icons for this)
+		- x put some kind of smart information and a very lowres graphic in the SEO link for each permalink so that it indicates what the page in when you send it via whatsapp, e.g. "Language improvement notes for khe on 2026-12-08"
+		----------------------------------
+	- .. changes011
+		----------------------------------
+		## improve page
+		
+		- x change the "light hued background" of the sections on the date page to a much "less recognizable color" e.g. not so green or not so purple
+			- x make it the backgound color it is not (brighter) when all items are "learned"
+		- x reduce the amount of "hover change" there is on the day page
+			- x just a light hue change on hovering over the flashcard, not outline change
+		- x when clicking on the "magnifying glass" on a flashcard item, take the user to Google Translate, e.g. https://translate.google.com/?sl=en&tl=nl&text=this%20PDF%20is%20for%20printing&op=translate
+		- x on the open flashcard
+			- x remove the dotted line in the middle
+			- x allow the top phrase to extend over the buttons to the right
+		- x reduce how "bright and attracting attention" the focus is on flashcards
+		- x when a flashcard it correct, it should get the background color of the section it is in (a light hue of the language color)
+		- x on the /notes page, center the text so it has the same look at the activities page
+		- x on mobile view, for each flashcard, make a dedicated big icon on the right which flips the flashcard, make it kind of "two arrow ying yang" icon that turns counter-clockwise and clockwise when you flip, this will allow a mobile user to easily flip without accidently clicking on the icons in the card
+		----------------------------------
+	- x changes011
+		----------------------------------
+		## improve page
+		
+		- x when flashcard is open, the two buttons and checkbox are now in a row inside the flashcard at the bottom of the flashcard
+			- the checkbox on the right, the same size
+			- the two buttons equally share the rest of the space so they are easy to click
+			- this gives room for the phrases to extend fully to the right and wrap, etc.
+		- x the color of the big checkmark when the flashcard is learned should be the language color
+		- x in the "1 of 10" pills that show progress, the color is the language color
+		- x on mobile, on the user page when showing dates
+			- make the most recent date 
+				- the full length of the screen
+				- show the ISO format and below it the full date: e.g. "Tuesday, December 12"
+				- glow a bit as the background
+				- a bit bigger than the others
+		----------------------------------
+	- x changes011
+		----------------------------------
+		## improve page
+		
+		- x make the "most recent highlighted button" on the user page
+			- x only glow the language color as a light shadow
+			- x the background of the button should be the same as the other buttons: a progress bar, but also on the right side a light e.g. "65%" and under that "completed" shownig how much has been accomplished
+		- when flipping the flashcard, the first phrase shouldn't move (it currently moves up and down about 1px)
+		----------------------------------
+	- x changes011
+		----------------------------------
+		## improve page
+		
+		- when date page opens, "Corrections" is always open by default
+		- on mobile, when flashcard is open, make the checkbox easier to click
+			- make a bit more space for it left/right, reducing the space for the other buttons
+			- center it in its open space so it if further away from the "Translate" button and the "Flip" button
+		----------------------------------		
+		
+	- x changes001
+		----------------------------------
+		## date page
+		
+		- change the round-arrow icon to numbers
+			- the numbers are large on the button
+			- before the first time clicking, the number is a 0
+			- when you click it open, it spins around and becomes a 1
+			- when you click to close it, it spins around and stays a 1
+			- if you click it open again, it stays a 1
+				- and it stays a 1 until you open an close another card then come back, at which time if you click it again, it spins around and becomes a 2
+			- if the card is marked as learned, the number does not count up anymore
+				- however, if they mark it as unlearned, then it counts up again
+			- this way the user knows how many times they tested on the card
+		- on the breadcrumb bar, highlight the date block somehow
+			- best would be a brighter version of the language color
+			- and perhaps a little glow
+			
+		## the entire app
+		
+		- make DARK MODE default now for all new users
+		----------------------------------
+	- x changes002
+		----------------------------------
+		## date page
+		
+		- x Corrections section
+			- when flashcard is open
+				- make the incorrect phrase quite red, and the correct phrase quite green
+				- make the incorrect phrase dimmer
+			- when card is marked as learned and closed, then show text in same color green
+			- the "x" and checkmark are always displayed with incorrect and correct phrases
+		- x Vocabulary section
+			- when card is marked as learned and closed, then show text in same color green
+		- x Pronunciation section
+			- when card is marked as learned and closed, then show text in same color green
+		- all sections
+			- when card is marked as learned, when opening and closing, don't spin the number
+			- when section is not completely learned: make it the light language color of the date in the breadcrumb bar
+			- when section is completely learned
+				- make the bar the darker language color of the user name in the breadcrumb bar
+				- display e.g. "2 of 2" in green			
+		- when all sections are completely learned: 
+			- make the date in the breadcrumb bar dark language color as the other blocks
+			- show on right "100%" larger and green
+		----------------------------------
+	- x changes003
+		----------------------------------
+		## date page
+		
+		- on the big button for the most recent day, make the glow behind it brighter to say "this is the day you want to test on now"
+		- Corrections section
+			- when unlearned and only showing incorrect phrase, show the phrase in red but not dimmed as when the card is opened
+		- all sections
+			- change the icon on the "Translate" button to an audio symbol	
+			- when clicking "learned" on the last item in the section, then close the section automatically and change the e.g. "(checkmark) Corrections" to green
+		- when all sections are completely learned: 
+			- give the background of the breadcrumb bar a light green tint
+		----------------------------------
+	- x changes004
+		----------------------------------
+		## date page
+		
+		- change the "medal" icon to something cooler
+			- the current on looks like a person or something else
+			- if possible, one with gold color, a blue ribbon on it, larger, etc.
+				- perhaps give it a bit of "rocking" animation as to say "look what I accomplished!"
+		- on user page
+			- if most recent day is accomplished, then show "100% completed" in green
+		- all sections
+			- when clicking "learned" on the last item in the section, wait another half second before you close the section
+		----------------------------------
+	- x changes005
+		----------------------------------
+		## date page
+		
+		- make the medal a bit larger so it "dangles beyond the bar" as if to "show off"
+		- all sections
+			- when clicking "learned" on the last item in the section, "freeze and disable" the sections noticeably, and then close it, let the user know that they can't click on it during this half-second and don't allow them to click either; make the wait a bit shorter though
+		- put the medal on the right of the 100% completed
+		- if day is not 100% completed, then
+			- put a "working icon" on the right of the 100% completed
+			
+		## user page
+		
+		- large "most recent" day
+			- if 100% completed
+				- all text in green
+				- to right of "100% completed", a large (from top to bottom) medal (same as on day page)
+			- if not 100% completed
+				- to right of "100% completed", a large (from top to bottom) "working icon" (e.g. hammer and chisel, etc.)
+		- all other day pills on screen
+			- show after the date an icon inside the pill
+				- if 100% completed, a medal
+				- if not 100% completed, a working icon
+		----------------------------------
+	- ,, changes005
+		----------------------------------
+		## date page
+		
+		- use the same "hammer" icon as on the user page, and user this hammer icon everywhere we want to indicate "working"
+		- from 50% to 100%, make this indicator increasing green
+		- when day is 100% learned, put a "small triangle pointing up" under the user name block to indicate that one should click here to go back to the user page
+			- make it pulse various calmly
+			
+		## user page
+		
+		- change the "percentage done" color of the small dates and the "most recent day" from language color to green (to match the day page)
+			- but make both of these have language color as border, and in the case of the most recent day, the glow (as it already is)
+		- change the font of the "Wednesday..." to look more like the ISO date
+			- same for the 83% completed
+			- and center 83% on top of "completed" so they stack together centered
+		----------------------------------
+	- x changes005
+		----------------------------------
+		## date page
+		
+		- x when section automatically closes because it has reached 100% learned, also automatically open the next unfinished section
+		- x only apply the 50%-100% "getting greener" feature to the number, not the background behind it
+		- x when the last section is 100% completed, make the order of animations be this:
+			- freeze/disable section half a second
+			- slide close it up
+			- THEN change the hammer to a medal, pop the medal out a bit, back down and then swing it from left to right
+		
+		## user page
+		
+		- thicken the language-color outlines on the most recent day and the other days
+		----------------------------------		
+		
+		
+			- .. changes001
+		----------------------------------
+		## day page
+		
+		- show a link called "raw notes" at the top of "Corrections" on the far right, also with a "page" icon
+			- this opens a professional-looking modal and shows the exact text from the file on which the current exercise is based
+			- give it a serious, conservative 1970s look, e.g. a wooden table background with a "piece of paper" on top, on which there are the notes which look like they were typed with a 1970s typewriter
+			- there is a button "copy to clipboard"
+			- but the user can also easily mark and copy any text from the notes that they want
+		- on the "Examples link"
+			- make the prompt give examples in both the target and source language of the user, so:
+				- instead of e.g.
+					- create 3 serious examples using "privatize" in English
+				- send e.g.
+					- create 3 serious examples using "privatize" in English with German translations
+		----------------------------------
+		
+			- FEATURE: Countdown later button
+	- x changes001
+		----------------------------------
+		## day page
+		
+		- for each flashcard
+			- when the card is open, we need four buttons:
+				- Examples (icon=three lines)
+				- Translate (icon=audio)
+				- Learned (icon=check, color=green)
+				- Retry (icon=clock, color=yellow)
+			- when card is closed
+				- there is no more checkbox at all
+			- when Retry button is clicked
+				- card is closed
+				- the card is in "wait" status
+					- it is the same as the red incorrect card but the background of the card is yellow
+					- it stays yellow for 10 seconds at the end of which, it turns back into a red card
+					- if the user opens the card in "wait" status, the "Learned" and "Retry" buttons are disabled
+						- superimposed on top of them is a courier font countdown showing e.g. "00:07" then "00:06", etc.
+		----------------------------------
+	- x changes002
+		----------------------------------
+		## date page
+		
+		- when card is open and retry counter reaches zero, then automatically close the card
+		- when card is closed and in "wait" status, put a yellow, courier, very thin and small countdown 00:07 then 00:06
+		- buttons
+			- give the Examples and Translate buttons a grey background so that they make the style of Learned and Retry
+		- on the button to the right of each flashcard
+			- don't show the numbers anymore
+			- just show the double arrow icon, and spin it open and closed
+			- but keep counting how many times tested, we may want to display this information somewhere later
+		
+		## user page
+		
+		- in the most recent date bar, make the text "17% completed" bright yellow
+		----------------------------------
+	- x changes003
+		----------------------------------
+		## date page
+		
+		- change the percentage finished in the breadcrumb bar on right e.g. "27%" from white to yellow (keep as of 50% gradually turn to green)
+		- mobile view
+			- when flashcard open, buttons:
+				- use icons only
+				- all four in one row				
+		- desktop view
+			- change the button "Retry" to "Later"
+
+		## user page
+		
+		- change the percentage finished in the breadcrumb bar on right e.g. "27%" from white to yellow (keep as of 50% gradually turn to green)
+		----------------------------------
+	- x changes004
+		----------------------------------
+		## date page
+		
+		- when corrections flashcard open
+			- don't dim red text anymore, keep it same as when card is closed
+		- on flashcards in sections Vocabulary and Pronunciation
+			- use the same font as on the "correction" flashcards
+		- light language-color sections (when not all flashcards are learned)
+			- put an outline around the section in the darker language-color
+		- when any flashcard is open
+			- move the first and second text closer together horizontally, 1px
+		----------------------------------
+	- x changes005
+		----------------------------------
+		## date page
+		
+		- when a flashcard is marked as learned or later, and all cards in the section are either learned or later (meaning the user has nothing to test here), then automatically close the section (in the same way: freeze, wait, close) and open up the next section that has flashcards to test
+		- when section is closed
+			- show in the "17 of 20" bar, to the right of the green color, also yellow color for the percentage of yellow that are present
+			- if there are no cards to test at the moment, but there are later cards, then show in yellow on black a cool looking counter that counts down to when the next card will be available
+		- when a section is finished, make it the color of the user block in the bread crumb bar
+		- at the bottom, make the "reset progress" button a dark red
+			- make the modal come up around where one clicked not e.g. in the middle of the screen
+		- remove the text "Click any..."
+		----------------------------------
+	- x changes006
+		----------------------------------
+		## date page
+		
+		- on a finished section in the pill "20 of 20", make the outline the same dark color as when section is not finished
+		- see screenshot: move all text in these pills down 1px
+		----------------------------------
+	- .. changes006
+		----------------------------------
+		## date page
+		
+		- when flashcard is in learned mode and the user opens it, make the "Learned" button be dark grey (darker than Examples and Translate) and called it "Unlearned"
+		----------------------------------
+

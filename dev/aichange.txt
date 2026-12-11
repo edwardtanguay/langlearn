@@ -1,3 +1,5 @@
+
+
 - nnnnnnnnnnn
 	- .. changes001
 		----------------------------------
@@ -6,88 +8,84 @@
 		
 		----------------------------------
 		
+	
 		
 - %%language-learning-activities
-	
-	
+	- quick
+		- 
+	- ,, changes000
+		----------------------------------
+		## flashcards
+		
+		- scroll down or up to the next flashcard to test when
+			- user opens a category that has flashcards to take that are not visible
+			- user marks card as wait or learned
+		
+		## breadcrumbs
+		
+		- on "choose a user" page
+			- change "Users" to the users icon used on other pages
+		- on other pages, keep the "users" icon black as it is on the first page
+		
+		----------------------------------
+	- .. changes001
+		----------------------------------
+		## flashcards
+		
+		- add a rank to each card
+		- and show the top 10 phrases, then click to see "next 10"
+		
+		## general
+		
+		- make it possible for each day or user: reset all to testing, or set all to learned
+		
+		## user page
+		
+		- if a day is waiting, then indicate here
+		
+		## day page
+		
+		- if a day is waiting, then replace on the breadcrumb bar the hammer with a yellow clock
+		
+		----------------------------------
 
+
+
+		
+		
+		
  
  
 - %%langlearn
-	- x changes001
-		----------------------------------
-		## import page
-		
-		- x put the tag buttons right-aligned
-		- x make the "unselected" look of "14 to import" so it look slike "4 #class"
-		- x on the tag buttons, change from "4 # class" to "4 #class"
-		
-		## tags page
-		
-		- when searching
-			- x display in the results automatically in "show" mode 
-			- x highlight words that are found with a subtle background color just enough so the user can see where the text was found in each item
-				- make sure there is not abnormal space between letters 			
-			- x resetting the search brings the user back to the state where they were when they searched, e.g. in test mode with certain items open, others not, etc.
-			- x on the right inside the search box
-				- x remove the little number 
-				- x put the "x" is in an area with a subtle background which makes the area there larger for clicking
-		- x swap the color/italics styles of source and target phrases
-		- x test mode
-			- allow clicking anywhere on the flashcard to toggle it
-		- x mobile
-			- restructure the top header
-				- first line centered with three items: #class (59)  |  Show/Text  |  Permalink
-				- second line: search (fine as is)
-				- third line: centered language buttons
-		- x when showing all tags
-			- the higher the number, the lower the opacity
-				- but all are visible
-				- none are too bright				
-		
-		## profile page
-		
-		- x figure out why there are two users "Edward"/"Edward" and two users "Hanner"/"HANNER" and delete the one that should not be there (but ask first, in no case should you delete "Edward" with 1000+ points)
-		
-		## verbs page
-		
-		- x one desktop in mobile view, allow CTRL-(rightarrow) and CTRL-(leftarrow) move the pronouns right and life (as swipe on mobile)
-		- x on mobile
-			- when searching there are now little lights under e.g. "IO": change these lights so:
-				- they are all the same size (round dots), even the current one
-				- the color of where the found items are is bright green (Italian)
-				- the current one has a tiny are under it pointing up (or if too small to make an arrow, a think line)
-		----------------------------------
-	- x changes002
-		----------------------------------
-		## tags page
-		
-		- x in testing mode
-			- mobile
-				- when toggling card, it moves up and down 1px, please keep it still
-		- x when showing all tags
-			- make the range of highlighting a bit brighter so that the highest numbers are a bit brighter and the lowest numbers a bit dimmer
-			
-		## verbs page
-		
-		- x after searching, the little arrow under the dots is behind where it is pointing
-			- the user sees the pointer on "noi" and clicks CTRL->, he ends up on "tu" for instance
-			- so make sure after a search, you rest where the arrow THINKS it is, i.e. where the arrow is actually pointing
-		----------------------------------
-	- x changes003
-		----------------------------------
-		## verbs page
-		
-		- mobile
-			- when giving a visual cue when swiping on mobile or CTRL-> on desktop
-				- it flickers because it gets wider and a horizontal scrollbar blinks in 
-				- so change the visual cue so there is no movement
-		----------------------------------
-	- x changes004
-		----------------------------------
-		## verbs page
-		
-		- mobile
-			- when giving a visual cue when swiping on mobile or CTRL-> on desktop
-				- everything works except: when CTRL-> circles around to "IO" then the "Imperativo" row becomes a couple pixels shorter in height; make it the same so that when the user circles through with swipe or CTRL->, the "Imperativo" row stays the same size
-		----------------------------------
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+TEMPNOTES
+=====
+B1 Italian, a story about two brothers, 25 and 27, they grew up in an orphanage in Germany until age 5 and 7, when their aunt in Napoli took custody of one of them, and the other went to live with an uncle in Hamburg. They have a tradition now to meet up once a year somewhere in Germany or Italy in order to help each other learn the other's language and about their respective cultures. This time they are meeting in Turin. The Italian brother this time has set up an note-adventure for his brother to go on when he arrives. He writes him a message and says to look somewhere in the train station (some hidden place) for a note. This tells him to go somewhere else, where he finds another note. This happens fives times so that he sees landmarks and interesting things in Turino. Each note is a short rhyme. They finally meet at the brother's favorite place in Turin, which is a surprise to the reader. Make this a narrated story with an older, deep, male voice. Make a map of all the places visited, along with other information about Turin for context. For grammar focus, use all of the articulate propositions (del, dello, dell’, della, dei, degli, delle, al, allo, all’, alla, ai, agli, alle, dal, dallo, dall’, dalla, dai, dagli, dalle, nel, nello, nell’, nella, nei, negli, nelle, sul, sullo, sull’, sulla, sui, sugli, sulle) and dotted-underline them lightly in the text. Include the table of the articulate propositions in a graphic with tips on how to remember them. Make an icon for the activity as well.
+
+fratellitorino-Museo Egizio
+fratellitorino-Piazza Castello
+fratellitorino-Caffè Al Bicerin
+
+B1 Italian, a story that consists of messages written between two exchange students, a male Italian college student from Verona who is studying for a year in Dublin, Ireland, and a woman college student from Dublin who is studying for a year in Verona. The Italian student visits three places in Ireland including north Ireland and the Irish student visits three places in Veneto, Trentino-Alto Adige and Friuli-Venezia Giulia. They write back and forth basically one paragraph at a time asking questions and then the other responding and asking questions. For the audio, have an older, serious deep male voice read the Italian parts, and an older, serious deep woman voice read the English parts. But they BOTH write in Italian, of course, since the purpose of this whole text is for learners of Italian. You can even put an out-of-frame joke in the middle asking why the one in Ireland is not writing in English, and he explains because they exist in an Italian language learning activity created by AI. Be creative. Create two maps: one of Ireland and one of the region in Italy that is referenced, show all mentioned places on the map and other places for context. Create an icon for the activity as well. For the grammar, use the word riuscire in all of its senses so the reader can understand it more fully. Create an info image explaining the main uses of the word with examples.
+
+
+
+
+
+=====
