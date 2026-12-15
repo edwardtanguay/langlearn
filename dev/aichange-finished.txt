@@ -1459,3 +1459,67 @@ cosi le parole fluisicono
 		- when flashcard is in learned mode and the user opens it, make the "Learned" button be dark grey (darker than Examples and Translate) and called it "Unlearned"
 		----------------------------------
 
+
+
+
+	- setup
+		- x download all
+		- x think of name
+		- x make directory and agents.md
+			- create an agents.md file 
+				- background of the application
+					- this is a learn application for a woman named Hannah in Hamburg
+					- sie ist in der Ausbildung als Köchin
+					- the language of this app is always German
+					- the goal of the app is that Hannah passes her "Klausur"
+						- Die Klausur wird geschrieben an der Berufschule BS03 in Hamburg als Lernfeld Klausur. 
+						- Hannah ist im zweiten Lehrjahr einer Kochsusbildung.
+				- technical specs
+					- it is one index.html file in route
+					- we will publish it at Vercel
+					- it must work on computer/tablet and mobile
+					- dropdowns and modals are always custom, not the browser versions
+					- a short readme.md that describes the project
+				- design
+					- serious, non-flashy, useful
+					- a cooking/cuisine/kitchen theme, but do not overdo it
+					- subtle animations and icons
+					- images load with skeleton load areas
+					- SEO title/description for links to social media apps with reduced size thumbnail graphic
+		- x create site
+	- x changes001
+		----------------------------------
+		## SEO
+		
+		- on WhatsApp when sending the link, it doesn't general a thumbnail, please fix this, e.g. make the image smaller perhaps?
+		
+		## general
+		
+		- make sure that text that belongs together does not break on wrapping, e.g. "100 g" as in screenshot
+		----------------------------------
+	- x changes002
+		----------------------------------
+		## general
+		
+		- when I click "Lernen" and scroll down to "Typische Prüfungsfallen", the icon should be normal size, not SUPER BIG
+		- make sure there are no other icons like this that are SUPER BIG
+		----------------------------------
+	- x font change
+	
+	
+
+	- ,, changes000
+		----------------------------------
+		## flashcards
+		
+		- scroll down or up to the next flashcard to test when
+			- user opens a category that has flashcards to take that are not visible
+			- user marks card as wait or learned
+		
+		## breadcrumbs
+		
+		- on "choose a user" page
+			- change "Users" to the users icon used on other pages
+		- on other pages, keep the "users" icon black as it is on the first page
+		
+		----------------------------------	

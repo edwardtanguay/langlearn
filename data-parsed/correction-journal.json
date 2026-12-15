@@ -10970,11 +10970,11 @@
           "day": "2026-12-09",
           "sectionIndex": 1,
           "language": "it",
-          "rawText": "Ciao Alessandro, ho creato [le;il] sito web che [trandurre;traduce] [ti annotati;i tuoi appunti] di classe [a une;in un] esercizio. Lo trovo molto efficace, [si dicerà;vedremo] se [lui me meliorore;mi migliorerà] [Italiano;l'italiano].\n\nHo appena prenotato [per tre;tre] lezione: 12, 19 e 22 [Diciembre;diciembre]. Non vedo l'ora, a presto!",
+          "rawText": "ho creato [le;il] sito web che [trandurre;traduce] [ti annotati;i tuoi appunti] di classe [a une;in un] esercizio. Lo trovo molto efficace, [si dicerà;vedremo] se [lui me meliorore;mi migliorerà] [Italiano;l'italiano].\n\nHo appena prenotato [per tre;tre] lezione: 12, 19 e 22 [Diciembre;diciembre]. Non vedo l'ora, a presto!",
           "bits": [
             {
               "type": "text",
-              "text": "Ciao Alessandro, ho creato "
+              "text": "ho creato "
             },
             {
               "type": "flashcard",
@@ -11068,14 +11068,175 @@
             }
           ],
           "flashcardsCount": 9,
-          "wordCount": 41
+          "wordCount": 39
+        },
+        {
+          "id": "2026-12-09-sec-2",
+          "day": "2026-12-09",
+          "sectionIndex": 2,
+          "language": "it",
+          "rawText": "[buono di ascoltare di te;bello sentirti] anche! Spero che la vacanza [era buena;sie andata bene]! [Nelle tempo mentre;Nel frattempo] stavo imparando molto italiano. [Mi;Il mio] calendario di diciembre [e;è] quasi [pleno;pieno].\n\nHo ancora qualche giorno libero a dicembre, e [continuerà;continuerò] con [italiano;l'italiano] per [qualchi settamani;qualche settimana] [in;nel] 2027. [Serei;Sarei] [libre;libero] alla 22:00 [nelli qualchi;in alcuni] [i;dei] miei giorni [libri;liberi]?",
+          "bits": [
+            {
+              "type": "flashcard",
+              "id": "2026-12-09-sec-2-fc-1",
+              "incorrect": "buono di ascoltare di te",
+              "correct": "bello sentirti"
+            },
+            {
+              "type": "text",
+              "text": " anche! Spero che la vacanza "
+            },
+            {
+              "type": "flashcard",
+              "id": "2026-12-09-sec-2-fc-2",
+              "incorrect": "era buena",
+              "correct": "sie andata bene"
+            },
+            {
+              "type": "text",
+              "text": "! "
+            },
+            {
+              "type": "flashcard",
+              "id": "2026-12-09-sec-2-fc-3",
+              "incorrect": "Nelle tempo mentre",
+              "correct": "Nel frattempo"
+            },
+            {
+              "type": "text",
+              "text": " stavo imparando molto italiano. "
+            },
+            {
+              "type": "flashcard",
+              "id": "2026-12-09-sec-2-fc-4",
+              "incorrect": "Mi",
+              "correct": "Il mio"
+            },
+            {
+              "type": "text",
+              "text": " calendario di diciembre "
+            },
+            {
+              "type": "flashcard",
+              "id": "2026-12-09-sec-2-fc-5",
+              "incorrect": "e",
+              "correct": "è"
+            },
+            {
+              "type": "text",
+              "text": " quasi "
+            },
+            {
+              "type": "flashcard",
+              "id": "2026-12-09-sec-2-fc-6",
+              "incorrect": "pleno",
+              "correct": "pieno"
+            },
+            {
+              "type": "text",
+              "text": ".\n\nHo ancora qualche giorno libero a dicembre, e "
+            },
+            {
+              "type": "flashcard",
+              "id": "2026-12-09-sec-2-fc-7",
+              "incorrect": "continuerà",
+              "correct": "continuerò"
+            },
+            {
+              "type": "text",
+              "text": " con "
+            },
+            {
+              "type": "flashcard",
+              "id": "2026-12-09-sec-2-fc-8",
+              "incorrect": "italiano",
+              "correct": "l'italiano"
+            },
+            {
+              "type": "text",
+              "text": " per "
+            },
+            {
+              "type": "flashcard",
+              "id": "2026-12-09-sec-2-fc-9",
+              "incorrect": "qualchi settamani",
+              "correct": "qualche settimana"
+            },
+            {
+              "type": "text",
+              "text": " "
+            },
+            {
+              "type": "flashcard",
+              "id": "2026-12-09-sec-2-fc-10",
+              "incorrect": "in",
+              "correct": "nel"
+            },
+            {
+              "type": "text",
+              "text": " 2027. "
+            },
+            {
+              "type": "flashcard",
+              "id": "2026-12-09-sec-2-fc-11",
+              "incorrect": "Serei",
+              "correct": "Sarei"
+            },
+            {
+              "type": "text",
+              "text": " "
+            },
+            {
+              "type": "flashcard",
+              "id": "2026-12-09-sec-2-fc-12",
+              "incorrect": "libre",
+              "correct": "libero"
+            },
+            {
+              "type": "text",
+              "text": " alla 22:00 "
+            },
+            {
+              "type": "flashcard",
+              "id": "2026-12-09-sec-2-fc-13",
+              "incorrect": "nelli qualchi",
+              "correct": "in alcuni"
+            },
+            {
+              "type": "text",
+              "text": " "
+            },
+            {
+              "type": "flashcard",
+              "id": "2026-12-09-sec-2-fc-14",
+              "incorrect": "i",
+              "correct": "dei"
+            },
+            {
+              "type": "text",
+              "text": " miei giorni "
+            },
+            {
+              "type": "flashcard",
+              "id": "2026-12-09-sec-2-fc-15",
+              "incorrect": "libri",
+              "correct": "liberi"
+            },
+            {
+              "type": "text",
+              "text": "?"
+            }
+          ],
+          "flashcardsCount": 15,
+          "wordCount": 50
         }
       ],
-      "totalWords": 41,
-      "totalFlashcards": 9
+      "totalWords": 89,
+      "totalFlashcards": 24
     }
   ],
-  "totalSections": 55,
-  "totalWords": 6100,
-  "totalFlashcards": 1009
+  "totalSections": 56,
+  "totalWords": 6148,
+  "totalFlashcards": 1024
 }
