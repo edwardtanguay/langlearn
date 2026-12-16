@@ -6239,5 +6239,479 @@
     ],
     "gerund": "apportando",
     "pastParticiple": "apportato"
+  },
+  {
+    "verb": "capitare",
+    "kind": "regular",
+    "english": "to happen, to occur, to chance upon",
+    "presente": [
+      "capito",
+      "capiti",
+      "capita",
+      "capitiamo",
+      "capitate",
+      "capitano"
+    ],
+    "imperfetto": [
+      "capitavo",
+      "capitavi",
+      "capitava",
+      "capitavamo",
+      "capitavate",
+      "capitavano"
+    ],
+    "passatoProssimo": [
+      "sono capitato",
+      "sei capitato",
+      "è capitato",
+      "siamo capitati",
+      "siete capitati",
+      "sono capitati"
+    ],
+    "passatoRemoto": [
+      "capitai",
+      "capitasti",
+      "capitò",
+      "capitammo",
+      "capitaste",
+      "capitarono"
+    ],
+    "futuro": [
+      "capiterò",
+      "capiterai",
+      "capiterà",
+      "capiteremo",
+      "capiterete",
+      "capiteranno"
+    ],
+    "condizionale": [
+      "capiterei",
+      "capiteresti",
+      "capiterebbe",
+      "capiteremmo",
+      "capitereste",
+      "capiterebbero"
+    ],
+    "congiuntivoPresente": [
+      "capiti",
+      "capiti",
+      "capiti",
+      "capitiamo",
+      "capitiate",
+      "capitino"
+    ],
+    "congiuntivoImperfetto": [
+      "capitassi",
+      "capitassi",
+      "capitasse",
+      "capitassimo",
+      "capitaste",
+      "capitassero"
+    ],
+    "imperativo": [
+      "*",
+      "capita",
+      "capiti",
+      "capitiamo",
+      "capitate",
+      "capitino"
+    ],
+    "gerund": "capitando",
+    "pastParticiple": "capitato"
+  },
+  {
+    "verb": "attraversare",
+    "kind": "regular",
+    "english": "to cross, to go through",
+    "presente": [
+      "attraverso",
+      "attraversi",
+      "attraversa",
+      "attraversiamo",
+      "attraversate",
+      "attraversano"
+    ],
+    "imperfetto": [
+      "attraversavo",
+      "attraversavi",
+      "attraversava",
+      "attraversavamo",
+      "attraversavate",
+      "attraversavano"
+    ],
+    "passatoProssimo": [
+      "ho attraversato",
+      "hai attraversato",
+      "ha attraversato",
+      "abbiamo attraversato",
+      "avete attraversato",
+      "hanno attraversato"
+    ],
+    "passatoRemoto": [
+      "attraversai",
+      "attraversasti",
+      "attraversò",
+      "attraversammo",
+      "attraversaste",
+      "attraversarono"
+    ],
+    "futuro": [
+      "attraverserò",
+      "attraverserai",
+      "attraverserà",
+      "attraverseremo",
+      "attraverserete",
+      "attraverseranno"
+    ],
+    "condizionale": [
+      "attraverserei",
+      "attraverseresti",
+      "attraverserebbe",
+      "attraverseremmo",
+      "attraversereste",
+      "attraverserebbero"
+    ],
+    "congiuntivoPresente": [
+      "attraversi",
+      "attraversi",
+      "attraversi",
+      "attraversiamo",
+      "attraversiate",
+      "attraversino"
+    ],
+    "congiuntivoImperfetto": [
+      "attraversassi",
+      "attraversassi",
+      "attraversasse",
+      "attraversassimo",
+      "attraversaste",
+      "attraversassero"
+    ],
+    "imperativo": [
+      "*",
+      "attraversa",
+      "attraversi",
+      "attraversiamo",
+      "attraversate",
+      "attraversino"
+    ],
+    "gerund": "attraversando",
+    "pastParticiple": "attraversato"
+  },
+  {
+    "verb": "condividere",
+    "kind": "irregular",
+    "english": "to share",
+    "presente": [
+      "condivido",
+      "condividi",
+      "condivide",
+      "condividiamo",
+      "condividete",
+      "condividono"
+    ],
+    "imperfetto": [
+      "condividevo",
+      "condividevi",
+      "condivideva",
+      "condividevamo",
+      "condividevate",
+      "condividevano"
+    ],
+    "passatoProssimo": [
+      "ho condiviso",
+      "hai condiviso",
+      "ha condiviso",
+      "abbiamo condiviso",
+      "avete condiviso",
+      "hanno condiviso"
+    ],
+    "passatoRemoto": [
+      "condivisi",
+      "condividesti",
+      "condivise",
+      "condividemmo",
+      "condivideste",
+      "condivisero"
+    ],
+    "futuro": [
+      "condividerò",
+      "condividerai",
+      "condividerà",
+      "condivideremo",
+      "condividerete",
+      "condivideranno"
+    ],
+    "condizionale": [
+      "condividerei",
+      "condivideresti",
+      "condividerebbe",
+      "condivideremmo",
+      "condividereste",
+      "condividerebbero"
+    ],
+    "congiuntivoPresente": [
+      "condivida",
+      "condivida",
+      "condivida",
+      "condividiamo",
+      "condividiate",
+      "condividano"
+    ],
+    "congiuntivoImperfetto": [
+      "condividessi",
+      "condividessi",
+      "condividesse",
+      "condividessimo",
+      "condivideste",
+      "condividessero"
+    ],
+    "imperativo": [
+      "*",
+      "condividi",
+      "condivida",
+      "condividiamo",
+      "condividete",
+      "condividano"
+    ],
+    "gerund": "condividendo",
+    "pastParticiple": "condiviso"
+  },
+  {
+    "verb": "insegnare",
+    "kind": "regular",
+    "english": "to teach",
+    "presente": [
+      "insegno",
+      "insegni",
+      "insegna",
+      "insegniamo",
+      "insegnate",
+      "insegnano"
+    ],
+    "imperfetto": [
+      "insegnavo",
+      "insegnavi",
+      "insegnava",
+      "insegnavamo",
+      "insegnavate",
+      "insegnavano"
+    ],
+    "passatoProssimo": [
+      "ho insegnato",
+      "hai insegnato",
+      "ha insegnato",
+      "abbiamo insegnato",
+      "avete insegnato",
+      "hanno insegnato"
+    ],
+    "passatoRemoto": [
+      "insegnai",
+      "insegnasti",
+      "insegnò",
+      "insegnammo",
+      "insegnaste",
+      "insegnarono"
+    ],
+    "futuro": [
+      "insegnerò",
+      "insegnerai",
+      "insegnerà",
+      "insegneremo",
+      "insegnerete",
+      "insegneranno"
+    ],
+    "condizionale": [
+      "insegnerei",
+      "insegneresti",
+      "insegnerebbe",
+      "insegneremmo",
+      "insegnereste",
+      "insegnerebbero"
+    ],
+    "congiuntivoPresente": [
+      "insegni",
+      "insegni",
+      "insegni",
+      "insegniamo",
+      "insegniate",
+      "insegnino"
+    ],
+    "congiuntivoImperfetto": [
+      "insegnassi",
+      "insegnassi",
+      "insegnasse",
+      "insegnassimo",
+      "insegnaste",
+      "insegnassero"
+    ],
+    "imperativo": [
+      "*",
+      "insegna",
+      "insegni",
+      "insegniamo",
+      "insegnate",
+      "insegnino"
+    ],
+    "gerund": "insegnando",
+    "pastParticiple": "insegnato"
+  },
+  {
+    "verb": "raggiungere",
+    "kind": "irregular",
+    "english": "to reach, to achieve, to join",
+    "presente": [
+      "raggiungo",
+      "raggiungi",
+      "raggiunge",
+      "raggiungiamo",
+      "raggiungete",
+      "raggiungono"
+    ],
+    "imperfetto": [
+      "raggiungevo",
+      "raggiungevi",
+      "raggiungeva",
+      "raggiungevamo",
+      "raggiungevate",
+      "raggiungevano"
+    ],
+    "passatoProssimo": [
+      "ho raggiunto",
+      "hai raggiunto",
+      "ha raggiunto",
+      "abbiamo raggiunto",
+      "avete raggiunto",
+      "hanno raggiunto"
+    ],
+    "passatoRemoto": [
+      "raggiunsi",
+      "raggiungesti",
+      "raggiunse",
+      "raggiungemmo",
+      "raggiungeste",
+      "raggiunsero"
+    ],
+    "futuro": [
+      "raggiungerò",
+      "raggiungerai",
+      "raggiungerà",
+      "raggiungeremo",
+      "raggiungerete",
+      "raggiungeranno"
+    ],
+    "condizionale": [
+      "raggiungerei",
+      "raggiungeresti",
+      "raggiungerebbe",
+      "raggiungeremmo",
+      "raggiungereste",
+      "raggiungerebbero"
+    ],
+    "congiuntivoPresente": [
+      "raggiunga",
+      "raggiunga",
+      "raggiunga",
+      "raggiungiamo",
+      "raggiungiate",
+      "raggiungano"
+    ],
+    "congiuntivoImperfetto": [
+      "raggiungessi",
+      "raggiungessi",
+      "raggiungesse",
+      "raggiungessimo",
+      "raggiungeste",
+      "raggiungessero"
+    ],
+    "imperativo": [
+      "*",
+      "raggiungi",
+      "raggiunga",
+      "raggiungiamo",
+      "raggiungete",
+      "raggiungano"
+    ],
+    "gerund": "raggiungendo",
+    "pastParticiple": "raggiunto"
+  },
+  {
+    "verb": "cuocere",
+    "kind": "irregular",
+    "english": "to cook, to bake",
+    "presente": [
+      "cuocio",
+      "cuoci",
+      "cuoce",
+      "cociamo",
+      "cocete",
+      "cuociono"
+    ],
+    "imperfetto": [
+      "cocevo",
+      "cocevi",
+      "coceva",
+      "cocevamo",
+      "cocevate",
+      "cocevano"
+    ],
+    "passatoProssimo": [
+      "ho cotto",
+      "hai cotto",
+      "ha cotto",
+      "abbiamo cotto",
+      "avete cotto",
+      "hanno cotto"
+    ],
+    "passatoRemoto": [
+      "cossi",
+      "cocesti",
+      "cosse",
+      "cocemmo",
+      "coceste",
+      "cossero"
+    ],
+    "futuro": [
+      "cocerò",
+      "cocerai",
+      "cocerà",
+      "coceremo",
+      "cocerete",
+      "coceranno"
+    ],
+    "condizionale": [
+      "cocerei",
+      "coceresti",
+      "cocerebbe",
+      "coceremmo",
+      "cocereste",
+      "cocerebbero"
+    ],
+    "congiuntivoPresente": [
+      "cuocia",
+      "cuocia",
+      "cuocia",
+      "cociamo",
+      "cociate",
+      "cuociano"
+    ],
+    "congiuntivoImperfetto": [
+      "cocessi",
+      "cocessi",
+      "cocesse",
+      "cocessimo",
+      "coceste",
+      "cocessero"
+    ],
+    "imperativo": [
+      "*",
+      "cuoci",
+      "cuocia",
+      "cociamo",
+      "cocete",
+      "cuociano"
+    ],
+    "gerund": "cocendo",
+    "pastParticiple": "cotto"
   }
 ]

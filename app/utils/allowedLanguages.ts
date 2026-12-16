@@ -30,7 +30,10 @@ const LANGUAGE_BASICS_CODES = ['fr', 'es', 'it', 'nl']
  */
 export function isActivityVisible(path: string, allowedLanguages: Set<string> | null): boolean {
   if (!allowedLanguages) return true
+  if (path === '/activities/french-verbs') return allowedLanguages.has('fr')
   if (path === '/activities/spanish-verbs') return allowedLanguages.has('es')
+  if (path === '/activities/italian-verbs') return allowedLanguages.has('it')
+  if (path === '/activities/spanish-subjunctive') return allowedLanguages.has('es')
   if (path === '/activities/learn-a-de') return allowedLanguages.has('fr')
   if (path === '/activities/language-basics') {
     return LANGUAGE_BASICS_CODES.some(code => allowedLanguages.has(code))

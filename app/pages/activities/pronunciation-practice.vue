@@ -2,6 +2,7 @@
 import { ref, computed, onMounted, onUnmounted, watch } from 'vue'
 import { ArrowLeftIcon, ArrowPathIcon } from '@heroicons/vue/24/outline'
 import { languageColors, getLanguageColor } from '~/utils/languageColors'
+import type { EditModalFlashcard, EditModalTag } from '~/components/FlashcardEditModal.vue'
 
 useHead({
   title: 'LangLearn - Pronunciation Practice',
@@ -83,6 +84,41 @@ function triggerStatsLoading() {
 }
 
 const allCards = ref<Flashcard[]>([])
+const allTags = ref<EditModalTag[]>([])
+const activeEditCard = ref<Flashcard | null>(null)
+
+async function fetchAllTags() {
+  try {
+    const res = await $fetch<EditModalTag[]>('/api/tags')
+    allTags.value = res || []
+  } catch {
+    // Ignore tag load errors
+  }
+}
+
+function openEditModal() {
+  if (!currentCard.value) return
+  activeEditCard.value = currentCard.value
+  if (allTags.value.length === 0) {
+    fetchAllTags()
+  }
+}
+
+function closeEditModal() {
+  activeEditCard.value = null
+}
+
+function handleEditCardUpdated(updated: EditModalFlashcard) {
+  const idx = allCards.value.findIndex(c => c.id === updated.id)
+  if (idx !== -1) {
+    allCards.value[idx] = { ...allCards.value[idx]!, ...(updated as Partial<Flashcard>) }
+  }
+}
+
+function handleEditCardDeleted(cardId: string) {
+  allCards.value = allCards.value.filter(c => c.id !== cardId)
+  activeEditCard.value = null
+}
 const practiceQueue = ref<Flashcard[]>([])
 const selectedLang = ref<string>('')
 const selectedMode = ref<FilterMode>('all')
@@ -623,9 +659,10 @@ const handleAction = (action: 'LEARNED' | 'KEEP_TAKING') => {
         </div>
 
         <!-- Edit Flashcard (Lower Left, visible after reveal) -->
-        <NuxtLink
+        <button
           v-if="isRevealed"
-          :to="`/flashcard/${currentCard.id}?from=pronunciation`"
+          type="button"
+          @click.stop="openEditModal"
           class="absolute bottom-3 left-4 flex items-center gap-1.5 text-[10px] uppercase font-bold tracking-wider transition-all z-20 cursor-pointer select-none bg-transparent border-0 p-1.5 rounded-lg text-white hover:text-white/80 hover:bg-white/10"
           title="Edit flashcard"
         >
@@ -633,7 +670,7 @@ const handleAction = (action: 'LEARNED' | 'KEEP_TAKING') => {
             <path stroke-linecap="round" stroke-linejoin="round" d="M15.232 5.232l3.536 3.536m-2.036-5.036a2.5 2.5 0 113.536 3.536L6.5 21.036H3v-3.572L16.732 3.732z"/>
           </svg>
           <span>edit flashcard</span>
-        </NuxtLink>
+        </button>
 
         <!-- Audio Button (Lower Right, visible after reveal) -->
         <button
@@ -682,6 +719,16 @@ const handleAction = (action: 'LEARNED' | 'KEEP_TAKING') => {
         </button>
       </div>
     </div>
+
+    <FlashcardEditModal
+      :card="activeEditCard"
+      :all-tags="allTags"
+      @close="closeEditModal"
+      @card-updated="handleEditCardUpdated"
+      @card-parked="handleEditCardUpdated"
+      @card-deleted="handleEditCardDeleted"
+      @tags-changed="fetchAllTags"
+    />
   </div>
 </template>
 

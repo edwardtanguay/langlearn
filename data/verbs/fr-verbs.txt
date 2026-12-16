@@ -1,0 +1,1101 @@
+- verbs
+	- parler (regular) = to speak, to talk
+		- parle, parles, parle, parlons, parlez, parlent
+		- parlais, parlais, parlait, parlions, parliez, parlaient
+		- ai parlé, as parlé, a parlé, avons parlé, avez parlé, ont parlé
+		- parlai, parlas, parla, parlâmes, parlâtes, parlèrent
+		- parlerai, parleras, parlera, parlerons, parlerez, parleront
+		- parlerais, parlerais, parlerait, parlerions, parleriez, parleraient
+		- parle, parles, parle, parlions, parliez, parlent
+		- avais parlé, avais parlé, avait parlé, avions parlé, aviez parlé, avaient parlé
+		- *, parle, *, parlons, parlez, *
+		- parlant, parlé
+	- aimer (regular) = to love, to like
+		- aime, aimes, aime, aimons, aimez, aiment
+		- aimais, aimais, aimait, aimions, aimiez, aimaient
+		- ai aimé, as aimé, a aimé, avons aimé, avez aimé, ont aimé
+		- aimai, aimas, aima, aimâmes, aimâtes, aimèrent
+		- aimerai, aimeras, aimera, aimerons, aimerez, aimeront
+		- aimerais, aimerais, aimerait, aimerions, aimeriez, aimeraient
+		- aime, aimes, aime, aimions, aimiez, aiment
+		- avais aimé, avais aimé, avait aimé, avions aimé, aviez aimé, avaient aimé
+		- *, aime, *, aimons, aimez, *
+		- aimant, aimé
+	- donner (regular) = to give
+		- donne, donnes, donne, donnons, donnez, donnent
+		- donnais, donnais, donnait, donnions, donniez, donnaient
+		- ai donné, as donné, a donné, avons donné, avez donné, ont donné
+		- donnai, donnas, donna, donnâmes, donnâtes, donnèrent
+		- donnerai, donneras, donnera, donnerons, donnerez, donneront
+		- donnerais, donnerais, donnerait, donnerions, donneriez, donneraient
+		- donne, donnes, donne, donnions, donniez, donnent
+		- avais donné, avais donné, avait donné, avions donné, aviez donné, avaient donné
+		- *, donne, *, donnons, donnez, *
+		- donnant, donné
+	- trouver (regular) = to find
+		- trouve, trouves, trouve, trouvons, trouvez, trouvent
+		- trouvais, trouvais, trouvait, trouvions, trouviez, trouvaient
+		- ai trouvé, as trouvé, a trouvé, avons trouvé, avez trouvé, ont trouvé
+		- trouvai, trouvas, trouva, trouvâmes, trouvâtes, trouvèrent
+		- trouverai, trouveras, trouvera, trouverons, trouverez, trouveront
+		- trouverais, trouverais, trouverait, trouverions, trouveriez, trouveraient
+		- trouve, trouves, trouve, trouvions, trouviez, trouvent
+		- avais trouvé, avais trouvé, avait trouvé, avions trouvé, aviez trouvé, avaient trouvé
+		- *, trouve, *, trouvons, trouvez, *
+		- trouvant, trouvé
+	- demander (regular) = to ask
+		- demande, demandes, demande, demandons, demandez, demandent
+		- demandais, demandais, demandait, demandions, demandiez, demandaient
+		- ai demandé, as demandé, a demandé, avons demandé, avez demandé, ont demandé
+		- demandai, demandas, demanda, demandâmes, demandâtes, demandèrent
+		- demanderai, demanderas, demandera, demanderons, demanderez, demanderont
+		- demanderais, demanderais, demanderait, demanderions, demanderiez, demanderaient
+		- demande, demandes, demande, demandions, demandiez, demandent
+		- avais demandé, avais demandé, avait demandé, avions demandé, aviez demandé, avaient demandé
+		- *, demande, *, demandons, demandez, *
+		- demandant, demandé
+	- passer (regular) = to pass, to spend time
+		- passe, passes, passe, passons, passez, passent
+		- passais, passais, passait, passions, passiez, passaient
+		- ai passé, as passé, a passé, avons passé, avez passé, ont passé
+		- passai, passas, passa, passâmes, passâtes, passèrent
+		- passerai, passeras, passera, passerons, passerez, passeront
+		- passerais, passerais, passerait, passerions, passeriez, passeraient
+		- passe, passes, passe, passions, passiez, passent
+		- avais passé, avais passé, avait passé, avions passé, aviez passé, avaient passé
+		- *, passe, *, passons, passez, *
+		- passant, passé
+	- rester (regular) = to stay, to remain
+		- reste, restes, reste, restons, restez, restent
+		- restais, restais, restait, restions, restiez, restaient
+		- suis resté, es resté, est resté, sommes restés, êtes restés, sont restés
+		- restai, restas, resta, restâmes, restâtes, restèrent
+		- resterai, resteras, restera, resterons, resterez, resteront
+		- resterais, resterais, resterait, resterions, resteriez, resteraient
+		- reste, restes, reste, restions, restiez, restent
+		- étais resté, étais resté, était resté, étions restés, étiez restés, étaient restés
+		- *, reste, *, restons, restez, *
+		- restant, resté
+	- porter (regular) = to carry, to wear
+		- porte, portes, porte, portons, portez, portent
+		- portais, portais, portait, portions, portiez, portaient
+		- ai porté, as porté, a porté, avons porté, avez porté, ont porté
+		- portai, portas, porta, portâmes, portâtes, portèrent
+		- porterai, porteras, portera, porterons, porterez, porteront
+		- porterais, porterais, porterait, porterions, porteriez, porteraient
+		- porte, portes, porte, portions, portiez, portent
+		- avais porté, avais porté, avait porté, avions porté, aviez porté, avaient porté
+		- *, porte, *, portons, portez, *
+		- portant, porté
+	- penser (regular) = to think
+		- pense, penses, pense, pensons, pensez, pensent
+		- pensais, pensais, pensait, pensions, pensiez, pensaient
+		- ai pensé, as pensé, a pensé, avons pensé, avez pensé, ont pensé
+		- pensai, pensas, pensa, pensâmes, pensâtes, pensèrent
+		- penserai, penseras, pensera, penserons, penserez, penseront
+		- penserais, penserais, penserait, penserions, penseriez, penseraient
+		- pense, penses, pense, pensions, pensiez, pensent
+		- avais pensé, avais pensé, avait pensé, avions pensé, aviez pensé, avaient pensé
+		- *, pense, *, pensons, pensez, *
+		- pensant, pensé
+	- arriver (regular) = to arrive, to happen
+		- arrive, arrives, arrive, arrivons, arrivez, arrivent
+		- arrivais, arrivais, arrivait, arrivions, arriviez, arrivaient
+		- suis arrivé, es arrivé, est arrivé, sommes arrivés, êtes arrivés, sont arrivés
+		- arrivai, arrivas, arriva, arrivâmes, arrivâtes, arrivèrent
+		- arriverai, arriveras, arrivera, arriverons, arriverez, arriveront
+		- arriverais, arriverais, arriverait, arriverions, arriveriez, arriveraient
+		- arrive, arrives, arrive, arrivions, arriviez, arrivent
+		- étais arrivé, étais arrivé, était arrivé, étions arrivés, étiez arrivés, étaient arrivés
+		- *, arrive, *, arrivons, arrivez, *
+		- arrivant, arrivé
+	- regarder (regular) = to watch, to look at
+		- regarde, regardes, regarde, regardons, regardez, regardent
+		- regardais, regardais, regardait, regardions, regardiez, regardaient
+		- ai regardé, as regardé, a regardé, avons regardé, avez regardé, ont regardé
+		- regardai, regardas, regarda, regardâmes, regardâtes, regardèrent
+		- regarderai, regarderas, regardera, regarderons, regarderez, regarderont
+		- regarderais, regarderais, regarderait, regarderions, regarderiez, regarderaient
+		- regarde, regardes, regarde, regardions, regardiez, regardent
+		- avais regardé, avais regardé, avait regardé, avions regardé, aviez regardé, avaient regardé
+		- *, regarde, *, regardons, regardez, *
+		- regardant, regardé
+	- travailler (regular) = to work
+		- travaille, travailles, travaille, travaillons, travaillez, travaillent
+		- travaillais, travaillais, travaillait, travaillions, travailliez, travaillaient
+		- ai travaillé, as travaillé, a travaillé, avons travaillé, avez travaillé, ont travaillé
+		- travaillai, travaillas, travailla, travaillâmes, travaillâtes, travaillèrent
+		- travaillerai, travailleras, travaillera, travaillerons, travaillerez, travailleront
+		- travaillerais, travaillerais, travaillerait, travaillerions, travailleriez, travailleraient
+		- travaille, travailles, travaille, travaillions, travailliez, travaillent
+		- avais travaillé, avais travaillé, avait travaillé, avions travaillé, aviez travaillé, avaient travaillé
+		- *, travaille, *, travaillons, travaillez, *
+		- travaillant, travaillé
+	- écouter (regular) = to listen
+		- écoute, écoutes, écoute, écoutons, écoutez, écoutent
+		- écoutais, écoutais, écoutait, écoutions, écoutiez, écoutaient
+		- ai écouté, as écouté, a écouté, avons écouté, avez écouté, ont écouté
+		- écoutai, écoutas, écouta, écoutâmes, écoutâtes, écoutèrent
+		- écouterai, écouteras, écoutera, écouterons, écouterez, écouteront
+		- écouterais, écouterais, écouterait, écouterions, écouteriez, écouteraient
+		- écoute, écoutes, écoute, écoutions, écoutiez, écoutent
+		- avais écouté, avais écouté, avait écouté, avions écouté, aviez écouté, avaient écouté
+		- *, écoute, *, écoutons, écoutez, *
+		- écoutant, écouté
+	- jouer (regular) = to play
+		- joue, joues, joue, jouons, jouez, jouent
+		- jouais, jouais, jouait, jouions, jouiez, jouaient
+		- ai joué, as joué, a joué, avons joué, avez joué, ont joué
+		- jouai, jouas, joua, jouâmes, jouâtes, jouèrent
+		- jouerai, joueras, jouera, jouerons, jouerez, joueront
+		- jouerais, jouerais, jouerait, jouerions, joueriez, joueraient
+		- joue, joues, joue, jouions, jouiez, jouent
+		- avais joué, avais joué, avait joué, avions joué, aviez joué, avaient joué
+		- *, joue, *, jouons, jouez, *
+		- jouant, joué
+	- marcher (regular) = to walk, to work
+		- marche, marches, marche, marchons, marchez, marchent
+		- marchais, marchais, marchait, marchions, marchiez, marchaient
+		- ai marché, as marché, a marché, avons marché, avez marché, ont marché
+		- marchai, marchas, marcha, marchâmes, marchâtes, marchèrent
+		- marcherai, marcheras, marchera, marcherons, marcherez, marcheront
+		- marcherais, marcherais, marcherait, marcherions, marcheriez, marcheraient
+		- marche, marches, marche, marchions, marchiez, marchent
+		- avais marché, avais marché, avait marché, avions marché, aviez marché, avaient marché
+		- *, marche, *, marchons, marchez, *
+		- marchant, marché
+	- habiter (regular) = to live in
+		- habite, habites, habite, habitons, habitez, habitent
+		- habitais, habitais, habitait, habitions, habitiez, habitaient
+		- ai habité, as habité, a habité, avons habité, avez habité, ont habité
+		- habitai, habitas, habita, habitâmes, habitâtes, habitèrent
+		- habiterai, habiteras, habitera, habiterons, habiterez, habiteront
+		- habiterais, habiterais, habiterait, habiterions, habiteriez, habiteraient
+		- habite, habites, habite, habitions, habitiez, habitent
+		- avais habité, avais habité, avait habité, avions habité, aviez habité, avaient habité
+		- *, habite, *, habitons, habitez, *
+		- habitant, habité
+	- chercher (regular) = to look for
+		- cherche, cherches, cherche, cherchons, cherchez, cherchent
+		- cherchais, cherchais, cherchait, cherchions, cherchiez, cherchaient
+		- ai cherché, as cherché, a cherché, avons cherché, avez cherché, ont cherché
+		- cherchai, cherchas, chercha, cherchâmes, cherchâtes, cherchèrent
+		- chercherai, chercheras, cherchera, chercherons, chercherez, chercheront
+		- chercherais, chercherais, chercherait, chercherions, chercheriez, chercheraient
+		- cherche, cherches, cherche, cherchions, cherchiez, cherchent
+		- avais cherché, avais cherché, avait cherché, avions cherché, aviez cherché, avaient cherché
+		- *, cherche, *, cherchons, cherchez, *
+		- cherchant, cherché
+	- entrer (regular) = to enter
+		- entre, entres, entre, entrons, entrez, entrent
+		- entrais, entrais, entrait, entrions, entriez, entraient
+		- suis entré, es entré, est entré, sommes entrés, êtes entrés, sont entrés
+		- entrai, entras, entra, entrâmes, entrâtes, entrèrent
+		- entrerai, entreras, entrera, entrerons, entrerez, entreront
+		- entrerais, entrerais, entrerait, entrerions, entreriez, entreraient
+		- entre, entres, entre, entrions, entriez, entrent
+		- étais entré, étais entré, était entré, étions entrés, étiez entrés, étaient entrés
+		- *, entre, *, entrons, entrez, *
+		- entrant, entré
+	- tomber (regular) = to fall
+		- tombe, tombes, tombe, tombons, tombez, tombent
+		- tombais, tombais, tombait, tombions, tombiez, tombaient
+		- suis tombé, es tombé, est tombé, sommes tombés, êtes tombés, sont tombés
+		- tombai, tombas, tomba, tombâmes, tombâtes, tombèrent
+		- tomberai, tomberas, tombera, tomberons, tomberez, tomberont
+		- tomberais, tomberais, tomberait, tomberions, tomberiez, tomberaient
+		- tombe, tombes, tombe, tombions, tombiez, tombent
+		- étais tombé, étais tombé, était tombé, étions tombés, étiez tombés, étaient tombés
+		- *, tombe, *, tombons, tombez, *
+		- tombant, tombé
+	- montrer (regular) = to show
+		- montre, montres, montre, montrons, montrez, montrent
+		- montrais, montrais, montrait, montrions, montriez, montraient
+		- ai montré, as montré, a montré, avons montré, avez montré, ont montré
+		- montrai, montras, montra, montrâmes, montrâtes, montrèrent
+		- montrerai, montreras, montrera, montrerons, montrerez, montreront
+		- montrerais, montrerais, montrerait, montrerions, montreriez, montreraient
+		- montre, montres, montre, montrions, montriez, montrent
+		- avais montré, avais montré, avait montré, avions montré, aviez montré, avaient montré
+		- *, montre, *, montrons, montrez, *
+		- montrant, montré
+	- finir (regular) = to finish
+		- finis, finis, finit, finissons, finissez, finissent
+		- finissais, finissais, finissait, finissions, finissiez, finissaient
+		- ai fini, as fini, a fini, avons fini, avez fini, ont fini
+		- finis, finis, finit, finîmes, finîtes, finirent
+		- finirai, finiras, finira, finirons, finirez, finiront
+		- finirais, finirais, finirait, finirions, finiriez, finiraient
+		- finisse, finisses, finisse, finissions, finissiez, finissent
+		- avais fini, avais fini, avait fini, avions fini, aviez fini, avaient fini
+		- *, finis, *, finissons, finissez, *
+		- finissant, fini
+	- choisir (regular) = to choose
+		- choisis, choisis, choisit, choisissons, choisissez, choisissent
+		- choisissais, choisissais, choisissait, choisissions, choisissiez, choisissaient
+		- ai choisi, as choisi, a choisi, avons choisi, avez choisi, ont choisi
+		- choisis, choisis, choisit, choisîmes, choisîtes, choisirent
+		- choisirai, choisiras, choisira, choisirons, choisirez, choisiront
+		- choisirais, choisirais, choisirait, choisirions, choisiriez, choisiraient
+		- choisisse, choisisses, choisisse, choisissions, choisissiez, choisissent
+		- avais choisi, avais choisi, avait choisi, avions choisi, aviez choisi, avaient choisi
+		- *, choisis, *, choisissons, choisissez, *
+		- choisissant, choisi
+	- réussir (regular) = to succeed
+		- réussis, réussis, réussit, réussissons, réussissez, réussissent
+		- réussissais, réussissais, réussissait, réussissions, réussissiez, réussissaient
+		- ai réussi, as réussi, a réussi, avons réussi, avez réussi, ont réussi
+		- réussis, réussis, réussit, réussîmes, réussîtes, réussirent
+		- réussirai, réussiras, réussira, réussirons, réussirez, réussiront
+		- réussirais, réussirais, réussirait, réussirions, réussiriez, réussiraient
+		- réussisse, réussisses, réussisse, réussissions, réussissiez, réussissent
+		- avais réussi, avais réussi, avait réussi, avions réussi, aviez réussi, avaient réussi
+		- *, réussis, *, réussissons, réussissez, *
+		- réussissant, réussi
+	- remplir (regular) = to fill
+		- remplis, remplis, remplit, remplissons, remplissez, remplissent
+		- remplissais, remplissais, remplissait, remplissions, remplissiez, remplissaient
+		- ai rempli, as rempli, a rempli, avons rempli, avez rempli, ont rempli
+		- remplis, remplis, remplit, remplîmes, remplîtes, remplirent
+		- remplirai, rempliras, remplira, remplirons, remplirez, rempliront
+		- remplirais, remplirais, remplirait, remplirions, rempliriez, rempliraient
+		- remplisse, remplisses, remplisse, remplissions, remplissiez, remplissent
+		- avais rempli, avais rempli, avait rempli, avions rempli, aviez rempli, avaient rempli
+		- *, remplis, *, remplissons, remplissez, *
+		- remplissant, rempli
+	- réfléchir (regular) = to think, to reflect
+		- réfléchis, réfléchis, réfléchit, réfléchissons, réfléchissez, réfléchissent
+		- réfléchissais, réfléchissais, réfléchissait, réfléchissions, réfléchissiez, réfléchissaient
+		- ai réfléchi, as réfléchi, a réfléchi, avons réfléchi, avez réfléchi, ont réfléchi
+		- réfléchis, réfléchis, réfléchit, réfléchîmes, réfléchîtes, réfléchirent
+		- réfléchirai, réfléchiras, réfléchira, réfléchirons, réfléchirez, réfléchiront
+		- réfléchirais, réfléchirais, réfléchirait, réfléchirions, réfléchiriez, réfléchiraient
+		- réfléchisse, réfléchisses, réfléchisse, réfléchissions, réfléchissiez, réfléchissent
+		- avais réfléchi, avais réfléchi, avait réfléchi, avions réfléchi, aviez réfléchi, avaient réfléchi
+		- *, réfléchis, *, réfléchissons, réfléchissez, *
+		- réfléchissant, réfléchi
+	- attendre (regular) = to wait for
+		- attends, attends, attend, attendons, attendez, attendent
+		- attendais, attendais, attendait, attendions, attendiez, attendaient
+		- ai attendu, as attendu, a attendu, avons attendu, avez attendu, ont attendu
+		- attendis, attendis, attendit, attendîmes, attendîtes, attendirent
+		- attendrai, attendras, attendra, attendrons, attendrez, attendront
+		- attendrais, attendrais, attendrait, attendrions, attendriez, attendraient
+		- attende, attendes, attende, attendions, attendiez, attendent
+		- avais attendu, avais attendu, avait attendu, avions attendu, aviez attendu, avaient attendu
+		- *, attends, *, attendons, attendez, *
+		- attendant, attendu
+	- entendre (regular) = to hear
+		- entends, entends, entend, entendons, entendez, entendent
+		- entendais, entendais, entendait, entendions, entendiez, entendaient
+		- ai entendu, as entendu, a entendu, avons entendu, avez entendu, ont entendu
+		- entendis, entendis, entendit, entendîmes, entendîtes, entendirent
+		- entendrai, entendras, entendra, entendrons, entendrez, entendront
+		- entendrais, entendrais, entendrait, entendrions, entendriez, entendraient
+		- entende, entendes, entende, entendions, entendiez, entendent
+		- avais entendu, avais entendu, avait entendu, avions entendu, aviez entendu, avaient entendu
+		- *, entends, *, entendons, entendez, *
+		- entendant, entendu
+	- répondre (regular) = to answer
+		- réponds, réponds, répond, répondons, répondez, répondent
+		- répondais, répondais, répondait, répondions, répondiez, répondaient
+		- ai répondu, as répondu, a répondu, avons répondu, avez répondu, ont répondu
+		- répondis, répondis, répondit, répondîmes, répondîtes, répondirent
+		- répondrai, répondras, répondra, répondrons, répondrez, répondront
+		- répondrais, répondrais, répondrait, répondrions, répondriez, répondraient
+		- réponde, répondes, réponde, répondions, répondiez, répondent
+		- avais répondu, avais répondu, avait répondu, avions répondu, aviez répondu, avaient répondu
+		- *, réponds, *, répondons, répondez, *
+		- répondant, répondu
+	- vendre (regular) = to sell
+		- vends, vends, vend, vendons, vendez, vendent
+		- vendais, vendais, vendait, vendions, vendiez, vendaient
+		- ai vendu, as vendu, a vendu, avons vendu, avez vendu, ont vendu
+		- vendis, vendis, vendit, vendîmes, vendîtes, vendirent
+		- vendrai, vendras, vendra, vendrons, vendrez, vendront
+		- vendrais, vendrais, vendrait, vendrions, vendriez, vendraient
+		- vende, vendes, vende, vendions, vendiez, vendent
+		- avais vendu, avais vendu, avait vendu, avions vendu, aviez vendu, avaient vendu
+		- *, vends, *, vendons, vendez, *
+		- vendant, vendu
+	- perdre (regular) = to lose
+		- perds, perds, perd, perdons, perdez, perdent
+		- perdais, perdais, perdait, perdions, perdiez, perdaient
+		- ai perdu, as perdu, a perdu, avons perdu, avez perdu, ont perdu
+		- perdis, perdis, perdit, perdîmes, perdîtes, perdirent
+		- perdrai, perdras, perdra, perdrons, perdrez, perdront
+		- perdrais, perdrais, perdrait, perdrions, perdriez, perdraient
+		- perde, perdes, perde, perdions, perdiez, perdent
+		- avais perdu, avais perdu, avait perdu, avions perdu, aviez perdu, avaient perdu
+		- *, perds, *, perdons, perdez, *
+		- perdant, perdu
+	- être (irregular) = to be
+		- suis, es, est, sommes, êtes, sont
+		- étais, étais, était, étions, étiez, étaient
+		- ai été, as été, a été, avons été, avez été, ont été
+		- fus, fus, fut, fûmes, fûtes, furent
+		- serai, seras, sera, serons, serez, seront
+		- serais, serais, serait, serions, seriez, seraient
+		- sois, sois, soit, soyons, soyez, soient
+		- avais été, avais été, avait été, avions été, aviez été, avaient été
+		- *, sois, *, soyons, soyez, *
+		- étant, été
+	- avoir (irregular) = to have
+		- ai, as, a, avons, avez, ont
+		- avais, avais, avait, avions, aviez, avaient
+		- ai eu, as eu, a eu, avons eu, avez eu, ont eu
+		- eus, eus, eut, eûmes, eûtes, eurent
+		- aurai, auras, aura, aurons, aurez, auront
+		- aurais, aurais, aurait, aurions, auriez, auraient
+		- aie, aies, ait, ayons, ayez, aient
+		- avais eu, avais eu, avait eu, avions eu, aviez eu, avaient eu
+		- *, aie, *, ayons, ayez, *
+		- ayant, eu
+	- faire (irregular) = to do, to make
+		- fais, fais, fait, faisons, faites, font
+		- faisais, faisais, faisait, faisions, faisiez, faisaient
+		- ai fait, as fait, a fait, avons fait, avez fait, ont fait
+		- fis, fis, fit, fîmes, fîtes, firent
+		- ferai, feras, fera, ferons, ferez, feront
+		- ferais, ferais, ferait, ferions, feriez, feraient
+		- fasse, fasses, fasse, fassions, fassiez, fassent
+		- avais fait, avais fait, avait fait, avions fait, aviez fait, avaient fait
+		- *, fais, *, faisons, faites, *
+		- faisant, fait
+	- dire (irregular) = to say, to tell
+		- dis, dis, dit, disons, dites, disent
+		- disais, disais, disait, disions, disiez, disaient
+		- ai dit, as dit, a dit, avons dit, avez dit, ont dit
+		- dis, dis, dit, dîmes, dîtes, dirent
+		- dirai, diras, dira, dirons, direz, diront
+		- dirais, dirais, dirait, dirions, diriez, diraient
+		- dise, dises, dise, disions, disiez, disent
+		- avais dit, avais dit, avait dit, avions dit, aviez dit, avaient dit
+		- *, dis, *, disons, dites, *
+		- disant, dit
+	- pouvoir (irregular) = to be able to, can
+		- peux, peux, peut, pouvons, pouvez, peuvent
+		- pouvais, pouvais, pouvait, pouvions, pouviez, pouvaient
+		- ai pu, as pu, a pu, avons pu, avez pu, ont pu
+		- pus, pus, put, pûmes, pûtes, purent
+		- pourrai, pourras, pourra, pourrons, pourrez, pourront
+		- pourrais, pourrais, pourrait, pourrions, pourriez, pourraient
+		- puisse, puisses, puisse, puissions, puissiez, puissent
+		- avais pu, avais pu, avait pu, avions pu, aviez pu, avaient pu
+		- *, *, *, *, *, *
+		- pouvant, pu
+	- aller (irregular) = to go
+		- vais, vas, va, allons, allez, vont
+		- allais, allais, allait, allions, alliez, allaient
+		- suis allé, es allé, est allé, sommes allés, êtes allés, sont allés
+		- allai, allas, alla, allâmes, allâtes, allèrent
+		- irai, iras, ira, irons, irez, iront
+		- irais, irais, irait, irions, iriez, iraient
+		- aille, ailles, aille, allions, alliez, aillent
+		- étais allé, étais allé, était allé, étions allés, étiez allés, étaient allés
+		- *, va, *, allons, allez, *
+		- allant, allé
+	- voir (irregular) = to see
+		- vois, vois, voit, voyons, voyez, voient
+		- voyais, voyais, voyait, voyions, voyiez, voyaient
+		- ai vu, as vu, a vu, avons vu, avez vu, ont vu
+		- vis, vis, vit, vîmes, vîtes, virent
+		- verrai, verras, verra, verrons, verrez, verront
+		- verrais, verrais, verrait, verrions, verriez, verraient
+		- voie, voies, voie, voyions, voyiez, voient
+		- avais vu, avais vu, avait vu, avions vu, aviez vu, avaient vu
+		- *, vois, *, voyons, voyez, *
+		- voyant, vu
+	- savoir (irregular) = to know
+		- sais, sais, sait, savons, savez, savent
+		- savais, savais, savait, savions, saviez, savaient
+		- ai su, as su, a su, avons su, avez su, ont su
+		- sus, sus, sut, sûmes, sûtes, surent
+		- saurai, sauras, saura, saurons, saurez, sauront
+		- saurais, saurais, saurait, saurions, sauriez, sauraient
+		- sache, saches, sache, sachions, sachiez, sachent
+		- avais su, avais su, avait su, avions su, aviez su, avaient su
+		- *, sache, *, sachons, sachez, *
+		- sachant, su
+	- vouloir (irregular) = to want
+		- veux, veux, veut, voulons, voulez, veulent
+		- voulais, voulais, voulait, voulions, vouliez, voulaient
+		- ai voulu, as voulu, a voulu, avons voulu, avez voulu, ont voulu
+		- voulus, voulus, voulut, voulûmes, voulûtes, voulurent
+		- voudrai, voudras, voudra, voudrons, voudrez, voudront
+		- voudrais, voudrais, voudrait, voudrions, voudriez, voudraient
+		- veuille, veuilles, veuille, voulions, vouliez, veuillent
+		- avais voulu, avais voulu, avait voulu, avions voulu, aviez voulu, avaient voulu
+		- *, veuille, *, voulons, veuillez, *
+		- voulant, voulu
+	- venir (irregular) = to come
+		- viens, viens, vient, venons, venez, viennent
+		- venais, venais, venait, venions, veniez, venaient
+		- suis venu, es venu, est venu, sommes venus, êtes venus, sont venus
+		- vins, vins, vint, vînmes, vîntes, vinrent
+		- viendrai, viendras, viendra, viendrons, viendrez, viendront
+		- viendrais, viendrais, viendrait, viendrions, viendriez, viendraient
+		- vienne, viennes, vienne, venions, veniez, viennent
+		- étais venu, étais venu, était venu, étions venus, étiez venus, étaient venus
+		- *, viens, *, venons, venez, *
+		- venant, venu
+	- devoir (irregular) = to have to, must
+		- dois, dois, doit, devons, devez, doivent
+		- devais, devais, devait, devions, deviez, devaient
+		- ai dû, as dû, a dû, avons dû, avez dû, ont dû
+		- dus, dus, dut, dûmes, dûtes, durent
+		- devrai, devras, devra, devrons, devrez, devront
+		- devrais, devrais, devrait, devrions, devriez, devraient
+		- doive, doives, doive, devions, deviez, doivent
+		- avais dû, avais dû, avait dû, avions dû, aviez dû, avaient dû
+		- *, dois, *, devons, devez, *
+		- devant, dû
+	- prendre (irregular) = to take
+		- prends, prends, prend, prenons, prenez, prennent
+		- prenais, prenais, prenait, prenions, preniez, prenaient
+		- ai pris, as pris, a pris, avons pris, avez pris, ont pris
+		- pris, pris, prit, prîmes, prîtes, prirent
+		- prendrai, prendras, prendra, prendrons, prendrez, prendront
+		- prendrais, prendrais, prendrait, prendrions, prendriez, prendraient
+		- prenne, prennes, prenne, prenions, preniez, prennent
+		- avais pris, avais pris, avait pris, avions pris, aviez pris, avaient pris
+		- *, prends, *, prenons, prenez, *
+		- prenant, pris
+	- mettre (irregular) = to put, to place
+		- mets, mets, met, mettons, mettez, mettent
+		- mettais, mettais, mettait, mettions, mettiez, mettaient
+		- ai mis, as mis, a mis, avons mis, avez mis, ont mis
+		- mis, mis, mit, mîmes, mîtes, mirent
+		- mettrai, mettras, mettra, mettrons, mettrez, mettront
+		- mettrais, mettrais, mettrait, mettrions, mettriez, mettraient
+		- mette, mettes, mette, mettions, mettiez, mettent
+		- avais mis, avais mis, avait mis, avions mis, aviez mis, avaient mis
+		- *, mets, *, mettons, mettez, *
+		- mettant, mis
+	- tenir (irregular) = to hold, to keep
+		- tiens, tiens, tient, tenons, tenez, tiennent
+		- tenais, tenais, tenait, tenions, teniez, tenaient
+		- ai tenu, as tenu, a tenu, avons tenu, avez tenu, ont tenu
+		- tins, tins, tint, tînmes, tîntes, tinrent
+		- tiendrai, tiendras, tiendra, tiendrons, tiendrez, tiendront
+		- tiendrais, tiendrais, tiendrait, tiendrions, tiendriez, tiendraient
+		- tienne, tiennes, tienne, tenions, teniez, tiennent
+		- avais tenu, avais tenu, avait tenu, avions tenu, aviez tenu, avaient tenu
+		- *, tiens, *, tenons, tenez, *
+		- tenant, tenu
+	- croire (irregular) = to believe
+		- crois, crois, croit, croyons, croyez, croient
+		- croyais, croyais, croyait, croyions, croyiez, croyaient
+		- ai cru, as cru, a cru, avons cru, avez cru, ont cru
+		- crus, crus, crut, crûmes, crûtes, crurent
+		- croirai, croiras, croira, croirons, croirez, croiront
+		- croirais, croirais, croirait, croirions, croiriez, croiraient
+		- croie, croies, croie, croyions, croyiez, croient
+		- avais cru, avais cru, avait cru, avions cru, aviez cru, avaient cru
+		- *, crois, *, croyons, croyez, *
+		- croyant, cru
+	- connaître (irregular) = to know, to be acquainted with
+		- connais, connais, connaît, connaissons, connaissez, connaissent
+		- connaissais, connaissais, connaissait, connaissions, connaissiez, connaissaient
+		- ai connu, as connu, a connu, avons connu, avez connu, ont connu
+		- connus, connus, connut, connûmes, connûtes, connurent
+		- connaîtrai, connaîtras, connaîtra, connaîtrons, connaîtrez, connaîtront
+		- connaîtrais, connaîtrais, connaîtrait, connaîtrions, connaîtriez, connaîtraient
+		- connaisse, connaisses, connaisse, connaissions, connaissiez, connaissent
+		- avais connu, avais connu, avait connu, avions connu, aviez connu, avaient connu
+		- *, connais, *, connaissons, connaissez, *
+		- connaissant, connu
+	- partir (irregular) = to leave
+		- pars, pars, part, partons, partez, partent
+		- partais, partais, partait, partions, partiez, partaient
+		- suis parti, es parti, est parti, sommes partis, êtes partis, sont partis
+		- partis, partis, partit, partîmes, partîtes, partirent
+		- partirai, partiras, partira, partirons, partirez, partiront
+		- partirais, partirais, partirait, partirions, partiriez, partiraient
+		- parte, partes, parte, partions, partiez, partent
+		- étais parti, étais parti, était parti, étions partis, étiez partis, étaient partis
+		- *, pars, *, partons, partez, *
+		- partant, parti
+	- sortir (irregular) = to go out
+		- sors, sors, sort, sortons, sortez, sortent
+		- sortais, sortais, sortait, sortions, sortiez, sortaient
+		- suis sorti, es sorti, est sorti, sommes sortis, êtes sortis, sont sortis
+		- sortis, sortis, sortit, sortîmes, sortîtes, sortirent
+		- sortirai, sortiras, sortira, sortirons, sortirez, sortiront
+		- sortirais, sortirais, sortirait, sortirions, sortiriez, sortiraient
+		- sorte, sortes, sorte, sortions, sortiez, sortent
+		- étais sorti, étais sorti, était sorti, étions sortis, étiez sortis, étaient sortis
+		- *, sors, *, sortons, sortez, *
+		- sortant, sorti
+	- suivre (irregular) = to follow
+		- suis, suis, suit, suivons, suivez, suivent
+		- suivais, suivais, suivait, suivions, suiviez, suivaient
+		- ai suivi, as suivi, a suivi, avons suivi, avez suivi, ont suivi
+		- suivis, suivis, suivit, suivîmes, suivîtes, suivirent
+		- suivrai, suivras, suivra, suivrons, suivrez, suivront
+		- suivrais, suivrais, suivrait, suivrions, suivriez, suivraient
+		- suive, suives, suive, suivions, suiviez, suivent
+		- avais suivi, avais suivi, avait suivi, avions suivi, aviez suivi, avaient suivi
+		- *, suis, *, suivons, suivez, *
+		- suivant, suivi
+	- vivre (irregular) = to live
+		- vis, vis, vit, vivons, vivez, vivent
+		- vivais, vivais, vivait, vivions, viviez, vivaient
+		- ai vécu, as vécu, a vécu, avons vécu, avez vécu, ont vécu
+		- vécus, vécus, vécut, vécûmes, vécûtes, vécurent
+		- vivrai, vivras, vivra, vivrons, vivrez, vivront
+		- vivrais, vivrais, vivrait, vivrions, vivriez, vivraient
+		- vive, vives, vive, vivions, viviez, vivent
+		- avais vécu, avais vécu, avait vécu, avions vécu, aviez vécu, avaient vécu
+		- *, vis, *, vivons, vivez, *
+		- vivant, vécu
+	- écrire (irregular) = to write
+		- écris, écris, écrit, écrivons, écrivez, écrivent
+		- écrivais, écrivais, écrivait, écrivions, écriviez, écrivaient
+		- ai écrit, as écrit, a écrit, avons écrit, avez écrit, ont écrit
+		- écrivis, écrivis, écrivit, écrivîmes, écrivîtes, écrivirent
+		- écrirai, écriras, écrira, écrirons, écrirez, écriront
+		- écrirais, écrirais, écrirait, écririons, écririez, écriraient
+		- écrive, écrives, écrive, écrivions, écriviez, écrivent
+		- avais écrit, avais écrit, avait écrit, avions écrit, aviez écrit, avaient écrit
+		- *, écris, *, écrivons, écrivez, *
+		- écrivant, écrit
+	- lire (irregular) = to read
+		- lis, lis, lit, lisons, lisez, lisent
+		- lisais, lisais, lisait, lisions, lisiez, lisaient
+		- ai lu, as lu, a lu, avons lu, avez lu, ont lu
+		- lus, lus, lut, lûmes, lûtes, lurent
+		- lirai, liras, lira, lirons, lirez, liront
+		- lirais, lirais, lirait, lirions, liriez, liraient
+		- lise, lises, lise, lisions, lisiez, lisent
+		- avais lu, avais lu, avait lu, avions lu, aviez lu, avaient lu
+		- *, lis, *, lisons, lisez, *
+		- lisant, lu
+	- boire (irregular) = to drink
+		- bois, bois, boit, buvons, buvez, boivent
+		- buvais, buvais, buvait, buvions, buviez, buvaient
+		- ai bu, as bu, a bu, avons bu, avez bu, ont bu
+		- bus, bus, but, bûmes, bûtes, burent
+		- boirai, boiras, boira, boirons, boirez, boiront
+		- boirais, boirais, boirait, boirions, boiriez, boiraient
+		- boive, boives, boive, buvions, buviez, boivent
+		- avais bu, avais bu, avait bu, avions bu, aviez bu, avaient bu
+		- *, bois, *, buvons, buvez, *
+		- buvant, bu
+	- recevoir (irregular) = to receive
+		- reçois, reçois, reçoit, recevons, recevez, reçoivent
+		- recevais, recevais, recevait, recevions, receviez, recevaient
+		- ai reçu, as reçu, a reçu, avons reçu, avez reçu, ont reçu
+		- reçus, reçus, reçut, reçûmes, reçûtes, reçurent
+		- recevrai, recevras, recevra, recevrons, recevrez, recevront
+		- recevrais, recevrais, recevrait, recevrions, recevriez, recevraient
+		- reçoive, reçoives, reçoive, recevions, receviez, reçoivent
+		- avais reçu, avais reçu, avait reçu, avions reçu, aviez reçu, avaient reçu
+		- *, reçois, *, recevons, recevez, *
+		- recevant, reçu
+	- ouvrir (irregular) = to open
+		- ouvre, ouvres, ouvre, ouvrons, ouvrez, ouvrent
+		- ouvrais, ouvrais, ouvrait, ouvrions, ouvriez, ouvraient
+		- ai ouvert, as ouvert, a ouvert, avons ouvert, avez ouvert, ont ouvert
+		- ouvris, ouvris, ouvrit, ouvrîmes, ouvrîtes, ouvrirent
+		- ouvrirai, ouvriras, ouvrira, ouvrirons, ouvrirez, ouvriront
+		- ouvrirais, ouvrirais, ouvrirait, ouvririons, ouvririez, ouvriraient
+		- ouvre, ouvres, ouvre, ouvrions, ouvriez, ouvrent
+		- avais ouvert, avais ouvert, avait ouvert, avions ouvert, aviez ouvert, avaient ouvert
+		- *, ouvre, *, ouvrons, ouvrez, *
+		- ouvrant, ouvert
+	- offrir (irregular) = to offer
+		- offre, offres, offre, offrons, offrez, offrent
+		- offrais, offrais, offrait, offrions, offriez, offraient
+		- ai offert, as offert, a offert, avons offert, avez offert, ont offert
+		- offris, offris, offrit, offrîmes, offrîtes, offrirent
+		- offrirai, offriras, offrira, offrirons, offrirez, offriront
+		- offrirais, offrirais, offrirait, offririons, offririez, offriraient
+		- offre, offres, offre, offrions, offriez, offrent
+		- avais offert, avais offert, avait offert, avions offert, aviez offert, avaient offert
+		- *, offre, *, offrons, offrez, *
+		- offrant, offert
+	- souffrir (irregular) = to suffer
+		- souffre, souffres, souffre, souffrons, souffrez, souffrent
+		- souffrais, souffrais, souffrait, souffrions, souffriez, souffraient
+		- ai souffert, as souffert, a souffert, avons souffert, avez souffert, ont souffert
+		- souffris, souffris, souffrit, souffrîmes, souffrîtes, souffrirent
+		- souffrirai, souffriras, souffrira, souffrirons, souffrirez, souffriront
+		- souffrirais, souffrirais, souffrirait, souffririons, souffririez, souffriraient
+		- souffre, souffres, souffre, souffrions, souffriez, souffrent
+		- avais souffert, avais souffert, avait souffert, avions souffert, aviez souffert, avaient souffert
+		- *, souffre, *, souffrons, souffrez, *
+		- souffrant, souffert
+	- couvrir (irregular) = to cover
+		- couvre, couvres, couvre, couvrons, couvrez, couvrent
+		- couvrais, couvrais, couvrait, couvrions, couvriez, couvraient
+		- ai couvert, as couvert, a couvert, avons couvert, avez couvert, ont couvert
+		- couvris, couvris, couvrit, couvrîmes, couvrîtes, couvrirent
+		- couvrirai, couvriras, couvrira, couvrirons, couvrirez, couvriront
+		- couvrirais, couvrirais, couvrirait, couvririons, couvririez, couvriraient
+		- couvre, couvres, couvre, couvrions, couvriez, couvrent
+		- avais couvert, avais couvert, avait couvert, avions couvert, aviez couvert, avaient couvert
+		- *, couvre, *, couvrons, couvrez, *
+		- couvrant, couvert
+	- découvrir (irregular) = to discover
+		- découvre, découvres, découvre, découvrons, découvrez, découvrent
+		- découvrais, découvrais, découvrait, découvrions, découvriez, découvraient
+		- ai découvert, as découvert, a découvert, avons découvert, avez découvert, ont découvert
+		- découvris, découvris, découvrit, découvrîmes, découvrîtes, découvrirent
+		- découvrirai, découvriras, découvrira, découvrirons, découvrirez, découvriront
+		- découvrirais, découvrirais, découvrirait, découvririons, découvririez, découvriraient
+		- découvre, découvres, découvre, découvrions, découvriez, découvrent
+		- avais découvert, avais découvert, avait découvert, avions découvert, aviez découvert, avaient découvert
+		- *, découvre, *, découvrons, découvrez, *
+		- découvrant, découvert
+	- dormir (irregular) = to sleep
+		- dors, dors, dort, dormons, dormez, dorment
+		- dormais, dormais, dormait, dormions, dormiez, dormaient
+		- ai dormi, as dormi, a dormi, avons dormi, avez dormi, ont dormi
+		- dormis, dormis, dormit, dormîmes, dormîtes, dormirent
+		- dormirai, dormiras, dormira, dormirons, dormirez, dormiront
+		- dormirais, dormirais, dormirait, dormirions, dormiriez, dormiraient
+		- dorme, dormes, dorme, dormions, dormiez, dorment
+		- avais dormi, avais dormi, avait dormi, avions dormi, aviez dormi, avaient dormi
+		- *, dors, *, dormons, dormez, *
+		- dormant, dormi
+	- sentir (irregular) = to feel, to smell
+		- sens, sens, sent, sentons, sentez, sentent
+		- sentais, sentais, sentait, sentions, sentiez, sentaient
+		- ai senti, as senti, a senti, avons senti, avez senti, ont senti
+		- sentis, sentis, sentit, sentîmes, sentîtes, sentirent
+		- sentirai, sentiras, sentira, sentirons, sentirez, sentiront
+		- sentirais, sentirais, sentirait, sentirions, sentiriez, sentiraient
+		- sente, sentes, sente, sentions, sentiez, sentent
+		- avais senti, avais senti, avait senti, avions senti, aviez senti, avaient senti
+		- *, sens, *, sentons, sentez, *
+		- sentant, senti
+	- servir (irregular) = to serve
+		- sers, sers, sert, servons, servez, servent
+		- servais, servais, servait, servions, serviez, servaient
+		- ai servi, as servi, a servi, avons servi, avez servi, ont servi
+		- servis, servis, servit, servîmes, servîtes, servirent
+		- servirai, serviras, servira, servirons, servirez, serviront
+		- servirais, servirais, servirait, servirions, serviriez, serviraient
+		- serve, serves, serve, servions, serviez, servent
+		- avais servi, avais servi, avait servi, avions servi, aviez servi, avaient servi
+		- *, sers, *, servons, servez, *
+		- servant, servi
+	- mentir (irregular) = to lie
+		- mens, mens, ment, mentons, mentez, mentent
+		- mentais, mentais, mentait, mentions, mentiez, mentaient
+		- ai menti, as menti, a menti, avons menti, avez menti, ont menti
+		- mentis, mentis, mentit, mentîmes, mentîtes, mentirent
+		- mentirai, mentiras, mentira, mentirons, mentirez, mentiront
+		- mentirais, mentirais, mentirait, mentirions, mentiriez, mentiraient
+		- mente, mentes, mente, mentions, mentiez, mentent
+		- avais menti, avais menti, avait menti, avions menti, aviez menti, avaient menti
+		- *, mens, *, mentons, mentez, *
+		- mentant, menti
+	- courir (irregular) = to run
+		- cours, cours, court, courons, courez, courent
+		- courais, courais, courait, courions, couriez, couraient
+		- ai couru, as couru, a couru, avons couru, avez couru, ont couru
+		- courus, courus, courut, courûmes, courûtes, coururent
+		- courrai, courras, courra, courrons, courrez, courront
+		- courrais, courrais, courrait, courrions, courriez, courraient
+		- coure, coures, coure, courions, couriez, courent
+		- avais couru, avais couru, avait couru, avions couru, aviez couru, avaient couru
+		- *, cours, *, courons, courez, *
+		- courant, couru
+	- mourir (irregular) = to die
+		- meurs, meurs, meurt, mourons, mourez, meurent
+		- mourais, mourais, mourait, mourions, mouriez, mouraient
+		- suis mort, es mort, est mort, sommes morts, êtes morts, sont morts
+		- mourus, mourus, mourut, mourûmes, mourûtes, moururent
+		- mourrai, mourras, mourra, mourrons, mourrez, mourront
+		- mourrais, mourrais, mourrait, mourrions, mourriez, mourraient
+		- meure, meures, meure, mourions, mouriez, meurent
+		- étais mort, étais mort, était mort, étions morts, étiez morts, étaient morts
+		- *, meurs, *, mourons, mourez, *
+		- mourant, mort
+	- naître (irregular) = to be born
+		- nais, nais, naît, naissons, naissez, naissent
+		- naissais, naissais, naissait, naissions, naissiez, naissaient
+		- suis né, es né, est né, sommes nés, êtes nés, sont nés
+		- naquis, naquis, naquit, naquîmes, naquîtes, naquirent
+		- naîtrai, naîtras, naîtra, naîtrons, naîtrez, naîtront
+		- naîtrais, naîtrais, naîtrait, naîtrions, naîtriez, naîtraient
+		- naisse, naisses, naisse, naissions, naissiez, naissent
+		- étais né, étais né, était né, étions nés, étiez nés, étaient nés
+		- *, nais, *, naissons, naissez, *
+		- naissant, né
+	- paraître (irregular) = to appear, to seem
+		- parais, parais, paraît, paraissons, paraissez, paraissent
+		- paraissais, paraissais, paraissait, paraissions, paraissiez, paraissaient
+		- ai paru, as paru, a paru, avons paru, avez paru, ont paru
+		- parus, parus, parut, parûmes, parûtes, parurent
+		- paraîtrai, paraîtras, paraîtra, paraîtrons, paraîtrez, paraîtront
+		- paraîtrais, paraîtrais, paraîtrait, paraîtrions, paraîtriez, paraîtraient
+		- paraisse, paraisses, paraisse, paraissions, paraissiez, paraissent
+		- avais paru, avais paru, avait paru, avions paru, aviez paru, avaient paru
+		- *, parais, *, paraissons, paraissez, *
+		- paraissant, paru
+	- apparaître (irregular) = to appear
+		- apparais, apparais, apparaît, apparaissons, apparaissez, apparaissent
+		- apparaissais, apparaissais, apparaissait, apparaissions, apparaissiez, apparaissaient
+		- suis apparu, es apparu, est apparu, sommes apparus, êtes apparus, sont apparus
+		- apparus, apparus, apparut, apparûmes, apparûtes, apparurent
+		- apparaîtrai, apparaîtras, apparaîtra, apparaîtrons, apparaîtrez, apparaîtront
+		- apparaîtrais, apparaîtrais, apparaîtrait, apparaîtrions, apparaîtriez, apparaîtraient
+		- apparaisse, apparaisses, apparaisse, apparaissions, apparaissiez, apparaissent
+		- étais apparu, étais apparu, était apparu, étions apparus, étiez apparus, étaient apparus
+		- *, apparais, *, apparaissons, apparaissez, *
+		- apparaissant, apparu
+	- disparaître (irregular) = to disappear
+		- disparais, disparais, disparaît, disparaissons, disparaissez, disparaissent
+		- disparaissais, disparaissais, disparaissait, disparaissions, disparaissiez, disparaissaient
+		- ai disparu, as disparu, a disparu, avons disparu, avez disparu, ont disparu
+		- disparus, disparus, disparut, disparûmes, disparûtes, disparurent
+		- disparaîtrai, disparaîtras, disparaîtra, disparaîtrons, disparaîtrez, disparaîtront
+		- disparaîtrais, disparaîtrais, disparaîtrait, disparaîtrions, disparaîtriez, disparaîtraient
+		- disparaisse, disparaisses, disparaisse, disparaissions, disparaissiez, disparaissent
+		- avais disparu, avais disparu, avait disparu, avions disparu, aviez disparu, avaient disparu
+		- *, disparais, *, disparaissons, disparaissez, *
+		- disparaissant, disparu
+	- comprendre (irregular) = to understand
+		- comprends, comprends, comprend, comprenons, comprenez, comprennent
+		- comprenais, comprenais, comprenait, comprenions, compreniez, comprenaient
+		- ai compris, as compris, a compris, avons compris, avez compris, ont compris
+		- compris, compris, comprit, comprîmes, comprîtes, comprirent
+		- comprendrai, comprendras, comprendra, comprendrons, comprendrez, comprendront
+		- comprendrais, comprendrais, comprendrait, comprendrions, comprendriez, comprendraient
+		- comprenne, comprennes, comprenne, comprenions, compreniez, comprennent
+		- avais compris, avais compris, avait compris, avions compris, aviez compris, avaient compris
+		- *, comprends, *, comprenons, comprenez, *
+		- comprenant, compris
+	- apprendre (irregular) = to learn
+		- apprends, apprends, apprend, apprenons, apprenez, apprennent
+		- apprenais, apprenais, apprenait, apprenions, appreniez, apprenaient
+		- ai appris, as appris, a appris, avons appris, avez appris, ont appris
+		- appris, appris, apprit, apprîmes, apprîtes, apprirent
+		- apprendrai, apprendras, apprendra, apprendrons, apprendrez, apprendront
+		- apprendrais, apprendrais, apprendrait, apprendrions, apprendriez, apprendraient
+		- apprenne, apprennes, apprenne, apprenions, appreniez, apprennent
+		- avais appris, avais appris, avait appris, avions appris, aviez appris, avaient appris
+		- *, apprends, *, apprenons, apprenez, *
+		- apprenant, appris
+	- reprendre (irregular) = to resume, to take back
+		- reprends, reprends, reprend, reprenons, reprenez, reprennent
+		- reprenais, reprenais, reprenait, reprenions, repreniez, reprenaient
+		- ai repris, as repris, a repris, avons repris, avez repris, ont repris
+		- repris, repris, reprit, reprîmes, reprîtes, reprirent
+		- reprendrai, reprendras, reprendra, reprendrons, reprendrez, reprendront
+		- reprendrais, reprendrais, reprendrait, reprendrions, reprendriez, reprendraient
+		- reprenne, reprennes, reprenne, reprenions, repreniez, reprennent
+		- avais repris, avais repris, avait repris, avions repris, aviez repris, avaient repris
+		- *, reprends, *, reprenons, reprenez, *
+		- reprenant, repris
+	- permettre (irregular) = to allow, to permit
+		- permets, permets, permet, permettons, permettez, permettent
+		- permettais, permettais, permettait, permettions, permettiez, permettaient
+		- ai permis, as permis, a permis, avons permis, avez permis, ont permis
+		- permis, permis, permit, permîmes, permîtes, permirent
+		- permettrai, permettras, permettra, permettrons, permettrez, permettront
+		- permettrais, permettrais, permettrait, permettrions, permettriez, permettraient
+		- permette, permettes, permette, permettions, permettiez, permettent
+		- avais permis, avais permis, avait permis, avions permis, aviez permis, avaient permis
+		- *, permets, *, permettons, permettez, *
+		- permettant, permis
+	- promettre (irregular) = to promise
+		- promets, promets, promet, promettons, promettez, promettent
+		- promettais, promettais, promettait, promettions, promettiez, promettaient
+		- ai promis, as promis, a promis, avons promis, avez promis, ont promis
+		- promis, promis, promit, promîmes, promîtes, promirent
+		- promettrai, promettras, promettra, promettrons, promettrez, promettront
+		- promettrais, promettrais, promettrait, promettrions, promettriez, promettraient
+		- promette, promettes, promette, promettions, promettiez, promettent
+		- avais promis, avais promis, avait promis, avions promis, aviez promis, avaient promis
+		- *, promets, *, promettons, promettez, *
+		- promettant, promis
+	- remettre (irregular) = to put back, to postpone
+		- remets, remets, remet, remettons, remettez, remettent
+		- remettais, remettais, remettait, remettions, remettiez, remettaient
+		- ai remis, as remis, a remis, avons remis, avez remis, ont remis
+		- remis, remis, remit, remîmes, remîtes, remirent
+		- remettrai, remettras, remettra, remettrons, remettrez, remettront
+		- remettrais, remettrais, remettrait, remettrions, remettriez, remettraient
+		- remette, remettes, remette, remettions, remettiez, remettent
+		- avais remis, avais remis, avait remis, avions remis, aviez remis, avaient remis
+		- *, remets, *, remettons, remettez, *
+		- remettant, remis
+	- devenir (irregular) = to become
+		- deviens, deviens, devient, devenons, devenez, deviennent
+		- devenais, devenais, devenait, devenions, deveniez, devenaient
+		- suis devenu, es devenu, est devenu, sommes devenus, êtes devenus, sont devenus
+		- devins, devins, devint, devînmes, devîntes, devinrent
+		- deviendrai, deviendras, deviendra, deviendrons, deviendrez, deviendront
+		- deviendrais, deviendrais, deviendrait, deviendrions, deviendriez, deviendraient
+		- devienne, deviennes, devienne, devenions, deveniez, deviennent
+		- étais devenu, étais devenu, était devenu, étions devenus, étiez devenus, étaient devenus
+		- *, deviens, *, devenons, devenez, *
+		- devenant, devenu
+	- revenir (irregular) = to come back
+		- reviens, reviens, revient, revenons, revenez, reviennent
+		- revenais, revenais, revenait, revenions, reveniez, revenaient
+		- suis revenu, es revenu, est revenu, sommes revenus, êtes revenus, sont revenus
+		- revins, revins, revint, revînmes, revîntes, revinrent
+		- reviendrai, reviendras, reviendra, reviendrons, reviendrez, reviendront
+		- reviendrais, reviendrais, reviendrait, reviendrions, reviendriez, reviendraient
+		- revienne, reviennes, revienne, revenions, reveniez, reviennent
+		- étais revenu, étais revenu, était revenu, étions revenus, étiez revenus, étaient revenus
+		- *, reviens, *, revenons, revenez, *
+		- revenant, revenu
+	- obtenir (irregular) = to obtain, to get
+		- obtiens, obtiens, obtient, obtenons, obtenez, obtiennent
+		- obtenais, obtenais, obtenait, obtenions, obteniez, obtenaient
+		- ai obtenu, as obtenu, a obtenu, avons obtenu, avez obtenu, ont obtenu
+		- obtins, obtins, obtint, obtînmes, obtîntes, obtinrent
+		- obtiendrai, obtiendras, obtiendra, obtiendrons, obtiendrez, obtiendront
+		- obtiendrais, obtiendrais, obtiendrait, obtiendrions, obtiendriez, obtiendraient
+		- obtienne, obtiennes, obtienne, obtenions, obteniez, obtiennent
+		- avais obtenu, avais obtenu, avait obtenu, avions obtenu, aviez obtenu, avaient obtenu
+		- *, obtiens, *, obtenons, obtenez, *
+		- obtenant, obtenu
+	- maintenir (irregular) = to maintain
+		- maintiens, maintiens, maintient, maintenons, maintenez, maintiennent
+		- maintenais, maintenais, maintenait, maintenions, mainteniez, maintenaient
+		- ai maintenu, as maintenu, a maintenu, avons maintenu, avez maintenu, ont maintenu
+		- maintins, maintins, maintint, maintînmes, maintîntes, maintinrent
+		- maintiendrai, maintiendras, maintiendra, maintiendrons, maintiendrez, maintiendront
+		- maintiendrais, maintiendrais, maintiendrait, maintiendrions, maintiendriez, maintiendraient
+		- maintienne, maintiennes, maintienne, maintenions, mainteniez, maintiennent
+		- avais maintenu, avais maintenu, avait maintenu, avions maintenu, aviez maintenu, avaient maintenu
+		- *, maintiens, *, maintenons, maintenez, *
+		- maintenant, maintenu
+	- retenir (irregular) = to retain, to remember
+		- retiens, retiens, retient, retenons, retenez, retiennent
+		- retenais, retenais, retenait, retenions, reteniez, retenaient
+		- ai retenu, as retenu, a retenu, avons retenu, avez retenu, ont retenu
+		- retins, retins, retint, retînmes, retîntes, retinrent
+		- retiendrai, retiendras, retiendra, retiendrons, retiendrez, retiendront
+		- retiendrais, retiendrais, retiendrait, retiendrions, retiendriez, retiendraient
+		- retienne, retiennes, retienne, retenions, reteniez, retiennent
+		- avais retenu, avais retenu, avait retenu, avions retenu, aviez retenu, avaient retenu
+		- *, retiens, *, retenons, retenez, *
+		- retenant, retenu
+	- soutenir (irregular) = to support
+		- soutiens, soutiens, soutient, soutenons, soutenez, soutiennent
+		- soutenais, soutenais, soutenait, soutenions, souteniez, soutenaient
+		- ai soutenu, as soutenu, a soutenu, avons soutenu, avez soutenu, ont soutenu
+		- soutins, soutins, soutint, soutînmes, soutîntes, soutinrent
+		- soutiendrai, soutiendras, soutiendra, soutiendrons, soutiendrez, soutiendront
+		- soutiendrais, soutiendrais, soutiendrait, soutiendrions, soutiendriez, soutiendraient
+		- soutienne, soutiennes, soutienne, soutenions, souteniez, soutiennent
+		- avais soutenu, avais soutenu, avait soutenu, avions soutenu, aviez soutenu, avaient soutenu
+		- *, soutiens, *, soutenons, soutenez, *
+		- soutenant, soutenu
+	- conduire (irregular) = to drive, to lead
+		- conduis, conduis, conduit, conduisons, conduisez, conduisent
+		- conduisais, conduisais, conduisait, conduisions, conduisiez, conduisaient
+		- ai conduit, as conduit, a conduit, avons conduit, avez conduit, ont conduit
+		- conduisis, conduisis, conduisit, conduisîmes, conduisîtes, conduisirent
+		- conduirai, conduiras, conduira, conduirons, conduirez, conduiront
+		- conduirais, conduirais, conduirait, conduirions, conduiriez, conduiraient
+		- conduise, conduises, conduise, conduisions, conduisiez, conduisent
+		- avais conduit, avais conduit, avait conduit, avions conduit, aviez conduit, avaient conduit
+		- *, conduis, *, conduisons, conduisez, *
+		- conduisant, conduit
+	- produire (irregular) = to produce
+		- produis, produis, produit, produisons, produisez, produisent
+		- produisais, produisais, produisait, produisions, produisiez, produisaient
+		- ai produit, as produit, a produit, avons produit, avez produit, ont produit
+		- produisis, produisis, produisit, produisîmes, produisîtes, produisirent
+		- produirai, produiras, produira, produirons, produirez, produiront
+		- produirais, produirais, produirait, produirions, produiriez, produiraient
+		- produise, produises, produise, produisions, produisiez, produisent
+		- avais produit, avais produit, avait produit, avions produit, aviez produit, avaient produit
+		- *, produis, *, produisons, produisez, *
+		- produisant, produit
+	- traduire (irregular) = to translate
+		- traduis, traduis, traduit, traduisons, traduisez, traduisent
+		- traduisais, traduisais, traduisait, traduisions, traduisiez, traduisaient
+		- ai traduit, as traduit, a traduit, avons traduit, avez traduit, ont traduit
+		- traduisis, traduisis, traduisit, traduisîmes, traduisîtes, traduisirent
+		- traduirai, traduiras, traduira, traduirons, traduirez, traduiront
+		- traduirais, traduirais, traduirait, traduirions, traduiriez, traduiraient
+		- traduise, traduises, traduise, traduisions, traduisiez, traduisent
+		- avais traduit, avais traduit, avait traduit, avions traduit, aviez traduit, avaient traduit
+		- *, traduis, *, traduisons, traduisez, *
+		- traduisant, traduit
+	- construire (irregular) = to build
+		- construis, construis, construit, construisons, construisez, construisent
+		- construisais, construisais, construisait, construisions, construisiez, construisaient
+		- ai construit, as construit, a construit, avons construit, avez construit, ont construit
+		- construisis, construisis, construisit, construisîmes, construisîtes, construisirent
+		- construirai, construiras, construira, construirons, construirez, construiront
+		- construirais, construirais, construirait, construirions, construiriez, construiraient
+		- construise, construises, construise, construisions, construisiez, construisent
+		- avais construit, avais construit, avait construit, avions construit, aviez construit, avaient construit
+		- *, construis, *, construisons, construisez, *
+		- construisant, construit
+	- détruire (irregular) = to destroy
+		- détruis, détruis, détruit, détruisons, détruisez, détruisent
+		- détruisais, détruisais, détruisait, détruisions, détruisiez, détruisaient
+		- ai détruit, as détruit, a détruit, avons détruit, avez détruit, ont détruit
+		- détruisis, détruisis, détruisit, détruisîmes, détruisîtes, détruisirent
+		- détruirai, détruiras, détruira, détruirons, détruirez, détruiront
+		- détruirais, détruirais, détruirait, détruirions, détruiriez, détruiraient
+		- détruise, détruises, détruise, détruisions, détruisiez, détruisent
+		- avais détruit, avais détruit, avait détruit, avions détruit, aviez détruit, avaient détruit
+		- *, détruis, *, détruisons, détruisez, *
+		- détruisant, détruit
+	- craindre (irregular) = to fear
+		- crains, crains, craint, craignons, craignez, craignent
+		- craignais, craignais, craignait, craignions, craigniez, craignaient
+		- ai craint, as craint, a craint, avons craint, avez craint, ont craint
+		- craignis, craignis, craignit, craignîmes, craignîtes, craignirent
+		- craindrai, craindras, craindra, craindrons, craindrez, craindront
+		- craindrais, craindrais, craindrait, craindrions, craindriez, craindraient
+		- craigne, craignes, craigne, craignions, craigniez, craignent
+		- avais craint, avais craint, avait craint, avions craint, aviez craint, avaient craint
+		- *, crains, *, craignons, craignez, *
+		- craignant, craint
+	- atteindre (irregular) = to reach
+		- atteins, atteins, atteint, atteignons, atteignez, atteignent
+		- atteignais, atteignais, atteignait, atteignions, atteigniez, atteignaient
+		- ai atteint, as atteint, a atteint, avons atteint, avez atteint, ont atteint
+		- atteignis, atteignis, atteignit, atteignîmes, atteignîtes, atteignirent
+		- atteindrai, atteindras, atteindra, atteindrons, atteindrez, atteindront
+		- atteindrais, atteindrais, atteindrait, atteindrions, atteindriez, atteindraient
+		- atteigne, atteignes, atteigne, atteignions, atteigniez, atteignent
+		- avais atteint, avais atteint, avait atteint, avions atteint, aviez atteint, avaient atteint
+		- *, atteins, *, atteignons, atteignez, *
+		- atteignant, atteint
+	- éteindre (irregular) = to turn off, to extinguish
+		- éteins, éteins, éteint, éteignons, éteignez, éteignent
+		- éteignais, éteignais, éteignait, éteignions, éteigniez, éteignaient
+		- ai éteint, as éteint, a éteint, avons éteint, avez éteint, ont éteint
+		- éteignis, éteignis, éteignit, éteignîmes, éteignîtes, éteignirent
+		- éteindrai, éteindras, éteindra, éteindrons, éteindrez, éteindront
+		- éteindrais, éteindrais, éteindrait, éteindrions, éteindriez, éteindraient
+		- éteigne, éteignes, éteigne, éteignions, éteigniez, éteignent
+		- avais éteint, avais éteint, avait éteint, avions éteint, aviez éteint, avaient éteint
+		- *, éteins, *, éteignons, éteignez, *
+		- éteignant, éteint
+	- peindre (irregular) = to paint
+		- peins, peins, peint, peignons, peignez, peignent
+		- peignais, peignais, peignait, peignions, peigniez, peignaient
+		- ai peint, as peint, a peint, avons peint, avez peint, ont peint
+		- peignis, peignis, peignit, peignîmes, peignîtes, peignirent
+		- peindrai, peindras, peindra, peindrons, peindrez, peindront
+		- peindrais, peindrais, peindrait, peindrions, peindriez, peindraient
+		- peigne, peignes, peigne, peignions, peigniez, peignent
+		- avais peint, avais peint, avait peint, avions peint, aviez peint, avaient peint
+		- *, peins, *, peignons, peignez, *
+		- peignant, peint
+	- rejoindre (irregular) = to join, to catch up with
+		- rejoins, rejoins, rejoint, rejoignons, rejoignez, rejoignent
+		- rejoignais, rejoignais, rejoignait, rejoignions, rejoigniez, rejoignaient
+		- ai rejoint, as rejoint, a rejoint, avons rejoint, avez rejoint, ont rejoint
+		- rejoignis, rejoignis, rejoignit, rejoignîmes, rejoignîtes, rejoignirent
+		- rejoindrai, rejoindras, rejoindra, rejoindrons, rejoindrez, rejoindront
+		- rejoindrais, rejoindrais, rejoindrait, rejoindrions, rejoindriez, rejoindraient
+		- rejoigne, rejoignes, rejoigne, rejoignions, rejoigniez, rejoignent
+		- avais rejoint, avais rejoint, avait rejoint, avions rejoint, aviez rejoint, avaient rejoint
+		- *, rejoins, *, rejoignons, rejoignez, *
+		- rejoignant, rejoint
+	- rire (irregular) = to laugh
+		- ris, ris, rit, rions, riez, rient
+		- riais, riais, riait, riions, riiez, riaient
+		- ai ri, as ri, a ri, avons ri, avez ri, ont ri
+		- ris, ris, rit, rîmes, rîtes, rirent
+		- rirai, riras, rira, rirons, rirez, riront
+		- rirais, rirais, rirait, ririons, ririez, riraient
+		- rie, ries, rie, riions, riiez, rient
+		- avais ri, avais ri, avait ri, avions ri, aviez ri, avaient ri
+		- *, ris, *, rions, riez, *
+		- riant, ri
+	- sourire (irregular) = to smile
+		- souris, souris, sourit, sourions, souriez, sourient
+		- souriais, souriais, souriait, souriions, souriiez, souriaient
+		- ai souri, as souri, a souri, avons souri, avez souri, ont souri
+		- souris, souris, sourit, sourîmes, sourîtes, sourirent
+		- sourirai, souriras, sourira, sourirons, sourirez, souriront
+		- sourirais, sourirais, sourirait, souririons, souririez, souriraient
+		- sourie, souries, sourie, souriions, souriiez, sourient
+		- avais souri, avais souri, avait souri, avions souri, aviez souri, avaient souri
+		- *, souris, *, sourions, souriez, *
+		- souriant, souri
+	- battre (irregular) = to beat
+		- bats, bats, bat, battons, battez, battent
+		- battais, battais, battait, battions, battiez, battaient
+		- ai battu, as battu, a battu, avons battu, avez battu, ont battu
+		- battis, battis, battit, battîmes, battîtes, battirent
+		- battrai, battras, battra, battrons, battrez, battront
+		- battrais, battrais, battrait, battrions, battriez, battraient
+		- batte, battes, batte, battions, battiez, battent
+		- avais battu, avais battu, avait battu, avions battu, aviez battu, avaient battu
+		- *, bats, *, battons, battez, *
+		- battant, battu
+	- plaire (irregular) = to please
+		- plais, plais, plaît, plaisons, plaisez, plaisent
+		- plaisais, plaisais, plaisait, plaisions, plaisiez, plaisaient
+		- ai plu, as plu, a plu, avons plu, avez plu, ont plu
+		- plus, plus, plut, plûmes, plûtes, plurent
+		- plairai, plairas, plaira, plairons, plairez, plairont
+		- plairais, plairais, plairait, plairions, plairiez, plairaient
+		- plaise, plaises, plaise, plaisions, plaisiez, plaisent
+		- avais plu, avais plu, avait plu, avions plu, aviez plu, avaient plu
+		- *, plais, *, plaisons, plaisez, *
+		- plaisant, plu
+	- valoir (irregular) = to be worth
+		- vaux, vaux, vaut, valons, valez, valent
+		- valais, valais, valait, valions, valiez, valaient
+		- ai valu, as valu, a valu, avons valu, avez valu, ont valu
+		- valus, valus, valut, valûmes, valûtes, valurent
+		- vaudrai, vaudras, vaudra, vaudrons, vaudrez, vaudront
+		- vaudrais, vaudrais, vaudrait, vaudrions, vaudriez, vaudraient
+		- vaille, vailles, vaille, valions, valiez, vaillent
+		- avais valu, avais valu, avait valu, avions valu, aviez valu, avaient valu
+		- *, vaux, *, valons, valez, *
+		- valant, valu
+	- envoyer (irregular) = to send
+		- envoie, envoies, envoie, envoyons, envoyez, envoient
+		- envoyais, envoyais, envoyait, envoyions, envoyiez, envoyaient
+		- ai envoyé, as envoyé, a envoyé, avons envoyé, avez envoyé, ont envoyé
+		- envoyai, envoyas, envoya, envoyâmes, envoyâtes, envoyèrent
+		- enverrai, enverras, enverra, enverrons, enverrez, enverront
+		- enverrais, enverrais, enverrait, enverrions, enverriez, enverraient
+		- envoie, envoies, envoie, envoyions, envoyiez, envoient
+		- avais envoyé, avais envoyé, avait envoyé, avions envoyé, aviez envoyé, avaient envoyé
+		- *, envoie, *, envoyons, envoyez, *
+		- envoyant, envoyé
+	- acheter (irregular) = to buy
+		- achète, achètes, achète, achetons, achetez, achètent
+		- achetais, achetais, achetait, achetions, achetiez, achetaient
+		- ai acheté, as acheté, a acheté, avons acheté, avez acheté, ont acheté
+		- achetai, achetas, acheta, achetâmes, achetâtes, achetèrent
+		- achèterai, achèteras, achètera, achèterons, achèterez, achèteront
+		- achèterais, achèterais, achèterait, achèterions, achèteriez, achèteraient
+		- achète, achètes, achète, achetions, achetiez, achètent
+		- avais acheté, avais acheté, avait acheté, avions acheté, aviez acheté, avaient acheté
+		- *, achète, *, achetons, achetez, *
+		- achetant, acheté
+	- appeler (irregular) = to call
+		- appelle, appelles, appelle, appelons, appelez, appellent
+		- appelais, appelais, appelait, appelions, appeliez, appelaient
+		- ai appelé, as appelé, a appelé, avons appelé, avez appelé, ont appelé
+		- appelai, appelas, appela, appelâmes, appelâtes, appelèrent
+		- appellerai, appelleras, appellera, appellerons, appellerez, appelleront
+		- appellerais, appellerais, appellerait, appellerions, appelleriez, appelleraient
+		- appelle, appelles, appelle, appelions, appeliez, appellent
+		- avais appelé, avais appelé, avait appelé, avions appelé, aviez appelé, avaient appelé
+		- *, appelle, *, appelons, appelez, *
+		- appelant, appelé
+	- manger (irregular) = to eat
+		- mange, manges, mange, mangeons, mangez, mangent
+		- mangeais, mangeais, mangeait, mangions, mangiez, mangeaient
+		- ai mangé, as mangé, a mangé, avons mangé, avez mangé, ont mangé
+		- mangeai, mangeas, mangea, mangeâmes, mangeâtes, mangèrent
+		- mangerai, mangeras, mangera, mangerons, mangerez, mangeront
+		- mangerais, mangerais, mangerait, mangerions, mangeriez, mangeraient
+		- mange, manges, mange, mangions, mangiez, mangent
+		- avais mangé, avais mangé, avait mangé, avions mangé, aviez mangé, avaient mangé
+		- *, mange, *, mangeons, mangez, *
+		- mangeant, mangé

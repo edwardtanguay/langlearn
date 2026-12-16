@@ -3,6 +3,7 @@ import { parseBasics } from './parse-basics.js';
 import { parseCorrectionJournal } from './parse-correction-journal.js';
 import { parseSpanishVerbs } from './parse-spanish-verbs.js';
 import { parseItalianVerbs } from './parse-italian-verbs.js';
+import { parseFrenchVerbs } from './parse-french-verbs.js';
 import { parseSubjunctive } from './parse-subjunctive.js';
 import { syncScreenshots } from './sync-screenshots.js';
 
@@ -23,6 +24,10 @@ async function main() {
     console.log('Parsing Italian verbs data...');
     const italianVerbsResult = parseItalianVerbs();
     console.log(`Successfully parsed ${italianVerbsResult.totalVerbs} Italian verbs into data-parsed/italian-verbs.json`);
+
+    console.log('Parsing French verbs data...');
+    const frenchVerbsResult = parseFrenchVerbs();
+    console.log(`Successfully parsed ${frenchVerbsResult.totalVerbs} French verbs into data-parsed/french-verbs.json`);
 
     console.log('Parsing Spanish subjunctive data...');
     const subjunctiveResult = parseSubjunctive();

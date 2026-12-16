@@ -8,6 +8,7 @@ export default defineEventHandler(async (event) => {
   const language = (query.language as string) || ''
   const excludeIdsParam = (query.excludeIds as string) || ''
   const tagParam = ((query.tag as string) || '').trim()
+  const tagFilter = ((query.tagFilter as string) || 'unlearned').trim().toLowerCase()
 
   try {
     const dbUser = (await prisma.user.findUnique({
@@ -46,7 +47,7 @@ export default defineEventHandler(async (event) => {
     let orderBy: any = [{ rank: 'desc' }, { id: 'asc' }]
 
     if (tagParam) {
-      where.status = { not: 'DELETED' }
+      where.status = tagFilter === 'all' ? { in: ['LEARNING', 'LEARNED'] } : 'LEARNING'
       where.tags = {
         some: {
           tag: {

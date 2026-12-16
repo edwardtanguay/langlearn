@@ -868,3 +868,69 @@
 		- apportassi, apportassi, apportasse, apportassimo, apportaste, apportassero
 		- *, apporta, apporti, apportiamo, apportate, apportino
 		- apportando, apportato
+	- capitare (regular) = to happen, to occur, to chance upon
+		- capito, capiti, capita, capitiamo, capitate, capitano
+		- capitavo, capitavi, capitava, capitavamo, capitavate, capitavano
+		- sono capitato, sei capitato, è capitato, siamo capitati, siete capitati, sono capitati
+		- capitai, capitasti, capitò, capitammo, capitaste, capitarono
+		- capiterò, capiterai, capiterà, capiteremo, capiterete, capiteranno
+		- capiterei, capiteresti, capiterebbe, capiteremmo, capitereste, capiterebbero
+		- capiti, capiti, capiti, capitiamo, capitiate, capitino
+		- capitassi, capitassi, capitasse, capitassimo, capitaste, capitassero
+		- *, capita, capiti, capitiamo, capitate, capitino
+		- capitando, capitato
+	- attraversare (regular) = to cross, to go through
+		- attraverso, attraversi, attraversa, attraversiamo, attraversate, attraversano
+		- attraversavo, attraversavi, attraversava, attraversavamo, attraversavate, attraversavano
+		- ho attraversato, hai attraversato, ha attraversato, abbiamo attraversato, avete attraversato, hanno attraversato
+		- attraversai, attraversasti, attraversò, attraversammo, attraversaste, attraversarono
+		- attraverserò, attraverserai, attraverserà, attraverseremo, attraverserete, attraverseranno
+		- attraverserei, attraverseresti, attraverserebbe, attraverseremmo, attraversereste, attraverserebbero
+		- attraversi, attraversi, attraversi, attraversiamo, attraversiate, attraversino
+		- attraversassi, attraversassi, attraversasse, attraversassimo, attraversaste, attraversassero
+		- *, attraversa, attraversi, attraversiamo, attraversate, attraversino
+		- attraversando, attraversato
+	- condividere (irregular) = to share
+		- condivido, condividi, condivide, condividiamo, condividete, condividono
+		- condividevo, condividevi, condivideva, condividevamo, condividevate, condividevano
+		- ho condiviso, hai condiviso, ha condiviso, abbiamo condiviso, avete condiviso, hanno condiviso
+		- condivisi, condividesti, condivise, condividemmo, condivideste, condivisero
+		- condividerò, condividerai, condividerà, condivideremo, condividerete, condivideranno
+		- condividerei, condivideresti, condividerebbe, condivideremmo, condividereste, condividerebbero
+		- condivida, condivida, condivida, condividiamo, condividiate, condividano
+		- condividessi, condividessi, condividesse, condividessimo, condivideste, condividessero
+		- *, condividi, condivida, condividiamo, condividete, condividano
+		- condividendo, condiviso
+	- insegnare (regular) = to teach
+		- insegno, insegni, insegna, insegniamo, insegnate, insegnano
+		- insegnavo, insegnavi, insegnava, insegnavamo, insegnavate, insegnavano
+		- ho insegnato, hai insegnato, ha insegnato, abbiamo insegnato, avete insegnato, hanno insegnato
+		- insegnai, insegnasti, insegnò, insegnammo, insegnaste, insegnarono
+		- insegnerò, insegnerai, insegnerà, insegneremo, insegnerete, insegneranno
+		- insegnerei, insegneresti, insegnerebbe, insegneremmo, insegnereste, insegnerebbero
+		- insegni, insegni, insegni, insegniamo, insegniate, insegnino
+		- insegnassi, insegnassi, insegnasse, insegnassimo, insegnaste, insegnassero
+		- *, insegna, insegni, insegniamo, insegnate, insegnino
+		- insegnando, insegnato
+	- raggiungere (irregular) = to reach, to achieve, to join
+		- raggiungo, raggiungi, raggiunge, raggiungiamo, raggiungete, raggiungono
+		- raggiungevo, raggiungevi, raggiungeva, raggiungevamo, raggiungevate, raggiungevano
+		- ho raggiunto, hai raggiunto, ha raggiunto, abbiamo raggiunto, avete raggiunto, hanno raggiunto
+		- raggiunsi, raggiungesti, raggiunse, raggiungemmo, raggiungeste, raggiunsero
+		- raggiungerò, raggiungerai, raggiungerà, raggiungeremo, raggiungerete, raggiungeranno
+		- raggiungerei, raggiungeresti, raggiungerebbe, raggiungeremmo, raggiungereste, raggiungerebbero
+		- raggiunga, raggiunga, raggiunga, raggiungiamo, raggiungiate, raggiungano
+		- raggiungessi, raggiungessi, raggiungesse, raggiungessimo, raggiungeste, raggiungessero
+		- *, raggiungi, raggiunga, raggiungiamo, raggiungete, raggiungano
+		- raggiungendo, raggiunto
+	- cuocere (irregular) = to cook, to bake
+		- cuocio, cuoci, cuoce, cociamo, cocete, cuociono
+		- cocevo, cocevi, coceva, cocevamo, cocevate, cocevano
+		- ho cotto, hai cotto, ha cotto, abbiamo cotto, avete cotto, hanno cotto
+		- cossi, cocesti, cosse, cocemmo, coceste, cossero
+		- cocerò, cocerai, cocerà, coceremo, cocerete, coceranno
+		- cocerei, coceresti, cocerebbe, coceremmo, cocereste, cocerebbero
+		- cuocia, cuocia, cuocia, cociamo, cociate, cuociano
+		- cocessi, cocessi, cocesse, cocessimo, coceste, cocessero
+		- *, cuoci, cuocia, cociamo, cocete, cuociano
+		- cocendo, cotto

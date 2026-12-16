@@ -1,0 +1,7902 @@
+[
+  {
+    "verb": "parler",
+    "kind": "regular",
+    "english": "to speak, to talk",
+    "present": [
+      "parle",
+      "parles",
+      "parle",
+      "parlons",
+      "parlez",
+      "parlent"
+    ],
+    "imparfait": [
+      "parlais",
+      "parlais",
+      "parlait",
+      "parlions",
+      "parliez",
+      "parlaient"
+    ],
+    "passeCompose": [
+      "ai parlé",
+      "as parlé",
+      "a parlé",
+      "avons parlé",
+      "avez parlé",
+      "ont parlé"
+    ],
+    "passeSimple": [
+      "parlai",
+      "parlas",
+      "parla",
+      "parlâmes",
+      "parlâtes",
+      "parlèrent"
+    ],
+    "futurSimple": [
+      "parlerai",
+      "parleras",
+      "parlera",
+      "parlerons",
+      "parlerez",
+      "parleront"
+    ],
+    "conditionnelPresent": [
+      "parlerais",
+      "parlerais",
+      "parlerait",
+      "parlerions",
+      "parleriez",
+      "parleraient"
+    ],
+    "subjonctifPresent": [
+      "parle",
+      "parles",
+      "parle",
+      "parlions",
+      "parliez",
+      "parlent"
+    ],
+    "plusQueParfait": [
+      "avais parlé",
+      "avais parlé",
+      "avait parlé",
+      "avions parlé",
+      "aviez parlé",
+      "avaient parlé"
+    ],
+    "imperatif": [
+      "*",
+      "parle",
+      "*",
+      "parlons",
+      "parlez",
+      "*"
+    ],
+    "gerund": "parlant",
+    "pastParticiple": "parlé"
+  },
+  {
+    "verb": "aimer",
+    "kind": "regular",
+    "english": "to love, to like",
+    "present": [
+      "aime",
+      "aimes",
+      "aime",
+      "aimons",
+      "aimez",
+      "aiment"
+    ],
+    "imparfait": [
+      "aimais",
+      "aimais",
+      "aimait",
+      "aimions",
+      "aimiez",
+      "aimaient"
+    ],
+    "passeCompose": [
+      "ai aimé",
+      "as aimé",
+      "a aimé",
+      "avons aimé",
+      "avez aimé",
+      "ont aimé"
+    ],
+    "passeSimple": [
+      "aimai",
+      "aimas",
+      "aima",
+      "aimâmes",
+      "aimâtes",
+      "aimèrent"
+    ],
+    "futurSimple": [
+      "aimerai",
+      "aimeras",
+      "aimera",
+      "aimerons",
+      "aimerez",
+      "aimeront"
+    ],
+    "conditionnelPresent": [
+      "aimerais",
+      "aimerais",
+      "aimerait",
+      "aimerions",
+      "aimeriez",
+      "aimeraient"
+    ],
+    "subjonctifPresent": [
+      "aime",
+      "aimes",
+      "aime",
+      "aimions",
+      "aimiez",
+      "aiment"
+    ],
+    "plusQueParfait": [
+      "avais aimé",
+      "avais aimé",
+      "avait aimé",
+      "avions aimé",
+      "aviez aimé",
+      "avaient aimé"
+    ],
+    "imperatif": [
+      "*",
+      "aime",
+      "*",
+      "aimons",
+      "aimez",
+      "*"
+    ],
+    "gerund": "aimant",
+    "pastParticiple": "aimé"
+  },
+  {
+    "verb": "donner",
+    "kind": "regular",
+    "english": "to give",
+    "present": [
+      "donne",
+      "donnes",
+      "donne",
+      "donnons",
+      "donnez",
+      "donnent"
+    ],
+    "imparfait": [
+      "donnais",
+      "donnais",
+      "donnait",
+      "donnions",
+      "donniez",
+      "donnaient"
+    ],
+    "passeCompose": [
+      "ai donné",
+      "as donné",
+      "a donné",
+      "avons donné",
+      "avez donné",
+      "ont donné"
+    ],
+    "passeSimple": [
+      "donnai",
+      "donnas",
+      "donna",
+      "donnâmes",
+      "donnâtes",
+      "donnèrent"
+    ],
+    "futurSimple": [
+      "donnerai",
+      "donneras",
+      "donnera",
+      "donnerons",
+      "donnerez",
+      "donneront"
+    ],
+    "conditionnelPresent": [
+      "donnerais",
+      "donnerais",
+      "donnerait",
+      "donnerions",
+      "donneriez",
+      "donneraient"
+    ],
+    "subjonctifPresent": [
+      "donne",
+      "donnes",
+      "donne",
+      "donnions",
+      "donniez",
+      "donnent"
+    ],
+    "plusQueParfait": [
+      "avais donné",
+      "avais donné",
+      "avait donné",
+      "avions donné",
+      "aviez donné",
+      "avaient donné"
+    ],
+    "imperatif": [
+      "*",
+      "donne",
+      "*",
+      "donnons",
+      "donnez",
+      "*"
+    ],
+    "gerund": "donnant",
+    "pastParticiple": "donné"
+  },
+  {
+    "verb": "trouver",
+    "kind": "regular",
+    "english": "to find",
+    "present": [
+      "trouve",
+      "trouves",
+      "trouve",
+      "trouvons",
+      "trouvez",
+      "trouvent"
+    ],
+    "imparfait": [
+      "trouvais",
+      "trouvais",
+      "trouvait",
+      "trouvions",
+      "trouviez",
+      "trouvaient"
+    ],
+    "passeCompose": [
+      "ai trouvé",
+      "as trouvé",
+      "a trouvé",
+      "avons trouvé",
+      "avez trouvé",
+      "ont trouvé"
+    ],
+    "passeSimple": [
+      "trouvai",
+      "trouvas",
+      "trouva",
+      "trouvâmes",
+      "trouvâtes",
+      "trouvèrent"
+    ],
+    "futurSimple": [
+      "trouverai",
+      "trouveras",
+      "trouvera",
+      "trouverons",
+      "trouverez",
+      "trouveront"
+    ],
+    "conditionnelPresent": [
+      "trouverais",
+      "trouverais",
+      "trouverait",
+      "trouverions",
+      "trouveriez",
+      "trouveraient"
+    ],
+    "subjonctifPresent": [
+      "trouve",
+      "trouves",
+      "trouve",
+      "trouvions",
+      "trouviez",
+      "trouvent"
+    ],
+    "plusQueParfait": [
+      "avais trouvé",
+      "avais trouvé",
+      "avait trouvé",
+      "avions trouvé",
+      "aviez trouvé",
+      "avaient trouvé"
+    ],
+    "imperatif": [
+      "*",
+      "trouve",
+      "*",
+      "trouvons",
+      "trouvez",
+      "*"
+    ],
+    "gerund": "trouvant",
+    "pastParticiple": "trouvé"
+  },
+  {
+    "verb": "demander",
+    "kind": "regular",
+    "english": "to ask",
+    "present": [
+      "demande",
+      "demandes",
+      "demande",
+      "demandons",
+      "demandez",
+      "demandent"
+    ],
+    "imparfait": [
+      "demandais",
+      "demandais",
+      "demandait",
+      "demandions",
+      "demandiez",
+      "demandaient"
+    ],
+    "passeCompose": [
+      "ai demandé",
+      "as demandé",
+      "a demandé",
+      "avons demandé",
+      "avez demandé",
+      "ont demandé"
+    ],
+    "passeSimple": [
+      "demandai",
+      "demandas",
+      "demanda",
+      "demandâmes",
+      "demandâtes",
+      "demandèrent"
+    ],
+    "futurSimple": [
+      "demanderai",
+      "demanderas",
+      "demandera",
+      "demanderons",
+      "demanderez",
+      "demanderont"
+    ],
+    "conditionnelPresent": [
+      "demanderais",
+      "demanderais",
+      "demanderait",
+      "demanderions",
+      "demanderiez",
+      "demanderaient"
+    ],
+    "subjonctifPresent": [
+      "demande",
+      "demandes",
+      "demande",
+      "demandions",
+      "demandiez",
+      "demandent"
+    ],
+    "plusQueParfait": [
+      "avais demandé",
+      "avais demandé",
+      "avait demandé",
+      "avions demandé",
+      "aviez demandé",
+      "avaient demandé"
+    ],
+    "imperatif": [
+      "*",
+      "demande",
+      "*",
+      "demandons",
+      "demandez",
+      "*"
+    ],
+    "gerund": "demandant",
+    "pastParticiple": "demandé"
+  },
+  {
+    "verb": "passer",
+    "kind": "regular",
+    "english": "to pass, to spend time",
+    "present": [
+      "passe",
+      "passes",
+      "passe",
+      "passons",
+      "passez",
+      "passent"
+    ],
+    "imparfait": [
+      "passais",
+      "passais",
+      "passait",
+      "passions",
+      "passiez",
+      "passaient"
+    ],
+    "passeCompose": [
+      "ai passé",
+      "as passé",
+      "a passé",
+      "avons passé",
+      "avez passé",
+      "ont passé"
+    ],
+    "passeSimple": [
+      "passai",
+      "passas",
+      "passa",
+      "passâmes",
+      "passâtes",
+      "passèrent"
+    ],
+    "futurSimple": [
+      "passerai",
+      "passeras",
+      "passera",
+      "passerons",
+      "passerez",
+      "passeront"
+    ],
+    "conditionnelPresent": [
+      "passerais",
+      "passerais",
+      "passerait",
+      "passerions",
+      "passeriez",
+      "passeraient"
+    ],
+    "subjonctifPresent": [
+      "passe",
+      "passes",
+      "passe",
+      "passions",
+      "passiez",
+      "passent"
+    ],
+    "plusQueParfait": [
+      "avais passé",
+      "avais passé",
+      "avait passé",
+      "avions passé",
+      "aviez passé",
+      "avaient passé"
+    ],
+    "imperatif": [
+      "*",
+      "passe",
+      "*",
+      "passons",
+      "passez",
+      "*"
+    ],
+    "gerund": "passant",
+    "pastParticiple": "passé"
+  },
+  {
+    "verb": "rester",
+    "kind": "regular",
+    "english": "to stay, to remain",
+    "present": [
+      "reste",
+      "restes",
+      "reste",
+      "restons",
+      "restez",
+      "restent"
+    ],
+    "imparfait": [
+      "restais",
+      "restais",
+      "restait",
+      "restions",
+      "restiez",
+      "restaient"
+    ],
+    "passeCompose": [
+      "suis resté",
+      "es resté",
+      "est resté",
+      "sommes restés",
+      "êtes restés",
+      "sont restés"
+    ],
+    "passeSimple": [
+      "restai",
+      "restas",
+      "resta",
+      "restâmes",
+      "restâtes",
+      "restèrent"
+    ],
+    "futurSimple": [
+      "resterai",
+      "resteras",
+      "restera",
+      "resterons",
+      "resterez",
+      "resteront"
+    ],
+    "conditionnelPresent": [
+      "resterais",
+      "resterais",
+      "resterait",
+      "resterions",
+      "resteriez",
+      "resteraient"
+    ],
+    "subjonctifPresent": [
+      "reste",
+      "restes",
+      "reste",
+      "restions",
+      "restiez",
+      "restent"
+    ],
+    "plusQueParfait": [
+      "étais resté",
+      "étais resté",
+      "était resté",
+      "étions restés",
+      "étiez restés",
+      "étaient restés"
+    ],
+    "imperatif": [
+      "*",
+      "reste",
+      "*",
+      "restons",
+      "restez",
+      "*"
+    ],
+    "gerund": "restant",
+    "pastParticiple": "resté"
+  },
+  {
+    "verb": "porter",
+    "kind": "regular",
+    "english": "to carry, to wear",
+    "present": [
+      "porte",
+      "portes",
+      "porte",
+      "portons",
+      "portez",
+      "portent"
+    ],
+    "imparfait": [
+      "portais",
+      "portais",
+      "portait",
+      "portions",
+      "portiez",
+      "portaient"
+    ],
+    "passeCompose": [
+      "ai porté",
+      "as porté",
+      "a porté",
+      "avons porté",
+      "avez porté",
+      "ont porté"
+    ],
+    "passeSimple": [
+      "portai",
+      "portas",
+      "porta",
+      "portâmes",
+      "portâtes",
+      "portèrent"
+    ],
+    "futurSimple": [
+      "porterai",
+      "porteras",
+      "portera",
+      "porterons",
+      "porterez",
+      "porteront"
+    ],
+    "conditionnelPresent": [
+      "porterais",
+      "porterais",
+      "porterait",
+      "porterions",
+      "porteriez",
+      "porteraient"
+    ],
+    "subjonctifPresent": [
+      "porte",
+      "portes",
+      "porte",
+      "portions",
+      "portiez",
+      "portent"
+    ],
+    "plusQueParfait": [
+      "avais porté",
+      "avais porté",
+      "avait porté",
+      "avions porté",
+      "aviez porté",
+      "avaient porté"
+    ],
+    "imperatif": [
+      "*",
+      "porte",
+      "*",
+      "portons",
+      "portez",
+      "*"
+    ],
+    "gerund": "portant",
+    "pastParticiple": "porté"
+  },
+  {
+    "verb": "penser",
+    "kind": "regular",
+    "english": "to think",
+    "present": [
+      "pense",
+      "penses",
+      "pense",
+      "pensons",
+      "pensez",
+      "pensent"
+    ],
+    "imparfait": [
+      "pensais",
+      "pensais",
+      "pensait",
+      "pensions",
+      "pensiez",
+      "pensaient"
+    ],
+    "passeCompose": [
+      "ai pensé",
+      "as pensé",
+      "a pensé",
+      "avons pensé",
+      "avez pensé",
+      "ont pensé"
+    ],
+    "passeSimple": [
+      "pensai",
+      "pensas",
+      "pensa",
+      "pensâmes",
+      "pensâtes",
+      "pensèrent"
+    ],
+    "futurSimple": [
+      "penserai",
+      "penseras",
+      "pensera",
+      "penserons",
+      "penserez",
+      "penseront"
+    ],
+    "conditionnelPresent": [
+      "penserais",
+      "penserais",
+      "penserait",
+      "penserions",
+      "penseriez",
+      "penseraient"
+    ],
+    "subjonctifPresent": [
+      "pense",
+      "penses",
+      "pense",
+      "pensions",
+      "pensiez",
+      "pensent"
+    ],
+    "plusQueParfait": [
+      "avais pensé",
+      "avais pensé",
+      "avait pensé",
+      "avions pensé",
+      "aviez pensé",
+      "avaient pensé"
+    ],
+    "imperatif": [
+      "*",
+      "pense",
+      "*",
+      "pensons",
+      "pensez",
+      "*"
+    ],
+    "gerund": "pensant",
+    "pastParticiple": "pensé"
+  },
+  {
+    "verb": "arriver",
+    "kind": "regular",
+    "english": "to arrive, to happen",
+    "present": [
+      "arrive",
+      "arrives",
+      "arrive",
+      "arrivons",
+      "arrivez",
+      "arrivent"
+    ],
+    "imparfait": [
+      "arrivais",
+      "arrivais",
+      "arrivait",
+      "arrivions",
+      "arriviez",
+      "arrivaient"
+    ],
+    "passeCompose": [
+      "suis arrivé",
+      "es arrivé",
+      "est arrivé",
+      "sommes arrivés",
+      "êtes arrivés",
+      "sont arrivés"
+    ],
+    "passeSimple": [
+      "arrivai",
+      "arrivas",
+      "arriva",
+      "arrivâmes",
+      "arrivâtes",
+      "arrivèrent"
+    ],
+    "futurSimple": [
+      "arriverai",
+      "arriveras",
+      "arrivera",
+      "arriverons",
+      "arriverez",
+      "arriveront"
+    ],
+    "conditionnelPresent": [
+      "arriverais",
+      "arriverais",
+      "arriverait",
+      "arriverions",
+      "arriveriez",
+      "arriveraient"
+    ],
+    "subjonctifPresent": [
+      "arrive",
+      "arrives",
+      "arrive",
+      "arrivions",
+      "arriviez",
+      "arrivent"
+    ],
+    "plusQueParfait": [
+      "étais arrivé",
+      "étais arrivé",
+      "était arrivé",
+      "étions arrivés",
+      "étiez arrivés",
+      "étaient arrivés"
+    ],
+    "imperatif": [
+      "*",
+      "arrive",
+      "*",
+      "arrivons",
+      "arrivez",
+      "*"
+    ],
+    "gerund": "arrivant",
+    "pastParticiple": "arrivé"
+  },
+  {
+    "verb": "regarder",
+    "kind": "regular",
+    "english": "to watch, to look at",
+    "present": [
+      "regarde",
+      "regardes",
+      "regarde",
+      "regardons",
+      "regardez",
+      "regardent"
+    ],
+    "imparfait": [
+      "regardais",
+      "regardais",
+      "regardait",
+      "regardions",
+      "regardiez",
+      "regardaient"
+    ],
+    "passeCompose": [
+      "ai regardé",
+      "as regardé",
+      "a regardé",
+      "avons regardé",
+      "avez regardé",
+      "ont regardé"
+    ],
+    "passeSimple": [
+      "regardai",
+      "regardas",
+      "regarda",
+      "regardâmes",
+      "regardâtes",
+      "regardèrent"
+    ],
+    "futurSimple": [
+      "regarderai",
+      "regarderas",
+      "regardera",
+      "regarderons",
+      "regarderez",
+      "regarderont"
+    ],
+    "conditionnelPresent": [
+      "regarderais",
+      "regarderais",
+      "regarderait",
+      "regarderions",
+      "regarderiez",
+      "regarderaient"
+    ],
+    "subjonctifPresent": [
+      "regarde",
+      "regardes",
+      "regarde",
+      "regardions",
+      "regardiez",
+      "regardent"
+    ],
+    "plusQueParfait": [
+      "avais regardé",
+      "avais regardé",
+      "avait regardé",
+      "avions regardé",
+      "aviez regardé",
+      "avaient regardé"
+    ],
+    "imperatif": [
+      "*",
+      "regarde",
+      "*",
+      "regardons",
+      "regardez",
+      "*"
+    ],
+    "gerund": "regardant",
+    "pastParticiple": "regardé"
+  },
+  {
+    "verb": "travailler",
+    "kind": "regular",
+    "english": "to work",
+    "present": [
+      "travaille",
+      "travailles",
+      "travaille",
+      "travaillons",
+      "travaillez",
+      "travaillent"
+    ],
+    "imparfait": [
+      "travaillais",
+      "travaillais",
+      "travaillait",
+      "travaillions",
+      "travailliez",
+      "travaillaient"
+    ],
+    "passeCompose": [
+      "ai travaillé",
+      "as travaillé",
+      "a travaillé",
+      "avons travaillé",
+      "avez travaillé",
+      "ont travaillé"
+    ],
+    "passeSimple": [
+      "travaillai",
+      "travaillas",
+      "travailla",
+      "travaillâmes",
+      "travaillâtes",
+      "travaillèrent"
+    ],
+    "futurSimple": [
+      "travaillerai",
+      "travailleras",
+      "travaillera",
+      "travaillerons",
+      "travaillerez",
+      "travailleront"
+    ],
+    "conditionnelPresent": [
+      "travaillerais",
+      "travaillerais",
+      "travaillerait",
+      "travaillerions",
+      "travailleriez",
+      "travailleraient"
+    ],
+    "subjonctifPresent": [
+      "travaille",
+      "travailles",
+      "travaille",
+      "travaillions",
+      "travailliez",
+      "travaillent"
+    ],
+    "plusQueParfait": [
+      "avais travaillé",
+      "avais travaillé",
+      "avait travaillé",
+      "avions travaillé",
+      "aviez travaillé",
+      "avaient travaillé"
+    ],
+    "imperatif": [
+      "*",
+      "travaille",
+      "*",
+      "travaillons",
+      "travaillez",
+      "*"
+    ],
+    "gerund": "travaillant",
+    "pastParticiple": "travaillé"
+  },
+  {
+    "verb": "écouter",
+    "kind": "regular",
+    "english": "to listen",
+    "present": [
+      "écoute",
+      "écoutes",
+      "écoute",
+      "écoutons",
+      "écoutez",
+      "écoutent"
+    ],
+    "imparfait": [
+      "écoutais",
+      "écoutais",
+      "écoutait",
+      "écoutions",
+      "écoutiez",
+      "écoutaient"
+    ],
+    "passeCompose": [
+      "ai écouté",
+      "as écouté",
+      "a écouté",
+      "avons écouté",
+      "avez écouté",
+      "ont écouté"
+    ],
+    "passeSimple": [
+      "écoutai",
+      "écoutas",
+      "écouta",
+      "écoutâmes",
+      "écoutâtes",
+      "écoutèrent"
+    ],
+    "futurSimple": [
+      "écouterai",
+      "écouteras",
+      "écoutera",
+      "écouterons",
+      "écouterez",
+      "écouteront"
+    ],
+    "conditionnelPresent": [
+      "écouterais",
+      "écouterais",
+      "écouterait",
+      "écouterions",
+      "écouteriez",
+      "écouteraient"
+    ],
+    "subjonctifPresent": [
+      "écoute",
+      "écoutes",
+      "écoute",
+      "écoutions",
+      "écoutiez",
+      "écoutent"
+    ],
+    "plusQueParfait": [
+      "avais écouté",
+      "avais écouté",
+      "avait écouté",
+      "avions écouté",
+      "aviez écouté",
+      "avaient écouté"
+    ],
+    "imperatif": [
+      "*",
+      "écoute",
+      "*",
+      "écoutons",
+      "écoutez",
+      "*"
+    ],
+    "gerund": "écoutant",
+    "pastParticiple": "écouté"
+  },
+  {
+    "verb": "jouer",
+    "kind": "regular",
+    "english": "to play",
+    "present": [
+      "joue",
+      "joues",
+      "joue",
+      "jouons",
+      "jouez",
+      "jouent"
+    ],
+    "imparfait": [
+      "jouais",
+      "jouais",
+      "jouait",
+      "jouions",
+      "jouiez",
+      "jouaient"
+    ],
+    "passeCompose": [
+      "ai joué",
+      "as joué",
+      "a joué",
+      "avons joué",
+      "avez joué",
+      "ont joué"
+    ],
+    "passeSimple": [
+      "jouai",
+      "jouas",
+      "joua",
+      "jouâmes",
+      "jouâtes",
+      "jouèrent"
+    ],
+    "futurSimple": [
+      "jouerai",
+      "joueras",
+      "jouera",
+      "jouerons",
+      "jouerez",
+      "joueront"
+    ],
+    "conditionnelPresent": [
+      "jouerais",
+      "jouerais",
+      "jouerait",
+      "jouerions",
+      "joueriez",
+      "joueraient"
+    ],
+    "subjonctifPresent": [
+      "joue",
+      "joues",
+      "joue",
+      "jouions",
+      "jouiez",
+      "jouent"
+    ],
+    "plusQueParfait": [
+      "avais joué",
+      "avais joué",
+      "avait joué",
+      "avions joué",
+      "aviez joué",
+      "avaient joué"
+    ],
+    "imperatif": [
+      "*",
+      "joue",
+      "*",
+      "jouons",
+      "jouez",
+      "*"
+    ],
+    "gerund": "jouant",
+    "pastParticiple": "joué"
+  },
+  {
+    "verb": "marcher",
+    "kind": "regular",
+    "english": "to walk, to work",
+    "present": [
+      "marche",
+      "marches",
+      "marche",
+      "marchons",
+      "marchez",
+      "marchent"
+    ],
+    "imparfait": [
+      "marchais",
+      "marchais",
+      "marchait",
+      "marchions",
+      "marchiez",
+      "marchaient"
+    ],
+    "passeCompose": [
+      "ai marché",
+      "as marché",
+      "a marché",
+      "avons marché",
+      "avez marché",
+      "ont marché"
+    ],
+    "passeSimple": [
+      "marchai",
+      "marchas",
+      "marcha",
+      "marchâmes",
+      "marchâtes",
+      "marchèrent"
+    ],
+    "futurSimple": [
+      "marcherai",
+      "marcheras",
+      "marchera",
+      "marcherons",
+      "marcherez",
+      "marcheront"
+    ],
+    "conditionnelPresent": [
+      "marcherais",
+      "marcherais",
+      "marcherait",
+      "marcherions",
+      "marcheriez",
+      "marcheraient"
+    ],
+    "subjonctifPresent": [
+      "marche",
+      "marches",
+      "marche",
+      "marchions",
+      "marchiez",
+      "marchent"
+    ],
+    "plusQueParfait": [
+      "avais marché",
+      "avais marché",
+      "avait marché",
+      "avions marché",
+      "aviez marché",
+      "avaient marché"
+    ],
+    "imperatif": [
+      "*",
+      "marche",
+      "*",
+      "marchons",
+      "marchez",
+      "*"
+    ],
+    "gerund": "marchant",
+    "pastParticiple": "marché"
+  },
+  {
+    "verb": "habiter",
+    "kind": "regular",
+    "english": "to live in",
+    "present": [
+      "habite",
+      "habites",
+      "habite",
+      "habitons",
+      "habitez",
+      "habitent"
+    ],
+    "imparfait": [
+      "habitais",
+      "habitais",
+      "habitait",
+      "habitions",
+      "habitiez",
+      "habitaient"
+    ],
+    "passeCompose": [
+      "ai habité",
+      "as habité",
+      "a habité",
+      "avons habité",
+      "avez habité",
+      "ont habité"
+    ],
+    "passeSimple": [
+      "habitai",
+      "habitas",
+      "habita",
+      "habitâmes",
+      "habitâtes",
+      "habitèrent"
+    ],
+    "futurSimple": [
+      "habiterai",
+      "habiteras",
+      "habitera",
+      "habiterons",
+      "habiterez",
+      "habiteront"
+    ],
+    "conditionnelPresent": [
+      "habiterais",
+      "habiterais",
+      "habiterait",
+      "habiterions",
+      "habiteriez",
+      "habiteraient"
+    ],
+    "subjonctifPresent": [
+      "habite",
+      "habites",
+      "habite",
+      "habitions",
+      "habitiez",
+      "habitent"
+    ],
+    "plusQueParfait": [
+      "avais habité",
+      "avais habité",
+      "avait habité",
+      "avions habité",
+      "aviez habité",
+      "avaient habité"
+    ],
+    "imperatif": [
+      "*",
+      "habite",
+      "*",
+      "habitons",
+      "habitez",
+      "*"
+    ],
+    "gerund": "habitant",
+    "pastParticiple": "habité"
+  },
+  {
+    "verb": "chercher",
+    "kind": "regular",
+    "english": "to look for",
+    "present": [
+      "cherche",
+      "cherches",
+      "cherche",
+      "cherchons",
+      "cherchez",
+      "cherchent"
+    ],
+    "imparfait": [
+      "cherchais",
+      "cherchais",
+      "cherchait",
+      "cherchions",
+      "cherchiez",
+      "cherchaient"
+    ],
+    "passeCompose": [
+      "ai cherché",
+      "as cherché",
+      "a cherché",
+      "avons cherché",
+      "avez cherché",
+      "ont cherché"
+    ],
+    "passeSimple": [
+      "cherchai",
+      "cherchas",
+      "chercha",
+      "cherchâmes",
+      "cherchâtes",
+      "cherchèrent"
+    ],
+    "futurSimple": [
+      "chercherai",
+      "chercheras",
+      "cherchera",
+      "chercherons",
+      "chercherez",
+      "chercheront"
+    ],
+    "conditionnelPresent": [
+      "chercherais",
+      "chercherais",
+      "chercherait",
+      "chercherions",
+      "chercheriez",
+      "chercheraient"
+    ],
+    "subjonctifPresent": [
+      "cherche",
+      "cherches",
+      "cherche",
+      "cherchions",
+      "cherchiez",
+      "cherchent"
+    ],
+    "plusQueParfait": [
+      "avais cherché",
+      "avais cherché",
+      "avait cherché",
+      "avions cherché",
+      "aviez cherché",
+      "avaient cherché"
+    ],
+    "imperatif": [
+      "*",
+      "cherche",
+      "*",
+      "cherchons",
+      "cherchez",
+      "*"
+    ],
+    "gerund": "cherchant",
+    "pastParticiple": "cherché"
+  },
+  {
+    "verb": "entrer",
+    "kind": "regular",
+    "english": "to enter",
+    "present": [
+      "entre",
+      "entres",
+      "entre",
+      "entrons",
+      "entrez",
+      "entrent"
+    ],
+    "imparfait": [
+      "entrais",
+      "entrais",
+      "entrait",
+      "entrions",
+      "entriez",
+      "entraient"
+    ],
+    "passeCompose": [
+      "suis entré",
+      "es entré",
+      "est entré",
+      "sommes entrés",
+      "êtes entrés",
+      "sont entrés"
+    ],
+    "passeSimple": [
+      "entrai",
+      "entras",
+      "entra",
+      "entrâmes",
+      "entrâtes",
+      "entrèrent"
+    ],
+    "futurSimple": [
+      "entrerai",
+      "entreras",
+      "entrera",
+      "entrerons",
+      "entrerez",
+      "entreront"
+    ],
+    "conditionnelPresent": [
+      "entrerais",
+      "entrerais",
+      "entrerait",
+      "entrerions",
+      "entreriez",
+      "entreraient"
+    ],
+    "subjonctifPresent": [
+      "entre",
+      "entres",
+      "entre",
+      "entrions",
+      "entriez",
+      "entrent"
+    ],
+    "plusQueParfait": [
+      "étais entré",
+      "étais entré",
+      "était entré",
+      "étions entrés",
+      "étiez entrés",
+      "étaient entrés"
+    ],
+    "imperatif": [
+      "*",
+      "entre",
+      "*",
+      "entrons",
+      "entrez",
+      "*"
+    ],
+    "gerund": "entrant",
+    "pastParticiple": "entré"
+  },
+  {
+    "verb": "tomber",
+    "kind": "regular",
+    "english": "to fall",
+    "present": [
+      "tombe",
+      "tombes",
+      "tombe",
+      "tombons",
+      "tombez",
+      "tombent"
+    ],
+    "imparfait": [
+      "tombais",
+      "tombais",
+      "tombait",
+      "tombions",
+      "tombiez",
+      "tombaient"
+    ],
+    "passeCompose": [
+      "suis tombé",
+      "es tombé",
+      "est tombé",
+      "sommes tombés",
+      "êtes tombés",
+      "sont tombés"
+    ],
+    "passeSimple": [
+      "tombai",
+      "tombas",
+      "tomba",
+      "tombâmes",
+      "tombâtes",
+      "tombèrent"
+    ],
+    "futurSimple": [
+      "tomberai",
+      "tomberas",
+      "tombera",
+      "tomberons",
+      "tomberez",
+      "tomberont"
+    ],
+    "conditionnelPresent": [
+      "tomberais",
+      "tomberais",
+      "tomberait",
+      "tomberions",
+      "tomberiez",
+      "tomberaient"
+    ],
+    "subjonctifPresent": [
+      "tombe",
+      "tombes",
+      "tombe",
+      "tombions",
+      "tombiez",
+      "tombent"
+    ],
+    "plusQueParfait": [
+      "étais tombé",
+      "étais tombé",
+      "était tombé",
+      "étions tombés",
+      "étiez tombés",
+      "étaient tombés"
+    ],
+    "imperatif": [
+      "*",
+      "tombe",
+      "*",
+      "tombons",
+      "tombez",
+      "*"
+    ],
+    "gerund": "tombant",
+    "pastParticiple": "tombé"
+  },
+  {
+    "verb": "montrer",
+    "kind": "regular",
+    "english": "to show",
+    "present": [
+      "montre",
+      "montres",
+      "montre",
+      "montrons",
+      "montrez",
+      "montrent"
+    ],
+    "imparfait": [
+      "montrais",
+      "montrais",
+      "montrait",
+      "montrions",
+      "montriez",
+      "montraient"
+    ],
+    "passeCompose": [
+      "ai montré",
+      "as montré",
+      "a montré",
+      "avons montré",
+      "avez montré",
+      "ont montré"
+    ],
+    "passeSimple": [
+      "montrai",
+      "montras",
+      "montra",
+      "montrâmes",
+      "montrâtes",
+      "montrèrent"
+    ],
+    "futurSimple": [
+      "montrerai",
+      "montreras",
+      "montrera",
+      "montrerons",
+      "montrerez",
+      "montreront"
+    ],
+    "conditionnelPresent": [
+      "montrerais",
+      "montrerais",
+      "montrerait",
+      "montrerions",
+      "montreriez",
+      "montreraient"
+    ],
+    "subjonctifPresent": [
+      "montre",
+      "montres",
+      "montre",
+      "montrions",
+      "montriez",
+      "montrent"
+    ],
+    "plusQueParfait": [
+      "avais montré",
+      "avais montré",
+      "avait montré",
+      "avions montré",
+      "aviez montré",
+      "avaient montré"
+    ],
+    "imperatif": [
+      "*",
+      "montre",
+      "*",
+      "montrons",
+      "montrez",
+      "*"
+    ],
+    "gerund": "montrant",
+    "pastParticiple": "montré"
+  },
+  {
+    "verb": "finir",
+    "kind": "regular",
+    "english": "to finish",
+    "present": [
+      "finis",
+      "finis",
+      "finit",
+      "finissons",
+      "finissez",
+      "finissent"
+    ],
+    "imparfait": [
+      "finissais",
+      "finissais",
+      "finissait",
+      "finissions",
+      "finissiez",
+      "finissaient"
+    ],
+    "passeCompose": [
+      "ai fini",
+      "as fini",
+      "a fini",
+      "avons fini",
+      "avez fini",
+      "ont fini"
+    ],
+    "passeSimple": [
+      "finis",
+      "finis",
+      "finit",
+      "finîmes",
+      "finîtes",
+      "finirent"
+    ],
+    "futurSimple": [
+      "finirai",
+      "finiras",
+      "finira",
+      "finirons",
+      "finirez",
+      "finiront"
+    ],
+    "conditionnelPresent": [
+      "finirais",
+      "finirais",
+      "finirait",
+      "finirions",
+      "finiriez",
+      "finiraient"
+    ],
+    "subjonctifPresent": [
+      "finisse",
+      "finisses",
+      "finisse",
+      "finissions",
+      "finissiez",
+      "finissent"
+    ],
+    "plusQueParfait": [
+      "avais fini",
+      "avais fini",
+      "avait fini",
+      "avions fini",
+      "aviez fini",
+      "avaient fini"
+    ],
+    "imperatif": [
+      "*",
+      "finis",
+      "*",
+      "finissons",
+      "finissez",
+      "*"
+    ],
+    "gerund": "finissant",
+    "pastParticiple": "fini"
+  },
+  {
+    "verb": "choisir",
+    "kind": "regular",
+    "english": "to choose",
+    "present": [
+      "choisis",
+      "choisis",
+      "choisit",
+      "choisissons",
+      "choisissez",
+      "choisissent"
+    ],
+    "imparfait": [
+      "choisissais",
+      "choisissais",
+      "choisissait",
+      "choisissions",
+      "choisissiez",
+      "choisissaient"
+    ],
+    "passeCompose": [
+      "ai choisi",
+      "as choisi",
+      "a choisi",
+      "avons choisi",
+      "avez choisi",
+      "ont choisi"
+    ],
+    "passeSimple": [
+      "choisis",
+      "choisis",
+      "choisit",
+      "choisîmes",
+      "choisîtes",
+      "choisirent"
+    ],
+    "futurSimple": [
+      "choisirai",
+      "choisiras",
+      "choisira",
+      "choisirons",
+      "choisirez",
+      "choisiront"
+    ],
+    "conditionnelPresent": [
+      "choisirais",
+      "choisirais",
+      "choisirait",
+      "choisirions",
+      "choisiriez",
+      "choisiraient"
+    ],
+    "subjonctifPresent": [
+      "choisisse",
+      "choisisses",
+      "choisisse",
+      "choisissions",
+      "choisissiez",
+      "choisissent"
+    ],
+    "plusQueParfait": [
+      "avais choisi",
+      "avais choisi",
+      "avait choisi",
+      "avions choisi",
+      "aviez choisi",
+      "avaient choisi"
+    ],
+    "imperatif": [
+      "*",
+      "choisis",
+      "*",
+      "choisissons",
+      "choisissez",
+      "*"
+    ],
+    "gerund": "choisissant",
+    "pastParticiple": "choisi"
+  },
+  {
+    "verb": "réussir",
+    "kind": "regular",
+    "english": "to succeed",
+    "present": [
+      "réussis",
+      "réussis",
+      "réussit",
+      "réussissons",
+      "réussissez",
+      "réussissent"
+    ],
+    "imparfait": [
+      "réussissais",
+      "réussissais",
+      "réussissait",
+      "réussissions",
+      "réussissiez",
+      "réussissaient"
+    ],
+    "passeCompose": [
+      "ai réussi",
+      "as réussi",
+      "a réussi",
+      "avons réussi",
+      "avez réussi",
+      "ont réussi"
+    ],
+    "passeSimple": [
+      "réussis",
+      "réussis",
+      "réussit",
+      "réussîmes",
+      "réussîtes",
+      "réussirent"
+    ],
+    "futurSimple": [
+      "réussirai",
+      "réussiras",
+      "réussira",
+      "réussirons",
+      "réussirez",
+      "réussiront"
+    ],
+    "conditionnelPresent": [
+      "réussirais",
+      "réussirais",
+      "réussirait",
+      "réussirions",
+      "réussiriez",
+      "réussiraient"
+    ],
+    "subjonctifPresent": [
+      "réussisse",
+      "réussisses",
+      "réussisse",
+      "réussissions",
+      "réussissiez",
+      "réussissent"
+    ],
+    "plusQueParfait": [
+      "avais réussi",
+      "avais réussi",
+      "avait réussi",
+      "avions réussi",
+      "aviez réussi",
+      "avaient réussi"
+    ],
+    "imperatif": [
+      "*",
+      "réussis",
+      "*",
+      "réussissons",
+      "réussissez",
+      "*"
+    ],
+    "gerund": "réussissant",
+    "pastParticiple": "réussi"
+  },
+  {
+    "verb": "remplir",
+    "kind": "regular",
+    "english": "to fill",
+    "present": [
+      "remplis",
+      "remplis",
+      "remplit",
+      "remplissons",
+      "remplissez",
+      "remplissent"
+    ],
+    "imparfait": [
+      "remplissais",
+      "remplissais",
+      "remplissait",
+      "remplissions",
+      "remplissiez",
+      "remplissaient"
+    ],
+    "passeCompose": [
+      "ai rempli",
+      "as rempli",
+      "a rempli",
+      "avons rempli",
+      "avez rempli",
+      "ont rempli"
+    ],
+    "passeSimple": [
+      "remplis",
+      "remplis",
+      "remplit",
+      "remplîmes",
+      "remplîtes",
+      "remplirent"
+    ],
+    "futurSimple": [
+      "remplirai",
+      "rempliras",
+      "remplira",
+      "remplirons",
+      "remplirez",
+      "rempliront"
+    ],
+    "conditionnelPresent": [
+      "remplirais",
+      "remplirais",
+      "remplirait",
+      "remplirions",
+      "rempliriez",
+      "rempliraient"
+    ],
+    "subjonctifPresent": [
+      "remplisse",
+      "remplisses",
+      "remplisse",
+      "remplissions",
+      "remplissiez",
+      "remplissent"
+    ],
+    "plusQueParfait": [
+      "avais rempli",
+      "avais rempli",
+      "avait rempli",
+      "avions rempli",
+      "aviez rempli",
+      "avaient rempli"
+    ],
+    "imperatif": [
+      "*",
+      "remplis",
+      "*",
+      "remplissons",
+      "remplissez",
+      "*"
+    ],
+    "gerund": "remplissant",
+    "pastParticiple": "rempli"
+  },
+  {
+    "verb": "réfléchir",
+    "kind": "regular",
+    "english": "to think, to reflect",
+    "present": [
+      "réfléchis",
+      "réfléchis",
+      "réfléchit",
+      "réfléchissons",
+      "réfléchissez",
+      "réfléchissent"
+    ],
+    "imparfait": [
+      "réfléchissais",
+      "réfléchissais",
+      "réfléchissait",
+      "réfléchissions",
+      "réfléchissiez",
+      "réfléchissaient"
+    ],
+    "passeCompose": [
+      "ai réfléchi",
+      "as réfléchi",
+      "a réfléchi",
+      "avons réfléchi",
+      "avez réfléchi",
+      "ont réfléchi"
+    ],
+    "passeSimple": [
+      "réfléchis",
+      "réfléchis",
+      "réfléchit",
+      "réfléchîmes",
+      "réfléchîtes",
+      "réfléchirent"
+    ],
+    "futurSimple": [
+      "réfléchirai",
+      "réfléchiras",
+      "réfléchira",
+      "réfléchirons",
+      "réfléchirez",
+      "réfléchiront"
+    ],
+    "conditionnelPresent": [
+      "réfléchirais",
+      "réfléchirais",
+      "réfléchirait",
+      "réfléchirions",
+      "réfléchiriez",
+      "réfléchiraient"
+    ],
+    "subjonctifPresent": [
+      "réfléchisse",
+      "réfléchisses",
+      "réfléchisse",
+      "réfléchissions",
+      "réfléchissiez",
+      "réfléchissent"
+    ],
+    "plusQueParfait": [
+      "avais réfléchi",
+      "avais réfléchi",
+      "avait réfléchi",
+      "avions réfléchi",
+      "aviez réfléchi",
+      "avaient réfléchi"
+    ],
+    "imperatif": [
+      "*",
+      "réfléchis",
+      "*",
+      "réfléchissons",
+      "réfléchissez",
+      "*"
+    ],
+    "gerund": "réfléchissant",
+    "pastParticiple": "réfléchi"
+  },
+  {
+    "verb": "attendre",
+    "kind": "regular",
+    "english": "to wait for",
+    "present": [
+      "attends",
+      "attends",
+      "attend",
+      "attendons",
+      "attendez",
+      "attendent"
+    ],
+    "imparfait": [
+      "attendais",
+      "attendais",
+      "attendait",
+      "attendions",
+      "attendiez",
+      "attendaient"
+    ],
+    "passeCompose": [
+      "ai attendu",
+      "as attendu",
+      "a attendu",
+      "avons attendu",
+      "avez attendu",
+      "ont attendu"
+    ],
+    "passeSimple": [
+      "attendis",
+      "attendis",
+      "attendit",
+      "attendîmes",
+      "attendîtes",
+      "attendirent"
+    ],
+    "futurSimple": [
+      "attendrai",
+      "attendras",
+      "attendra",
+      "attendrons",
+      "attendrez",
+      "attendront"
+    ],
+    "conditionnelPresent": [
+      "attendrais",
+      "attendrais",
+      "attendrait",
+      "attendrions",
+      "attendriez",
+      "attendraient"
+    ],
+    "subjonctifPresent": [
+      "attende",
+      "attendes",
+      "attende",
+      "attendions",
+      "attendiez",
+      "attendent"
+    ],
+    "plusQueParfait": [
+      "avais attendu",
+      "avais attendu",
+      "avait attendu",
+      "avions attendu",
+      "aviez attendu",
+      "avaient attendu"
+    ],
+    "imperatif": [
+      "*",
+      "attends",
+      "*",
+      "attendons",
+      "attendez",
+      "*"
+    ],
+    "gerund": "attendant",
+    "pastParticiple": "attendu"
+  },
+  {
+    "verb": "entendre",
+    "kind": "regular",
+    "english": "to hear",
+    "present": [
+      "entends",
+      "entends",
+      "entend",
+      "entendons",
+      "entendez",
+      "entendent"
+    ],
+    "imparfait": [
+      "entendais",
+      "entendais",
+      "entendait",
+      "entendions",
+      "entendiez",
+      "entendaient"
+    ],
+    "passeCompose": [
+      "ai entendu",
+      "as entendu",
+      "a entendu",
+      "avons entendu",
+      "avez entendu",
+      "ont entendu"
+    ],
+    "passeSimple": [
+      "entendis",
+      "entendis",
+      "entendit",
+      "entendîmes",
+      "entendîtes",
+      "entendirent"
+    ],
+    "futurSimple": [
+      "entendrai",
+      "entendras",
+      "entendra",
+      "entendrons",
+      "entendrez",
+      "entendront"
+    ],
+    "conditionnelPresent": [
+      "entendrais",
+      "entendrais",
+      "entendrait",
+      "entendrions",
+      "entendriez",
+      "entendraient"
+    ],
+    "subjonctifPresent": [
+      "entende",
+      "entendes",
+      "entende",
+      "entendions",
+      "entendiez",
+      "entendent"
+    ],
+    "plusQueParfait": [
+      "avais entendu",
+      "avais entendu",
+      "avait entendu",
+      "avions entendu",
+      "aviez entendu",
+      "avaient entendu"
+    ],
+    "imperatif": [
+      "*",
+      "entends",
+      "*",
+      "entendons",
+      "entendez",
+      "*"
+    ],
+    "gerund": "entendant",
+    "pastParticiple": "entendu"
+  },
+  {
+    "verb": "répondre",
+    "kind": "regular",
+    "english": "to answer",
+    "present": [
+      "réponds",
+      "réponds",
+      "répond",
+      "répondons",
+      "répondez",
+      "répondent"
+    ],
+    "imparfait": [
+      "répondais",
+      "répondais",
+      "répondait",
+      "répondions",
+      "répondiez",
+      "répondaient"
+    ],
+    "passeCompose": [
+      "ai répondu",
+      "as répondu",
+      "a répondu",
+      "avons répondu",
+      "avez répondu",
+      "ont répondu"
+    ],
+    "passeSimple": [
+      "répondis",
+      "répondis",
+      "répondit",
+      "répondîmes",
+      "répondîtes",
+      "répondirent"
+    ],
+    "futurSimple": [
+      "répondrai",
+      "répondras",
+      "répondra",
+      "répondrons",
+      "répondrez",
+      "répondront"
+    ],
+    "conditionnelPresent": [
+      "répondrais",
+      "répondrais",
+      "répondrait",
+      "répondrions",
+      "répondriez",
+      "répondraient"
+    ],
+    "subjonctifPresent": [
+      "réponde",
+      "répondes",
+      "réponde",
+      "répondions",
+      "répondiez",
+      "répondent"
+    ],
+    "plusQueParfait": [
+      "avais répondu",
+      "avais répondu",
+      "avait répondu",
+      "avions répondu",
+      "aviez répondu",
+      "avaient répondu"
+    ],
+    "imperatif": [
+      "*",
+      "réponds",
+      "*",
+      "répondons",
+      "répondez",
+      "*"
+    ],
+    "gerund": "répondant",
+    "pastParticiple": "répondu"
+  },
+  {
+    "verb": "vendre",
+    "kind": "regular",
+    "english": "to sell",
+    "present": [
+      "vends",
+      "vends",
+      "vend",
+      "vendons",
+      "vendez",
+      "vendent"
+    ],
+    "imparfait": [
+      "vendais",
+      "vendais",
+      "vendait",
+      "vendions",
+      "vendiez",
+      "vendaient"
+    ],
+    "passeCompose": [
+      "ai vendu",
+      "as vendu",
+      "a vendu",
+      "avons vendu",
+      "avez vendu",
+      "ont vendu"
+    ],
+    "passeSimple": [
+      "vendis",
+      "vendis",
+      "vendit",
+      "vendîmes",
+      "vendîtes",
+      "vendirent"
+    ],
+    "futurSimple": [
+      "vendrai",
+      "vendras",
+      "vendra",
+      "vendrons",
+      "vendrez",
+      "vendront"
+    ],
+    "conditionnelPresent": [
+      "vendrais",
+      "vendrais",
+      "vendrait",
+      "vendrions",
+      "vendriez",
+      "vendraient"
+    ],
+    "subjonctifPresent": [
+      "vende",
+      "vendes",
+      "vende",
+      "vendions",
+      "vendiez",
+      "vendent"
+    ],
+    "plusQueParfait": [
+      "avais vendu",
+      "avais vendu",
+      "avait vendu",
+      "avions vendu",
+      "aviez vendu",
+      "avaient vendu"
+    ],
+    "imperatif": [
+      "*",
+      "vends",
+      "*",
+      "vendons",
+      "vendez",
+      "*"
+    ],
+    "gerund": "vendant",
+    "pastParticiple": "vendu"
+  },
+  {
+    "verb": "perdre",
+    "kind": "regular",
+    "english": "to lose",
+    "present": [
+      "perds",
+      "perds",
+      "perd",
+      "perdons",
+      "perdez",
+      "perdent"
+    ],
+    "imparfait": [
+      "perdais",
+      "perdais",
+      "perdait",
+      "perdions",
+      "perdiez",
+      "perdaient"
+    ],
+    "passeCompose": [
+      "ai perdu",
+      "as perdu",
+      "a perdu",
+      "avons perdu",
+      "avez perdu",
+      "ont perdu"
+    ],
+    "passeSimple": [
+      "perdis",
+      "perdis",
+      "perdit",
+      "perdîmes",
+      "perdîtes",
+      "perdirent"
+    ],
+    "futurSimple": [
+      "perdrai",
+      "perdras",
+      "perdra",
+      "perdrons",
+      "perdrez",
+      "perdront"
+    ],
+    "conditionnelPresent": [
+      "perdrais",
+      "perdrais",
+      "perdrait",
+      "perdrions",
+      "perdriez",
+      "perdraient"
+    ],
+    "subjonctifPresent": [
+      "perde",
+      "perdes",
+      "perde",
+      "perdions",
+      "perdiez",
+      "perdent"
+    ],
+    "plusQueParfait": [
+      "avais perdu",
+      "avais perdu",
+      "avait perdu",
+      "avions perdu",
+      "aviez perdu",
+      "avaient perdu"
+    ],
+    "imperatif": [
+      "*",
+      "perds",
+      "*",
+      "perdons",
+      "perdez",
+      "*"
+    ],
+    "gerund": "perdant",
+    "pastParticiple": "perdu"
+  },
+  {
+    "verb": "être",
+    "kind": "irregular",
+    "english": "to be",
+    "present": [
+      "suis",
+      "es",
+      "est",
+      "sommes",
+      "êtes",
+      "sont"
+    ],
+    "imparfait": [
+      "étais",
+      "étais",
+      "était",
+      "étions",
+      "étiez",
+      "étaient"
+    ],
+    "passeCompose": [
+      "ai été",
+      "as été",
+      "a été",
+      "avons été",
+      "avez été",
+      "ont été"
+    ],
+    "passeSimple": [
+      "fus",
+      "fus",
+      "fut",
+      "fûmes",
+      "fûtes",
+      "furent"
+    ],
+    "futurSimple": [
+      "serai",
+      "seras",
+      "sera",
+      "serons",
+      "serez",
+      "seront"
+    ],
+    "conditionnelPresent": [
+      "serais",
+      "serais",
+      "serait",
+      "serions",
+      "seriez",
+      "seraient"
+    ],
+    "subjonctifPresent": [
+      "sois",
+      "sois",
+      "soit",
+      "soyons",
+      "soyez",
+      "soient"
+    ],
+    "plusQueParfait": [
+      "avais été",
+      "avais été",
+      "avait été",
+      "avions été",
+      "aviez été",
+      "avaient été"
+    ],
+    "imperatif": [
+      "*",
+      "sois",
+      "*",
+      "soyons",
+      "soyez",
+      "*"
+    ],
+    "gerund": "étant",
+    "pastParticiple": "été"
+  },
+  {
+    "verb": "avoir",
+    "kind": "irregular",
+    "english": "to have",
+    "present": [
+      "ai",
+      "as",
+      "a",
+      "avons",
+      "avez",
+      "ont"
+    ],
+    "imparfait": [
+      "avais",
+      "avais",
+      "avait",
+      "avions",
+      "aviez",
+      "avaient"
+    ],
+    "passeCompose": [
+      "ai eu",
+      "as eu",
+      "a eu",
+      "avons eu",
+      "avez eu",
+      "ont eu"
+    ],
+    "passeSimple": [
+      "eus",
+      "eus",
+      "eut",
+      "eûmes",
+      "eûtes",
+      "eurent"
+    ],
+    "futurSimple": [
+      "aurai",
+      "auras",
+      "aura",
+      "aurons",
+      "aurez",
+      "auront"
+    ],
+    "conditionnelPresent": [
+      "aurais",
+      "aurais",
+      "aurait",
+      "aurions",
+      "auriez",
+      "auraient"
+    ],
+    "subjonctifPresent": [
+      "aie",
+      "aies",
+      "ait",
+      "ayons",
+      "ayez",
+      "aient"
+    ],
+    "plusQueParfait": [
+      "avais eu",
+      "avais eu",
+      "avait eu",
+      "avions eu",
+      "aviez eu",
+      "avaient eu"
+    ],
+    "imperatif": [
+      "*",
+      "aie",
+      "*",
+      "ayons",
+      "ayez",
+      "*"
+    ],
+    "gerund": "ayant",
+    "pastParticiple": "eu"
+  },
+  {
+    "verb": "faire",
+    "kind": "irregular",
+    "english": "to do, to make",
+    "present": [
+      "fais",
+      "fais",
+      "fait",
+      "faisons",
+      "faites",
+      "font"
+    ],
+    "imparfait": [
+      "faisais",
+      "faisais",
+      "faisait",
+      "faisions",
+      "faisiez",
+      "faisaient"
+    ],
+    "passeCompose": [
+      "ai fait",
+      "as fait",
+      "a fait",
+      "avons fait",
+      "avez fait",
+      "ont fait"
+    ],
+    "passeSimple": [
+      "fis",
+      "fis",
+      "fit",
+      "fîmes",
+      "fîtes",
+      "firent"
+    ],
+    "futurSimple": [
+      "ferai",
+      "feras",
+      "fera",
+      "ferons",
+      "ferez",
+      "feront"
+    ],
+    "conditionnelPresent": [
+      "ferais",
+      "ferais",
+      "ferait",
+      "ferions",
+      "feriez",
+      "feraient"
+    ],
+    "subjonctifPresent": [
+      "fasse",
+      "fasses",
+      "fasse",
+      "fassions",
+      "fassiez",
+      "fassent"
+    ],
+    "plusQueParfait": [
+      "avais fait",
+      "avais fait",
+      "avait fait",
+      "avions fait",
+      "aviez fait",
+      "avaient fait"
+    ],
+    "imperatif": [
+      "*",
+      "fais",
+      "*",
+      "faisons",
+      "faites",
+      "*"
+    ],
+    "gerund": "faisant",
+    "pastParticiple": "fait"
+  },
+  {
+    "verb": "dire",
+    "kind": "irregular",
+    "english": "to say, to tell",
+    "present": [
+      "dis",
+      "dis",
+      "dit",
+      "disons",
+      "dites",
+      "disent"
+    ],
+    "imparfait": [
+      "disais",
+      "disais",
+      "disait",
+      "disions",
+      "disiez",
+      "disaient"
+    ],
+    "passeCompose": [
+      "ai dit",
+      "as dit",
+      "a dit",
+      "avons dit",
+      "avez dit",
+      "ont dit"
+    ],
+    "passeSimple": [
+      "dis",
+      "dis",
+      "dit",
+      "dîmes",
+      "dîtes",
+      "dirent"
+    ],
+    "futurSimple": [
+      "dirai",
+      "diras",
+      "dira",
+      "dirons",
+      "direz",
+      "diront"
+    ],
+    "conditionnelPresent": [
+      "dirais",
+      "dirais",
+      "dirait",
+      "dirions",
+      "diriez",
+      "diraient"
+    ],
+    "subjonctifPresent": [
+      "dise",
+      "dises",
+      "dise",
+      "disions",
+      "disiez",
+      "disent"
+    ],
+    "plusQueParfait": [
+      "avais dit",
+      "avais dit",
+      "avait dit",
+      "avions dit",
+      "aviez dit",
+      "avaient dit"
+    ],
+    "imperatif": [
+      "*",
+      "dis",
+      "*",
+      "disons",
+      "dites",
+      "*"
+    ],
+    "gerund": "disant",
+    "pastParticiple": "dit"
+  },
+  {
+    "verb": "pouvoir",
+    "kind": "irregular",
+    "english": "to be able to, can",
+    "present": [
+      "peux",
+      "peux",
+      "peut",
+      "pouvons",
+      "pouvez",
+      "peuvent"
+    ],
+    "imparfait": [
+      "pouvais",
+      "pouvais",
+      "pouvait",
+      "pouvions",
+      "pouviez",
+      "pouvaient"
+    ],
+    "passeCompose": [
+      "ai pu",
+      "as pu",
+      "a pu",
+      "avons pu",
+      "avez pu",
+      "ont pu"
+    ],
+    "passeSimple": [
+      "pus",
+      "pus",
+      "put",
+      "pûmes",
+      "pûtes",
+      "purent"
+    ],
+    "futurSimple": [
+      "pourrai",
+      "pourras",
+      "pourra",
+      "pourrons",
+      "pourrez",
+      "pourront"
+    ],
+    "conditionnelPresent": [
+      "pourrais",
+      "pourrais",
+      "pourrait",
+      "pourrions",
+      "pourriez",
+      "pourraient"
+    ],
+    "subjonctifPresent": [
+      "puisse",
+      "puisses",
+      "puisse",
+      "puissions",
+      "puissiez",
+      "puissent"
+    ],
+    "plusQueParfait": [
+      "avais pu",
+      "avais pu",
+      "avait pu",
+      "avions pu",
+      "aviez pu",
+      "avaient pu"
+    ],
+    "imperatif": [
+      "*",
+      "*",
+      "*",
+      "*",
+      "*",
+      "*"
+    ],
+    "gerund": "pouvant",
+    "pastParticiple": "pu"
+  },
+  {
+    "verb": "aller",
+    "kind": "irregular",
+    "english": "to go",
+    "present": [
+      "vais",
+      "vas",
+      "va",
+      "allons",
+      "allez",
+      "vont"
+    ],
+    "imparfait": [
+      "allais",
+      "allais",
+      "allait",
+      "allions",
+      "alliez",
+      "allaient"
+    ],
+    "passeCompose": [
+      "suis allé",
+      "es allé",
+      "est allé",
+      "sommes allés",
+      "êtes allés",
+      "sont allés"
+    ],
+    "passeSimple": [
+      "allai",
+      "allas",
+      "alla",
+      "allâmes",
+      "allâtes",
+      "allèrent"
+    ],
+    "futurSimple": [
+      "irai",
+      "iras",
+      "ira",
+      "irons",
+      "irez",
+      "iront"
+    ],
+    "conditionnelPresent": [
+      "irais",
+      "irais",
+      "irait",
+      "irions",
+      "iriez",
+      "iraient"
+    ],
+    "subjonctifPresent": [
+      "aille",
+      "ailles",
+      "aille",
+      "allions",
+      "alliez",
+      "aillent"
+    ],
+    "plusQueParfait": [
+      "étais allé",
+      "étais allé",
+      "était allé",
+      "étions allés",
+      "étiez allés",
+      "étaient allés"
+    ],
+    "imperatif": [
+      "*",
+      "va",
+      "*",
+      "allons",
+      "allez",
+      "*"
+    ],
+    "gerund": "allant",
+    "pastParticiple": "allé"
+  },
+  {
+    "verb": "voir",
+    "kind": "irregular",
+    "english": "to see",
+    "present": [
+      "vois",
+      "vois",
+      "voit",
+      "voyons",
+      "voyez",
+      "voient"
+    ],
+    "imparfait": [
+      "voyais",
+      "voyais",
+      "voyait",
+      "voyions",
+      "voyiez",
+      "voyaient"
+    ],
+    "passeCompose": [
+      "ai vu",
+      "as vu",
+      "a vu",
+      "avons vu",
+      "avez vu",
+      "ont vu"
+    ],
+    "passeSimple": [
+      "vis",
+      "vis",
+      "vit",
+      "vîmes",
+      "vîtes",
+      "virent"
+    ],
+    "futurSimple": [
+      "verrai",
+      "verras",
+      "verra",
+      "verrons",
+      "verrez",
+      "verront"
+    ],
+    "conditionnelPresent": [
+      "verrais",
+      "verrais",
+      "verrait",
+      "verrions",
+      "verriez",
+      "verraient"
+    ],
+    "subjonctifPresent": [
+      "voie",
+      "voies",
+      "voie",
+      "voyions",
+      "voyiez",
+      "voient"
+    ],
+    "plusQueParfait": [
+      "avais vu",
+      "avais vu",
+      "avait vu",
+      "avions vu",
+      "aviez vu",
+      "avaient vu"
+    ],
+    "imperatif": [
+      "*",
+      "vois",
+      "*",
+      "voyons",
+      "voyez",
+      "*"
+    ],
+    "gerund": "voyant",
+    "pastParticiple": "vu"
+  },
+  {
+    "verb": "savoir",
+    "kind": "irregular",
+    "english": "to know",
+    "present": [
+      "sais",
+      "sais",
+      "sait",
+      "savons",
+      "savez",
+      "savent"
+    ],
+    "imparfait": [
+      "savais",
+      "savais",
+      "savait",
+      "savions",
+      "saviez",
+      "savaient"
+    ],
+    "passeCompose": [
+      "ai su",
+      "as su",
+      "a su",
+      "avons su",
+      "avez su",
+      "ont su"
+    ],
+    "passeSimple": [
+      "sus",
+      "sus",
+      "sut",
+      "sûmes",
+      "sûtes",
+      "surent"
+    ],
+    "futurSimple": [
+      "saurai",
+      "sauras",
+      "saura",
+      "saurons",
+      "saurez",
+      "sauront"
+    ],
+    "conditionnelPresent": [
+      "saurais",
+      "saurais",
+      "saurait",
+      "saurions",
+      "sauriez",
+      "sauraient"
+    ],
+    "subjonctifPresent": [
+      "sache",
+      "saches",
+      "sache",
+      "sachions",
+      "sachiez",
+      "sachent"
+    ],
+    "plusQueParfait": [
+      "avais su",
+      "avais su",
+      "avait su",
+      "avions su",
+      "aviez su",
+      "avaient su"
+    ],
+    "imperatif": [
+      "*",
+      "sache",
+      "*",
+      "sachons",
+      "sachez",
+      "*"
+    ],
+    "gerund": "sachant",
+    "pastParticiple": "su"
+  },
+  {
+    "verb": "vouloir",
+    "kind": "irregular",
+    "english": "to want",
+    "present": [
+      "veux",
+      "veux",
+      "veut",
+      "voulons",
+      "voulez",
+      "veulent"
+    ],
+    "imparfait": [
+      "voulais",
+      "voulais",
+      "voulait",
+      "voulions",
+      "vouliez",
+      "voulaient"
+    ],
+    "passeCompose": [
+      "ai voulu",
+      "as voulu",
+      "a voulu",
+      "avons voulu",
+      "avez voulu",
+      "ont voulu"
+    ],
+    "passeSimple": [
+      "voulus",
+      "voulus",
+      "voulut",
+      "voulûmes",
+      "voulûtes",
+      "voulurent"
+    ],
+    "futurSimple": [
+      "voudrai",
+      "voudras",
+      "voudra",
+      "voudrons",
+      "voudrez",
+      "voudront"
+    ],
+    "conditionnelPresent": [
+      "voudrais",
+      "voudrais",
+      "voudrait",
+      "voudrions",
+      "voudriez",
+      "voudraient"
+    ],
+    "subjonctifPresent": [
+      "veuille",
+      "veuilles",
+      "veuille",
+      "voulions",
+      "vouliez",
+      "veuillent"
+    ],
+    "plusQueParfait": [
+      "avais voulu",
+      "avais voulu",
+      "avait voulu",
+      "avions voulu",
+      "aviez voulu",
+      "avaient voulu"
+    ],
+    "imperatif": [
+      "*",
+      "veuille",
+      "*",
+      "voulons",
+      "veuillez",
+      "*"
+    ],
+    "gerund": "voulant",
+    "pastParticiple": "voulu"
+  },
+  {
+    "verb": "venir",
+    "kind": "irregular",
+    "english": "to come",
+    "present": [
+      "viens",
+      "viens",
+      "vient",
+      "venons",
+      "venez",
+      "viennent"
+    ],
+    "imparfait": [
+      "venais",
+      "venais",
+      "venait",
+      "venions",
+      "veniez",
+      "venaient"
+    ],
+    "passeCompose": [
+      "suis venu",
+      "es venu",
+      "est venu",
+      "sommes venus",
+      "êtes venus",
+      "sont venus"
+    ],
+    "passeSimple": [
+      "vins",
+      "vins",
+      "vint",
+      "vînmes",
+      "vîntes",
+      "vinrent"
+    ],
+    "futurSimple": [
+      "viendrai",
+      "viendras",
+      "viendra",
+      "viendrons",
+      "viendrez",
+      "viendront"
+    ],
+    "conditionnelPresent": [
+      "viendrais",
+      "viendrais",
+      "viendrait",
+      "viendrions",
+      "viendriez",
+      "viendraient"
+    ],
+    "subjonctifPresent": [
+      "vienne",
+      "viennes",
+      "vienne",
+      "venions",
+      "veniez",
+      "viennent"
+    ],
+    "plusQueParfait": [
+      "étais venu",
+      "étais venu",
+      "était venu",
+      "étions venus",
+      "étiez venus",
+      "étaient venus"
+    ],
+    "imperatif": [
+      "*",
+      "viens",
+      "*",
+      "venons",
+      "venez",
+      "*"
+    ],
+    "gerund": "venant",
+    "pastParticiple": "venu"
+  },
+  {
+    "verb": "devoir",
+    "kind": "irregular",
+    "english": "to have to, must",
+    "present": [
+      "dois",
+      "dois",
+      "doit",
+      "devons",
+      "devez",
+      "doivent"
+    ],
+    "imparfait": [
+      "devais",
+      "devais",
+      "devait",
+      "devions",
+      "deviez",
+      "devaient"
+    ],
+    "passeCompose": [
+      "ai dû",
+      "as dû",
+      "a dû",
+      "avons dû",
+      "avez dû",
+      "ont dû"
+    ],
+    "passeSimple": [
+      "dus",
+      "dus",
+      "dut",
+      "dûmes",
+      "dûtes",
+      "durent"
+    ],
+    "futurSimple": [
+      "devrai",
+      "devras",
+      "devra",
+      "devrons",
+      "devrez",
+      "devront"
+    ],
+    "conditionnelPresent": [
+      "devrais",
+      "devrais",
+      "devrait",
+      "devrions",
+      "devriez",
+      "devraient"
+    ],
+    "subjonctifPresent": [
+      "doive",
+      "doives",
+      "doive",
+      "devions",
+      "deviez",
+      "doivent"
+    ],
+    "plusQueParfait": [
+      "avais dû",
+      "avais dû",
+      "avait dû",
+      "avions dû",
+      "aviez dû",
+      "avaient dû"
+    ],
+    "imperatif": [
+      "*",
+      "dois",
+      "*",
+      "devons",
+      "devez",
+      "*"
+    ],
+    "gerund": "devant",
+    "pastParticiple": "dû"
+  },
+  {
+    "verb": "prendre",
+    "kind": "irregular",
+    "english": "to take",
+    "present": [
+      "prends",
+      "prends",
+      "prend",
+      "prenons",
+      "prenez",
+      "prennent"
+    ],
+    "imparfait": [
+      "prenais",
+      "prenais",
+      "prenait",
+      "prenions",
+      "preniez",
+      "prenaient"
+    ],
+    "passeCompose": [
+      "ai pris",
+      "as pris",
+      "a pris",
+      "avons pris",
+      "avez pris",
+      "ont pris"
+    ],
+    "passeSimple": [
+      "pris",
+      "pris",
+      "prit",
+      "prîmes",
+      "prîtes",
+      "prirent"
+    ],
+    "futurSimple": [
+      "prendrai",
+      "prendras",
+      "prendra",
+      "prendrons",
+      "prendrez",
+      "prendront"
+    ],
+    "conditionnelPresent": [
+      "prendrais",
+      "prendrais",
+      "prendrait",
+      "prendrions",
+      "prendriez",
+      "prendraient"
+    ],
+    "subjonctifPresent": [
+      "prenne",
+      "prennes",
+      "prenne",
+      "prenions",
+      "preniez",
+      "prennent"
+    ],
+    "plusQueParfait": [
+      "avais pris",
+      "avais pris",
+      "avait pris",
+      "avions pris",
+      "aviez pris",
+      "avaient pris"
+    ],
+    "imperatif": [
+      "*",
+      "prends",
+      "*",
+      "prenons",
+      "prenez",
+      "*"
+    ],
+    "gerund": "prenant",
+    "pastParticiple": "pris"
+  },
+  {
+    "verb": "mettre",
+    "kind": "irregular",
+    "english": "to put, to place",
+    "present": [
+      "mets",
+      "mets",
+      "met",
+      "mettons",
+      "mettez",
+      "mettent"
+    ],
+    "imparfait": [
+      "mettais",
+      "mettais",
+      "mettait",
+      "mettions",
+      "mettiez",
+      "mettaient"
+    ],
+    "passeCompose": [
+      "ai mis",
+      "as mis",
+      "a mis",
+      "avons mis",
+      "avez mis",
+      "ont mis"
+    ],
+    "passeSimple": [
+      "mis",
+      "mis",
+      "mit",
+      "mîmes",
+      "mîtes",
+      "mirent"
+    ],
+    "futurSimple": [
+      "mettrai",
+      "mettras",
+      "mettra",
+      "mettrons",
+      "mettrez",
+      "mettront"
+    ],
+    "conditionnelPresent": [
+      "mettrais",
+      "mettrais",
+      "mettrait",
+      "mettrions",
+      "mettriez",
+      "mettraient"
+    ],
+    "subjonctifPresent": [
+      "mette",
+      "mettes",
+      "mette",
+      "mettions",
+      "mettiez",
+      "mettent"
+    ],
+    "plusQueParfait": [
+      "avais mis",
+      "avais mis",
+      "avait mis",
+      "avions mis",
+      "aviez mis",
+      "avaient mis"
+    ],
+    "imperatif": [
+      "*",
+      "mets",
+      "*",
+      "mettons",
+      "mettez",
+      "*"
+    ],
+    "gerund": "mettant",
+    "pastParticiple": "mis"
+  },
+  {
+    "verb": "tenir",
+    "kind": "irregular",
+    "english": "to hold, to keep",
+    "present": [
+      "tiens",
+      "tiens",
+      "tient",
+      "tenons",
+      "tenez",
+      "tiennent"
+    ],
+    "imparfait": [
+      "tenais",
+      "tenais",
+      "tenait",
+      "tenions",
+      "teniez",
+      "tenaient"
+    ],
+    "passeCompose": [
+      "ai tenu",
+      "as tenu",
+      "a tenu",
+      "avons tenu",
+      "avez tenu",
+      "ont tenu"
+    ],
+    "passeSimple": [
+      "tins",
+      "tins",
+      "tint",
+      "tînmes",
+      "tîntes",
+      "tinrent"
+    ],
+    "futurSimple": [
+      "tiendrai",
+      "tiendras",
+      "tiendra",
+      "tiendrons",
+      "tiendrez",
+      "tiendront"
+    ],
+    "conditionnelPresent": [
+      "tiendrais",
+      "tiendrais",
+      "tiendrait",
+      "tiendrions",
+      "tiendriez",
+      "tiendraient"
+    ],
+    "subjonctifPresent": [
+      "tienne",
+      "tiennes",
+      "tienne",
+      "tenions",
+      "teniez",
+      "tiennent"
+    ],
+    "plusQueParfait": [
+      "avais tenu",
+      "avais tenu",
+      "avait tenu",
+      "avions tenu",
+      "aviez tenu",
+      "avaient tenu"
+    ],
+    "imperatif": [
+      "*",
+      "tiens",
+      "*",
+      "tenons",
+      "tenez",
+      "*"
+    ],
+    "gerund": "tenant",
+    "pastParticiple": "tenu"
+  },
+  {
+    "verb": "croire",
+    "kind": "irregular",
+    "english": "to believe",
+    "present": [
+      "crois",
+      "crois",
+      "croit",
+      "croyons",
+      "croyez",
+      "croient"
+    ],
+    "imparfait": [
+      "croyais",
+      "croyais",
+      "croyait",
+      "croyions",
+      "croyiez",
+      "croyaient"
+    ],
+    "passeCompose": [
+      "ai cru",
+      "as cru",
+      "a cru",
+      "avons cru",
+      "avez cru",
+      "ont cru"
+    ],
+    "passeSimple": [
+      "crus",
+      "crus",
+      "crut",
+      "crûmes",
+      "crûtes",
+      "crurent"
+    ],
+    "futurSimple": [
+      "croirai",
+      "croiras",
+      "croira",
+      "croirons",
+      "croirez",
+      "croiront"
+    ],
+    "conditionnelPresent": [
+      "croirais",
+      "croirais",
+      "croirait",
+      "croirions",
+      "croiriez",
+      "croiraient"
+    ],
+    "subjonctifPresent": [
+      "croie",
+      "croies",
+      "croie",
+      "croyions",
+      "croyiez",
+      "croient"
+    ],
+    "plusQueParfait": [
+      "avais cru",
+      "avais cru",
+      "avait cru",
+      "avions cru",
+      "aviez cru",
+      "avaient cru"
+    ],
+    "imperatif": [
+      "*",
+      "crois",
+      "*",
+      "croyons",
+      "croyez",
+      "*"
+    ],
+    "gerund": "croyant",
+    "pastParticiple": "cru"
+  },
+  {
+    "verb": "connaître",
+    "kind": "irregular",
+    "english": "to know, to be acquainted with",
+    "present": [
+      "connais",
+      "connais",
+      "connaît",
+      "connaissons",
+      "connaissez",
+      "connaissent"
+    ],
+    "imparfait": [
+      "connaissais",
+      "connaissais",
+      "connaissait",
+      "connaissions",
+      "connaissiez",
+      "connaissaient"
+    ],
+    "passeCompose": [
+      "ai connu",
+      "as connu",
+      "a connu",
+      "avons connu",
+      "avez connu",
+      "ont connu"
+    ],
+    "passeSimple": [
+      "connus",
+      "connus",
+      "connut",
+      "connûmes",
+      "connûtes",
+      "connurent"
+    ],
+    "futurSimple": [
+      "connaîtrai",
+      "connaîtras",
+      "connaîtra",
+      "connaîtrons",
+      "connaîtrez",
+      "connaîtront"
+    ],
+    "conditionnelPresent": [
+      "connaîtrais",
+      "connaîtrais",
+      "connaîtrait",
+      "connaîtrions",
+      "connaîtriez",
+      "connaîtraient"
+    ],
+    "subjonctifPresent": [
+      "connaisse",
+      "connaisses",
+      "connaisse",
+      "connaissions",
+      "connaissiez",
+      "connaissent"
+    ],
+    "plusQueParfait": [
+      "avais connu",
+      "avais connu",
+      "avait connu",
+      "avions connu",
+      "aviez connu",
+      "avaient connu"
+    ],
+    "imperatif": [
+      "*",
+      "connais",
+      "*",
+      "connaissons",
+      "connaissez",
+      "*"
+    ],
+    "gerund": "connaissant",
+    "pastParticiple": "connu"
+  },
+  {
+    "verb": "partir",
+    "kind": "irregular",
+    "english": "to leave",
+    "present": [
+      "pars",
+      "pars",
+      "part",
+      "partons",
+      "partez",
+      "partent"
+    ],
+    "imparfait": [
+      "partais",
+      "partais",
+      "partait",
+      "partions",
+      "partiez",
+      "partaient"
+    ],
+    "passeCompose": [
+      "suis parti",
+      "es parti",
+      "est parti",
+      "sommes partis",
+      "êtes partis",
+      "sont partis"
+    ],
+    "passeSimple": [
+      "partis",
+      "partis",
+      "partit",
+      "partîmes",
+      "partîtes",
+      "partirent"
+    ],
+    "futurSimple": [
+      "partirai",
+      "partiras",
+      "partira",
+      "partirons",
+      "partirez",
+      "partiront"
+    ],
+    "conditionnelPresent": [
+      "partirais",
+      "partirais",
+      "partirait",
+      "partirions",
+      "partiriez",
+      "partiraient"
+    ],
+    "subjonctifPresent": [
+      "parte",
+      "partes",
+      "parte",
+      "partions",
+      "partiez",
+      "partent"
+    ],
+    "plusQueParfait": [
+      "étais parti",
+      "étais parti",
+      "était parti",
+      "étions partis",
+      "étiez partis",
+      "étaient partis"
+    ],
+    "imperatif": [
+      "*",
+      "pars",
+      "*",
+      "partons",
+      "partez",
+      "*"
+    ],
+    "gerund": "partant",
+    "pastParticiple": "parti"
+  },
+  {
+    "verb": "sortir",
+    "kind": "irregular",
+    "english": "to go out",
+    "present": [
+      "sors",
+      "sors",
+      "sort",
+      "sortons",
+      "sortez",
+      "sortent"
+    ],
+    "imparfait": [
+      "sortais",
+      "sortais",
+      "sortait",
+      "sortions",
+      "sortiez",
+      "sortaient"
+    ],
+    "passeCompose": [
+      "suis sorti",
+      "es sorti",
+      "est sorti",
+      "sommes sortis",
+      "êtes sortis",
+      "sont sortis"
+    ],
+    "passeSimple": [
+      "sortis",
+      "sortis",
+      "sortit",
+      "sortîmes",
+      "sortîtes",
+      "sortirent"
+    ],
+    "futurSimple": [
+      "sortirai",
+      "sortiras",
+      "sortira",
+      "sortirons",
+      "sortirez",
+      "sortiront"
+    ],
+    "conditionnelPresent": [
+      "sortirais",
+      "sortirais",
+      "sortirait",
+      "sortirions",
+      "sortiriez",
+      "sortiraient"
+    ],
+    "subjonctifPresent": [
+      "sorte",
+      "sortes",
+      "sorte",
+      "sortions",
+      "sortiez",
+      "sortent"
+    ],
+    "plusQueParfait": [
+      "étais sorti",
+      "étais sorti",
+      "était sorti",
+      "étions sortis",
+      "étiez sortis",
+      "étaient sortis"
+    ],
+    "imperatif": [
+      "*",
+      "sors",
+      "*",
+      "sortons",
+      "sortez",
+      "*"
+    ],
+    "gerund": "sortant",
+    "pastParticiple": "sorti"
+  },
+  {
+    "verb": "suivre",
+    "kind": "irregular",
+    "english": "to follow",
+    "present": [
+      "suis",
+      "suis",
+      "suit",
+      "suivons",
+      "suivez",
+      "suivent"
+    ],
+    "imparfait": [
+      "suivais",
+      "suivais",
+      "suivait",
+      "suivions",
+      "suiviez",
+      "suivaient"
+    ],
+    "passeCompose": [
+      "ai suivi",
+      "as suivi",
+      "a suivi",
+      "avons suivi",
+      "avez suivi",
+      "ont suivi"
+    ],
+    "passeSimple": [
+      "suivis",
+      "suivis",
+      "suivit",
+      "suivîmes",
+      "suivîtes",
+      "suivirent"
+    ],
+    "futurSimple": [
+      "suivrai",
+      "suivras",
+      "suivra",
+      "suivrons",
+      "suivrez",
+      "suivront"
+    ],
+    "conditionnelPresent": [
+      "suivrais",
+      "suivrais",
+      "suivrait",
+      "suivrions",
+      "suivriez",
+      "suivraient"
+    ],
+    "subjonctifPresent": [
+      "suive",
+      "suives",
+      "suive",
+      "suivions",
+      "suiviez",
+      "suivent"
+    ],
+    "plusQueParfait": [
+      "avais suivi",
+      "avais suivi",
+      "avait suivi",
+      "avions suivi",
+      "aviez suivi",
+      "avaient suivi"
+    ],
+    "imperatif": [
+      "*",
+      "suis",
+      "*",
+      "suivons",
+      "suivez",
+      "*"
+    ],
+    "gerund": "suivant",
+    "pastParticiple": "suivi"
+  },
+  {
+    "verb": "vivre",
+    "kind": "irregular",
+    "english": "to live",
+    "present": [
+      "vis",
+      "vis",
+      "vit",
+      "vivons",
+      "vivez",
+      "vivent"
+    ],
+    "imparfait": [
+      "vivais",
+      "vivais",
+      "vivait",
+      "vivions",
+      "viviez",
+      "vivaient"
+    ],
+    "passeCompose": [
+      "ai vécu",
+      "as vécu",
+      "a vécu",
+      "avons vécu",
+      "avez vécu",
+      "ont vécu"
+    ],
+    "passeSimple": [
+      "vécus",
+      "vécus",
+      "vécut",
+      "vécûmes",
+      "vécûtes",
+      "vécurent"
+    ],
+    "futurSimple": [
+      "vivrai",
+      "vivras",
+      "vivra",
+      "vivrons",
+      "vivrez",
+      "vivront"
+    ],
+    "conditionnelPresent": [
+      "vivrais",
+      "vivrais",
+      "vivrait",
+      "vivrions",
+      "vivriez",
+      "vivraient"
+    ],
+    "subjonctifPresent": [
+      "vive",
+      "vives",
+      "vive",
+      "vivions",
+      "viviez",
+      "vivent"
+    ],
+    "plusQueParfait": [
+      "avais vécu",
+      "avais vécu",
+      "avait vécu",
+      "avions vécu",
+      "aviez vécu",
+      "avaient vécu"
+    ],
+    "imperatif": [
+      "*",
+      "vis",
+      "*",
+      "vivons",
+      "vivez",
+      "*"
+    ],
+    "gerund": "vivant",
+    "pastParticiple": "vécu"
+  },
+  {
+    "verb": "écrire",
+    "kind": "irregular",
+    "english": "to write",
+    "present": [
+      "écris",
+      "écris",
+      "écrit",
+      "écrivons",
+      "écrivez",
+      "écrivent"
+    ],
+    "imparfait": [
+      "écrivais",
+      "écrivais",
+      "écrivait",
+      "écrivions",
+      "écriviez",
+      "écrivaient"
+    ],
+    "passeCompose": [
+      "ai écrit",
+      "as écrit",
+      "a écrit",
+      "avons écrit",
+      "avez écrit",
+      "ont écrit"
+    ],
+    "passeSimple": [
+      "écrivis",
+      "écrivis",
+      "écrivit",
+      "écrivîmes",
+      "écrivîtes",
+      "écrivirent"
+    ],
+    "futurSimple": [
+      "écrirai",
+      "écriras",
+      "écrira",
+      "écrirons",
+      "écrirez",
+      "écriront"
+    ],
+    "conditionnelPresent": [
+      "écrirais",
+      "écrirais",
+      "écrirait",
+      "écririons",
+      "écririez",
+      "écriraient"
+    ],
+    "subjonctifPresent": [
+      "écrive",
+      "écrives",
+      "écrive",
+      "écrivions",
+      "écriviez",
+      "écrivent"
+    ],
+    "plusQueParfait": [
+      "avais écrit",
+      "avais écrit",
+      "avait écrit",
+      "avions écrit",
+      "aviez écrit",
+      "avaient écrit"
+    ],
+    "imperatif": [
+      "*",
+      "écris",
+      "*",
+      "écrivons",
+      "écrivez",
+      "*"
+    ],
+    "gerund": "écrivant",
+    "pastParticiple": "écrit"
+  },
+  {
+    "verb": "lire",
+    "kind": "irregular",
+    "english": "to read",
+    "present": [
+      "lis",
+      "lis",
+      "lit",
+      "lisons",
+      "lisez",
+      "lisent"
+    ],
+    "imparfait": [
+      "lisais",
+      "lisais",
+      "lisait",
+      "lisions",
+      "lisiez",
+      "lisaient"
+    ],
+    "passeCompose": [
+      "ai lu",
+      "as lu",
+      "a lu",
+      "avons lu",
+      "avez lu",
+      "ont lu"
+    ],
+    "passeSimple": [
+      "lus",
+      "lus",
+      "lut",
+      "lûmes",
+      "lûtes",
+      "lurent"
+    ],
+    "futurSimple": [
+      "lirai",
+      "liras",
+      "lira",
+      "lirons",
+      "lirez",
+      "liront"
+    ],
+    "conditionnelPresent": [
+      "lirais",
+      "lirais",
+      "lirait",
+      "lirions",
+      "liriez",
+      "liraient"
+    ],
+    "subjonctifPresent": [
+      "lise",
+      "lises",
+      "lise",
+      "lisions",
+      "lisiez",
+      "lisent"
+    ],
+    "plusQueParfait": [
+      "avais lu",
+      "avais lu",
+      "avait lu",
+      "avions lu",
+      "aviez lu",
+      "avaient lu"
+    ],
+    "imperatif": [
+      "*",
+      "lis",
+      "*",
+      "lisons",
+      "lisez",
+      "*"
+    ],
+    "gerund": "lisant",
+    "pastParticiple": "lu"
+  },
+  {
+    "verb": "boire",
+    "kind": "irregular",
+    "english": "to drink",
+    "present": [
+      "bois",
+      "bois",
+      "boit",
+      "buvons",
+      "buvez",
+      "boivent"
+    ],
+    "imparfait": [
+      "buvais",
+      "buvais",
+      "buvait",
+      "buvions",
+      "buviez",
+      "buvaient"
+    ],
+    "passeCompose": [
+      "ai bu",
+      "as bu",
+      "a bu",
+      "avons bu",
+      "avez bu",
+      "ont bu"
+    ],
+    "passeSimple": [
+      "bus",
+      "bus",
+      "but",
+      "bûmes",
+      "bûtes",
+      "burent"
+    ],
+    "futurSimple": [
+      "boirai",
+      "boiras",
+      "boira",
+      "boirons",
+      "boirez",
+      "boiront"
+    ],
+    "conditionnelPresent": [
+      "boirais",
+      "boirais",
+      "boirait",
+      "boirions",
+      "boiriez",
+      "boiraient"
+    ],
+    "subjonctifPresent": [
+      "boive",
+      "boives",
+      "boive",
+      "buvions",
+      "buviez",
+      "boivent"
+    ],
+    "plusQueParfait": [
+      "avais bu",
+      "avais bu",
+      "avait bu",
+      "avions bu",
+      "aviez bu",
+      "avaient bu"
+    ],
+    "imperatif": [
+      "*",
+      "bois",
+      "*",
+      "buvons",
+      "buvez",
+      "*"
+    ],
+    "gerund": "buvant",
+    "pastParticiple": "bu"
+  },
+  {
+    "verb": "recevoir",
+    "kind": "irregular",
+    "english": "to receive",
+    "present": [
+      "reçois",
+      "reçois",
+      "reçoit",
+      "recevons",
+      "recevez",
+      "reçoivent"
+    ],
+    "imparfait": [
+      "recevais",
+      "recevais",
+      "recevait",
+      "recevions",
+      "receviez",
+      "recevaient"
+    ],
+    "passeCompose": [
+      "ai reçu",
+      "as reçu",
+      "a reçu",
+      "avons reçu",
+      "avez reçu",
+      "ont reçu"
+    ],
+    "passeSimple": [
+      "reçus",
+      "reçus",
+      "reçut",
+      "reçûmes",
+      "reçûtes",
+      "reçurent"
+    ],
+    "futurSimple": [
+      "recevrai",
+      "recevras",
+      "recevra",
+      "recevrons",
+      "recevrez",
+      "recevront"
+    ],
+    "conditionnelPresent": [
+      "recevrais",
+      "recevrais",
+      "recevrait",
+      "recevrions",
+      "recevriez",
+      "recevraient"
+    ],
+    "subjonctifPresent": [
+      "reçoive",
+      "reçoives",
+      "reçoive",
+      "recevions",
+      "receviez",
+      "reçoivent"
+    ],
+    "plusQueParfait": [
+      "avais reçu",
+      "avais reçu",
+      "avait reçu",
+      "avions reçu",
+      "aviez reçu",
+      "avaient reçu"
+    ],
+    "imperatif": [
+      "*",
+      "reçois",
+      "*",
+      "recevons",
+      "recevez",
+      "*"
+    ],
+    "gerund": "recevant",
+    "pastParticiple": "reçu"
+  },
+  {
+    "verb": "ouvrir",
+    "kind": "irregular",
+    "english": "to open",
+    "present": [
+      "ouvre",
+      "ouvres",
+      "ouvre",
+      "ouvrons",
+      "ouvrez",
+      "ouvrent"
+    ],
+    "imparfait": [
+      "ouvrais",
+      "ouvrais",
+      "ouvrait",
+      "ouvrions",
+      "ouvriez",
+      "ouvraient"
+    ],
+    "passeCompose": [
+      "ai ouvert",
+      "as ouvert",
+      "a ouvert",
+      "avons ouvert",
+      "avez ouvert",
+      "ont ouvert"
+    ],
+    "passeSimple": [
+      "ouvris",
+      "ouvris",
+      "ouvrit",
+      "ouvrîmes",
+      "ouvrîtes",
+      "ouvrirent"
+    ],
+    "futurSimple": [
+      "ouvrirai",
+      "ouvriras",
+      "ouvrira",
+      "ouvrirons",
+      "ouvrirez",
+      "ouvriront"
+    ],
+    "conditionnelPresent": [
+      "ouvrirais",
+      "ouvrirais",
+      "ouvrirait",
+      "ouvririons",
+      "ouvririez",
+      "ouvriraient"
+    ],
+    "subjonctifPresent": [
+      "ouvre",
+      "ouvres",
+      "ouvre",
+      "ouvrions",
+      "ouvriez",
+      "ouvrent"
+    ],
+    "plusQueParfait": [
+      "avais ouvert",
+      "avais ouvert",
+      "avait ouvert",
+      "avions ouvert",
+      "aviez ouvert",
+      "avaient ouvert"
+    ],
+    "imperatif": [
+      "*",
+      "ouvre",
+      "*",
+      "ouvrons",
+      "ouvrez",
+      "*"
+    ],
+    "gerund": "ouvrant",
+    "pastParticiple": "ouvert"
+  },
+  {
+    "verb": "offrir",
+    "kind": "irregular",
+    "english": "to offer",
+    "present": [
+      "offre",
+      "offres",
+      "offre",
+      "offrons",
+      "offrez",
+      "offrent"
+    ],
+    "imparfait": [
+      "offrais",
+      "offrais",
+      "offrait",
+      "offrions",
+      "offriez",
+      "offraient"
+    ],
+    "passeCompose": [
+      "ai offert",
+      "as offert",
+      "a offert",
+      "avons offert",
+      "avez offert",
+      "ont offert"
+    ],
+    "passeSimple": [
+      "offris",
+      "offris",
+      "offrit",
+      "offrîmes",
+      "offrîtes",
+      "offrirent"
+    ],
+    "futurSimple": [
+      "offrirai",
+      "offriras",
+      "offrira",
+      "offrirons",
+      "offrirez",
+      "offriront"
+    ],
+    "conditionnelPresent": [
+      "offrirais",
+      "offrirais",
+      "offrirait",
+      "offririons",
+      "offririez",
+      "offriraient"
+    ],
+    "subjonctifPresent": [
+      "offre",
+      "offres",
+      "offre",
+      "offrions",
+      "offriez",
+      "offrent"
+    ],
+    "plusQueParfait": [
+      "avais offert",
+      "avais offert",
+      "avait offert",
+      "avions offert",
+      "aviez offert",
+      "avaient offert"
+    ],
+    "imperatif": [
+      "*",
+      "offre",
+      "*",
+      "offrons",
+      "offrez",
+      "*"
+    ],
+    "gerund": "offrant",
+    "pastParticiple": "offert"
+  },
+  {
+    "verb": "souffrir",
+    "kind": "irregular",
+    "english": "to suffer",
+    "present": [
+      "souffre",
+      "souffres",
+      "souffre",
+      "souffrons",
+      "souffrez",
+      "souffrent"
+    ],
+    "imparfait": [
+      "souffrais",
+      "souffrais",
+      "souffrait",
+      "souffrions",
+      "souffriez",
+      "souffraient"
+    ],
+    "passeCompose": [
+      "ai souffert",
+      "as souffert",
+      "a souffert",
+      "avons souffert",
+      "avez souffert",
+      "ont souffert"
+    ],
+    "passeSimple": [
+      "souffris",
+      "souffris",
+      "souffrit",
+      "souffrîmes",
+      "souffrîtes",
+      "souffrirent"
+    ],
+    "futurSimple": [
+      "souffrirai",
+      "souffriras",
+      "souffrira",
+      "souffrirons",
+      "souffrirez",
+      "souffriront"
+    ],
+    "conditionnelPresent": [
+      "souffrirais",
+      "souffrirais",
+      "souffrirait",
+      "souffririons",
+      "souffririez",
+      "souffriraient"
+    ],
+    "subjonctifPresent": [
+      "souffre",
+      "souffres",
+      "souffre",
+      "souffrions",
+      "souffriez",
+      "souffrent"
+    ],
+    "plusQueParfait": [
+      "avais souffert",
+      "avais souffert",
+      "avait souffert",
+      "avions souffert",
+      "aviez souffert",
+      "avaient souffert"
+    ],
+    "imperatif": [
+      "*",
+      "souffre",
+      "*",
+      "souffrons",
+      "souffrez",
+      "*"
+    ],
+    "gerund": "souffrant",
+    "pastParticiple": "souffert"
+  },
+  {
+    "verb": "couvrir",
+    "kind": "irregular",
+    "english": "to cover",
+    "present": [
+      "couvre",
+      "couvres",
+      "couvre",
+      "couvrons",
+      "couvrez",
+      "couvrent"
+    ],
+    "imparfait": [
+      "couvrais",
+      "couvrais",
+      "couvrait",
+      "couvrions",
+      "couvriez",
+      "couvraient"
+    ],
+    "passeCompose": [
+      "ai couvert",
+      "as couvert",
+      "a couvert",
+      "avons couvert",
+      "avez couvert",
+      "ont couvert"
+    ],
+    "passeSimple": [
+      "couvris",
+      "couvris",
+      "couvrit",
+      "couvrîmes",
+      "couvrîtes",
+      "couvrirent"
+    ],
+    "futurSimple": [
+      "couvrirai",
+      "couvriras",
+      "couvrira",
+      "couvrirons",
+      "couvrirez",
+      "couvriront"
+    ],
+    "conditionnelPresent": [
+      "couvrirais",
+      "couvrirais",
+      "couvrirait",
+      "couvririons",
+      "couvririez",
+      "couvriraient"
+    ],
+    "subjonctifPresent": [
+      "couvre",
+      "couvres",
+      "couvre",
+      "couvrions",
+      "couvriez",
+      "couvrent"
+    ],
+    "plusQueParfait": [
+      "avais couvert",
+      "avais couvert",
+      "avait couvert",
+      "avions couvert",
+      "aviez couvert",
+      "avaient couvert"
+    ],
+    "imperatif": [
+      "*",
+      "couvre",
+      "*",
+      "couvrons",
+      "couvrez",
+      "*"
+    ],
+    "gerund": "couvrant",
+    "pastParticiple": "couvert"
+  },
+  {
+    "verb": "découvrir",
+    "kind": "irregular",
+    "english": "to discover",
+    "present": [
+      "découvre",
+      "découvres",
+      "découvre",
+      "découvrons",
+      "découvrez",
+      "découvrent"
+    ],
+    "imparfait": [
+      "découvrais",
+      "découvrais",
+      "découvrait",
+      "découvrions",
+      "découvriez",
+      "découvraient"
+    ],
+    "passeCompose": [
+      "ai découvert",
+      "as découvert",
+      "a découvert",
+      "avons découvert",
+      "avez découvert",
+      "ont découvert"
+    ],
+    "passeSimple": [
+      "découvris",
+      "découvris",
+      "découvrit",
+      "découvrîmes",
+      "découvrîtes",
+      "découvrirent"
+    ],
+    "futurSimple": [
+      "découvrirai",
+      "découvriras",
+      "découvrira",
+      "découvrirons",
+      "découvrirez",
+      "découvriront"
+    ],
+    "conditionnelPresent": [
+      "découvrirais",
+      "découvrirais",
+      "découvrirait",
+      "découvririons",
+      "découvririez",
+      "découvriraient"
+    ],
+    "subjonctifPresent": [
+      "découvre",
+      "découvres",
+      "découvre",
+      "découvrions",
+      "découvriez",
+      "découvrent"
+    ],
+    "plusQueParfait": [
+      "avais découvert",
+      "avais découvert",
+      "avait découvert",
+      "avions découvert",
+      "aviez découvert",
+      "avaient découvert"
+    ],
+    "imperatif": [
+      "*",
+      "découvre",
+      "*",
+      "découvrons",
+      "découvrez",
+      "*"
+    ],
+    "gerund": "découvrant",
+    "pastParticiple": "découvert"
+  },
+  {
+    "verb": "dormir",
+    "kind": "irregular",
+    "english": "to sleep",
+    "present": [
+      "dors",
+      "dors",
+      "dort",
+      "dormons",
+      "dormez",
+      "dorment"
+    ],
+    "imparfait": [
+      "dormais",
+      "dormais",
+      "dormait",
+      "dormions",
+      "dormiez",
+      "dormaient"
+    ],
+    "passeCompose": [
+      "ai dormi",
+      "as dormi",
+      "a dormi",
+      "avons dormi",
+      "avez dormi",
+      "ont dormi"
+    ],
+    "passeSimple": [
+      "dormis",
+      "dormis",
+      "dormit",
+      "dormîmes",
+      "dormîtes",
+      "dormirent"
+    ],
+    "futurSimple": [
+      "dormirai",
+      "dormiras",
+      "dormira",
+      "dormirons",
+      "dormirez",
+      "dormiront"
+    ],
+    "conditionnelPresent": [
+      "dormirais",
+      "dormirais",
+      "dormirait",
+      "dormirions",
+      "dormiriez",
+      "dormiraient"
+    ],
+    "subjonctifPresent": [
+      "dorme",
+      "dormes",
+      "dorme",
+      "dormions",
+      "dormiez",
+      "dorment"
+    ],
+    "plusQueParfait": [
+      "avais dormi",
+      "avais dormi",
+      "avait dormi",
+      "avions dormi",
+      "aviez dormi",
+      "avaient dormi"
+    ],
+    "imperatif": [
+      "*",
+      "dors",
+      "*",
+      "dormons",
+      "dormez",
+      "*"
+    ],
+    "gerund": "dormant",
+    "pastParticiple": "dormi"
+  },
+  {
+    "verb": "sentir",
+    "kind": "irregular",
+    "english": "to feel, to smell",
+    "present": [
+      "sens",
+      "sens",
+      "sent",
+      "sentons",
+      "sentez",
+      "sentent"
+    ],
+    "imparfait": [
+      "sentais",
+      "sentais",
+      "sentait",
+      "sentions",
+      "sentiez",
+      "sentaient"
+    ],
+    "passeCompose": [
+      "ai senti",
+      "as senti",
+      "a senti",
+      "avons senti",
+      "avez senti",
+      "ont senti"
+    ],
+    "passeSimple": [
+      "sentis",
+      "sentis",
+      "sentit",
+      "sentîmes",
+      "sentîtes",
+      "sentirent"
+    ],
+    "futurSimple": [
+      "sentirai",
+      "sentiras",
+      "sentira",
+      "sentirons",
+      "sentirez",
+      "sentiront"
+    ],
+    "conditionnelPresent": [
+      "sentirais",
+      "sentirais",
+      "sentirait",
+      "sentirions",
+      "sentiriez",
+      "sentiraient"
+    ],
+    "subjonctifPresent": [
+      "sente",
+      "sentes",
+      "sente",
+      "sentions",
+      "sentiez",
+      "sentent"
+    ],
+    "plusQueParfait": [
+      "avais senti",
+      "avais senti",
+      "avait senti",
+      "avions senti",
+      "aviez senti",
+      "avaient senti"
+    ],
+    "imperatif": [
+      "*",
+      "sens",
+      "*",
+      "sentons",
+      "sentez",
+      "*"
+    ],
+    "gerund": "sentant",
+    "pastParticiple": "senti"
+  },
+  {
+    "verb": "servir",
+    "kind": "irregular",
+    "english": "to serve",
+    "present": [
+      "sers",
+      "sers",
+      "sert",
+      "servons",
+      "servez",
+      "servent"
+    ],
+    "imparfait": [
+      "servais",
+      "servais",
+      "servait",
+      "servions",
+      "serviez",
+      "servaient"
+    ],
+    "passeCompose": [
+      "ai servi",
+      "as servi",
+      "a servi",
+      "avons servi",
+      "avez servi",
+      "ont servi"
+    ],
+    "passeSimple": [
+      "servis",
+      "servis",
+      "servit",
+      "servîmes",
+      "servîtes",
+      "servirent"
+    ],
+    "futurSimple": [
+      "servirai",
+      "serviras",
+      "servira",
+      "servirons",
+      "servirez",
+      "serviront"
+    ],
+    "conditionnelPresent": [
+      "servirais",
+      "servirais",
+      "servirait",
+      "servirions",
+      "serviriez",
+      "serviraient"
+    ],
+    "subjonctifPresent": [
+      "serve",
+      "serves",
+      "serve",
+      "servions",
+      "serviez",
+      "servent"
+    ],
+    "plusQueParfait": [
+      "avais servi",
+      "avais servi",
+      "avait servi",
+      "avions servi",
+      "aviez servi",
+      "avaient servi"
+    ],
+    "imperatif": [
+      "*",
+      "sers",
+      "*",
+      "servons",
+      "servez",
+      "*"
+    ],
+    "gerund": "servant",
+    "pastParticiple": "servi"
+  },
+  {
+    "verb": "mentir",
+    "kind": "irregular",
+    "english": "to lie",
+    "present": [
+      "mens",
+      "mens",
+      "ment",
+      "mentons",
+      "mentez",
+      "mentent"
+    ],
+    "imparfait": [
+      "mentais",
+      "mentais",
+      "mentait",
+      "mentions",
+      "mentiez",
+      "mentaient"
+    ],
+    "passeCompose": [
+      "ai menti",
+      "as menti",
+      "a menti",
+      "avons menti",
+      "avez menti",
+      "ont menti"
+    ],
+    "passeSimple": [
+      "mentis",
+      "mentis",
+      "mentit",
+      "mentîmes",
+      "mentîtes",
+      "mentirent"
+    ],
+    "futurSimple": [
+      "mentirai",
+      "mentiras",
+      "mentira",
+      "mentirons",
+      "mentirez",
+      "mentiront"
+    ],
+    "conditionnelPresent": [
+      "mentirais",
+      "mentirais",
+      "mentirait",
+      "mentirions",
+      "mentiriez",
+      "mentiraient"
+    ],
+    "subjonctifPresent": [
+      "mente",
+      "mentes",
+      "mente",
+      "mentions",
+      "mentiez",
+      "mentent"
+    ],
+    "plusQueParfait": [
+      "avais menti",
+      "avais menti",
+      "avait menti",
+      "avions menti",
+      "aviez menti",
+      "avaient menti"
+    ],
+    "imperatif": [
+      "*",
+      "mens",
+      "*",
+      "mentons",
+      "mentez",
+      "*"
+    ],
+    "gerund": "mentant",
+    "pastParticiple": "menti"
+  },
+  {
+    "verb": "courir",
+    "kind": "irregular",
+    "english": "to run",
+    "present": [
+      "cours",
+      "cours",
+      "court",
+      "courons",
+      "courez",
+      "courent"
+    ],
+    "imparfait": [
+      "courais",
+      "courais",
+      "courait",
+      "courions",
+      "couriez",
+      "couraient"
+    ],
+    "passeCompose": [
+      "ai couru",
+      "as couru",
+      "a couru",
+      "avons couru",
+      "avez couru",
+      "ont couru"
+    ],
+    "passeSimple": [
+      "courus",
+      "courus",
+      "courut",
+      "courûmes",
+      "courûtes",
+      "coururent"
+    ],
+    "futurSimple": [
+      "courrai",
+      "courras",
+      "courra",
+      "courrons",
+      "courrez",
+      "courront"
+    ],
+    "conditionnelPresent": [
+      "courrais",
+      "courrais",
+      "courrait",
+      "courrions",
+      "courriez",
+      "courraient"
+    ],
+    "subjonctifPresent": [
+      "coure",
+      "coures",
+      "coure",
+      "courions",
+      "couriez",
+      "courent"
+    ],
+    "plusQueParfait": [
+      "avais couru",
+      "avais couru",
+      "avait couru",
+      "avions couru",
+      "aviez couru",
+      "avaient couru"
+    ],
+    "imperatif": [
+      "*",
+      "cours",
+      "*",
+      "courons",
+      "courez",
+      "*"
+    ],
+    "gerund": "courant",
+    "pastParticiple": "couru"
+  },
+  {
+    "verb": "mourir",
+    "kind": "irregular",
+    "english": "to die",
+    "present": [
+      "meurs",
+      "meurs",
+      "meurt",
+      "mourons",
+      "mourez",
+      "meurent"
+    ],
+    "imparfait": [
+      "mourais",
+      "mourais",
+      "mourait",
+      "mourions",
+      "mouriez",
+      "mouraient"
+    ],
+    "passeCompose": [
+      "suis mort",
+      "es mort",
+      "est mort",
+      "sommes morts",
+      "êtes morts",
+      "sont morts"
+    ],
+    "passeSimple": [
+      "mourus",
+      "mourus",
+      "mourut",
+      "mourûmes",
+      "mourûtes",
+      "moururent"
+    ],
+    "futurSimple": [
+      "mourrai",
+      "mourras",
+      "mourra",
+      "mourrons",
+      "mourrez",
+      "mourront"
+    ],
+    "conditionnelPresent": [
+      "mourrais",
+      "mourrais",
+      "mourrait",
+      "mourrions",
+      "mourriez",
+      "mourraient"
+    ],
+    "subjonctifPresent": [
+      "meure",
+      "meures",
+      "meure",
+      "mourions",
+      "mouriez",
+      "meurent"
+    ],
+    "plusQueParfait": [
+      "étais mort",
+      "étais mort",
+      "était mort",
+      "étions morts",
+      "étiez morts",
+      "étaient morts"
+    ],
+    "imperatif": [
+      "*",
+      "meurs",
+      "*",
+      "mourons",
+      "mourez",
+      "*"
+    ],
+    "gerund": "mourant",
+    "pastParticiple": "mort"
+  },
+  {
+    "verb": "naître",
+    "kind": "irregular",
+    "english": "to be born",
+    "present": [
+      "nais",
+      "nais",
+      "naît",
+      "naissons",
+      "naissez",
+      "naissent"
+    ],
+    "imparfait": [
+      "naissais",
+      "naissais",
+      "naissait",
+      "naissions",
+      "naissiez",
+      "naissaient"
+    ],
+    "passeCompose": [
+      "suis né",
+      "es né",
+      "est né",
+      "sommes nés",
+      "êtes nés",
+      "sont nés"
+    ],
+    "passeSimple": [
+      "naquis",
+      "naquis",
+      "naquit",
+      "naquîmes",
+      "naquîtes",
+      "naquirent"
+    ],
+    "futurSimple": [
+      "naîtrai",
+      "naîtras",
+      "naîtra",
+      "naîtrons",
+      "naîtrez",
+      "naîtront"
+    ],
+    "conditionnelPresent": [
+      "naîtrais",
+      "naîtrais",
+      "naîtrait",
+      "naîtrions",
+      "naîtriez",
+      "naîtraient"
+    ],
+    "subjonctifPresent": [
+      "naisse",
+      "naisses",
+      "naisse",
+      "naissions",
+      "naissiez",
+      "naissent"
+    ],
+    "plusQueParfait": [
+      "étais né",
+      "étais né",
+      "était né",
+      "étions nés",
+      "étiez nés",
+      "étaient nés"
+    ],
+    "imperatif": [
+      "*",
+      "nais",
+      "*",
+      "naissons",
+      "naissez",
+      "*"
+    ],
+    "gerund": "naissant",
+    "pastParticiple": "né"
+  },
+  {
+    "verb": "paraître",
+    "kind": "irregular",
+    "english": "to appear, to seem",
+    "present": [
+      "parais",
+      "parais",
+      "paraît",
+      "paraissons",
+      "paraissez",
+      "paraissent"
+    ],
+    "imparfait": [
+      "paraissais",
+      "paraissais",
+      "paraissait",
+      "paraissions",
+      "paraissiez",
+      "paraissaient"
+    ],
+    "passeCompose": [
+      "ai paru",
+      "as paru",
+      "a paru",
+      "avons paru",
+      "avez paru",
+      "ont paru"
+    ],
+    "passeSimple": [
+      "parus",
+      "parus",
+      "parut",
+      "parûmes",
+      "parûtes",
+      "parurent"
+    ],
+    "futurSimple": [
+      "paraîtrai",
+      "paraîtras",
+      "paraîtra",
+      "paraîtrons",
+      "paraîtrez",
+      "paraîtront"
+    ],
+    "conditionnelPresent": [
+      "paraîtrais",
+      "paraîtrais",
+      "paraîtrait",
+      "paraîtrions",
+      "paraîtriez",
+      "paraîtraient"
+    ],
+    "subjonctifPresent": [
+      "paraisse",
+      "paraisses",
+      "paraisse",
+      "paraissions",
+      "paraissiez",
+      "paraissent"
+    ],
+    "plusQueParfait": [
+      "avais paru",
+      "avais paru",
+      "avait paru",
+      "avions paru",
+      "aviez paru",
+      "avaient paru"
+    ],
+    "imperatif": [
+      "*",
+      "parais",
+      "*",
+      "paraissons",
+      "paraissez",
+      "*"
+    ],
+    "gerund": "paraissant",
+    "pastParticiple": "paru"
+  },
+  {
+    "verb": "apparaître",
+    "kind": "irregular",
+    "english": "to appear",
+    "present": [
+      "apparais",
+      "apparais",
+      "apparaît",
+      "apparaissons",
+      "apparaissez",
+      "apparaissent"
+    ],
+    "imparfait": [
+      "apparaissais",
+      "apparaissais",
+      "apparaissait",
+      "apparaissions",
+      "apparaissiez",
+      "apparaissaient"
+    ],
+    "passeCompose": [
+      "suis apparu",
+      "es apparu",
+      "est apparu",
+      "sommes apparus",
+      "êtes apparus",
+      "sont apparus"
+    ],
+    "passeSimple": [
+      "apparus",
+      "apparus",
+      "apparut",
+      "apparûmes",
+      "apparûtes",
+      "apparurent"
+    ],
+    "futurSimple": [
+      "apparaîtrai",
+      "apparaîtras",
+      "apparaîtra",
+      "apparaîtrons",
+      "apparaîtrez",
+      "apparaîtront"
+    ],
+    "conditionnelPresent": [
+      "apparaîtrais",
+      "apparaîtrais",
+      "apparaîtrait",
+      "apparaîtrions",
+      "apparaîtriez",
+      "apparaîtraient"
+    ],
+    "subjonctifPresent": [
+      "apparaisse",
+      "apparaisses",
+      "apparaisse",
+      "apparaissions",
+      "apparaissiez",
+      "apparaissent"
+    ],
+    "plusQueParfait": [
+      "étais apparu",
+      "étais apparu",
+      "était apparu",
+      "étions apparus",
+      "étiez apparus",
+      "étaient apparus"
+    ],
+    "imperatif": [
+      "*",
+      "apparais",
+      "*",
+      "apparaissons",
+      "apparaissez",
+      "*"
+    ],
+    "gerund": "apparaissant",
+    "pastParticiple": "apparu"
+  },
+  {
+    "verb": "disparaître",
+    "kind": "irregular",
+    "english": "to disappear",
+    "present": [
+      "disparais",
+      "disparais",
+      "disparaît",
+      "disparaissons",
+      "disparaissez",
+      "disparaissent"
+    ],
+    "imparfait": [
+      "disparaissais",
+      "disparaissais",
+      "disparaissait",
+      "disparaissions",
+      "disparaissiez",
+      "disparaissaient"
+    ],
+    "passeCompose": [
+      "ai disparu",
+      "as disparu",
+      "a disparu",
+      "avons disparu",
+      "avez disparu",
+      "ont disparu"
+    ],
+    "passeSimple": [
+      "disparus",
+      "disparus",
+      "disparut",
+      "disparûmes",
+      "disparûtes",
+      "disparurent"
+    ],
+    "futurSimple": [
+      "disparaîtrai",
+      "disparaîtras",
+      "disparaîtra",
+      "disparaîtrons",
+      "disparaîtrez",
+      "disparaîtront"
+    ],
+    "conditionnelPresent": [
+      "disparaîtrais",
+      "disparaîtrais",
+      "disparaîtrait",
+      "disparaîtrions",
+      "disparaîtriez",
+      "disparaîtraient"
+    ],
+    "subjonctifPresent": [
+      "disparaisse",
+      "disparaisses",
+      "disparaisse",
+      "disparaissions",
+      "disparaissiez",
+      "disparaissent"
+    ],
+    "plusQueParfait": [
+      "avais disparu",
+      "avais disparu",
+      "avait disparu",
+      "avions disparu",
+      "aviez disparu",
+      "avaient disparu"
+    ],
+    "imperatif": [
+      "*",
+      "disparais",
+      "*",
+      "disparaissons",
+      "disparaissez",
+      "*"
+    ],
+    "gerund": "disparaissant",
+    "pastParticiple": "disparu"
+  },
+  {
+    "verb": "comprendre",
+    "kind": "irregular",
+    "english": "to understand",
+    "present": [
+      "comprends",
+      "comprends",
+      "comprend",
+      "comprenons",
+      "comprenez",
+      "comprennent"
+    ],
+    "imparfait": [
+      "comprenais",
+      "comprenais",
+      "comprenait",
+      "comprenions",
+      "compreniez",
+      "comprenaient"
+    ],
+    "passeCompose": [
+      "ai compris",
+      "as compris",
+      "a compris",
+      "avons compris",
+      "avez compris",
+      "ont compris"
+    ],
+    "passeSimple": [
+      "compris",
+      "compris",
+      "comprit",
+      "comprîmes",
+      "comprîtes",
+      "comprirent"
+    ],
+    "futurSimple": [
+      "comprendrai",
+      "comprendras",
+      "comprendra",
+      "comprendrons",
+      "comprendrez",
+      "comprendront"
+    ],
+    "conditionnelPresent": [
+      "comprendrais",
+      "comprendrais",
+      "comprendrait",
+      "comprendrions",
+      "comprendriez",
+      "comprendraient"
+    ],
+    "subjonctifPresent": [
+      "comprenne",
+      "comprennes",
+      "comprenne",
+      "comprenions",
+      "compreniez",
+      "comprennent"
+    ],
+    "plusQueParfait": [
+      "avais compris",
+      "avais compris",
+      "avait compris",
+      "avions compris",
+      "aviez compris",
+      "avaient compris"
+    ],
+    "imperatif": [
+      "*",
+      "comprends",
+      "*",
+      "comprenons",
+      "comprenez",
+      "*"
+    ],
+    "gerund": "comprenant",
+    "pastParticiple": "compris"
+  },
+  {
+    "verb": "apprendre",
+    "kind": "irregular",
+    "english": "to learn",
+    "present": [
+      "apprends",
+      "apprends",
+      "apprend",
+      "apprenons",
+      "apprenez",
+      "apprennent"
+    ],
+    "imparfait": [
+      "apprenais",
+      "apprenais",
+      "apprenait",
+      "apprenions",
+      "appreniez",
+      "apprenaient"
+    ],
+    "passeCompose": [
+      "ai appris",
+      "as appris",
+      "a appris",
+      "avons appris",
+      "avez appris",
+      "ont appris"
+    ],
+    "passeSimple": [
+      "appris",
+      "appris",
+      "apprit",
+      "apprîmes",
+      "apprîtes",
+      "apprirent"
+    ],
+    "futurSimple": [
+      "apprendrai",
+      "apprendras",
+      "apprendra",
+      "apprendrons",
+      "apprendrez",
+      "apprendront"
+    ],
+    "conditionnelPresent": [
+      "apprendrais",
+      "apprendrais",
+      "apprendrait",
+      "apprendrions",
+      "apprendriez",
+      "apprendraient"
+    ],
+    "subjonctifPresent": [
+      "apprenne",
+      "apprennes",
+      "apprenne",
+      "apprenions",
+      "appreniez",
+      "apprennent"
+    ],
+    "plusQueParfait": [
+      "avais appris",
+      "avais appris",
+      "avait appris",
+      "avions appris",
+      "aviez appris",
+      "avaient appris"
+    ],
+    "imperatif": [
+      "*",
+      "apprends",
+      "*",
+      "apprenons",
+      "apprenez",
+      "*"
+    ],
+    "gerund": "apprenant",
+    "pastParticiple": "appris"
+  },
+  {
+    "verb": "reprendre",
+    "kind": "irregular",
+    "english": "to resume, to take back",
+    "present": [
+      "reprends",
+      "reprends",
+      "reprend",
+      "reprenons",
+      "reprenez",
+      "reprennent"
+    ],
+    "imparfait": [
+      "reprenais",
+      "reprenais",
+      "reprenait",
+      "reprenions",
+      "repreniez",
+      "reprenaient"
+    ],
+    "passeCompose": [
+      "ai repris",
+      "as repris",
+      "a repris",
+      "avons repris",
+      "avez repris",
+      "ont repris"
+    ],
+    "passeSimple": [
+      "repris",
+      "repris",
+      "reprit",
+      "reprîmes",
+      "reprîtes",
+      "reprirent"
+    ],
+    "futurSimple": [
+      "reprendrai",
+      "reprendras",
+      "reprendra",
+      "reprendrons",
+      "reprendrez",
+      "reprendront"
+    ],
+    "conditionnelPresent": [
+      "reprendrais",
+      "reprendrais",
+      "reprendrait",
+      "reprendrions",
+      "reprendriez",
+      "reprendraient"
+    ],
+    "subjonctifPresent": [
+      "reprenne",
+      "reprennes",
+      "reprenne",
+      "reprenions",
+      "repreniez",
+      "reprennent"
+    ],
+    "plusQueParfait": [
+      "avais repris",
+      "avais repris",
+      "avait repris",
+      "avions repris",
+      "aviez repris",
+      "avaient repris"
+    ],
+    "imperatif": [
+      "*",
+      "reprends",
+      "*",
+      "reprenons",
+      "reprenez",
+      "*"
+    ],
+    "gerund": "reprenant",
+    "pastParticiple": "repris"
+  },
+  {
+    "verb": "permettre",
+    "kind": "irregular",
+    "english": "to allow, to permit",
+    "present": [
+      "permets",
+      "permets",
+      "permet",
+      "permettons",
+      "permettez",
+      "permettent"
+    ],
+    "imparfait": [
+      "permettais",
+      "permettais",
+      "permettait",
+      "permettions",
+      "permettiez",
+      "permettaient"
+    ],
+    "passeCompose": [
+      "ai permis",
+      "as permis",
+      "a permis",
+      "avons permis",
+      "avez permis",
+      "ont permis"
+    ],
+    "passeSimple": [
+      "permis",
+      "permis",
+      "permit",
+      "permîmes",
+      "permîtes",
+      "permirent"
+    ],
+    "futurSimple": [
+      "permettrai",
+      "permettras",
+      "permettra",
+      "permettrons",
+      "permettrez",
+      "permettront"
+    ],
+    "conditionnelPresent": [
+      "permettrais",
+      "permettrais",
+      "permettrait",
+      "permettrions",
+      "permettriez",
+      "permettraient"
+    ],
+    "subjonctifPresent": [
+      "permette",
+      "permettes",
+      "permette",
+      "permettions",
+      "permettiez",
+      "permettent"
+    ],
+    "plusQueParfait": [
+      "avais permis",
+      "avais permis",
+      "avait permis",
+      "avions permis",
+      "aviez permis",
+      "avaient permis"
+    ],
+    "imperatif": [
+      "*",
+      "permets",
+      "*",
+      "permettons",
+      "permettez",
+      "*"
+    ],
+    "gerund": "permettant",
+    "pastParticiple": "permis"
+  },
+  {
+    "verb": "promettre",
+    "kind": "irregular",
+    "english": "to promise",
+    "present": [
+      "promets",
+      "promets",
+      "promet",
+      "promettons",
+      "promettez",
+      "promettent"
+    ],
+    "imparfait": [
+      "promettais",
+      "promettais",
+      "promettait",
+      "promettions",
+      "promettiez",
+      "promettaient"
+    ],
+    "passeCompose": [
+      "ai promis",
+      "as promis",
+      "a promis",
+      "avons promis",
+      "avez promis",
+      "ont promis"
+    ],
+    "passeSimple": [
+      "promis",
+      "promis",
+      "promit",
+      "promîmes",
+      "promîtes",
+      "promirent"
+    ],
+    "futurSimple": [
+      "promettrai",
+      "promettras",
+      "promettra",
+      "promettrons",
+      "promettrez",
+      "promettront"
+    ],
+    "conditionnelPresent": [
+      "promettrais",
+      "promettrais",
+      "promettrait",
+      "promettrions",
+      "promettriez",
+      "promettraient"
+    ],
+    "subjonctifPresent": [
+      "promette",
+      "promettes",
+      "promette",
+      "promettions",
+      "promettiez",
+      "promettent"
+    ],
+    "plusQueParfait": [
+      "avais promis",
+      "avais promis",
+      "avait promis",
+      "avions promis",
+      "aviez promis",
+      "avaient promis"
+    ],
+    "imperatif": [
+      "*",
+      "promets",
+      "*",
+      "promettons",
+      "promettez",
+      "*"
+    ],
+    "gerund": "promettant",
+    "pastParticiple": "promis"
+  },
+  {
+    "verb": "remettre",
+    "kind": "irregular",
+    "english": "to put back, to postpone",
+    "present": [
+      "remets",
+      "remets",
+      "remet",
+      "remettons",
+      "remettez",
+      "remettent"
+    ],
+    "imparfait": [
+      "remettais",
+      "remettais",
+      "remettait",
+      "remettions",
+      "remettiez",
+      "remettaient"
+    ],
+    "passeCompose": [
+      "ai remis",
+      "as remis",
+      "a remis",
+      "avons remis",
+      "avez remis",
+      "ont remis"
+    ],
+    "passeSimple": [
+      "remis",
+      "remis",
+      "remit",
+      "remîmes",
+      "remîtes",
+      "remirent"
+    ],
+    "futurSimple": [
+      "remettrai",
+      "remettras",
+      "remettra",
+      "remettrons",
+      "remettrez",
+      "remettront"
+    ],
+    "conditionnelPresent": [
+      "remettrais",
+      "remettrais",
+      "remettrait",
+      "remettrions",
+      "remettriez",
+      "remettraient"
+    ],
+    "subjonctifPresent": [
+      "remette",
+      "remettes",
+      "remette",
+      "remettions",
+      "remettiez",
+      "remettent"
+    ],
+    "plusQueParfait": [
+      "avais remis",
+      "avais remis",
+      "avait remis",
+      "avions remis",
+      "aviez remis",
+      "avaient remis"
+    ],
+    "imperatif": [
+      "*",
+      "remets",
+      "*",
+      "remettons",
+      "remettez",
+      "*"
+    ],
+    "gerund": "remettant",
+    "pastParticiple": "remis"
+  },
+  {
+    "verb": "devenir",
+    "kind": "irregular",
+    "english": "to become",
+    "present": [
+      "deviens",
+      "deviens",
+      "devient",
+      "devenons",
+      "devenez",
+      "deviennent"
+    ],
+    "imparfait": [
+      "devenais",
+      "devenais",
+      "devenait",
+      "devenions",
+      "deveniez",
+      "devenaient"
+    ],
+    "passeCompose": [
+      "suis devenu",
+      "es devenu",
+      "est devenu",
+      "sommes devenus",
+      "êtes devenus",
+      "sont devenus"
+    ],
+    "passeSimple": [
+      "devins",
+      "devins",
+      "devint",
+      "devînmes",
+      "devîntes",
+      "devinrent"
+    ],
+    "futurSimple": [
+      "deviendrai",
+      "deviendras",
+      "deviendra",
+      "deviendrons",
+      "deviendrez",
+      "deviendront"
+    ],
+    "conditionnelPresent": [
+      "deviendrais",
+      "deviendrais",
+      "deviendrait",
+      "deviendrions",
+      "deviendriez",
+      "deviendraient"
+    ],
+    "subjonctifPresent": [
+      "devienne",
+      "deviennes",
+      "devienne",
+      "devenions",
+      "deveniez",
+      "deviennent"
+    ],
+    "plusQueParfait": [
+      "étais devenu",
+      "étais devenu",
+      "était devenu",
+      "étions devenus",
+      "étiez devenus",
+      "étaient devenus"
+    ],
+    "imperatif": [
+      "*",
+      "deviens",
+      "*",
+      "devenons",
+      "devenez",
+      "*"
+    ],
+    "gerund": "devenant",
+    "pastParticiple": "devenu"
+  },
+  {
+    "verb": "revenir",
+    "kind": "irregular",
+    "english": "to come back",
+    "present": [
+      "reviens",
+      "reviens",
+      "revient",
+      "revenons",
+      "revenez",
+      "reviennent"
+    ],
+    "imparfait": [
+      "revenais",
+      "revenais",
+      "revenait",
+      "revenions",
+      "reveniez",
+      "revenaient"
+    ],
+    "passeCompose": [
+      "suis revenu",
+      "es revenu",
+      "est revenu",
+      "sommes revenus",
+      "êtes revenus",
+      "sont revenus"
+    ],
+    "passeSimple": [
+      "revins",
+      "revins",
+      "revint",
+      "revînmes",
+      "revîntes",
+      "revinrent"
+    ],
+    "futurSimple": [
+      "reviendrai",
+      "reviendras",
+      "reviendra",
+      "reviendrons",
+      "reviendrez",
+      "reviendront"
+    ],
+    "conditionnelPresent": [
+      "reviendrais",
+      "reviendrais",
+      "reviendrait",
+      "reviendrions",
+      "reviendriez",
+      "reviendraient"
+    ],
+    "subjonctifPresent": [
+      "revienne",
+      "reviennes",
+      "revienne",
+      "revenions",
+      "reveniez",
+      "reviennent"
+    ],
+    "plusQueParfait": [
+      "étais revenu",
+      "étais revenu",
+      "était revenu",
+      "étions revenus",
+      "étiez revenus",
+      "étaient revenus"
+    ],
+    "imperatif": [
+      "*",
+      "reviens",
+      "*",
+      "revenons",
+      "revenez",
+      "*"
+    ],
+    "gerund": "revenant",
+    "pastParticiple": "revenu"
+  },
+  {
+    "verb": "obtenir",
+    "kind": "irregular",
+    "english": "to obtain, to get",
+    "present": [
+      "obtiens",
+      "obtiens",
+      "obtient",
+      "obtenons",
+      "obtenez",
+      "obtiennent"
+    ],
+    "imparfait": [
+      "obtenais",
+      "obtenais",
+      "obtenait",
+      "obtenions",
+      "obteniez",
+      "obtenaient"
+    ],
+    "passeCompose": [
+      "ai obtenu",
+      "as obtenu",
+      "a obtenu",
+      "avons obtenu",
+      "avez obtenu",
+      "ont obtenu"
+    ],
+    "passeSimple": [
+      "obtins",
+      "obtins",
+      "obtint",
+      "obtînmes",
+      "obtîntes",
+      "obtinrent"
+    ],
+    "futurSimple": [
+      "obtiendrai",
+      "obtiendras",
+      "obtiendra",
+      "obtiendrons",
+      "obtiendrez",
+      "obtiendront"
+    ],
+    "conditionnelPresent": [
+      "obtiendrais",
+      "obtiendrais",
+      "obtiendrait",
+      "obtiendrions",
+      "obtiendriez",
+      "obtiendraient"
+    ],
+    "subjonctifPresent": [
+      "obtienne",
+      "obtiennes",
+      "obtienne",
+      "obtenions",
+      "obteniez",
+      "obtiennent"
+    ],
+    "plusQueParfait": [
+      "avais obtenu",
+      "avais obtenu",
+      "avait obtenu",
+      "avions obtenu",
+      "aviez obtenu",
+      "avaient obtenu"
+    ],
+    "imperatif": [
+      "*",
+      "obtiens",
+      "*",
+      "obtenons",
+      "obtenez",
+      "*"
+    ],
+    "gerund": "obtenant",
+    "pastParticiple": "obtenu"
+  },
+  {
+    "verb": "maintenir",
+    "kind": "irregular",
+    "english": "to maintain",
+    "present": [
+      "maintiens",
+      "maintiens",
+      "maintient",
+      "maintenons",
+      "maintenez",
+      "maintiennent"
+    ],
+    "imparfait": [
+      "maintenais",
+      "maintenais",
+      "maintenait",
+      "maintenions",
+      "mainteniez",
+      "maintenaient"
+    ],
+    "passeCompose": [
+      "ai maintenu",
+      "as maintenu",
+      "a maintenu",
+      "avons maintenu",
+      "avez maintenu",
+      "ont maintenu"
+    ],
+    "passeSimple": [
+      "maintins",
+      "maintins",
+      "maintint",
+      "maintînmes",
+      "maintîntes",
+      "maintinrent"
+    ],
+    "futurSimple": [
+      "maintiendrai",
+      "maintiendras",
+      "maintiendra",
+      "maintiendrons",
+      "maintiendrez",
+      "maintiendront"
+    ],
+    "conditionnelPresent": [
+      "maintiendrais",
+      "maintiendrais",
+      "maintiendrait",
+      "maintiendrions",
+      "maintiendriez",
+      "maintiendraient"
+    ],
+    "subjonctifPresent": [
+      "maintienne",
+      "maintiennes",
+      "maintienne",
+      "maintenions",
+      "mainteniez",
+      "maintiennent"
+    ],
+    "plusQueParfait": [
+      "avais maintenu",
+      "avais maintenu",
+      "avait maintenu",
+      "avions maintenu",
+      "aviez maintenu",
+      "avaient maintenu"
+    ],
+    "imperatif": [
+      "*",
+      "maintiens",
+      "*",
+      "maintenons",
+      "maintenez",
+      "*"
+    ],
+    "gerund": "maintenant",
+    "pastParticiple": "maintenu"
+  },
+  {
+    "verb": "retenir",
+    "kind": "irregular",
+    "english": "to retain, to remember",
+    "present": [
+      "retiens",
+      "retiens",
+      "retient",
+      "retenons",
+      "retenez",
+      "retiennent"
+    ],
+    "imparfait": [
+      "retenais",
+      "retenais",
+      "retenait",
+      "retenions",
+      "reteniez",
+      "retenaient"
+    ],
+    "passeCompose": [
+      "ai retenu",
+      "as retenu",
+      "a retenu",
+      "avons retenu",
+      "avez retenu",
+      "ont retenu"
+    ],
+    "passeSimple": [
+      "retins",
+      "retins",
+      "retint",
+      "retînmes",
+      "retîntes",
+      "retinrent"
+    ],
+    "futurSimple": [
+      "retiendrai",
+      "retiendras",
+      "retiendra",
+      "retiendrons",
+      "retiendrez",
+      "retiendront"
+    ],
+    "conditionnelPresent": [
+      "retiendrais",
+      "retiendrais",
+      "retiendrait",
+      "retiendrions",
+      "retiendriez",
+      "retiendraient"
+    ],
+    "subjonctifPresent": [
+      "retienne",
+      "retiennes",
+      "retienne",
+      "retenions",
+      "reteniez",
+      "retiennent"
+    ],
+    "plusQueParfait": [
+      "avais retenu",
+      "avais retenu",
+      "avait retenu",
+      "avions retenu",
+      "aviez retenu",
+      "avaient retenu"
+    ],
+    "imperatif": [
+      "*",
+      "retiens",
+      "*",
+      "retenons",
+      "retenez",
+      "*"
+    ],
+    "gerund": "retenant",
+    "pastParticiple": "retenu"
+  },
+  {
+    "verb": "soutenir",
+    "kind": "irregular",
+    "english": "to support",
+    "present": [
+      "soutiens",
+      "soutiens",
+      "soutient",
+      "soutenons",
+      "soutenez",
+      "soutiennent"
+    ],
+    "imparfait": [
+      "soutenais",
+      "soutenais",
+      "soutenait",
+      "soutenions",
+      "souteniez",
+      "soutenaient"
+    ],
+    "passeCompose": [
+      "ai soutenu",
+      "as soutenu",
+      "a soutenu",
+      "avons soutenu",
+      "avez soutenu",
+      "ont soutenu"
+    ],
+    "passeSimple": [
+      "soutins",
+      "soutins",
+      "soutint",
+      "soutînmes",
+      "soutîntes",
+      "soutinrent"
+    ],
+    "futurSimple": [
+      "soutiendrai",
+      "soutiendras",
+      "soutiendra",
+      "soutiendrons",
+      "soutiendrez",
+      "soutiendront"
+    ],
+    "conditionnelPresent": [
+      "soutiendrais",
+      "soutiendrais",
+      "soutiendrait",
+      "soutiendrions",
+      "soutiendriez",
+      "soutiendraient"
+    ],
+    "subjonctifPresent": [
+      "soutienne",
+      "soutiennes",
+      "soutienne",
+      "soutenions",
+      "souteniez",
+      "soutiennent"
+    ],
+    "plusQueParfait": [
+      "avais soutenu",
+      "avais soutenu",
+      "avait soutenu",
+      "avions soutenu",
+      "aviez soutenu",
+      "avaient soutenu"
+    ],
+    "imperatif": [
+      "*",
+      "soutiens",
+      "*",
+      "soutenons",
+      "soutenez",
+      "*"
+    ],
+    "gerund": "soutenant",
+    "pastParticiple": "soutenu"
+  },
+  {
+    "verb": "conduire",
+    "kind": "irregular",
+    "english": "to drive, to lead",
+    "present": [
+      "conduis",
+      "conduis",
+      "conduit",
+      "conduisons",
+      "conduisez",
+      "conduisent"
+    ],
+    "imparfait": [
+      "conduisais",
+      "conduisais",
+      "conduisait",
+      "conduisions",
+      "conduisiez",
+      "conduisaient"
+    ],
+    "passeCompose": [
+      "ai conduit",
+      "as conduit",
+      "a conduit",
+      "avons conduit",
+      "avez conduit",
+      "ont conduit"
+    ],
+    "passeSimple": [
+      "conduisis",
+      "conduisis",
+      "conduisit",
+      "conduisîmes",
+      "conduisîtes",
+      "conduisirent"
+    ],
+    "futurSimple": [
+      "conduirai",
+      "conduiras",
+      "conduira",
+      "conduirons",
+      "conduirez",
+      "conduiront"
+    ],
+    "conditionnelPresent": [
+      "conduirais",
+      "conduirais",
+      "conduirait",
+      "conduirions",
+      "conduiriez",
+      "conduiraient"
+    ],
+    "subjonctifPresent": [
+      "conduise",
+      "conduises",
+      "conduise",
+      "conduisions",
+      "conduisiez",
+      "conduisent"
+    ],
+    "plusQueParfait": [
+      "avais conduit",
+      "avais conduit",
+      "avait conduit",
+      "avions conduit",
+      "aviez conduit",
+      "avaient conduit"
+    ],
+    "imperatif": [
+      "*",
+      "conduis",
+      "*",
+      "conduisons",
+      "conduisez",
+      "*"
+    ],
+    "gerund": "conduisant",
+    "pastParticiple": "conduit"
+  },
+  {
+    "verb": "produire",
+    "kind": "irregular",
+    "english": "to produce",
+    "present": [
+      "produis",
+      "produis",
+      "produit",
+      "produisons",
+      "produisez",
+      "produisent"
+    ],
+    "imparfait": [
+      "produisais",
+      "produisais",
+      "produisait",
+      "produisions",
+      "produisiez",
+      "produisaient"
+    ],
+    "passeCompose": [
+      "ai produit",
+      "as produit",
+      "a produit",
+      "avons produit",
+      "avez produit",
+      "ont produit"
+    ],
+    "passeSimple": [
+      "produisis",
+      "produisis",
+      "produisit",
+      "produisîmes",
+      "produisîtes",
+      "produisirent"
+    ],
+    "futurSimple": [
+      "produirai",
+      "produiras",
+      "produira",
+      "produirons",
+      "produirez",
+      "produiront"
+    ],
+    "conditionnelPresent": [
+      "produirais",
+      "produirais",
+      "produirait",
+      "produirions",
+      "produiriez",
+      "produiraient"
+    ],
+    "subjonctifPresent": [
+      "produise",
+      "produises",
+      "produise",
+      "produisions",
+      "produisiez",
+      "produisent"
+    ],
+    "plusQueParfait": [
+      "avais produit",
+      "avais produit",
+      "avait produit",
+      "avions produit",
+      "aviez produit",
+      "avaient produit"
+    ],
+    "imperatif": [
+      "*",
+      "produis",
+      "*",
+      "produisons",
+      "produisez",
+      "*"
+    ],
+    "gerund": "produisant",
+    "pastParticiple": "produit"
+  },
+  {
+    "verb": "traduire",
+    "kind": "irregular",
+    "english": "to translate",
+    "present": [
+      "traduis",
+      "traduis",
+      "traduit",
+      "traduisons",
+      "traduisez",
+      "traduisent"
+    ],
+    "imparfait": [
+      "traduisais",
+      "traduisais",
+      "traduisait",
+      "traduisions",
+      "traduisiez",
+      "traduisaient"
+    ],
+    "passeCompose": [
+      "ai traduit",
+      "as traduit",
+      "a traduit",
+      "avons traduit",
+      "avez traduit",
+      "ont traduit"
+    ],
+    "passeSimple": [
+      "traduisis",
+      "traduisis",
+      "traduisit",
+      "traduisîmes",
+      "traduisîtes",
+      "traduisirent"
+    ],
+    "futurSimple": [
+      "traduirai",
+      "traduiras",
+      "traduira",
+      "traduirons",
+      "traduirez",
+      "traduiront"
+    ],
+    "conditionnelPresent": [
+      "traduirais",
+      "traduirais",
+      "traduirait",
+      "traduirions",
+      "traduiriez",
+      "traduiraient"
+    ],
+    "subjonctifPresent": [
+      "traduise",
+      "traduises",
+      "traduise",
+      "traduisions",
+      "traduisiez",
+      "traduisent"
+    ],
+    "plusQueParfait": [
+      "avais traduit",
+      "avais traduit",
+      "avait traduit",
+      "avions traduit",
+      "aviez traduit",
+      "avaient traduit"
+    ],
+    "imperatif": [
+      "*",
+      "traduis",
+      "*",
+      "traduisons",
+      "traduisez",
+      "*"
+    ],
+    "gerund": "traduisant",
+    "pastParticiple": "traduit"
+  },
+  {
+    "verb": "construire",
+    "kind": "irregular",
+    "english": "to build",
+    "present": [
+      "construis",
+      "construis",
+      "construit",
+      "construisons",
+      "construisez",
+      "construisent"
+    ],
+    "imparfait": [
+      "construisais",
+      "construisais",
+      "construisait",
+      "construisions",
+      "construisiez",
+      "construisaient"
+    ],
+    "passeCompose": [
+      "ai construit",
+      "as construit",
+      "a construit",
+      "avons construit",
+      "avez construit",
+      "ont construit"
+    ],
+    "passeSimple": [
+      "construisis",
+      "construisis",
+      "construisit",
+      "construisîmes",
+      "construisîtes",
+      "construisirent"
+    ],
+    "futurSimple": [
+      "construirai",
+      "construiras",
+      "construira",
+      "construirons",
+      "construirez",
+      "construiront"
+    ],
+    "conditionnelPresent": [
+      "construirais",
+      "construirais",
+      "construirait",
+      "construirions",
+      "construiriez",
+      "construiraient"
+    ],
+    "subjonctifPresent": [
+      "construise",
+      "construises",
+      "construise",
+      "construisions",
+      "construisiez",
+      "construisent"
+    ],
+    "plusQueParfait": [
+      "avais construit",
+      "avais construit",
+      "avait construit",
+      "avions construit",
+      "aviez construit",
+      "avaient construit"
+    ],
+    "imperatif": [
+      "*",
+      "construis",
+      "*",
+      "construisons",
+      "construisez",
+      "*"
+    ],
+    "gerund": "construisant",
+    "pastParticiple": "construit"
+  },
+  {
+    "verb": "détruire",
+    "kind": "irregular",
+    "english": "to destroy",
+    "present": [
+      "détruis",
+      "détruis",
+      "détruit",
+      "détruisons",
+      "détruisez",
+      "détruisent"
+    ],
+    "imparfait": [
+      "détruisais",
+      "détruisais",
+      "détruisait",
+      "détruisions",
+      "détruisiez",
+      "détruisaient"
+    ],
+    "passeCompose": [
+      "ai détruit",
+      "as détruit",
+      "a détruit",
+      "avons détruit",
+      "avez détruit",
+      "ont détruit"
+    ],
+    "passeSimple": [
+      "détruisis",
+      "détruisis",
+      "détruisit",
+      "détruisîmes",
+      "détruisîtes",
+      "détruisirent"
+    ],
+    "futurSimple": [
+      "détruirai",
+      "détruiras",
+      "détruira",
+      "détruirons",
+      "détruirez",
+      "détruiront"
+    ],
+    "conditionnelPresent": [
+      "détruirais",
+      "détruirais",
+      "détruirait",
+      "détruirions",
+      "détruiriez",
+      "détruiraient"
+    ],
+    "subjonctifPresent": [
+      "détruise",
+      "détruises",
+      "détruise",
+      "détruisions",
+      "détruisiez",
+      "détruisent"
+    ],
+    "plusQueParfait": [
+      "avais détruit",
+      "avais détruit",
+      "avait détruit",
+      "avions détruit",
+      "aviez détruit",
+      "avaient détruit"
+    ],
+    "imperatif": [
+      "*",
+      "détruis",
+      "*",
+      "détruisons",
+      "détruisez",
+      "*"
+    ],
+    "gerund": "détruisant",
+    "pastParticiple": "détruit"
+  },
+  {
+    "verb": "craindre",
+    "kind": "irregular",
+    "english": "to fear",
+    "present": [
+      "crains",
+      "crains",
+      "craint",
+      "craignons",
+      "craignez",
+      "craignent"
+    ],
+    "imparfait": [
+      "craignais",
+      "craignais",
+      "craignait",
+      "craignions",
+      "craigniez",
+      "craignaient"
+    ],
+    "passeCompose": [
+      "ai craint",
+      "as craint",
+      "a craint",
+      "avons craint",
+      "avez craint",
+      "ont craint"
+    ],
+    "passeSimple": [
+      "craignis",
+      "craignis",
+      "craignit",
+      "craignîmes",
+      "craignîtes",
+      "craignirent"
+    ],
+    "futurSimple": [
+      "craindrai",
+      "craindras",
+      "craindra",
+      "craindrons",
+      "craindrez",
+      "craindront"
+    ],
+    "conditionnelPresent": [
+      "craindrais",
+      "craindrais",
+      "craindrait",
+      "craindrions",
+      "craindriez",
+      "craindraient"
+    ],
+    "subjonctifPresent": [
+      "craigne",
+      "craignes",
+      "craigne",
+      "craignions",
+      "craigniez",
+      "craignent"
+    ],
+    "plusQueParfait": [
+      "avais craint",
+      "avais craint",
+      "avait craint",
+      "avions craint",
+      "aviez craint",
+      "avaient craint"
+    ],
+    "imperatif": [
+      "*",
+      "crains",
+      "*",
+      "craignons",
+      "craignez",
+      "*"
+    ],
+    "gerund": "craignant",
+    "pastParticiple": "craint"
+  },
+  {
+    "verb": "atteindre",
+    "kind": "irregular",
+    "english": "to reach",
+    "present": [
+      "atteins",
+      "atteins",
+      "atteint",
+      "atteignons",
+      "atteignez",
+      "atteignent"
+    ],
+    "imparfait": [
+      "atteignais",
+      "atteignais",
+      "atteignait",
+      "atteignions",
+      "atteigniez",
+      "atteignaient"
+    ],
+    "passeCompose": [
+      "ai atteint",
+      "as atteint",
+      "a atteint",
+      "avons atteint",
+      "avez atteint",
+      "ont atteint"
+    ],
+    "passeSimple": [
+      "atteignis",
+      "atteignis",
+      "atteignit",
+      "atteignîmes",
+      "atteignîtes",
+      "atteignirent"
+    ],
+    "futurSimple": [
+      "atteindrai",
+      "atteindras",
+      "atteindra",
+      "atteindrons",
+      "atteindrez",
+      "atteindront"
+    ],
+    "conditionnelPresent": [
+      "atteindrais",
+      "atteindrais",
+      "atteindrait",
+      "atteindrions",
+      "atteindriez",
+      "atteindraient"
+    ],
+    "subjonctifPresent": [
+      "atteigne",
+      "atteignes",
+      "atteigne",
+      "atteignions",
+      "atteigniez",
+      "atteignent"
+    ],
+    "plusQueParfait": [
+      "avais atteint",
+      "avais atteint",
+      "avait atteint",
+      "avions atteint",
+      "aviez atteint",
+      "avaient atteint"
+    ],
+    "imperatif": [
+      "*",
+      "atteins",
+      "*",
+      "atteignons",
+      "atteignez",
+      "*"
+    ],
+    "gerund": "atteignant",
+    "pastParticiple": "atteint"
+  },
+  {
+    "verb": "éteindre",
+    "kind": "irregular",
+    "english": "to turn off, to extinguish",
+    "present": [
+      "éteins",
+      "éteins",
+      "éteint",
+      "éteignons",
+      "éteignez",
+      "éteignent"
+    ],
+    "imparfait": [
+      "éteignais",
+      "éteignais",
+      "éteignait",
+      "éteignions",
+      "éteigniez",
+      "éteignaient"
+    ],
+    "passeCompose": [
+      "ai éteint",
+      "as éteint",
+      "a éteint",
+      "avons éteint",
+      "avez éteint",
+      "ont éteint"
+    ],
+    "passeSimple": [
+      "éteignis",
+      "éteignis",
+      "éteignit",
+      "éteignîmes",
+      "éteignîtes",
+      "éteignirent"
+    ],
+    "futurSimple": [
+      "éteindrai",
+      "éteindras",
+      "éteindra",
+      "éteindrons",
+      "éteindrez",
+      "éteindront"
+    ],
+    "conditionnelPresent": [
+      "éteindrais",
+      "éteindrais",
+      "éteindrait",
+      "éteindrions",
+      "éteindriez",
+      "éteindraient"
+    ],
+    "subjonctifPresent": [
+      "éteigne",
+      "éteignes",
+      "éteigne",
+      "éteignions",
+      "éteigniez",
+      "éteignent"
+    ],
+    "plusQueParfait": [
+      "avais éteint",
+      "avais éteint",
+      "avait éteint",
+      "avions éteint",
+      "aviez éteint",
+      "avaient éteint"
+    ],
+    "imperatif": [
+      "*",
+      "éteins",
+      "*",
+      "éteignons",
+      "éteignez",
+      "*"
+    ],
+    "gerund": "éteignant",
+    "pastParticiple": "éteint"
+  },
+  {
+    "verb": "peindre",
+    "kind": "irregular",
+    "english": "to paint",
+    "present": [
+      "peins",
+      "peins",
+      "peint",
+      "peignons",
+      "peignez",
+      "peignent"
+    ],
+    "imparfait": [
+      "peignais",
+      "peignais",
+      "peignait",
+      "peignions",
+      "peigniez",
+      "peignaient"
+    ],
+    "passeCompose": [
+      "ai peint",
+      "as peint",
+      "a peint",
+      "avons peint",
+      "avez peint",
+      "ont peint"
+    ],
+    "passeSimple": [
+      "peignis",
+      "peignis",
+      "peignit",
+      "peignîmes",
+      "peignîtes",
+      "peignirent"
+    ],
+    "futurSimple": [
+      "peindrai",
+      "peindras",
+      "peindra",
+      "peindrons",
+      "peindrez",
+      "peindront"
+    ],
+    "conditionnelPresent": [
+      "peindrais",
+      "peindrais",
+      "peindrait",
+      "peindrions",
+      "peindriez",
+      "peindraient"
+    ],
+    "subjonctifPresent": [
+      "peigne",
+      "peignes",
+      "peigne",
+      "peignions",
+      "peigniez",
+      "peignent"
+    ],
+    "plusQueParfait": [
+      "avais peint",
+      "avais peint",
+      "avait peint",
+      "avions peint",
+      "aviez peint",
+      "avaient peint"
+    ],
+    "imperatif": [
+      "*",
+      "peins",
+      "*",
+      "peignons",
+      "peignez",
+      "*"
+    ],
+    "gerund": "peignant",
+    "pastParticiple": "peint"
+  },
+  {
+    "verb": "rejoindre",
+    "kind": "irregular",
+    "english": "to join, to catch up with",
+    "present": [
+      "rejoins",
+      "rejoins",
+      "rejoint",
+      "rejoignons",
+      "rejoignez",
+      "rejoignent"
+    ],
+    "imparfait": [
+      "rejoignais",
+      "rejoignais",
+      "rejoignait",
+      "rejoignions",
+      "rejoigniez",
+      "rejoignaient"
+    ],
+    "passeCompose": [
+      "ai rejoint",
+      "as rejoint",
+      "a rejoint",
+      "avons rejoint",
+      "avez rejoint",
+      "ont rejoint"
+    ],
+    "passeSimple": [
+      "rejoignis",
+      "rejoignis",
+      "rejoignit",
+      "rejoignîmes",
+      "rejoignîtes",
+      "rejoignirent"
+    ],
+    "futurSimple": [
+      "rejoindrai",
+      "rejoindras",
+      "rejoindra",
+      "rejoindrons",
+      "rejoindrez",
+      "rejoindront"
+    ],
+    "conditionnelPresent": [
+      "rejoindrais",
+      "rejoindrais",
+      "rejoindrait",
+      "rejoindrions",
+      "rejoindriez",
+      "rejoindraient"
+    ],
+    "subjonctifPresent": [
+      "rejoigne",
+      "rejoignes",
+      "rejoigne",
+      "rejoignions",
+      "rejoigniez",
+      "rejoignent"
+    ],
+    "plusQueParfait": [
+      "avais rejoint",
+      "avais rejoint",
+      "avait rejoint",
+      "avions rejoint",
+      "aviez rejoint",
+      "avaient rejoint"
+    ],
+    "imperatif": [
+      "*",
+      "rejoins",
+      "*",
+      "rejoignons",
+      "rejoignez",
+      "*"
+    ],
+    "gerund": "rejoignant",
+    "pastParticiple": "rejoint"
+  },
+  {
+    "verb": "rire",
+    "kind": "irregular",
+    "english": "to laugh",
+    "present": [
+      "ris",
+      "ris",
+      "rit",
+      "rions",
+      "riez",
+      "rient"
+    ],
+    "imparfait": [
+      "riais",
+      "riais",
+      "riait",
+      "riions",
+      "riiez",
+      "riaient"
+    ],
+    "passeCompose": [
+      "ai ri",
+      "as ri",
+      "a ri",
+      "avons ri",
+      "avez ri",
+      "ont ri"
+    ],
+    "passeSimple": [
+      "ris",
+      "ris",
+      "rit",
+      "rîmes",
+      "rîtes",
+      "rirent"
+    ],
+    "futurSimple": [
+      "rirai",
+      "riras",
+      "rira",
+      "rirons",
+      "rirez",
+      "riront"
+    ],
+    "conditionnelPresent": [
+      "rirais",
+      "rirais",
+      "rirait",
+      "ririons",
+      "ririez",
+      "riraient"
+    ],
+    "subjonctifPresent": [
+      "rie",
+      "ries",
+      "rie",
+      "riions",
+      "riiez",
+      "rient"
+    ],
+    "plusQueParfait": [
+      "avais ri",
+      "avais ri",
+      "avait ri",
+      "avions ri",
+      "aviez ri",
+      "avaient ri"
+    ],
+    "imperatif": [
+      "*",
+      "ris",
+      "*",
+      "rions",
+      "riez",
+      "*"
+    ],
+    "gerund": "riant",
+    "pastParticiple": "ri"
+  },
+  {
+    "verb": "sourire",
+    "kind": "irregular",
+    "english": "to smile",
+    "present": [
+      "souris",
+      "souris",
+      "sourit",
+      "sourions",
+      "souriez",
+      "sourient"
+    ],
+    "imparfait": [
+      "souriais",
+      "souriais",
+      "souriait",
+      "souriions",
+      "souriiez",
+      "souriaient"
+    ],
+    "passeCompose": [
+      "ai souri",
+      "as souri",
+      "a souri",
+      "avons souri",
+      "avez souri",
+      "ont souri"
+    ],
+    "passeSimple": [
+      "souris",
+      "souris",
+      "sourit",
+      "sourîmes",
+      "sourîtes",
+      "sourirent"
+    ],
+    "futurSimple": [
+      "sourirai",
+      "souriras",
+      "sourira",
+      "sourirons",
+      "sourirez",
+      "souriront"
+    ],
+    "conditionnelPresent": [
+      "sourirais",
+      "sourirais",
+      "sourirait",
+      "souririons",
+      "souririez",
+      "souriraient"
+    ],
+    "subjonctifPresent": [
+      "sourie",
+      "souries",
+      "sourie",
+      "souriions",
+      "souriiez",
+      "sourient"
+    ],
+    "plusQueParfait": [
+      "avais souri",
+      "avais souri",
+      "avait souri",
+      "avions souri",
+      "aviez souri",
+      "avaient souri"
+    ],
+    "imperatif": [
+      "*",
+      "souris",
+      "*",
+      "sourions",
+      "souriez",
+      "*"
+    ],
+    "gerund": "souriant",
+    "pastParticiple": "souri"
+  },
+  {
+    "verb": "battre",
+    "kind": "irregular",
+    "english": "to beat",
+    "present": [
+      "bats",
+      "bats",
+      "bat",
+      "battons",
+      "battez",
+      "battent"
+    ],
+    "imparfait": [
+      "battais",
+      "battais",
+      "battait",
+      "battions",
+      "battiez",
+      "battaient"
+    ],
+    "passeCompose": [
+      "ai battu",
+      "as battu",
+      "a battu",
+      "avons battu",
+      "avez battu",
+      "ont battu"
+    ],
+    "passeSimple": [
+      "battis",
+      "battis",
+      "battit",
+      "battîmes",
+      "battîtes",
+      "battirent"
+    ],
+    "futurSimple": [
+      "battrai",
+      "battras",
+      "battra",
+      "battrons",
+      "battrez",
+      "battront"
+    ],
+    "conditionnelPresent": [
+      "battrais",
+      "battrais",
+      "battrait",
+      "battrions",
+      "battriez",
+      "battraient"
+    ],
+    "subjonctifPresent": [
+      "batte",
+      "battes",
+      "batte",
+      "battions",
+      "battiez",
+      "battent"
+    ],
+    "plusQueParfait": [
+      "avais battu",
+      "avais battu",
+      "avait battu",
+      "avions battu",
+      "aviez battu",
+      "avaient battu"
+    ],
+    "imperatif": [
+      "*",
+      "bats",
+      "*",
+      "battons",
+      "battez",
+      "*"
+    ],
+    "gerund": "battant",
+    "pastParticiple": "battu"
+  },
+  {
+    "verb": "plaire",
+    "kind": "irregular",
+    "english": "to please",
+    "present": [
+      "plais",
+      "plais",
+      "plaît",
+      "plaisons",
+      "plaisez",
+      "plaisent"
+    ],
+    "imparfait": [
+      "plaisais",
+      "plaisais",
+      "plaisait",
+      "plaisions",
+      "plaisiez",
+      "plaisaient"
+    ],
+    "passeCompose": [
+      "ai plu",
+      "as plu",
+      "a plu",
+      "avons plu",
+      "avez plu",
+      "ont plu"
+    ],
+    "passeSimple": [
+      "plus",
+      "plus",
+      "plut",
+      "plûmes",
+      "plûtes",
+      "plurent"
+    ],
+    "futurSimple": [
+      "plairai",
+      "plairas",
+      "plaira",
+      "plairons",
+      "plairez",
+      "plairont"
+    ],
+    "conditionnelPresent": [
+      "plairais",
+      "plairais",
+      "plairait",
+      "plairions",
+      "plairiez",
+      "plairaient"
+    ],
+    "subjonctifPresent": [
+      "plaise",
+      "plaises",
+      "plaise",
+      "plaisions",
+      "plaisiez",
+      "plaisent"
+    ],
+    "plusQueParfait": [
+      "avais plu",
+      "avais plu",
+      "avait plu",
+      "avions plu",
+      "aviez plu",
+      "avaient plu"
+    ],
+    "imperatif": [
+      "*",
+      "plais",
+      "*",
+      "plaisons",
+      "plaisez",
+      "*"
+    ],
+    "gerund": "plaisant",
+    "pastParticiple": "plu"
+  },
+  {
+    "verb": "valoir",
+    "kind": "irregular",
+    "english": "to be worth",
+    "present": [
+      "vaux",
+      "vaux",
+      "vaut",
+      "valons",
+      "valez",
+      "valent"
+    ],
+    "imparfait": [
+      "valais",
+      "valais",
+      "valait",
+      "valions",
+      "valiez",
+      "valaient"
+    ],
+    "passeCompose": [
+      "ai valu",
+      "as valu",
+      "a valu",
+      "avons valu",
+      "avez valu",
+      "ont valu"
+    ],
+    "passeSimple": [
+      "valus",
+      "valus",
+      "valut",
+      "valûmes",
+      "valûtes",
+      "valurent"
+    ],
+    "futurSimple": [
+      "vaudrai",
+      "vaudras",
+      "vaudra",
+      "vaudrons",
+      "vaudrez",
+      "vaudront"
+    ],
+    "conditionnelPresent": [
+      "vaudrais",
+      "vaudrais",
+      "vaudrait",
+      "vaudrions",
+      "vaudriez",
+      "vaudraient"
+    ],
+    "subjonctifPresent": [
+      "vaille",
+      "vailles",
+      "vaille",
+      "valions",
+      "valiez",
+      "vaillent"
+    ],
+    "plusQueParfait": [
+      "avais valu",
+      "avais valu",
+      "avait valu",
+      "avions valu",
+      "aviez valu",
+      "avaient valu"
+    ],
+    "imperatif": [
+      "*",
+      "vaux",
+      "*",
+      "valons",
+      "valez",
+      "*"
+    ],
+    "gerund": "valant",
+    "pastParticiple": "valu"
+  },
+  {
+    "verb": "envoyer",
+    "kind": "irregular",
+    "english": "to send",
+    "present": [
+      "envoie",
+      "envoies",
+      "envoie",
+      "envoyons",
+      "envoyez",
+      "envoient"
+    ],
+    "imparfait": [
+      "envoyais",
+      "envoyais",
+      "envoyait",
+      "envoyions",
+      "envoyiez",
+      "envoyaient"
+    ],
+    "passeCompose": [
+      "ai envoyé",
+      "as envoyé",
+      "a envoyé",
+      "avons envoyé",
+      "avez envoyé",
+      "ont envoyé"
+    ],
+    "passeSimple": [
+      "envoyai",
+      "envoyas",
+      "envoya",
+      "envoyâmes",
+      "envoyâtes",
+      "envoyèrent"
+    ],
+    "futurSimple": [
+      "enverrai",
+      "enverras",
+      "enverra",
+      "enverrons",
+      "enverrez",
+      "enverront"
+    ],
+    "conditionnelPresent": [
+      "enverrais",
+      "enverrais",
+      "enverrait",
+      "enverrions",
+      "enverriez",
+      "enverraient"
+    ],
+    "subjonctifPresent": [
+      "envoie",
+      "envoies",
+      "envoie",
+      "envoyions",
+      "envoyiez",
+      "envoient"
+    ],
+    "plusQueParfait": [
+      "avais envoyé",
+      "avais envoyé",
+      "avait envoyé",
+      "avions envoyé",
+      "aviez envoyé",
+      "avaient envoyé"
+    ],
+    "imperatif": [
+      "*",
+      "envoie",
+      "*",
+      "envoyons",
+      "envoyez",
+      "*"
+    ],
+    "gerund": "envoyant",
+    "pastParticiple": "envoyé"
+  },
+  {
+    "verb": "acheter",
+    "kind": "irregular",
+    "english": "to buy",
+    "present": [
+      "achète",
+      "achètes",
+      "achète",
+      "achetons",
+      "achetez",
+      "achètent"
+    ],
+    "imparfait": [
+      "achetais",
+      "achetais",
+      "achetait",
+      "achetions",
+      "achetiez",
+      "achetaient"
+    ],
+    "passeCompose": [
+      "ai acheté",
+      "as acheté",
+      "a acheté",
+      "avons acheté",
+      "avez acheté",
+      "ont acheté"
+    ],
+    "passeSimple": [
+      "achetai",
+      "achetas",
+      "acheta",
+      "achetâmes",
+      "achetâtes",
+      "achetèrent"
+    ],
+    "futurSimple": [
+      "achèterai",
+      "achèteras",
+      "achètera",
+      "achèterons",
+      "achèterez",
+      "achèteront"
+    ],
+    "conditionnelPresent": [
+      "achèterais",
+      "achèterais",
+      "achèterait",
+      "achèterions",
+      "achèteriez",
+      "achèteraient"
+    ],
+    "subjonctifPresent": [
+      "achète",
+      "achètes",
+      "achète",
+      "achetions",
+      "achetiez",
+      "achètent"
+    ],
+    "plusQueParfait": [
+      "avais acheté",
+      "avais acheté",
+      "avait acheté",
+      "avions acheté",
+      "aviez acheté",
+      "avaient acheté"
+    ],
+    "imperatif": [
+      "*",
+      "achète",
+      "*",
+      "achetons",
+      "achetez",
+      "*"
+    ],
+    "gerund": "achetant",
+    "pastParticiple": "acheté"
+  },
+  {
+    "verb": "appeler",
+    "kind": "irregular",
+    "english": "to call",
+    "present": [
+      "appelle",
+      "appelles",
+      "appelle",
+      "appelons",
+      "appelez",
+      "appellent"
+    ],
+    "imparfait": [
+      "appelais",
+      "appelais",
+      "appelait",
+      "appelions",
+      "appeliez",
+      "appelaient"
+    ],
+    "passeCompose": [
+      "ai appelé",
+      "as appelé",
+      "a appelé",
+      "avons appelé",
+      "avez appelé",
+      "ont appelé"
+    ],
+    "passeSimple": [
+      "appelai",
+      "appelas",
+      "appela",
+      "appelâmes",
+      "appelâtes",
+      "appelèrent"
+    ],
+    "futurSimple": [
+      "appellerai",
+      "appelleras",
+      "appellera",
+      "appellerons",
+      "appellerez",
+      "appelleront"
+    ],
+    "conditionnelPresent": [
+      "appellerais",
+      "appellerais",
+      "appellerait",
+      "appellerions",
+      "appelleriez",
+      "appelleraient"
+    ],
+    "subjonctifPresent": [
+      "appelle",
+      "appelles",
+      "appelle",
+      "appelions",
+      "appeliez",
+      "appellent"
+    ],
+    "plusQueParfait": [
+      "avais appelé",
+      "avais appelé",
+      "avait appelé",
+      "avions appelé",
+      "aviez appelé",
+      "avaient appelé"
+    ],
+    "imperatif": [
+      "*",
+      "appelle",
+      "*",
+      "appelons",
+      "appelez",
+      "*"
+    ],
+    "gerund": "appelant",
+    "pastParticiple": "appelé"
+  },
+  {
+    "verb": "manger",
+    "kind": "irregular",
+    "english": "to eat",
+    "present": [
+      "mange",
+      "manges",
+      "mange",
+      "mangeons",
+      "mangez",
+      "mangent"
+    ],
+    "imparfait": [
+      "mangeais",
+      "mangeais",
+      "mangeait",
+      "mangions",
+      "mangiez",
+      "mangeaient"
+    ],
+    "passeCompose": [
+      "ai mangé",
+      "as mangé",
+      "a mangé",
+      "avons mangé",
+      "avez mangé",
+      "ont mangé"
+    ],
+    "passeSimple": [
+      "mangeai",
+      "mangeas",
+      "mangea",
+      "mangeâmes",
+      "mangeâtes",
+      "mangèrent"
+    ],
+    "futurSimple": [
+      "mangerai",
+      "mangeras",
+      "mangera",
+      "mangerons",
+      "mangerez",
+      "mangeront"
+    ],
+    "conditionnelPresent": [
+      "mangerais",
+      "mangerais",
+      "mangerait",
+      "mangerions",
+      "mangeriez",
+      "mangeraient"
+    ],
+    "subjonctifPresent": [
+      "mange",
+      "manges",
+      "mange",
+      "mangions",
+      "mangiez",
+      "mangent"
+    ],
+    "plusQueParfait": [
+      "avais mangé",
+      "avais mangé",
+      "avait mangé",
+      "avions mangé",
+      "aviez mangé",
+      "avaient mangé"
+    ],
+    "imperatif": [
+      "*",
+      "mange",
+      "*",
+      "mangeons",
+      "mangez",
+      "*"
+    ],
+    "gerund": "mangeant",
+    "pastParticiple": "mangé"
+  }
+]

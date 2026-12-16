@@ -20,6 +20,7 @@ export default defineEventHandler(async (event) => {
   const query = getQuery(event)
   const strategy = (query.strategy as string) || 'last_imported'
   const tagParam = ((query.tag as string) || '').trim()
+  const tagFilter = ((query.tagFilter as string) || 'unlearned').trim().toLowerCase()
 
   try {
     const dbUser = (await prisma.user.findUnique({
@@ -42,7 +43,7 @@ export default defineEventHandler(async (event) => {
     }
 
     if (tagParam) {
-      strategyWhere.status = { not: 'DELETED' }
+      strategyWhere.status = tagFilter === 'all' ? { in: ['LEARNING', 'LEARNED'] } : 'LEARNING'
       strategyWhere.tags = {
         some: {
           tag: {
