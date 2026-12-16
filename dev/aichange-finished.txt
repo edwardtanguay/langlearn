@@ -1523,3 +1523,142 @@ cosi le parole fluisicono
 		- on other pages, keep the "users" icon black as it is on the first page
 		
 		----------------------------------	
+		
+		
+B1 Italian, a story about two brothers, 25 and 27, they grew up in an orphanage in Germany until age 5 and 7, when their aunt in Napoli took custody of one of them, and the other went to live with an uncle in Hamburg. They have a tradition now to meet up once a year somewhere in Germany or Italy in order to help each other learn the other's language and about their respective cultures. This time they are meeting in Turin. The Italian brother this time has set up an note-adventure for his brother to go on when he arrives. He writes him a message and says to look somewhere in the train station (some hidden place) for a note. This tells him to go somewhere else, where he finds another note. This happens fives times so that he sees landmarks and interesting things in Turino. Each note is a short rhyme. They finally meet at the brother's favorite place in Turin, which is a surprise to the reader. Make this a narrated story with an older, deep, male voice. Make a map of all the places visited, along with other information about Turin for context. For grammar focus, use all of the articulate propositions (del, dello, dell’, della, dei, degli, delle, al, allo, all’, alla, ai, agli, alle, dal, dallo, dall’, dalla, dai, dagli, dalle, nel, nello, nell’, nella, nei, negli, nelle, sul, sullo, sull’, sulla, sui, sugli, sulle) and dotted-underline them lightly in the text. Include the table of the articulate propositions in a graphic with tips on how to remember them. Make an icon for the activity as well.
+	
+fratellitorino-Museo Egizio
+fratellitorino-Piazza Castello
+fratellitorino-Caffè Al Bicerin
+
+B1 Italian, a story that consists of messages written between two exchange students, a male Italian college student from Verona who is studying for a year in Dublin, Ireland, and a woman college student from Dublin who is studying for a year in Verona. The Italian student visits three places in Ireland including north Ireland and the Irish student visits three places in Veneto, Trentino-Alto Adige and Friuli-Venezia Giulia. They write back and forth basically one paragraph at a time asking questions and then the other responding and asking questions. For the audio, have an older, serious deep male voice read the Italian parts, and an older, serious deep woman voice read the English parts. But they BOTH write in Italian, of course, since the purpose of this whole text is for learners of Italian. You can even put an out-of-frame joke in the middle asking why the one in Ireland is not writing in English, and he explains because they exist in an Italian language learning activity created by AI. Be creative. Create two maps: one of Ireland and one of the region in Italy that is referenced, show all mentioned places on the map and other places for context. Create an icon for the activity as well. For the grammar, use the word riuscire in all of its senses so the reader can understand it more fully. Create an info image explaining the main uses of the word with examples.
+
+veronadublino-Dublino
+veronadublino-Belfast
+veronadublino-Galway
+veronadublino-Scogliere di Moher
+veronadublino-Verona
+veronadublino-Venezia
+veronadublino-Bolzano
+veronadublino-Trieste
+veronadublino-nnn
+veronadublino-nnn
+veronadublino-nnn
+veronadublino-nnn
+veronadublino-nnn
+veronadublino-nnn
+veronadublino-nnn
+
+NEXT:
+- alessandro: actually/attualmente, library/libreria, magazine/magazzino, parent/parente, sensible/sensibile, sympathetic/simpatico, educated/educato, pretend/pretendere, argument/argomento, factory/fattoria, firm/firma, camera/camera, annoyed/annoiato, brave/bravo, morbid/morbido, rumor/rumore, preservative/preservativo, incident/incidente, pavement/pavimento, eventually/eventualmente
+- gender and position of the pronouns:
+- Periodo ipotetico della realtà e della possibilità
+=====
+
+viaggiopuglia-Bari
+viaggiopuglia-Polignano a Mare
+viaggiopuglia-Alberobello
+viaggiopuglia-Ostuni
+viaggiopuglia-Lecce
+viaggiopuglia-focaccia barese
+viaggiopuglia-cestino di vimini
+viaggiopuglia-taralli
+viaggiopuglia-scorza di limone
+
+maratonaliguriaumbria-Genova
+maratonaliguriaumbria-Cambogli
+maratonaliguriaumbria-Portovenere
+maratonaliguriaumbria-Perugia
+maratonaliguriaumbria-Assisi
+maratonaliguriaumbria-Orvieto
+maratonaliguriaumbria-Corso Italia 
+maratonaliguriaumbria-Golfo Paradiso 
+maratonaliguriaumbria-Mar Ligure
+maratonaliguriaumbria-Chiesa di San Pietro
+maratonaliguriaumbria-Mount Subasio
+maratonaliguriaumbria-
+maratonaliguriaumbria-
+maratonaliguriaumbria-
+maratonaliguriaumbria-
+		
+		
+		
+		
+	- .. changes001
+		----------------------------------
+		## Original-Arbeitsblätter
+		
+		- when you have listed numbers with empty lines (1. 2. 3. 4.) like on https://bs03learn.vercel.app/#study?topic=saucen-fonds&tab=raw&doc=aufgeschlagene-buttersaucen don't put the numbers in a table since they scroll horizontally on mobile; just list them out aligned left
+		- the best you can, add the images from the PDFs and DOCX files to the HTML text in the app at the right place
+		- convert all DOCX files to PDF and offer these for each document as a link so the user can both look at the HTML version in the app, or click on the link and look at the original PDF file
+		
+		
+		----------------------------------
+		
+		
+
+	- .. changes001
+		----------------------------------
+		## new menu
+		
+		- where currently "notes" and "activities" shows on the upper left of the page, make this a menu
+			- simple style, if e.g. "notes" page is selected, then in the menu "notes" is highlighted (bold, light background, etc.)
+				- on menu, remove icons and reduce font size to make more room for pages (no hamburger menu yet)
+		
+		## update skill: generate-activity-prompt
+			- the purpose of this is to create a prompt for the "create-activity" skill
+			- the required parameters are level and language, e.g. "/generate-activity-prompt B1 Italian"
+				- if they don't include these, then ask for them
+				- if they include them, then
+					- create an interesting prompt for "create-activity" which has the following parts:
+						- a plot of a story in which a character or characters move around in some geographical space within a country that speaks that language
+							- if "French" then e.g. they travel around the South of France 
+							- if "Italian" then e.g. they visit 5 islands of Italy
+							- if "Spanish", they have an adventure in and around Madrid
+						- includes some kind of grammar exercise for that level, e.g.
+							- in the text of the story, use all 35 articulated prepositions and create an info graphic explaining this concept in a way that helps the user remember them
+							- in the text of the story, use the subjunctive and create an info graphic explaning how to form the subjunctive
+							- ask it to highlight when that grammar concept appears in the text with a light dotted underline
+							- ask it to create a grammar quiz with 10 multiple choice questions to test the reader on this grammar concept, and include this section after the comprehension quiz
+						- ask it to create an icon for the activity
+						- ask it to create a map of all places mentioned in the text with other import places for context
+		----------------------------------		
+		
+		
+		
+		
+viaggioabruzzo-L'Aquila
+viaggioabruzzo-mandorla 
+viaggioabruzzo-Lago di Scanno 
+viaggioabruzzo-Santo Stefano di Sessanio
+viaggioabruzzo-Rocca Calascio
+viaggioabruzzo-Sulmona
+viaggioabruzzo-Scanno
+viaggioabruzzo-Pescara
+viaggioabruzzo-Gran Sasso
+
+
+	- x create local project as copy
+	- x add documents as resources
+	- .. convert it based on new documents
+		--------------------------
+		## completely convert site to new subject
+		
+		- goal: keep this site a "learn site" the way it is, but base the content and design completely on new documents in data\resources
+		- convert the agents file
+		- convert the "npm run pd" script
+		- customize the design so it reflects the content more
+		- feel free to photos as necessary
+		- the title of the site is "Wirtschaft und Gesellschaft"
+		- everything should be in German
+		- but other than that, it should have same purpose to help someone student for in order to "für wirtschaft und gesellschaft schreiben wir auch eine klausur bald"
+		--------------------------
+	- push to vercel 
+
+
+carnetdebretagne-Dinan
+carnetdebretagne-Paimpol
+carnetdebretagne-Morlaix
+carnetdebretagne-Quimper
+carnetdebretagne-La Pointe du Raz
+

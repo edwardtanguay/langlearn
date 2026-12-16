@@ -100,3 +100,7 @@ NUXT_PUBLIC_BYPASS_AUTH=false
 	- NODE_OPTIONS="--max-old-space-size=4096" npm run build
 	- pm2 restart langlearn
 		- (or try: `npm2 start ecosystem.config.cjs`)
+
+## Keyboard shortcuts
+
+- Snagit thumbnail for links: 
