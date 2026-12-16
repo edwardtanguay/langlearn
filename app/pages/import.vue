@@ -414,6 +414,10 @@ onBeforeUnmount(() => {
                 <li>find and double-click on the file you just imported</li>
               </ul>
 
+              <p class="text-xs text-gray-500 dark:text-gray-400">
+                Tip: You can append multiple inline directives at the end of a phrase in Google Translate, e.g. <code class="px-1 py-0.5 rounded bg-gray-100 dark:bg-gray-800 font-mono text-[11px]">//t.class //499</code> or <code class="px-1 py-0.5 rounded bg-gray-100 dark:bg-gray-800 font-mono text-[11px]">//t.class //t.verb //499</code> to assign tags and set the rank.
+              </p>
+
               <label class="inline-flex items-center gap-2 text-xs text-gray-600 dark:text-gray-400 cursor-pointer select-none">
                   <input type="checkbox" v-model="lowercaseFirst" class="w-4 h-4 rounded border-gray-300 dark:border-gray-600 cursor-pointer" />
                   <span>Lowercase first letter by default (keeps "I", "Sie", cities/countries capitalized)</span>

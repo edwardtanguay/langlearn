@@ -5,12 +5,40 @@
 		
 		
 		----------------------------------
+		
+		
+		
+- %%langlearn
+	- .. changes001
+		----------------------------------
+		## Tags page
+		
+		- when "untested first" is selected, then clicking a card flips ALL of them! please change that so it works like the e.g. best first
+		- don't allow the "back" text of the flashcard to come so close to the "new" button, wrap it sooner
+		
+		## French verbs page
+		
+		- move text "Random Testing" down 1px in button
+		
+		## Flashcard page
+		
+		- on history panel, for an edited entry, instead of showing JSON, sum it up as best and succinctly as you can, and wrap it nicely so the user doesn't see "..." and not know the change was
+		- for the six links at the bottom, don't include "About & Versions" or "Import"
+		
+		
+		
+		
+		
+		
+		----------------------------------
+		
+		
+		
 
 - %%wigelearn
 
 - %%b03learn
  
-- %%langlearn
 
 - %%language-learning-activities
 	- .. TODO

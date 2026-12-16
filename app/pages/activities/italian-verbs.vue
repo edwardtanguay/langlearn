@@ -2829,6 +2829,16 @@ onUnmounted(() => {
       </div>
     </div>
 
+    <!-- Subtle Desktop Keyboard Shortcuts Note -->
+    <div class="hidden sm:flex flex-wrap items-center gap-x-4 gap-y-1 text-[11px] text-gray-400 dark:text-gray-500 px-1 select-none">
+      <span class="font-semibold text-gray-500 dark:text-gray-400">Shortcuts:</span>
+      <span><kbd class="px-1 py-0.5 rounded bg-gray-100 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 font-mono text-[10px]">Ctrl+Enter</kbd> peek</span>
+      <span><kbd class="px-1 py-0.5 rounded bg-gray-100 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 font-mono text-[10px]">Alt+Enter</kbd> examples</span>
+      <span><kbd class="px-1 py-0.5 rounded bg-gray-100 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 font-mono text-[10px]">Esc</kbd> hint / clear search</span>
+      <span><kbd class="px-1 py-0.5 rounded bg-gray-100 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 font-mono text-[10px]">Enter</kbd> check answer</span>
+      <span><kbd class="px-1 py-0.5 rounded bg-gray-100 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 font-mono text-[10px]">↑ ↓</kbd> move cells</span>
+    </div>
+
     <!-- Controls Panel -->
     <div
       v-show="showControls && !isSearching"

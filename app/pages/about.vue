@@ -375,6 +375,8 @@ function getVersionColorClass(status: string | undefined): string {
     return 'bg-gray-500/15 text-gray-300 font-semibold'
   } else if (status === 'INCOMING' || status === 'PROPOSED_ITEMS' || status === '0.0.0') {
     return 'bg-red-500/15 text-red-500 dark:text-red-400 font-semibold'
+  } else if (status === 'CURRENT_IN_PROGRESS') {
+    return 'bg-emerald-500/15 text-emerald-600 dark:text-emerald-400 font-semibold'
   } else if (status === 'IN_PROGRESS') {
     return 'bg-amber-500/15 text-amber-500 dark:text-amber-400 font-semibold'
   }
@@ -420,7 +422,7 @@ const baseDropdownVersionOptions = computed<DropdownVersionOption[]>(() => {
     options.push({
       id: p.id,
       label: p.title ? `v${p.versionNumber} - ${p.title}` : `v${p.versionNumber}`,
-      status: 'IN_PROGRESS'
+      status: p.id === nextInProgressVersionId.value ? 'CURRENT_IN_PROGRESS' : 'IN_PROGRESS'
     })
   }
 

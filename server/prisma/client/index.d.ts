@@ -98,6 +98,11 @@ export type HowtoItem = $Result.DefaultSelection<Prisma.$HowtoItemPayload>
  * 
  */
 export type PointLog = $Result.DefaultSelection<Prisma.$PointLogPayload>
+/**
+ * Model UserPageVisit
+ * 
+ */
+export type UserPageVisit = $Result.DefaultSelection<Prisma.$UserPageVisitPayload>
 
 /**
  * ##  Prisma Client ʲˢ
@@ -389,6 +394,16 @@ export class PrismaClient<
     * ```
     */
   get pointLog(): Prisma.PointLogDelegate<ExtArgs, ClientOptions>;
+
+  /**
+   * `prisma.userPageVisit`: Exposes CRUD operations for the **UserPageVisit** model.
+    * Example usage:
+    * ```ts
+    * // Fetch zero or more UserPageVisits
+    * const userPageVisits = await prisma.userPageVisit.findMany()
+    * ```
+    */
+  get userPageVisit(): Prisma.UserPageVisitDelegate<ExtArgs, ClientOptions>;
 }
 
 export namespace Prisma {
@@ -839,7 +854,8 @@ export namespace Prisma {
     UserCorrectionSection: 'UserCorrectionSection',
     UserFlashcardBatch: 'UserFlashcardBatch',
     HowtoItem: 'HowtoItem',
-    PointLog: 'PointLog'
+    PointLog: 'PointLog',
+    UserPageVisit: 'UserPageVisit'
   };
 
   export type ModelName = (typeof ModelName)[keyof typeof ModelName]
@@ -855,7 +871,7 @@ export namespace Prisma {
       omit: GlobalOmitOptions
     }
     meta: {
-      modelProps: "user" | "link" | "version" | "versionCategory" | "versionCategoryAbbreviation" | "versionItem" | "flashcard" | "userFlashcardActivity" | "tag" | "flashcardTag" | "mobileImport" | "chatbotPrompt" | "basicWordInfo" | "userCorrectionSection" | "userFlashcardBatch" | "howtoItem" | "pointLog"
+      modelProps: "user" | "link" | "version" | "versionCategory" | "versionCategoryAbbreviation" | "versionItem" | "flashcard" | "userFlashcardActivity" | "tag" | "flashcardTag" | "mobileImport" | "chatbotPrompt" | "basicWordInfo" | "userCorrectionSection" | "userFlashcardBatch" | "howtoItem" | "pointLog" | "userPageVisit"
       txIsolationLevel: Prisma.TransactionIsolationLevel
     }
     model: {
@@ -2117,6 +2133,80 @@ export namespace Prisma {
           }
         }
       }
+      UserPageVisit: {
+        payload: Prisma.$UserPageVisitPayload<ExtArgs>
+        fields: Prisma.UserPageVisitFieldRefs
+        operations: {
+          findUnique: {
+            args: Prisma.UserPageVisitFindUniqueArgs<ExtArgs>
+            result: $Utils.PayloadToResult<Prisma.$UserPageVisitPayload> | null
+          }
+          findUniqueOrThrow: {
+            args: Prisma.UserPageVisitFindUniqueOrThrowArgs<ExtArgs>
+            result: $Utils.PayloadToResult<Prisma.$UserPageVisitPayload>
+          }
+          findFirst: {
+            args: Prisma.UserPageVisitFindFirstArgs<ExtArgs>
+            result: $Utils.PayloadToResult<Prisma.$UserPageVisitPayload> | null
+          }
+          findFirstOrThrow: {
+            args: Prisma.UserPageVisitFindFirstOrThrowArgs<ExtArgs>
+            result: $Utils.PayloadToResult<Prisma.$UserPageVisitPayload>
+          }
+          findMany: {
+            args: Prisma.UserPageVisitFindManyArgs<ExtArgs>
+            result: $Utils.PayloadToResult<Prisma.$UserPageVisitPayload>[]
+          }
+          create: {
+            args: Prisma.UserPageVisitCreateArgs<ExtArgs>
+            result: $Utils.PayloadToResult<Prisma.$UserPageVisitPayload>
+          }
+          createMany: {
+            args: Prisma.UserPageVisitCreateManyArgs<ExtArgs>
+            result: BatchPayload
+          }
+          createManyAndReturn: {
+            args: Prisma.UserPageVisitCreateManyAndReturnArgs<ExtArgs>
+            result: $Utils.PayloadToResult<Prisma.$UserPageVisitPayload>[]
+          }
+          delete: {
+            args: Prisma.UserPageVisitDeleteArgs<ExtArgs>
+            result: $Utils.PayloadToResult<Prisma.$UserPageVisitPayload>
+          }
+          update: {
+            args: Prisma.UserPageVisitUpdateArgs<ExtArgs>
+            result: $Utils.PayloadToResult<Prisma.$UserPageVisitPayload>
+          }
+          deleteMany: {
+            args: Prisma.UserPageVisitDeleteManyArgs<ExtArgs>
+            result: BatchPayload
+          }
+          updateMany: {
+            args: Prisma.UserPageVisitUpdateManyArgs<ExtArgs>
+            result: BatchPayload
+          }
+          updateManyAndReturn: {
+            args: Prisma.UserPageVisitUpdateManyAndReturnArgs<ExtArgs>
+            result: $Utils.PayloadToResult<Prisma.$UserPageVisitPayload>[]
+          }
+          upsert: {
+            args: Prisma.UserPageVisitUpsertArgs<ExtArgs>
+            result: $Utils.PayloadToResult<Prisma.$UserPageVisitPayload>
+          }
+          aggregate: {
+            args: Prisma.UserPageVisitAggregateArgs<ExtArgs>
+            result: $Utils.Optional<AggregateUserPageVisit>
+          }
+          groupBy: {
+            args: Prisma.UserPageVisitGroupByArgs<ExtArgs>
+            result: $Utils.Optional<UserPageVisitGroupByOutputType>[]
+          }
+          count: {
+            args: Prisma.UserPageVisitCountArgs<ExtArgs>
+            result: $Utils.Optional<UserPageVisitCountAggregateOutputType> | number
+          }
+        }
+      }
     }
   } & {
     other: {
@@ -2242,6 +2332,7 @@ export namespace Prisma {
     userFlashcardBatch?: UserFlashcardBatchOmit
     howtoItem?: HowtoItemOmit
     pointLog?: PointLogOmit
+    userPageVisit?: UserPageVisitOmit
   }
 
   /* Types for Logging */
@@ -2330,6 +2421,7 @@ export namespace Prisma {
     basicWordInfos: number
     correctionSections: number
     pointLogs: number
+    pageVisits: number
   }
 
   export type UserCountOutputTypeSelect<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
@@ -2341,6 +2433,7 @@ export namespace Prisma {
     basicWordInfos?: boolean | UserCountOutputTypeCountBasicWordInfosArgs
     correctionSections?: boolean | UserCountOutputTypeCountCorrectionSectionsArgs
     pointLogs?: boolean | UserCountOutputTypeCountPointLogsArgs
+    pageVisits?: boolean | UserCountOutputTypeCountPageVisitsArgs
   }
 
   // Custom InputTypes
@@ -2408,6 +2501,13 @@ export namespace Prisma {
    */
   export type UserCountOutputTypeCountPointLogsArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
     where?: PointLogWhereInput
+  }
+
+  /**
+   * UserCountOutputType without action
+   */
+  export type UserCountOutputTypeCountPageVisitsArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    where?: UserPageVisitWhereInput
   }
 
 
@@ -2880,6 +2980,7 @@ export namespace Prisma {
     basicWordInfos?: boolean | User$basicWordInfosArgs<ExtArgs>
     correctionSections?: boolean | User$correctionSectionsArgs<ExtArgs>
     pointLogs?: boolean | User$pointLogsArgs<ExtArgs>
+    pageVisits?: boolean | User$pageVisitsArgs<ExtArgs>
     _count?: boolean | UserCountOutputTypeDefaultArgs<ExtArgs>
   }, ExtArgs["result"]["user"]>
 
@@ -2953,6 +3054,7 @@ export namespace Prisma {
     basicWordInfos?: boolean | User$basicWordInfosArgs<ExtArgs>
     correctionSections?: boolean | User$correctionSectionsArgs<ExtArgs>
     pointLogs?: boolean | User$pointLogsArgs<ExtArgs>
+    pageVisits?: boolean | User$pageVisitsArgs<ExtArgs>
     _count?: boolean | UserCountOutputTypeDefaultArgs<ExtArgs>
   }
   export type UserIncludeCreateManyAndReturn<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {}
@@ -2969,6 +3071,7 @@ export namespace Prisma {
       basicWordInfos: Prisma.$BasicWordInfoPayload<ExtArgs>[]
       correctionSections: Prisma.$UserCorrectionSectionPayload<ExtArgs>[]
       pointLogs: Prisma.$PointLogPayload<ExtArgs>[]
+      pageVisits: Prisma.$UserPageVisitPayload<ExtArgs>[]
     }
     scalars: $Extensions.GetPayloadResult<{
       id: string
@@ -3390,6 +3493,7 @@ export namespace Prisma {
     basicWordInfos<T extends User$basicWordInfosArgs<ExtArgs> = {}>(args?: Subset<T, User$basicWordInfosArgs<ExtArgs>>): Prisma.PrismaPromise<$Result.GetResult<Prisma.$BasicWordInfoPayload<ExtArgs>, T, "findMany", GlobalOmitOptions> | Null>
     correctionSections<T extends User$correctionSectionsArgs<ExtArgs> = {}>(args?: Subset<T, User$correctionSectionsArgs<ExtArgs>>): Prisma.PrismaPromise<$Result.GetResult<Prisma.$UserCorrectionSectionPayload<ExtArgs>, T, "findMany", GlobalOmitOptions> | Null>
     pointLogs<T extends User$pointLogsArgs<ExtArgs> = {}>(args?: Subset<T, User$pointLogsArgs<ExtArgs>>): Prisma.PrismaPromise<$Result.GetResult<Prisma.$PointLogPayload<ExtArgs>, T, "findMany", GlobalOmitOptions> | Null>
+    pageVisits<T extends User$pageVisitsArgs<ExtArgs> = {}>(args?: Subset<T, User$pageVisitsArgs<ExtArgs>>): Prisma.PrismaPromise<$Result.GetResult<Prisma.$UserPageVisitPayload<ExtArgs>, T, "findMany", GlobalOmitOptions> | Null>
     /**
      * Attaches callbacks for the resolution and/or rejection of the Promise.
      * @param onfulfilled The callback to execute when the Promise is resolved.
@@ -4016,6 +4120,30 @@ export namespace Prisma {
     take?: number
     skip?: number
     distinct?: PointLogScalarFieldEnum | PointLogScalarFieldEnum[]
+  }
+
+  /**
+   * User.pageVisits
+   */
+  export type User$pageVisitsArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    /**
+     * Select specific fields to fetch from the UserPageVisit
+     */
+    select?: UserPageVisitSelect<ExtArgs> | null
+    /**
+     * Omit specific fields from the UserPageVisit
+     */
+    omit?: UserPageVisitOmit<ExtArgs> | null
+    /**
+     * Choose, which related nodes to fetch as well
+     */
+    include?: UserPageVisitInclude<ExtArgs> | null
+    where?: UserPageVisitWhereInput
+    orderBy?: UserPageVisitOrderByWithRelationInput | UserPageVisitOrderByWithRelationInput[]
+    cursor?: UserPageVisitWhereUniqueInput
+    take?: number
+    skip?: number
+    distinct?: UserPageVisitScalarFieldEnum | UserPageVisitScalarFieldEnum[]
   }
 
   /**
@@ -22045,6 +22173,1067 @@ export namespace Prisma {
 
 
   /**
+   * Model UserPageVisit
+   */
+
+  export type AggregateUserPageVisit = {
+    _count: UserPageVisitCountAggregateOutputType | null
+    _min: UserPageVisitMinAggregateOutputType | null
+    _max: UserPageVisitMaxAggregateOutputType | null
+  }
+
+  export type UserPageVisitMinAggregateOutputType = {
+    id: string | null
+    userId: string | null
+    path: string | null
+    title: string | null
+    visitedAt: Date | null
+  }
+
+  export type UserPageVisitMaxAggregateOutputType = {
+    id: string | null
+    userId: string | null
+    path: string | null
+    title: string | null
+    visitedAt: Date | null
+  }
+
+  export type UserPageVisitCountAggregateOutputType = {
+    id: number
+    userId: number
+    path: number
+    title: number
+    visitedAt: number
+    _all: number
+  }
+
+
+  export type UserPageVisitMinAggregateInputType = {
+    id?: true
+    userId?: true
+    path?: true
+    title?: true
+    visitedAt?: true
+  }
+
+  export type UserPageVisitMaxAggregateInputType = {
+    id?: true
+    userId?: true
+    path?: true
+    title?: true
+    visitedAt?: true
+  }
+
+  export type UserPageVisitCountAggregateInputType = {
+    id?: true
+    userId?: true
+    path?: true
+    title?: true
+    visitedAt?: true
+    _all?: true
+  }
+
+  export type UserPageVisitAggregateArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    /**
+     * Filter which UserPageVisit to aggregate.
+     */
+    where?: UserPageVisitWhereInput
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/sorting Sorting Docs}
+     * 
+     * Determine the order of UserPageVisits to fetch.
+     */
+    orderBy?: UserPageVisitOrderByWithRelationInput | UserPageVisitOrderByWithRelationInput[]
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/pagination#cursor-based-pagination Cursor Docs}
+     * 
+     * Sets the start position
+     */
+    cursor?: UserPageVisitWhereUniqueInput
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/pagination Pagination Docs}
+     * 
+     * Take `±n` UserPageVisits from the position of the cursor.
+     */
+    take?: number
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/pagination Pagination Docs}
+     * 
+     * Skip the first `n` UserPageVisits.
+     */
+    skip?: number
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/aggregations Aggregation Docs}
+     * 
+     * Count returned UserPageVisits
+    **/
+    _count?: true | UserPageVisitCountAggregateInputType
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/aggregations Aggregation Docs}
+     * 
+     * Select which fields to find the minimum value
+    **/
+    _min?: UserPageVisitMinAggregateInputType
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/aggregations Aggregation Docs}
+     * 
+     * Select which fields to find the maximum value
+    **/
+    _max?: UserPageVisitMaxAggregateInputType
+  }
+
+  export type GetUserPageVisitAggregateType<T extends UserPageVisitAggregateArgs> = {
+        [P in keyof T & keyof AggregateUserPageVisit]: P extends '_count' | 'count'
+      ? T[P] extends true
+        ? number
+        : GetScalarType<T[P], AggregateUserPageVisit[P]>
+      : GetScalarType<T[P], AggregateUserPageVisit[P]>
+  }
+
+
+
+
+  export type UserPageVisitGroupByArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    where?: UserPageVisitWhereInput
+    orderBy?: UserPageVisitOrderByWithAggregationInput | UserPageVisitOrderByWithAggregationInput[]
+    by: UserPageVisitScalarFieldEnum[] | UserPageVisitScalarFieldEnum
+    having?: UserPageVisitScalarWhereWithAggregatesInput
+    take?: number
+    skip?: number
+    _count?: UserPageVisitCountAggregateInputType | true
+    _min?: UserPageVisitMinAggregateInputType
+    _max?: UserPageVisitMaxAggregateInputType
+  }
+
+  export type UserPageVisitGroupByOutputType = {
+    id: string
+    userId: string
+    path: string
+    title: string
+    visitedAt: Date
+    _count: UserPageVisitCountAggregateOutputType | null
+    _min: UserPageVisitMinAggregateOutputType | null
+    _max: UserPageVisitMaxAggregateOutputType | null
+  }
+
+  type GetUserPageVisitGroupByPayload<T extends UserPageVisitGroupByArgs> = Prisma.PrismaPromise<
+    Array<
+      PickEnumerable<UserPageVisitGroupByOutputType, T['by']> &
+        {
+          [P in ((keyof T) & (keyof UserPageVisitGroupByOutputType))]: P extends '_count'
+            ? T[P] extends boolean
+              ? number
+              : GetScalarType<T[P], UserPageVisitGroupByOutputType[P]>
+            : GetScalarType<T[P], UserPageVisitGroupByOutputType[P]>
+        }
+      >
+    >
+
+
+  export type UserPageVisitSelect<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = $Extensions.GetSelect<{
+    id?: boolean
+    userId?: boolean
+    path?: boolean
+    title?: boolean
+    visitedAt?: boolean
+    user?: boolean | UserDefaultArgs<ExtArgs>
+  }, ExtArgs["result"]["userPageVisit"]>
+
+  export type UserPageVisitSelectCreateManyAndReturn<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = $Extensions.GetSelect<{
+    id?: boolean
+    userId?: boolean
+    path?: boolean
+    title?: boolean
+    visitedAt?: boolean
+    user?: boolean | UserDefaultArgs<ExtArgs>
+  }, ExtArgs["result"]["userPageVisit"]>
+
+  export type UserPageVisitSelectUpdateManyAndReturn<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = $Extensions.GetSelect<{
+    id?: boolean
+    userId?: boolean
+    path?: boolean
+    title?: boolean
+    visitedAt?: boolean
+    user?: boolean | UserDefaultArgs<ExtArgs>
+  }, ExtArgs["result"]["userPageVisit"]>
+
+  export type UserPageVisitSelectScalar = {
+    id?: boolean
+    userId?: boolean
+    path?: boolean
+    title?: boolean
+    visitedAt?: boolean
+  }
+
+  export type UserPageVisitOmit<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = $Extensions.GetOmit<"id" | "userId" | "path" | "title" | "visitedAt", ExtArgs["result"]["userPageVisit"]>
+  export type UserPageVisitInclude<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    user?: boolean | UserDefaultArgs<ExtArgs>
+  }
+  export type UserPageVisitIncludeCreateManyAndReturn<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    user?: boolean | UserDefaultArgs<ExtArgs>
+  }
+  export type UserPageVisitIncludeUpdateManyAndReturn<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    user?: boolean | UserDefaultArgs<ExtArgs>
+  }
+
+  export type $UserPageVisitPayload<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    name: "UserPageVisit"
+    objects: {
+      user: Prisma.$UserPayload<ExtArgs>
+    }
+    scalars: $Extensions.GetPayloadResult<{
+      id: string
+      userId: string
+      path: string
+      title: string
+      visitedAt: Date
+    }, ExtArgs["result"]["userPageVisit"]>
+    composites: {}
+  }
+
+  type UserPageVisitGetPayload<S extends boolean | null | undefined | UserPageVisitDefaultArgs> = $Result.GetResult<Prisma.$UserPageVisitPayload, S>
+
+  type UserPageVisitCountArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> =
+    Omit<UserPageVisitFindManyArgs, 'select' | 'include' | 'distinct' | 'omit'> & {
+      select?: UserPageVisitCountAggregateInputType | true
+    }
+
+  export interface UserPageVisitDelegate<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs, GlobalOmitOptions = {}> {
+    [K: symbol]: { types: Prisma.TypeMap<ExtArgs>['model']['UserPageVisit'], meta: { name: 'UserPageVisit' } }
+    /**
+     * Find zero or one UserPageVisit that matches the filter.
+     * @param {UserPageVisitFindUniqueArgs} args - Arguments to find a UserPageVisit
+     * @example
+     * // Get one UserPageVisit
+     * const userPageVisit = await prisma.userPageVisit.findUnique({
+     *   where: {
+     *     // ... provide filter here
+     *   }
+     * })
+     */
+    findUnique<T extends UserPageVisitFindUniqueArgs>(args: SelectSubset<T, UserPageVisitFindUniqueArgs<ExtArgs>>): Prisma__UserPageVisitClient<$Result.GetResult<Prisma.$UserPageVisitPayload<ExtArgs>, T, "findUnique", GlobalOmitOptions> | null, null, ExtArgs, GlobalOmitOptions>
+
+    /**
+     * Find one UserPageVisit that matches the filter or throw an error with `error.code='P2025'`
+     * if no matches were found.
+     * @param {UserPageVisitFindUniqueOrThrowArgs} args - Arguments to find a UserPageVisit
+     * @example
+     * // Get one UserPageVisit
+     * const userPageVisit = await prisma.userPageVisit.findUniqueOrThrow({
+     *   where: {
+     *     // ... provide filter here
+     *   }
+     * })
+     */
+    findUniqueOrThrow<T extends UserPageVisitFindUniqueOrThrowArgs>(args: SelectSubset<T, UserPageVisitFindUniqueOrThrowArgs<ExtArgs>>): Prisma__UserPageVisitClient<$Result.GetResult<Prisma.$UserPageVisitPayload<ExtArgs>, T, "findUniqueOrThrow", GlobalOmitOptions>, never, ExtArgs, GlobalOmitOptions>
+
+    /**
+     * Find the first UserPageVisit that matches the filter.
+     * Note, that providing `undefined` is treated as the value not being there.
+     * Read more here: https://pris.ly/d/null-undefined
+     * @param {UserPageVisitFindFirstArgs} args - Arguments to find a UserPageVisit
+     * @example
+     * // Get one UserPageVisit
+     * const userPageVisit = await prisma.userPageVisit.findFirst({
+     *   where: {
+     *     // ... provide filter here
+     *   }
+     * })
+     */
+    findFirst<T extends UserPageVisitFindFirstArgs>(args?: SelectSubset<T, UserPageVisitFindFirstArgs<ExtArgs>>): Prisma__UserPageVisitClient<$Result.GetResult<Prisma.$UserPageVisitPayload<ExtArgs>, T, "findFirst", GlobalOmitOptions> | null, null, ExtArgs, GlobalOmitOptions>
+
+    /**
+     * Find the first UserPageVisit that matches the filter or
+     * throw `PrismaKnownClientError` with `P2025` code if no matches were found.
+     * Note, that providing `undefined` is treated as the value not being there.
+     * Read more here: https://pris.ly/d/null-undefined
+     * @param {UserPageVisitFindFirstOrThrowArgs} args - Arguments to find a UserPageVisit
+     * @example
+     * // Get one UserPageVisit
+     * const userPageVisit = await prisma.userPageVisit.findFirstOrThrow({
+     *   where: {
+     *     // ... provide filter here
+     *   }
+     * })
+     */
+    findFirstOrThrow<T extends UserPageVisitFindFirstOrThrowArgs>(args?: SelectSubset<T, UserPageVisitFindFirstOrThrowArgs<ExtArgs>>): Prisma__UserPageVisitClient<$Result.GetResult<Prisma.$UserPageVisitPayload<ExtArgs>, T, "findFirstOrThrow", GlobalOmitOptions>, never, ExtArgs, GlobalOmitOptions>
+
+    /**
+     * Find zero or more UserPageVisits that matches the filter.
+     * Note, that providing `undefined` is treated as the value not being there.
+     * Read more here: https://pris.ly/d/null-undefined
+     * @param {UserPageVisitFindManyArgs} args - Arguments to filter and select certain fields only.
+     * @example
+     * // Get all UserPageVisits
+     * const userPageVisits = await prisma.userPageVisit.findMany()
+     * 
+     * // Get first 10 UserPageVisits
+     * const userPageVisits = await prisma.userPageVisit.findMany({ take: 10 })
+     * 
+     * // Only select the `id`
+     * const userPageVisitWithIdOnly = await prisma.userPageVisit.findMany({ select: { id: true } })
+     * 
+     */
+    findMany<T extends UserPageVisitFindManyArgs>(args?: SelectSubset<T, UserPageVisitFindManyArgs<ExtArgs>>): Prisma.PrismaPromise<$Result.GetResult<Prisma.$UserPageVisitPayload<ExtArgs>, T, "findMany", GlobalOmitOptions>>
+
+    /**
+     * Create a UserPageVisit.
+     * @param {UserPageVisitCreateArgs} args - Arguments to create a UserPageVisit.
+     * @example
+     * // Create one UserPageVisit
+     * const UserPageVisit = await prisma.userPageVisit.create({
+     *   data: {
+     *     // ... data to create a UserPageVisit
+     *   }
+     * })
+     * 
+     */
+    create<T extends UserPageVisitCreateArgs>(args: SelectSubset<T, UserPageVisitCreateArgs<ExtArgs>>): Prisma__UserPageVisitClient<$Result.GetResult<Prisma.$UserPageVisitPayload<ExtArgs>, T, "create", GlobalOmitOptions>, never, ExtArgs, GlobalOmitOptions>
+
+    /**
+     * Create many UserPageVisits.
+     * @param {UserPageVisitCreateManyArgs} args - Arguments to create many UserPageVisits.
+     * @example
+     * // Create many UserPageVisits
+     * const userPageVisit = await prisma.userPageVisit.createMany({
+     *   data: [
+     *     // ... provide data here
+     *   ]
+     * })
+     *     
+     */
+    createMany<T extends UserPageVisitCreateManyArgs>(args?: SelectSubset<T, UserPageVisitCreateManyArgs<ExtArgs>>): Prisma.PrismaPromise<BatchPayload>
+
+    /**
+     * Create many UserPageVisits and returns the data saved in the database.
+     * @param {UserPageVisitCreateManyAndReturnArgs} args - Arguments to create many UserPageVisits.
+     * @example
+     * // Create many UserPageVisits
+     * const userPageVisit = await prisma.userPageVisit.createManyAndReturn({
+     *   data: [
+     *     // ... provide data here
+     *   ]
+     * })
+     * 
+     * // Create many UserPageVisits and only return the `id`
+     * const userPageVisitWithIdOnly = await prisma.userPageVisit.createManyAndReturn({
+     *   select: { id: true },
+     *   data: [
+     *     // ... provide data here
+     *   ]
+     * })
+     * Note, that providing `undefined` is treated as the value not being there.
+     * Read more here: https://pris.ly/d/null-undefined
+     * 
+     */
+    createManyAndReturn<T extends UserPageVisitCreateManyAndReturnArgs>(args?: SelectSubset<T, UserPageVisitCreateManyAndReturnArgs<ExtArgs>>): Prisma.PrismaPromise<$Result.GetResult<Prisma.$UserPageVisitPayload<ExtArgs>, T, "createManyAndReturn", GlobalOmitOptions>>
+
+    /**
+     * Delete a UserPageVisit.
+     * @param {UserPageVisitDeleteArgs} args - Arguments to delete one UserPageVisit.
+     * @example
+     * // Delete one UserPageVisit
+     * const UserPageVisit = await prisma.userPageVisit.delete({
+     *   where: {
+     *     // ... filter to delete one UserPageVisit
+     *   }
+     * })
+     * 
+     */
+    delete<T extends UserPageVisitDeleteArgs>(args: SelectSubset<T, UserPageVisitDeleteArgs<ExtArgs>>): Prisma__UserPageVisitClient<$Result.GetResult<Prisma.$UserPageVisitPayload<ExtArgs>, T, "delete", GlobalOmitOptions>, never, ExtArgs, GlobalOmitOptions>
+
+    /**
+     * Update one UserPageVisit.
+     * @param {UserPageVisitUpdateArgs} args - Arguments to update one UserPageVisit.
+     * @example
+     * // Update one UserPageVisit
+     * const userPageVisit = await prisma.userPageVisit.update({
+     *   where: {
+     *     // ... provide filter here
+     *   },
+     *   data: {
+     *     // ... provide data here
+     *   }
+     * })
+     * 
+     */
+    update<T extends UserPageVisitUpdateArgs>(args: SelectSubset<T, UserPageVisitUpdateArgs<ExtArgs>>): Prisma__UserPageVisitClient<$Result.GetResult<Prisma.$UserPageVisitPayload<ExtArgs>, T, "update", GlobalOmitOptions>, never, ExtArgs, GlobalOmitOptions>
+
+    /**
+     * Delete zero or more UserPageVisits.
+     * @param {UserPageVisitDeleteManyArgs} args - Arguments to filter UserPageVisits to delete.
+     * @example
+     * // Delete a few UserPageVisits
+     * const { count } = await prisma.userPageVisit.deleteMany({
+     *   where: {
+     *     // ... provide filter here
+     *   }
+     * })
+     * 
+     */
+    deleteMany<T extends UserPageVisitDeleteManyArgs>(args?: SelectSubset<T, UserPageVisitDeleteManyArgs<ExtArgs>>): Prisma.PrismaPromise<BatchPayload>
+
+    /**
+     * Update zero or more UserPageVisits.
+     * Note, that providing `undefined` is treated as the value not being there.
+     * Read more here: https://pris.ly/d/null-undefined
+     * @param {UserPageVisitUpdateManyArgs} args - Arguments to update one or more rows.
+     * @example
+     * // Update many UserPageVisits
+     * const userPageVisit = await prisma.userPageVisit.updateMany({
+     *   where: {
+     *     // ... provide filter here
+     *   },
+     *   data: {
+     *     // ... provide data here
+     *   }
+     * })
+     * 
+     */
+    updateMany<T extends UserPageVisitUpdateManyArgs>(args: SelectSubset<T, UserPageVisitUpdateManyArgs<ExtArgs>>): Prisma.PrismaPromise<BatchPayload>
+
+    /**
+     * Update zero or more UserPageVisits and returns the data updated in the database.
+     * @param {UserPageVisitUpdateManyAndReturnArgs} args - Arguments to update many UserPageVisits.
+     * @example
+     * // Update many UserPageVisits
+     * const userPageVisit = await prisma.userPageVisit.updateManyAndReturn({
+     *   where: {
+     *     // ... provide filter here
+     *   },
+     *   data: [
+     *     // ... provide data here
+     *   ]
+     * })
+     * 
+     * // Update zero or more UserPageVisits and only return the `id`
+     * const userPageVisitWithIdOnly = await prisma.userPageVisit.updateManyAndReturn({
+     *   select: { id: true },
+     *   where: {
+     *     // ... provide filter here
+     *   },
+     *   data: [
+     *     // ... provide data here
+     *   ]
+     * })
+     * Note, that providing `undefined` is treated as the value not being there.
+     * Read more here: https://pris.ly/d/null-undefined
+     * 
+     */
+    updateManyAndReturn<T extends UserPageVisitUpdateManyAndReturnArgs>(args: SelectSubset<T, UserPageVisitUpdateManyAndReturnArgs<ExtArgs>>): Prisma.PrismaPromise<$Result.GetResult<Prisma.$UserPageVisitPayload<ExtArgs>, T, "updateManyAndReturn", GlobalOmitOptions>>
+
+    /**
+     * Create or update one UserPageVisit.
+     * @param {UserPageVisitUpsertArgs} args - Arguments to update or create a UserPageVisit.
+     * @example
+     * // Update or create a UserPageVisit
+     * const userPageVisit = await prisma.userPageVisit.upsert({
+     *   create: {
+     *     // ... data to create a UserPageVisit
+     *   },
+     *   update: {
+     *     // ... in case it already exists, update
+     *   },
+     *   where: {
+     *     // ... the filter for the UserPageVisit we want to update
+     *   }
+     * })
+     */
+    upsert<T extends UserPageVisitUpsertArgs>(args: SelectSubset<T, UserPageVisitUpsertArgs<ExtArgs>>): Prisma__UserPageVisitClient<$Result.GetResult<Prisma.$UserPageVisitPayload<ExtArgs>, T, "upsert", GlobalOmitOptions>, never, ExtArgs, GlobalOmitOptions>
+
+
+    /**
+     * Count the number of UserPageVisits.
+     * Note, that providing `undefined` is treated as the value not being there.
+     * Read more here: https://pris.ly/d/null-undefined
+     * @param {UserPageVisitCountArgs} args - Arguments to filter UserPageVisits to count.
+     * @example
+     * // Count the number of UserPageVisits
+     * const count = await prisma.userPageVisit.count({
+     *   where: {
+     *     // ... the filter for the UserPageVisits we want to count
+     *   }
+     * })
+    **/
+    count<T extends UserPageVisitCountArgs>(
+      args?: Subset<T, UserPageVisitCountArgs>,
+    ): Prisma.PrismaPromise<
+      T extends $Utils.Record<'select', any>
+        ? T['select'] extends true
+          ? number
+          : GetScalarType<T['select'], UserPageVisitCountAggregateOutputType>
+        : number
+    >
+
+    /**
+     * Allows you to perform aggregations operations on a UserPageVisit.
+     * Note, that providing `undefined` is treated as the value not being there.
+     * Read more here: https://pris.ly/d/null-undefined
+     * @param {UserPageVisitAggregateArgs} args - Select which aggregations you would like to apply and on what fields.
+     * @example
+     * // Ordered by age ascending
+     * // Where email contains prisma.io
+     * // Limited to the 10 users
+     * const aggregations = await prisma.user.aggregate({
+     *   _avg: {
+     *     age: true,
+     *   },
+     *   where: {
+     *     email: {
+     *       contains: "prisma.io",
+     *     },
+     *   },
+     *   orderBy: {
+     *     age: "asc",
+     *   },
+     *   take: 10,
+     * })
+    **/
+    aggregate<T extends UserPageVisitAggregateArgs>(args: Subset<T, UserPageVisitAggregateArgs>): Prisma.PrismaPromise<GetUserPageVisitAggregateType<T>>
+
+    /**
+     * Group by UserPageVisit.
+     * Note, that providing `undefined` is treated as the value not being there.
+     * Read more here: https://pris.ly/d/null-undefined
+     * @param {UserPageVisitGroupByArgs} args - Group by arguments.
+     * @example
+     * // Group by city, order by createdAt, get count
+     * const result = await prisma.user.groupBy({
+     *   by: ['city', 'createdAt'],
+     *   orderBy: {
+     *     createdAt: true
+     *   },
+     *   _count: {
+     *     _all: true
+     *   },
+     * })
+     * 
+    **/
+    groupBy<
+      T extends UserPageVisitGroupByArgs,
+      HasSelectOrTake extends Or<
+        Extends<'skip', Keys<T>>,
+        Extends<'take', Keys<T>>
+      >,
+      OrderByArg extends True extends HasSelectOrTake
+        ? { orderBy: UserPageVisitGroupByArgs['orderBy'] }
+        : { orderBy?: UserPageVisitGroupByArgs['orderBy'] },
+      OrderFields extends ExcludeUnderscoreKeys<Keys<MaybeTupleToUnion<T['orderBy']>>>,
+      ByFields extends MaybeTupleToUnion<T['by']>,
+      ByValid extends Has<ByFields, OrderFields>,
+      HavingFields extends GetHavingFields<T['having']>,
+      HavingValid extends Has<ByFields, HavingFields>,
+      ByEmpty extends T['by'] extends never[] ? True : False,
+      InputErrors extends ByEmpty extends True
+      ? `Error: "by" must not be empty.`
+      : HavingValid extends False
+      ? {
+          [P in HavingFields]: P extends ByFields
+            ? never
+            : P extends string
+            ? `Error: Field "${P}" used in "having" needs to be provided in "by".`
+            : [
+                Error,
+                'Field ',
+                P,
+                ` in "having" needs to be provided in "by"`,
+              ]
+        }[HavingFields]
+      : 'take' extends Keys<T>
+      ? 'orderBy' extends Keys<T>
+        ? ByValid extends True
+          ? {}
+          : {
+              [P in OrderFields]: P extends ByFields
+                ? never
+                : `Error: Field "${P}" in "orderBy" needs to be provided in "by"`
+            }[OrderFields]
+        : 'Error: If you provide "take", you also need to provide "orderBy"'
+      : 'skip' extends Keys<T>
+      ? 'orderBy' extends Keys<T>
+        ? ByValid extends True
+          ? {}
+          : {
+              [P in OrderFields]: P extends ByFields
+                ? never
+                : `Error: Field "${P}" in "orderBy" needs to be provided in "by"`
+            }[OrderFields]
+        : 'Error: If you provide "skip", you also need to provide "orderBy"'
+      : ByValid extends True
+      ? {}
+      : {
+          [P in OrderFields]: P extends ByFields
+            ? never
+            : `Error: Field "${P}" in "orderBy" needs to be provided in "by"`
+        }[OrderFields]
+    >(args: SubsetIntersection<T, UserPageVisitGroupByArgs, OrderByArg> & InputErrors): {} extends InputErrors ? GetUserPageVisitGroupByPayload<T> : Prisma.PrismaPromise<InputErrors>
+  /**
+   * Fields of the UserPageVisit model
+   */
+  readonly fields: UserPageVisitFieldRefs;
+  }
+
+  /**
+   * The delegate class that acts as a "Promise-like" for UserPageVisit.
+   * Why is this prefixed with `Prisma__`?
+   * Because we want to prevent naming conflicts as mentioned in
+   * https://github.com/prisma/prisma-client-js/issues/707
+   */
+  export interface Prisma__UserPageVisitClient<T, Null = never, ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs, GlobalOmitOptions = {}> extends Prisma.PrismaPromise<T> {
+    readonly [Symbol.toStringTag]: "PrismaPromise"
+    user<T extends UserDefaultArgs<ExtArgs> = {}>(args?: Subset<T, UserDefaultArgs<ExtArgs>>): Prisma__UserClient<$Result.GetResult<Prisma.$UserPayload<ExtArgs>, T, "findUniqueOrThrow", GlobalOmitOptions> | Null, Null, ExtArgs, GlobalOmitOptions>
+    /**
+     * Attaches callbacks for the resolution and/or rejection of the Promise.
+     * @param onfulfilled The callback to execute when the Promise is resolved.
+     * @param onrejected The callback to execute when the Promise is rejected.
+     * @returns A Promise for the completion of which ever callback is executed.
+     */
+    then<TResult1 = T, TResult2 = never>(onfulfilled?: ((value: T) => TResult1 | PromiseLike<TResult1>) | undefined | null, onrejected?: ((reason: any) => TResult2 | PromiseLike<TResult2>) | undefined | null): $Utils.JsPromise<TResult1 | TResult2>
+    /**
+     * Attaches a callback for only the rejection of the Promise.
+     * @param onrejected The callback to execute when the Promise is rejected.
+     * @returns A Promise for the completion of the callback.
+     */
+    catch<TResult = never>(onrejected?: ((reason: any) => TResult | PromiseLike<TResult>) | undefined | null): $Utils.JsPromise<T | TResult>
+    /**
+     * Attaches a callback that is invoked when the Promise is settled (fulfilled or rejected). The
+     * resolved value cannot be modified from the callback.
+     * @param onfinally The callback to execute when the Promise is settled (fulfilled or rejected).
+     * @returns A Promise for the completion of the callback.
+     */
+    finally(onfinally?: (() => void) | undefined | null): $Utils.JsPromise<T>
+  }
+
+
+
+
+  /**
+   * Fields of the UserPageVisit model
+   */
+  interface UserPageVisitFieldRefs {
+    readonly id: FieldRef<"UserPageVisit", 'String'>
+    readonly userId: FieldRef<"UserPageVisit", 'String'>
+    readonly path: FieldRef<"UserPageVisit", 'String'>
+    readonly title: FieldRef<"UserPageVisit", 'String'>
+    readonly visitedAt: FieldRef<"UserPageVisit", 'DateTime'>
+  }
+    
+
+  // Custom InputTypes
+  /**
+   * UserPageVisit findUnique
+   */
+  export type UserPageVisitFindUniqueArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    /**
+     * Select specific fields to fetch from the UserPageVisit
+     */
+    select?: UserPageVisitSelect<ExtArgs> | null
+    /**
+     * Omit specific fields from the UserPageVisit
+     */
+    omit?: UserPageVisitOmit<ExtArgs> | null
+    /**
+     * Choose, which related nodes to fetch as well
+     */
+    include?: UserPageVisitInclude<ExtArgs> | null
+    /**
+     * Filter, which UserPageVisit to fetch.
+     */
+    where: UserPageVisitWhereUniqueInput
+  }
+
+  /**
+   * UserPageVisit findUniqueOrThrow
+   */
+  export type UserPageVisitFindUniqueOrThrowArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    /**
+     * Select specific fields to fetch from the UserPageVisit
+     */
+    select?: UserPageVisitSelect<ExtArgs> | null
+    /**
+     * Omit specific fields from the UserPageVisit
+     */
+    omit?: UserPageVisitOmit<ExtArgs> | null
+    /**
+     * Choose, which related nodes to fetch as well
+     */
+    include?: UserPageVisitInclude<ExtArgs> | null
+    /**
+     * Filter, which UserPageVisit to fetch.
+     */
+    where: UserPageVisitWhereUniqueInput
+  }
+
+  /**
+   * UserPageVisit findFirst
+   */
+  export type UserPageVisitFindFirstArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    /**
+     * Select specific fields to fetch from the UserPageVisit
+     */
+    select?: UserPageVisitSelect<ExtArgs> | null
+    /**
+     * Omit specific fields from the UserPageVisit
+     */
+    omit?: UserPageVisitOmit<ExtArgs> | null
+    /**
+     * Choose, which related nodes to fetch as well
+     */
+    include?: UserPageVisitInclude<ExtArgs> | null
+    /**
+     * Filter, which UserPageVisit to fetch.
+     */
+    where?: UserPageVisitWhereInput
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/sorting Sorting Docs}
+     * 
+     * Determine the order of UserPageVisits to fetch.
+     */
+    orderBy?: UserPageVisitOrderByWithRelationInput | UserPageVisitOrderByWithRelationInput[]
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/pagination#cursor-based-pagination Cursor Docs}
+     * 
+     * Sets the position for searching for UserPageVisits.
+     */
+    cursor?: UserPageVisitWhereUniqueInput
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/pagination Pagination Docs}
+     * 
+     * Take `±n` UserPageVisits from the position of the cursor.
+     */
+    take?: number
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/pagination Pagination Docs}
+     * 
+     * Skip the first `n` UserPageVisits.
+     */
+    skip?: number
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/distinct Distinct Docs}
+     * 
+     * Filter by unique combinations of UserPageVisits.
+     */
+    distinct?: UserPageVisitScalarFieldEnum | UserPageVisitScalarFieldEnum[]
+  }
+
+  /**
+   * UserPageVisit findFirstOrThrow
+   */
+  export type UserPageVisitFindFirstOrThrowArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    /**
+     * Select specific fields to fetch from the UserPageVisit
+     */
+    select?: UserPageVisitSelect<ExtArgs> | null
+    /**
+     * Omit specific fields from the UserPageVisit
+     */
+    omit?: UserPageVisitOmit<ExtArgs> | null
+    /**
+     * Choose, which related nodes to fetch as well
+     */
+    include?: UserPageVisitInclude<ExtArgs> | null
+    /**
+     * Filter, which UserPageVisit to fetch.
+     */
+    where?: UserPageVisitWhereInput
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/sorting Sorting Docs}
+     * 
+     * Determine the order of UserPageVisits to fetch.
+     */
+    orderBy?: UserPageVisitOrderByWithRelationInput | UserPageVisitOrderByWithRelationInput[]
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/pagination#cursor-based-pagination Cursor Docs}
+     * 
+     * Sets the position for searching for UserPageVisits.
+     */
+    cursor?: UserPageVisitWhereUniqueInput
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/pagination Pagination Docs}
+     * 
+     * Take `±n` UserPageVisits from the position of the cursor.
+     */
+    take?: number
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/pagination Pagination Docs}
+     * 
+     * Skip the first `n` UserPageVisits.
+     */
+    skip?: number
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/distinct Distinct Docs}
+     * 
+     * Filter by unique combinations of UserPageVisits.
+     */
+    distinct?: UserPageVisitScalarFieldEnum | UserPageVisitScalarFieldEnum[]
+  }
+
+  /**
+   * UserPageVisit findMany
+   */
+  export type UserPageVisitFindManyArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    /**
+     * Select specific fields to fetch from the UserPageVisit
+     */
+    select?: UserPageVisitSelect<ExtArgs> | null
+    /**
+     * Omit specific fields from the UserPageVisit
+     */
+    omit?: UserPageVisitOmit<ExtArgs> | null
+    /**
+     * Choose, which related nodes to fetch as well
+     */
+    include?: UserPageVisitInclude<ExtArgs> | null
+    /**
+     * Filter, which UserPageVisits to fetch.
+     */
+    where?: UserPageVisitWhereInput
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/sorting Sorting Docs}
+     * 
+     * Determine the order of UserPageVisits to fetch.
+     */
+    orderBy?: UserPageVisitOrderByWithRelationInput | UserPageVisitOrderByWithRelationInput[]
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/pagination#cursor-based-pagination Cursor Docs}
+     * 
+     * Sets the position for listing UserPageVisits.
+     */
+    cursor?: UserPageVisitWhereUniqueInput
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/pagination Pagination Docs}
+     * 
+     * Take `±n` UserPageVisits from the position of the cursor.
+     */
+    take?: number
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/pagination Pagination Docs}
+     * 
+     * Skip the first `n` UserPageVisits.
+     */
+    skip?: number
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/distinct Distinct Docs}
+     * 
+     * Filter by unique combinations of UserPageVisits.
+     */
+    distinct?: UserPageVisitScalarFieldEnum | UserPageVisitScalarFieldEnum[]
+  }
+
+  /**
+   * UserPageVisit create
+   */
+  export type UserPageVisitCreateArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    /**
+     * Select specific fields to fetch from the UserPageVisit
+     */
+    select?: UserPageVisitSelect<ExtArgs> | null
+    /**
+     * Omit specific fields from the UserPageVisit
+     */
+    omit?: UserPageVisitOmit<ExtArgs> | null
+    /**
+     * Choose, which related nodes to fetch as well
+     */
+    include?: UserPageVisitInclude<ExtArgs> | null
+    /**
+     * The data needed to create a UserPageVisit.
+     */
+    data: XOR<UserPageVisitCreateInput, UserPageVisitUncheckedCreateInput>
+  }
+
+  /**
+   * UserPageVisit createMany
+   */
+  export type UserPageVisitCreateManyArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    /**
+     * The data used to create many UserPageVisits.
+     */
+    data: UserPageVisitCreateManyInput | UserPageVisitCreateManyInput[]
+  }
+
+  /**
+   * UserPageVisit createManyAndReturn
+   */
+  export type UserPageVisitCreateManyAndReturnArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    /**
+     * Select specific fields to fetch from the UserPageVisit
+     */
+    select?: UserPageVisitSelectCreateManyAndReturn<ExtArgs> | null
+    /**
+     * Omit specific fields from the UserPageVisit
+     */
+    omit?: UserPageVisitOmit<ExtArgs> | null
+    /**
+     * The data used to create many UserPageVisits.
+     */
+    data: UserPageVisitCreateManyInput | UserPageVisitCreateManyInput[]
+    /**
+     * Choose, which related nodes to fetch as well
+     */
+    include?: UserPageVisitIncludeCreateManyAndReturn<ExtArgs> | null
+  }
+
+  /**
+   * UserPageVisit update
+   */
+  export type UserPageVisitUpdateArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    /**
+     * Select specific fields to fetch from the UserPageVisit
+     */
+    select?: UserPageVisitSelect<ExtArgs> | null
+    /**
+     * Omit specific fields from the UserPageVisit
+     */
+    omit?: UserPageVisitOmit<ExtArgs> | null
+    /**
+     * Choose, which related nodes to fetch as well
+     */
+    include?: UserPageVisitInclude<ExtArgs> | null
+    /**
+     * The data needed to update a UserPageVisit.
+     */
+    data: XOR<UserPageVisitUpdateInput, UserPageVisitUncheckedUpdateInput>
+    /**
+     * Choose, which UserPageVisit to update.
+     */
+    where: UserPageVisitWhereUniqueInput
+  }
+
+  /**
+   * UserPageVisit updateMany
+   */
+  export type UserPageVisitUpdateManyArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    /**
+     * The data used to update UserPageVisits.
+     */
+    data: XOR<UserPageVisitUpdateManyMutationInput, UserPageVisitUncheckedUpdateManyInput>
+    /**
+     * Filter which UserPageVisits to update
+     */
+    where?: UserPageVisitWhereInput
+    /**
+     * Limit how many UserPageVisits to update.
+     */
+    limit?: number
+  }
+
+  /**
+   * UserPageVisit updateManyAndReturn
+   */
+  export type UserPageVisitUpdateManyAndReturnArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    /**
+     * Select specific fields to fetch from the UserPageVisit
+     */
+    select?: UserPageVisitSelectUpdateManyAndReturn<ExtArgs> | null
+    /**
+     * Omit specific fields from the UserPageVisit
+     */
+    omit?: UserPageVisitOmit<ExtArgs> | null
+    /**
+     * The data used to update UserPageVisits.
+     */
+    data: XOR<UserPageVisitUpdateManyMutationInput, UserPageVisitUncheckedUpdateManyInput>
+    /**
+     * Filter which UserPageVisits to update
+     */
+    where?: UserPageVisitWhereInput
+    /**
+     * Limit how many UserPageVisits to update.
+     */
+    limit?: number
+    /**
+     * Choose, which related nodes to fetch as well
+     */
+    include?: UserPageVisitIncludeUpdateManyAndReturn<ExtArgs> | null
+  }
+
+  /**
+   * UserPageVisit upsert
+   */
+  export type UserPageVisitUpsertArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    /**
+     * Select specific fields to fetch from the UserPageVisit
+     */
+    select?: UserPageVisitSelect<ExtArgs> | null
+    /**
+     * Omit specific fields from the UserPageVisit
+     */
+    omit?: UserPageVisitOmit<ExtArgs> | null
+    /**
+     * Choose, which related nodes to fetch as well
+     */
+    include?: UserPageVisitInclude<ExtArgs> | null
+    /**
+     * The filter to search for the UserPageVisit to update in case it exists.
+     */
+    where: UserPageVisitWhereUniqueInput
+    /**
+     * In case the UserPageVisit found by the `where` argument doesn't exist, create a new UserPageVisit with this data.
+     */
+    create: XOR<UserPageVisitCreateInput, UserPageVisitUncheckedCreateInput>
+    /**
+     * In case the UserPageVisit was found with the provided `where` argument, update it with this data.
+     */
+    update: XOR<UserPageVisitUpdateInput, UserPageVisitUncheckedUpdateInput>
+  }
+
+  /**
+   * UserPageVisit delete
+   */
+  export type UserPageVisitDeleteArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    /**
+     * Select specific fields to fetch from the UserPageVisit
+     */
+    select?: UserPageVisitSelect<ExtArgs> | null
+    /**
+     * Omit specific fields from the UserPageVisit
+     */
+    omit?: UserPageVisitOmit<ExtArgs> | null
+    /**
+     * Choose, which related nodes to fetch as well
+     */
+    include?: UserPageVisitInclude<ExtArgs> | null
+    /**
+     * Filter which UserPageVisit to delete.
+     */
+    where: UserPageVisitWhereUniqueInput
+  }
+
+  /**
+   * UserPageVisit deleteMany
+   */
+  export type UserPageVisitDeleteManyArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    /**
+     * Filter which UserPageVisits to delete
+     */
+    where?: UserPageVisitWhereInput
+    /**
+     * Limit how many UserPageVisits to delete.
+     */
+    limit?: number
+  }
+
+  /**
+   * UserPageVisit without action
+   */
+  export type UserPageVisitDefaultArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    /**
+     * Select specific fields to fetch from the UserPageVisit
+     */
+    select?: UserPageVisitSelect<ExtArgs> | null
+    /**
+     * Omit specific fields from the UserPageVisit
+     */
+    omit?: UserPageVisitOmit<ExtArgs> | null
+    /**
+     * Choose, which related nodes to fetch as well
+     */
+    include?: UserPageVisitInclude<ExtArgs> | null
+  }
+
+
+  /**
    * Enums
    */
 
@@ -22300,6 +23489,17 @@ export namespace Prisma {
   export type PointLogScalarFieldEnum = (typeof PointLogScalarFieldEnum)[keyof typeof PointLogScalarFieldEnum]
 
 
+  export const UserPageVisitScalarFieldEnum: {
+    id: 'id',
+    userId: 'userId',
+    path: 'path',
+    title: 'title',
+    visitedAt: 'visitedAt'
+  };
+
+  export type UserPageVisitScalarFieldEnum = (typeof UserPageVisitScalarFieldEnum)[keyof typeof UserPageVisitScalarFieldEnum]
+
+
   export const SortOrder: {
     asc: 'asc',
     desc: 'desc'
@@ -22388,6 +23588,7 @@ export namespace Prisma {
     basicWordInfos?: BasicWordInfoListRelationFilter
     correctionSections?: UserCorrectionSectionListRelationFilter
     pointLogs?: PointLogListRelationFilter
+    pageVisits?: UserPageVisitListRelationFilter
   }
 
   export type UserOrderByWithRelationInput = {
@@ -22416,6 +23617,7 @@ export namespace Prisma {
     basicWordInfos?: BasicWordInfoOrderByRelationAggregateInput
     correctionSections?: UserCorrectionSectionOrderByRelationAggregateInput
     pointLogs?: PointLogOrderByRelationAggregateInput
+    pageVisits?: UserPageVisitOrderByRelationAggregateInput
   }
 
   export type UserWhereUniqueInput = Prisma.AtLeast<{
@@ -22447,6 +23649,7 @@ export namespace Prisma {
     basicWordInfos?: BasicWordInfoListRelationFilter
     correctionSections?: UserCorrectionSectionListRelationFilter
     pointLogs?: PointLogListRelationFilter
+    pageVisits?: UserPageVisitListRelationFilter
   }, "id" | "email">
 
   export type UserOrderByWithAggregationInput = {
@@ -23649,6 +24852,61 @@ export namespace Prisma {
     createdAt?: DateTimeWithAggregatesFilter<"PointLog"> | Date | string
   }
 
+  export type UserPageVisitWhereInput = {
+    AND?: UserPageVisitWhereInput | UserPageVisitWhereInput[]
+    OR?: UserPageVisitWhereInput[]
+    NOT?: UserPageVisitWhereInput | UserPageVisitWhereInput[]
+    id?: StringFilter<"UserPageVisit"> | string
+    userId?: StringFilter<"UserPageVisit"> | string
+    path?: StringFilter<"UserPageVisit"> | string
+    title?: StringFilter<"UserPageVisit"> | string
+    visitedAt?: DateTimeFilter<"UserPageVisit"> | Date | string
+    user?: XOR<UserScalarRelationFilter, UserWhereInput>
+  }
+
+  export type UserPageVisitOrderByWithRelationInput = {
+    id?: SortOrder
+    userId?: SortOrder
+    path?: SortOrder
+    title?: SortOrder
+    visitedAt?: SortOrder
+    user?: UserOrderByWithRelationInput
+  }
+
+  export type UserPageVisitWhereUniqueInput = Prisma.AtLeast<{
+    id?: string
+    AND?: UserPageVisitWhereInput | UserPageVisitWhereInput[]
+    OR?: UserPageVisitWhereInput[]
+    NOT?: UserPageVisitWhereInput | UserPageVisitWhereInput[]
+    userId?: StringFilter<"UserPageVisit"> | string
+    path?: StringFilter<"UserPageVisit"> | string
+    title?: StringFilter<"UserPageVisit"> | string
+    visitedAt?: DateTimeFilter<"UserPageVisit"> | Date | string
+    user?: XOR<UserScalarRelationFilter, UserWhereInput>
+  }, "id">
+
+  export type UserPageVisitOrderByWithAggregationInput = {
+    id?: SortOrder
+    userId?: SortOrder
+    path?: SortOrder
+    title?: SortOrder
+    visitedAt?: SortOrder
+    _count?: UserPageVisitCountOrderByAggregateInput
+    _max?: UserPageVisitMaxOrderByAggregateInput
+    _min?: UserPageVisitMinOrderByAggregateInput
+  }
+
+  export type UserPageVisitScalarWhereWithAggregatesInput = {
+    AND?: UserPageVisitScalarWhereWithAggregatesInput | UserPageVisitScalarWhereWithAggregatesInput[]
+    OR?: UserPageVisitScalarWhereWithAggregatesInput[]
+    NOT?: UserPageVisitScalarWhereWithAggregatesInput | UserPageVisitScalarWhereWithAggregatesInput[]
+    id?: StringWithAggregatesFilter<"UserPageVisit"> | string
+    userId?: StringWithAggregatesFilter<"UserPageVisit"> | string
+    path?: StringWithAggregatesFilter<"UserPageVisit"> | string
+    title?: StringWithAggregatesFilter<"UserPageVisit"> | string
+    visitedAt?: DateTimeWithAggregatesFilter<"UserPageVisit"> | Date | string
+  }
+
   export type UserCreateInput = {
     id?: string
     firstName: string
@@ -23675,6 +24933,7 @@ export namespace Prisma {
     basicWordInfos?: BasicWordInfoCreateNestedManyWithoutUserInput
     correctionSections?: UserCorrectionSectionCreateNestedManyWithoutUserInput
     pointLogs?: PointLogCreateNestedManyWithoutUserInput
+    pageVisits?: UserPageVisitCreateNestedManyWithoutUserInput
   }
 
   export type UserUncheckedCreateInput = {
@@ -23703,6 +24962,7 @@ export namespace Prisma {
     basicWordInfos?: BasicWordInfoUncheckedCreateNestedManyWithoutUserInput
     correctionSections?: UserCorrectionSectionUncheckedCreateNestedManyWithoutUserInput
     pointLogs?: PointLogUncheckedCreateNestedManyWithoutUserInput
+    pageVisits?: UserPageVisitUncheckedCreateNestedManyWithoutUserInput
   }
 
   export type UserUpdateInput = {
@@ -23731,6 +24991,7 @@ export namespace Prisma {
     basicWordInfos?: BasicWordInfoUpdateManyWithoutUserNestedInput
     correctionSections?: UserCorrectionSectionUpdateManyWithoutUserNestedInput
     pointLogs?: PointLogUpdateManyWithoutUserNestedInput
+    pageVisits?: UserPageVisitUpdateManyWithoutUserNestedInput
   }
 
   export type UserUncheckedUpdateInput = {
@@ -23759,6 +25020,7 @@ export namespace Prisma {
     basicWordInfos?: BasicWordInfoUncheckedUpdateManyWithoutUserNestedInput
     correctionSections?: UserCorrectionSectionUncheckedUpdateManyWithoutUserNestedInput
     pointLogs?: PointLogUncheckedUpdateManyWithoutUserNestedInput
+    pageVisits?: UserPageVisitUncheckedUpdateManyWithoutUserNestedInput
   }
 
   export type UserCreateManyInput = {
@@ -25052,6 +26314,61 @@ export namespace Prisma {
     createdAt?: DateTimeFieldUpdateOperationsInput | Date | string
   }
 
+  export type UserPageVisitCreateInput = {
+    id?: string
+    path: string
+    title: string
+    visitedAt?: Date | string
+    user: UserCreateNestedOneWithoutPageVisitsInput
+  }
+
+  export type UserPageVisitUncheckedCreateInput = {
+    id?: string
+    userId: string
+    path: string
+    title: string
+    visitedAt?: Date | string
+  }
+
+  export type UserPageVisitUpdateInput = {
+    id?: StringFieldUpdateOperationsInput | string
+    path?: StringFieldUpdateOperationsInput | string
+    title?: StringFieldUpdateOperationsInput | string
+    visitedAt?: DateTimeFieldUpdateOperationsInput | Date | string
+    user?: UserUpdateOneRequiredWithoutPageVisitsNestedInput
+  }
+
+  export type UserPageVisitUncheckedUpdateInput = {
+    id?: StringFieldUpdateOperationsInput | string
+    userId?: StringFieldUpdateOperationsInput | string
+    path?: StringFieldUpdateOperationsInput | string
+    title?: StringFieldUpdateOperationsInput | string
+    visitedAt?: DateTimeFieldUpdateOperationsInput | Date | string
+  }
+
+  export type UserPageVisitCreateManyInput = {
+    id?: string
+    userId: string
+    path: string
+    title: string
+    visitedAt?: Date | string
+  }
+
+  export type UserPageVisitUpdateManyMutationInput = {
+    id?: StringFieldUpdateOperationsInput | string
+    path?: StringFieldUpdateOperationsInput | string
+    title?: StringFieldUpdateOperationsInput | string
+    visitedAt?: DateTimeFieldUpdateOperationsInput | Date | string
+  }
+
+  export type UserPageVisitUncheckedUpdateManyInput = {
+    id?: StringFieldUpdateOperationsInput | string
+    userId?: StringFieldUpdateOperationsInput | string
+    path?: StringFieldUpdateOperationsInput | string
+    title?: StringFieldUpdateOperationsInput | string
+    visitedAt?: DateTimeFieldUpdateOperationsInput | Date | string
+  }
+
   export type StringFilter<$PrismaModel = never> = {
     equals?: string | StringFieldRefInput<$PrismaModel>
     in?: string[]
@@ -25144,6 +26461,12 @@ export namespace Prisma {
     none?: PointLogWhereInput
   }
 
+  export type UserPageVisitListRelationFilter = {
+    every?: UserPageVisitWhereInput
+    some?: UserPageVisitWhereInput
+    none?: UserPageVisitWhereInput
+  }
+
   export type SortOrderInput = {
     sort: SortOrder
     nulls?: NullsOrder
@@ -25178,6 +26501,10 @@ export namespace Prisma {
   }
 
   export type PointLogOrderByRelationAggregateInput = {
+    _count?: SortOrder
+  }
+
+  export type UserPageVisitOrderByRelationAggregateInput = {
     _count?: SortOrder
   }
 
@@ -26109,6 +27436,30 @@ export namespace Prisma {
     points?: SortOrder
   }
 
+  export type UserPageVisitCountOrderByAggregateInput = {
+    id?: SortOrder
+    userId?: SortOrder
+    path?: SortOrder
+    title?: SortOrder
+    visitedAt?: SortOrder
+  }
+
+  export type UserPageVisitMaxOrderByAggregateInput = {
+    id?: SortOrder
+    userId?: SortOrder
+    path?: SortOrder
+    title?: SortOrder
+    visitedAt?: SortOrder
+  }
+
+  export type UserPageVisitMinOrderByAggregateInput = {
+    id?: SortOrder
+    userId?: SortOrder
+    path?: SortOrder
+    title?: SortOrder
+    visitedAt?: SortOrder
+  }
+
   export type FlashcardCreateNestedManyWithoutOwnerInput = {
     create?: XOR<FlashcardCreateWithoutOwnerInput, FlashcardUncheckedCreateWithoutOwnerInput> | FlashcardCreateWithoutOwnerInput[] | FlashcardUncheckedCreateWithoutOwnerInput[]
     connectOrCreate?: FlashcardCreateOrConnectWithoutOwnerInput | FlashcardCreateOrConnectWithoutOwnerInput[]
@@ -26165,6 +27516,13 @@ export namespace Prisma {
     connect?: PointLogWhereUniqueInput | PointLogWhereUniqueInput[]
   }
 
+  export type UserPageVisitCreateNestedManyWithoutUserInput = {
+    create?: XOR<UserPageVisitCreateWithoutUserInput, UserPageVisitUncheckedCreateWithoutUserInput> | UserPageVisitCreateWithoutUserInput[] | UserPageVisitUncheckedCreateWithoutUserInput[]
+    connectOrCreate?: UserPageVisitCreateOrConnectWithoutUserInput | UserPageVisitCreateOrConnectWithoutUserInput[]
+    createMany?: UserPageVisitCreateManyUserInputEnvelope
+    connect?: UserPageVisitWhereUniqueInput | UserPageVisitWhereUniqueInput[]
+  }
+
   export type FlashcardUncheckedCreateNestedManyWithoutOwnerInput = {
     create?: XOR<FlashcardCreateWithoutOwnerInput, FlashcardUncheckedCreateWithoutOwnerInput> | FlashcardCreateWithoutOwnerInput[] | FlashcardUncheckedCreateWithoutOwnerInput[]
     connectOrCreate?: FlashcardCreateOrConnectWithoutOwnerInput | FlashcardCreateOrConnectWithoutOwnerInput[]
@@ -26219,6 +27577,13 @@ export namespace Prisma {
     connectOrCreate?: PointLogCreateOrConnectWithoutUserInput | PointLogCreateOrConnectWithoutUserInput[]
     createMany?: PointLogCreateManyUserInputEnvelope
     connect?: PointLogWhereUniqueInput | PointLogWhereUniqueInput[]
+  }
+
+  export type UserPageVisitUncheckedCreateNestedManyWithoutUserInput = {
+    create?: XOR<UserPageVisitCreateWithoutUserInput, UserPageVisitUncheckedCreateWithoutUserInput> | UserPageVisitCreateWithoutUserInput[] | UserPageVisitUncheckedCreateWithoutUserInput[]
+    connectOrCreate?: UserPageVisitCreateOrConnectWithoutUserInput | UserPageVisitCreateOrConnectWithoutUserInput[]
+    createMany?: UserPageVisitCreateManyUserInputEnvelope
+    connect?: UserPageVisitWhereUniqueInput | UserPageVisitWhereUniqueInput[]
   }
 
   export type StringFieldUpdateOperationsInput = {
@@ -26353,6 +27718,20 @@ export namespace Prisma {
     deleteMany?: PointLogScalarWhereInput | PointLogScalarWhereInput[]
   }
 
+  export type UserPageVisitUpdateManyWithoutUserNestedInput = {
+    create?: XOR<UserPageVisitCreateWithoutUserInput, UserPageVisitUncheckedCreateWithoutUserInput> | UserPageVisitCreateWithoutUserInput[] | UserPageVisitUncheckedCreateWithoutUserInput[]
+    connectOrCreate?: UserPageVisitCreateOrConnectWithoutUserInput | UserPageVisitCreateOrConnectWithoutUserInput[]
+    upsert?: UserPageVisitUpsertWithWhereUniqueWithoutUserInput | UserPageVisitUpsertWithWhereUniqueWithoutUserInput[]
+    createMany?: UserPageVisitCreateManyUserInputEnvelope
+    set?: UserPageVisitWhereUniqueInput | UserPageVisitWhereUniqueInput[]
+    disconnect?: UserPageVisitWhereUniqueInput | UserPageVisitWhereUniqueInput[]
+    delete?: UserPageVisitWhereUniqueInput | UserPageVisitWhereUniqueInput[]
+    connect?: UserPageVisitWhereUniqueInput | UserPageVisitWhereUniqueInput[]
+    update?: UserPageVisitUpdateWithWhereUniqueWithoutUserInput | UserPageVisitUpdateWithWhereUniqueWithoutUserInput[]
+    updateMany?: UserPageVisitUpdateManyWithWhereWithoutUserInput | UserPageVisitUpdateManyWithWhereWithoutUserInput[]
+    deleteMany?: UserPageVisitScalarWhereInput | UserPageVisitScalarWhereInput[]
+  }
+
   export type FlashcardUncheckedUpdateManyWithoutOwnerNestedInput = {
     create?: XOR<FlashcardCreateWithoutOwnerInput, FlashcardUncheckedCreateWithoutOwnerInput> | FlashcardCreateWithoutOwnerInput[] | FlashcardUncheckedCreateWithoutOwnerInput[]
     connectOrCreate?: FlashcardCreateOrConnectWithoutOwnerInput | FlashcardCreateOrConnectWithoutOwnerInput[]
@@ -26463,6 +27842,20 @@ export namespace Prisma {
     update?: PointLogUpdateWithWhereUniqueWithoutUserInput | PointLogUpdateWithWhereUniqueWithoutUserInput[]
     updateMany?: PointLogUpdateManyWithWhereWithoutUserInput | PointLogUpdateManyWithWhereWithoutUserInput[]
     deleteMany?: PointLogScalarWhereInput | PointLogScalarWhereInput[]
+  }
+
+  export type UserPageVisitUncheckedUpdateManyWithoutUserNestedInput = {
+    create?: XOR<UserPageVisitCreateWithoutUserInput, UserPageVisitUncheckedCreateWithoutUserInput> | UserPageVisitCreateWithoutUserInput[] | UserPageVisitUncheckedCreateWithoutUserInput[]
+    connectOrCreate?: UserPageVisitCreateOrConnectWithoutUserInput | UserPageVisitCreateOrConnectWithoutUserInput[]
+    upsert?: UserPageVisitUpsertWithWhereUniqueWithoutUserInput | UserPageVisitUpsertWithWhereUniqueWithoutUserInput[]
+    createMany?: UserPageVisitCreateManyUserInputEnvelope
+    set?: UserPageVisitWhereUniqueInput | UserPageVisitWhereUniqueInput[]
+    disconnect?: UserPageVisitWhereUniqueInput | UserPageVisitWhereUniqueInput[]
+    delete?: UserPageVisitWhereUniqueInput | UserPageVisitWhereUniqueInput[]
+    connect?: UserPageVisitWhereUniqueInput | UserPageVisitWhereUniqueInput[]
+    update?: UserPageVisitUpdateWithWhereUniqueWithoutUserInput | UserPageVisitUpdateWithWhereUniqueWithoutUserInput[]
+    updateMany?: UserPageVisitUpdateManyWithWhereWithoutUserInput | UserPageVisitUpdateManyWithWhereWithoutUserInput[]
+    deleteMany?: UserPageVisitScalarWhereInput | UserPageVisitScalarWhereInput[]
   }
 
   export type FloatFieldUpdateOperationsInput = {
@@ -27001,6 +28394,20 @@ export namespace Prisma {
     update?: XOR<XOR<UserUpdateToOneWithWhereWithoutPointLogsInput, UserUpdateWithoutPointLogsInput>, UserUncheckedUpdateWithoutPointLogsInput>
   }
 
+  export type UserCreateNestedOneWithoutPageVisitsInput = {
+    create?: XOR<UserCreateWithoutPageVisitsInput, UserUncheckedCreateWithoutPageVisitsInput>
+    connectOrCreate?: UserCreateOrConnectWithoutPageVisitsInput
+    connect?: UserWhereUniqueInput
+  }
+
+  export type UserUpdateOneRequiredWithoutPageVisitsNestedInput = {
+    create?: XOR<UserCreateWithoutPageVisitsInput, UserUncheckedCreateWithoutPageVisitsInput>
+    connectOrCreate?: UserCreateOrConnectWithoutPageVisitsInput
+    upsert?: UserUpsertWithoutPageVisitsInput
+    connect?: UserWhereUniqueInput
+    update?: XOR<XOR<UserUpdateToOneWithWhereWithoutPageVisitsInput, UserUpdateWithoutPageVisitsInput>, UserUncheckedUpdateWithoutPageVisitsInput>
+  }
+
   export type NestedStringFilter<$PrismaModel = never> = {
     equals?: string | StringFieldRefInput<$PrismaModel>
     in?: string[]
@@ -27478,6 +28885,29 @@ export namespace Prisma {
     data: PointLogCreateManyUserInput | PointLogCreateManyUserInput[]
   }
 
+  export type UserPageVisitCreateWithoutUserInput = {
+    id?: string
+    path: string
+    title: string
+    visitedAt?: Date | string
+  }
+
+  export type UserPageVisitUncheckedCreateWithoutUserInput = {
+    id?: string
+    path: string
+    title: string
+    visitedAt?: Date | string
+  }
+
+  export type UserPageVisitCreateOrConnectWithoutUserInput = {
+    where: UserPageVisitWhereUniqueInput
+    create: XOR<UserPageVisitCreateWithoutUserInput, UserPageVisitUncheckedCreateWithoutUserInput>
+  }
+
+  export type UserPageVisitCreateManyUserInputEnvelope = {
+    data: UserPageVisitCreateManyUserInput | UserPageVisitCreateManyUserInput[]
+  }
+
   export type FlashcardUpsertWithWhereUniqueWithoutOwnerInput = {
     where: FlashcardWhereUniqueInput
     update: XOR<FlashcardUpdateWithoutOwnerInput, FlashcardUncheckedUpdateWithoutOwnerInput>
@@ -27727,6 +29157,33 @@ export namespace Prisma {
     language?: StringNullableFilter<"PointLog"> | string | null
     actionTaken?: StringNullableFilter<"PointLog"> | string | null
     createdAt?: DateTimeFilter<"PointLog"> | Date | string
+  }
+
+  export type UserPageVisitUpsertWithWhereUniqueWithoutUserInput = {
+    where: UserPageVisitWhereUniqueInput
+    update: XOR<UserPageVisitUpdateWithoutUserInput, UserPageVisitUncheckedUpdateWithoutUserInput>
+    create: XOR<UserPageVisitCreateWithoutUserInput, UserPageVisitUncheckedCreateWithoutUserInput>
+  }
+
+  export type UserPageVisitUpdateWithWhereUniqueWithoutUserInput = {
+    where: UserPageVisitWhereUniqueInput
+    data: XOR<UserPageVisitUpdateWithoutUserInput, UserPageVisitUncheckedUpdateWithoutUserInput>
+  }
+
+  export type UserPageVisitUpdateManyWithWhereWithoutUserInput = {
+    where: UserPageVisitScalarWhereInput
+    data: XOR<UserPageVisitUpdateManyMutationInput, UserPageVisitUncheckedUpdateManyWithoutUserInput>
+  }
+
+  export type UserPageVisitScalarWhereInput = {
+    AND?: UserPageVisitScalarWhereInput | UserPageVisitScalarWhereInput[]
+    OR?: UserPageVisitScalarWhereInput[]
+    NOT?: UserPageVisitScalarWhereInput | UserPageVisitScalarWhereInput[]
+    id?: StringFilter<"UserPageVisit"> | string
+    userId?: StringFilter<"UserPageVisit"> | string
+    path?: StringFilter<"UserPageVisit"> | string
+    title?: StringFilter<"UserPageVisit"> | string
+    visitedAt?: DateTimeFilter<"UserPageVisit"> | Date | string
   }
 
   export type VersionItemCreateWithoutVersionInput = {
@@ -28008,6 +29465,7 @@ export namespace Prisma {
     basicWordInfos?: BasicWordInfoCreateNestedManyWithoutUserInput
     correctionSections?: UserCorrectionSectionCreateNestedManyWithoutUserInput
     pointLogs?: PointLogCreateNestedManyWithoutUserInput
+    pageVisits?: UserPageVisitCreateNestedManyWithoutUserInput
   }
 
   export type UserUncheckedCreateWithoutVersionItemsInput = {
@@ -28035,6 +29493,7 @@ export namespace Prisma {
     basicWordInfos?: BasicWordInfoUncheckedCreateNestedManyWithoutUserInput
     correctionSections?: UserCorrectionSectionUncheckedCreateNestedManyWithoutUserInput
     pointLogs?: PointLogUncheckedCreateNestedManyWithoutUserInput
+    pageVisits?: UserPageVisitUncheckedCreateNestedManyWithoutUserInput
   }
 
   export type UserCreateOrConnectWithoutVersionItemsInput = {
@@ -28140,6 +29599,7 @@ export namespace Prisma {
     basicWordInfos?: BasicWordInfoUpdateManyWithoutUserNestedInput
     correctionSections?: UserCorrectionSectionUpdateManyWithoutUserNestedInput
     pointLogs?: PointLogUpdateManyWithoutUserNestedInput
+    pageVisits?: UserPageVisitUpdateManyWithoutUserNestedInput
   }
 
   export type UserUncheckedUpdateWithoutVersionItemsInput = {
@@ -28167,6 +29627,7 @@ export namespace Prisma {
     basicWordInfos?: BasicWordInfoUncheckedUpdateManyWithoutUserNestedInput
     correctionSections?: UserCorrectionSectionUncheckedUpdateManyWithoutUserNestedInput
     pointLogs?: PointLogUncheckedUpdateManyWithoutUserNestedInput
+    pageVisits?: UserPageVisitUncheckedUpdateManyWithoutUserNestedInput
   }
 
   export type UserCreateWithoutFlashcardsInput = {
@@ -28194,6 +29655,7 @@ export namespace Prisma {
     basicWordInfos?: BasicWordInfoCreateNestedManyWithoutUserInput
     correctionSections?: UserCorrectionSectionCreateNestedManyWithoutUserInput
     pointLogs?: PointLogCreateNestedManyWithoutUserInput
+    pageVisits?: UserPageVisitCreateNestedManyWithoutUserInput
   }
 
   export type UserUncheckedCreateWithoutFlashcardsInput = {
@@ -28221,6 +29683,7 @@ export namespace Prisma {
     basicWordInfos?: BasicWordInfoUncheckedCreateNestedManyWithoutUserInput
     correctionSections?: UserCorrectionSectionUncheckedCreateNestedManyWithoutUserInput
     pointLogs?: PointLogUncheckedCreateNestedManyWithoutUserInput
+    pageVisits?: UserPageVisitUncheckedCreateNestedManyWithoutUserInput
   }
 
   export type UserCreateOrConnectWithoutFlashcardsInput = {
@@ -28406,6 +29869,7 @@ export namespace Prisma {
     basicWordInfos?: BasicWordInfoUpdateManyWithoutUserNestedInput
     correctionSections?: UserCorrectionSectionUpdateManyWithoutUserNestedInput
     pointLogs?: PointLogUpdateManyWithoutUserNestedInput
+    pageVisits?: UserPageVisitUpdateManyWithoutUserNestedInput
   }
 
   export type UserUncheckedUpdateWithoutFlashcardsInput = {
@@ -28433,6 +29897,7 @@ export namespace Prisma {
     basicWordInfos?: BasicWordInfoUncheckedUpdateManyWithoutUserNestedInput
     correctionSections?: UserCorrectionSectionUncheckedUpdateManyWithoutUserNestedInput
     pointLogs?: PointLogUncheckedUpdateManyWithoutUserNestedInput
+    pageVisits?: UserPageVisitUncheckedUpdateManyWithoutUserNestedInput
   }
 
   export type FlashcardUpsertWithoutCopiesInput = {
@@ -28570,6 +30035,7 @@ export namespace Prisma {
     basicWordInfos?: BasicWordInfoCreateNestedManyWithoutUserInput
     correctionSections?: UserCorrectionSectionCreateNestedManyWithoutUserInput
     pointLogs?: PointLogCreateNestedManyWithoutUserInput
+    pageVisits?: UserPageVisitCreateNestedManyWithoutUserInput
   }
 
   export type UserUncheckedCreateWithoutActivitiesInput = {
@@ -28597,6 +30063,7 @@ export namespace Prisma {
     basicWordInfos?: BasicWordInfoUncheckedCreateNestedManyWithoutUserInput
     correctionSections?: UserCorrectionSectionUncheckedCreateNestedManyWithoutUserInput
     pointLogs?: PointLogUncheckedCreateNestedManyWithoutUserInput
+    pageVisits?: UserPageVisitUncheckedCreateNestedManyWithoutUserInput
   }
 
   export type UserCreateOrConnectWithoutActivitiesInput = {
@@ -28687,6 +30154,7 @@ export namespace Prisma {
     basicWordInfos?: BasicWordInfoUpdateManyWithoutUserNestedInput
     correctionSections?: UserCorrectionSectionUpdateManyWithoutUserNestedInput
     pointLogs?: PointLogUpdateManyWithoutUserNestedInput
+    pageVisits?: UserPageVisitUpdateManyWithoutUserNestedInput
   }
 
   export type UserUncheckedUpdateWithoutActivitiesInput = {
@@ -28714,6 +30182,7 @@ export namespace Prisma {
     basicWordInfos?: BasicWordInfoUncheckedUpdateManyWithoutUserNestedInput
     correctionSections?: UserCorrectionSectionUncheckedUpdateManyWithoutUserNestedInput
     pointLogs?: PointLogUncheckedUpdateManyWithoutUserNestedInput
+    pageVisits?: UserPageVisitUncheckedUpdateManyWithoutUserNestedInput
   }
 
   export type FlashcardUpsertWithoutActivitiesInput = {
@@ -28969,6 +30438,7 @@ export namespace Prisma {
     basicWordInfos?: BasicWordInfoCreateNestedManyWithoutUserInput
     correctionSections?: UserCorrectionSectionCreateNestedManyWithoutUserInput
     pointLogs?: PointLogCreateNestedManyWithoutUserInput
+    pageVisits?: UserPageVisitCreateNestedManyWithoutUserInput
   }
 
   export type UserUncheckedCreateWithoutMobileImportsInput = {
@@ -28996,6 +30466,7 @@ export namespace Prisma {
     basicWordInfos?: BasicWordInfoUncheckedCreateNestedManyWithoutUserInput
     correctionSections?: UserCorrectionSectionUncheckedCreateNestedManyWithoutUserInput
     pointLogs?: PointLogUncheckedCreateNestedManyWithoutUserInput
+    pageVisits?: UserPageVisitUncheckedCreateNestedManyWithoutUserInput
   }
 
   export type UserCreateOrConnectWithoutMobileImportsInput = {
@@ -29039,6 +30510,7 @@ export namespace Prisma {
     basicWordInfos?: BasicWordInfoUpdateManyWithoutUserNestedInput
     correctionSections?: UserCorrectionSectionUpdateManyWithoutUserNestedInput
     pointLogs?: PointLogUpdateManyWithoutUserNestedInput
+    pageVisits?: UserPageVisitUpdateManyWithoutUserNestedInput
   }
 
   export type UserUncheckedUpdateWithoutMobileImportsInput = {
@@ -29066,6 +30538,7 @@ export namespace Prisma {
     basicWordInfos?: BasicWordInfoUncheckedUpdateManyWithoutUserNestedInput
     correctionSections?: UserCorrectionSectionUncheckedUpdateManyWithoutUserNestedInput
     pointLogs?: PointLogUncheckedUpdateManyWithoutUserNestedInput
+    pageVisits?: UserPageVisitUncheckedUpdateManyWithoutUserNestedInput
   }
 
   export type UserCreateWithoutBasicWordInfosInput = {
@@ -29093,6 +30566,7 @@ export namespace Prisma {
     mobileImports?: MobileImportCreateNestedManyWithoutUserInput
     correctionSections?: UserCorrectionSectionCreateNestedManyWithoutUserInput
     pointLogs?: PointLogCreateNestedManyWithoutUserInput
+    pageVisits?: UserPageVisitCreateNestedManyWithoutUserInput
   }
 
   export type UserUncheckedCreateWithoutBasicWordInfosInput = {
@@ -29120,6 +30594,7 @@ export namespace Prisma {
     mobileImports?: MobileImportUncheckedCreateNestedManyWithoutUserInput
     correctionSections?: UserCorrectionSectionUncheckedCreateNestedManyWithoutUserInput
     pointLogs?: PointLogUncheckedCreateNestedManyWithoutUserInput
+    pageVisits?: UserPageVisitUncheckedCreateNestedManyWithoutUserInput
   }
 
   export type UserCreateOrConnectWithoutBasicWordInfosInput = {
@@ -29163,6 +30638,7 @@ export namespace Prisma {
     mobileImports?: MobileImportUpdateManyWithoutUserNestedInput
     correctionSections?: UserCorrectionSectionUpdateManyWithoutUserNestedInput
     pointLogs?: PointLogUpdateManyWithoutUserNestedInput
+    pageVisits?: UserPageVisitUpdateManyWithoutUserNestedInput
   }
 
   export type UserUncheckedUpdateWithoutBasicWordInfosInput = {
@@ -29190,6 +30666,7 @@ export namespace Prisma {
     mobileImports?: MobileImportUncheckedUpdateManyWithoutUserNestedInput
     correctionSections?: UserCorrectionSectionUncheckedUpdateManyWithoutUserNestedInput
     pointLogs?: PointLogUncheckedUpdateManyWithoutUserNestedInput
+    pageVisits?: UserPageVisitUncheckedUpdateManyWithoutUserNestedInput
   }
 
   export type UserCreateWithoutCorrectionSectionsInput = {
@@ -29217,6 +30694,7 @@ export namespace Prisma {
     mobileImports?: MobileImportCreateNestedManyWithoutUserInput
     basicWordInfos?: BasicWordInfoCreateNestedManyWithoutUserInput
     pointLogs?: PointLogCreateNestedManyWithoutUserInput
+    pageVisits?: UserPageVisitCreateNestedManyWithoutUserInput
   }
 
   export type UserUncheckedCreateWithoutCorrectionSectionsInput = {
@@ -29244,6 +30722,7 @@ export namespace Prisma {
     mobileImports?: MobileImportUncheckedCreateNestedManyWithoutUserInput
     basicWordInfos?: BasicWordInfoUncheckedCreateNestedManyWithoutUserInput
     pointLogs?: PointLogUncheckedCreateNestedManyWithoutUserInput
+    pageVisits?: UserPageVisitUncheckedCreateNestedManyWithoutUserInput
   }
 
   export type UserCreateOrConnectWithoutCorrectionSectionsInput = {
@@ -29287,6 +30766,7 @@ export namespace Prisma {
     mobileImports?: MobileImportUpdateManyWithoutUserNestedInput
     basicWordInfos?: BasicWordInfoUpdateManyWithoutUserNestedInput
     pointLogs?: PointLogUpdateManyWithoutUserNestedInput
+    pageVisits?: UserPageVisitUpdateManyWithoutUserNestedInput
   }
 
   export type UserUncheckedUpdateWithoutCorrectionSectionsInput = {
@@ -29314,6 +30794,7 @@ export namespace Prisma {
     mobileImports?: MobileImportUncheckedUpdateManyWithoutUserNestedInput
     basicWordInfos?: BasicWordInfoUncheckedUpdateManyWithoutUserNestedInput
     pointLogs?: PointLogUncheckedUpdateManyWithoutUserNestedInput
+    pageVisits?: UserPageVisitUncheckedUpdateManyWithoutUserNestedInput
   }
 
   export type UserCreateWithoutFlashcardBatchesInput = {
@@ -29341,6 +30822,7 @@ export namespace Prisma {
     basicWordInfos?: BasicWordInfoCreateNestedManyWithoutUserInput
     correctionSections?: UserCorrectionSectionCreateNestedManyWithoutUserInput
     pointLogs?: PointLogCreateNestedManyWithoutUserInput
+    pageVisits?: UserPageVisitCreateNestedManyWithoutUserInput
   }
 
   export type UserUncheckedCreateWithoutFlashcardBatchesInput = {
@@ -29368,6 +30850,7 @@ export namespace Prisma {
     basicWordInfos?: BasicWordInfoUncheckedCreateNestedManyWithoutUserInput
     correctionSections?: UserCorrectionSectionUncheckedCreateNestedManyWithoutUserInput
     pointLogs?: PointLogUncheckedCreateNestedManyWithoutUserInput
+    pageVisits?: UserPageVisitUncheckedCreateNestedManyWithoutUserInput
   }
 
   export type UserCreateOrConnectWithoutFlashcardBatchesInput = {
@@ -29411,6 +30894,7 @@ export namespace Prisma {
     basicWordInfos?: BasicWordInfoUpdateManyWithoutUserNestedInput
     correctionSections?: UserCorrectionSectionUpdateManyWithoutUserNestedInput
     pointLogs?: PointLogUpdateManyWithoutUserNestedInput
+    pageVisits?: UserPageVisitUpdateManyWithoutUserNestedInput
   }
 
   export type UserUncheckedUpdateWithoutFlashcardBatchesInput = {
@@ -29438,6 +30922,7 @@ export namespace Prisma {
     basicWordInfos?: BasicWordInfoUncheckedUpdateManyWithoutUserNestedInput
     correctionSections?: UserCorrectionSectionUncheckedUpdateManyWithoutUserNestedInput
     pointLogs?: PointLogUncheckedUpdateManyWithoutUserNestedInput
+    pageVisits?: UserPageVisitUncheckedUpdateManyWithoutUserNestedInput
   }
 
   export type UserCreateWithoutPointLogsInput = {
@@ -29465,6 +30950,7 @@ export namespace Prisma {
     mobileImports?: MobileImportCreateNestedManyWithoutUserInput
     basicWordInfos?: BasicWordInfoCreateNestedManyWithoutUserInput
     correctionSections?: UserCorrectionSectionCreateNestedManyWithoutUserInput
+    pageVisits?: UserPageVisitCreateNestedManyWithoutUserInput
   }
 
   export type UserUncheckedCreateWithoutPointLogsInput = {
@@ -29492,6 +30978,7 @@ export namespace Prisma {
     mobileImports?: MobileImportUncheckedCreateNestedManyWithoutUserInput
     basicWordInfos?: BasicWordInfoUncheckedCreateNestedManyWithoutUserInput
     correctionSections?: UserCorrectionSectionUncheckedCreateNestedManyWithoutUserInput
+    pageVisits?: UserPageVisitUncheckedCreateNestedManyWithoutUserInput
   }
 
   export type UserCreateOrConnectWithoutPointLogsInput = {
@@ -29535,6 +31022,7 @@ export namespace Prisma {
     mobileImports?: MobileImportUpdateManyWithoutUserNestedInput
     basicWordInfos?: BasicWordInfoUpdateManyWithoutUserNestedInput
     correctionSections?: UserCorrectionSectionUpdateManyWithoutUserNestedInput
+    pageVisits?: UserPageVisitUpdateManyWithoutUserNestedInput
   }
 
   export type UserUncheckedUpdateWithoutPointLogsInput = {
@@ -29562,6 +31050,135 @@ export namespace Prisma {
     mobileImports?: MobileImportUncheckedUpdateManyWithoutUserNestedInput
     basicWordInfos?: BasicWordInfoUncheckedUpdateManyWithoutUserNestedInput
     correctionSections?: UserCorrectionSectionUncheckedUpdateManyWithoutUserNestedInput
+    pageVisits?: UserPageVisitUncheckedUpdateManyWithoutUserNestedInput
+  }
+
+  export type UserCreateWithoutPageVisitsInput = {
+    id?: string
+    firstName: string
+    lastName: string
+    email: string
+    role?: string
+    points?: number
+    minutesToTestAgain?: number
+    dailyTakeGoal?: number
+    testingGroupSize?: number
+    lastFlashcardStrategy?: string | null
+    lastFlashcardLanguage?: string | null
+    sourceLanguage?: string | null
+    showSourceLanguageMaterials?: boolean
+    targetLanguages?: string | null
+    isCommunity?: boolean
+    switchedToPrivateNotice?: boolean
+    switchedToPrivateModalPending?: boolean
+    flashcards?: FlashcardCreateNestedManyWithoutOwnerInput
+    activities?: UserFlashcardActivityCreateNestedManyWithoutUserInput
+    flashcardBatches?: UserFlashcardBatchCreateNestedManyWithoutUserInput
+    versionItems?: VersionItemCreateNestedManyWithoutStartedByUserInput
+    mobileImports?: MobileImportCreateNestedManyWithoutUserInput
+    basicWordInfos?: BasicWordInfoCreateNestedManyWithoutUserInput
+    correctionSections?: UserCorrectionSectionCreateNestedManyWithoutUserInput
+    pointLogs?: PointLogCreateNestedManyWithoutUserInput
+  }
+
+  export type UserUncheckedCreateWithoutPageVisitsInput = {
+    id?: string
+    firstName: string
+    lastName: string
+    email: string
+    role?: string
+    points?: number
+    minutesToTestAgain?: number
+    dailyTakeGoal?: number
+    testingGroupSize?: number
+    lastFlashcardStrategy?: string | null
+    lastFlashcardLanguage?: string | null
+    sourceLanguage?: string | null
+    showSourceLanguageMaterials?: boolean
+    targetLanguages?: string | null
+    isCommunity?: boolean
+    switchedToPrivateNotice?: boolean
+    switchedToPrivateModalPending?: boolean
+    flashcards?: FlashcardUncheckedCreateNestedManyWithoutOwnerInput
+    activities?: UserFlashcardActivityUncheckedCreateNestedManyWithoutUserInput
+    flashcardBatches?: UserFlashcardBatchUncheckedCreateNestedManyWithoutUserInput
+    versionItems?: VersionItemUncheckedCreateNestedManyWithoutStartedByUserInput
+    mobileImports?: MobileImportUncheckedCreateNestedManyWithoutUserInput
+    basicWordInfos?: BasicWordInfoUncheckedCreateNestedManyWithoutUserInput
+    correctionSections?: UserCorrectionSectionUncheckedCreateNestedManyWithoutUserInput
+    pointLogs?: PointLogUncheckedCreateNestedManyWithoutUserInput
+  }
+
+  export type UserCreateOrConnectWithoutPageVisitsInput = {
+    where: UserWhereUniqueInput
+    create: XOR<UserCreateWithoutPageVisitsInput, UserUncheckedCreateWithoutPageVisitsInput>
+  }
+
+  export type UserUpsertWithoutPageVisitsInput = {
+    update: XOR<UserUpdateWithoutPageVisitsInput, UserUncheckedUpdateWithoutPageVisitsInput>
+    create: XOR<UserCreateWithoutPageVisitsInput, UserUncheckedCreateWithoutPageVisitsInput>
+    where?: UserWhereInput
+  }
+
+  export type UserUpdateToOneWithWhereWithoutPageVisitsInput = {
+    where?: UserWhereInput
+    data: XOR<UserUpdateWithoutPageVisitsInput, UserUncheckedUpdateWithoutPageVisitsInput>
+  }
+
+  export type UserUpdateWithoutPageVisitsInput = {
+    id?: StringFieldUpdateOperationsInput | string
+    firstName?: StringFieldUpdateOperationsInput | string
+    lastName?: StringFieldUpdateOperationsInput | string
+    email?: StringFieldUpdateOperationsInput | string
+    role?: StringFieldUpdateOperationsInput | string
+    points?: IntFieldUpdateOperationsInput | number
+    minutesToTestAgain?: IntFieldUpdateOperationsInput | number
+    dailyTakeGoal?: IntFieldUpdateOperationsInput | number
+    testingGroupSize?: IntFieldUpdateOperationsInput | number
+    lastFlashcardStrategy?: NullableStringFieldUpdateOperationsInput | string | null
+    lastFlashcardLanguage?: NullableStringFieldUpdateOperationsInput | string | null
+    sourceLanguage?: NullableStringFieldUpdateOperationsInput | string | null
+    showSourceLanguageMaterials?: BoolFieldUpdateOperationsInput | boolean
+    targetLanguages?: NullableStringFieldUpdateOperationsInput | string | null
+    isCommunity?: BoolFieldUpdateOperationsInput | boolean
+    switchedToPrivateNotice?: BoolFieldUpdateOperationsInput | boolean
+    switchedToPrivateModalPending?: BoolFieldUpdateOperationsInput | boolean
+    flashcards?: FlashcardUpdateManyWithoutOwnerNestedInput
+    activities?: UserFlashcardActivityUpdateManyWithoutUserNestedInput
+    flashcardBatches?: UserFlashcardBatchUpdateManyWithoutUserNestedInput
+    versionItems?: VersionItemUpdateManyWithoutStartedByUserNestedInput
+    mobileImports?: MobileImportUpdateManyWithoutUserNestedInput
+    basicWordInfos?: BasicWordInfoUpdateManyWithoutUserNestedInput
+    correctionSections?: UserCorrectionSectionUpdateManyWithoutUserNestedInput
+    pointLogs?: PointLogUpdateManyWithoutUserNestedInput
+  }
+
+  export type UserUncheckedUpdateWithoutPageVisitsInput = {
+    id?: StringFieldUpdateOperationsInput | string
+    firstName?: StringFieldUpdateOperationsInput | string
+    lastName?: StringFieldUpdateOperationsInput | string
+    email?: StringFieldUpdateOperationsInput | string
+    role?: StringFieldUpdateOperationsInput | string
+    points?: IntFieldUpdateOperationsInput | number
+    minutesToTestAgain?: IntFieldUpdateOperationsInput | number
+    dailyTakeGoal?: IntFieldUpdateOperationsInput | number
+    testingGroupSize?: IntFieldUpdateOperationsInput | number
+    lastFlashcardStrategy?: NullableStringFieldUpdateOperationsInput | string | null
+    lastFlashcardLanguage?: NullableStringFieldUpdateOperationsInput | string | null
+    sourceLanguage?: NullableStringFieldUpdateOperationsInput | string | null
+    showSourceLanguageMaterials?: BoolFieldUpdateOperationsInput | boolean
+    targetLanguages?: NullableStringFieldUpdateOperationsInput | string | null
+    isCommunity?: BoolFieldUpdateOperationsInput | boolean
+    switchedToPrivateNotice?: BoolFieldUpdateOperationsInput | boolean
+    switchedToPrivateModalPending?: BoolFieldUpdateOperationsInput | boolean
+    flashcards?: FlashcardUncheckedUpdateManyWithoutOwnerNestedInput
+    activities?: UserFlashcardActivityUncheckedUpdateManyWithoutUserNestedInput
+    flashcardBatches?: UserFlashcardBatchUncheckedUpdateManyWithoutUserNestedInput
+    versionItems?: VersionItemUncheckedUpdateManyWithoutStartedByUserNestedInput
+    mobileImports?: MobileImportUncheckedUpdateManyWithoutUserNestedInput
+    basicWordInfos?: BasicWordInfoUncheckedUpdateManyWithoutUserNestedInput
+    correctionSections?: UserCorrectionSectionUncheckedUpdateManyWithoutUserNestedInput
+    pointLogs?: PointLogUncheckedUpdateManyWithoutUserNestedInput
   }
 
   export type FlashcardCreateManyOwnerInput = {
@@ -29653,6 +31270,13 @@ export namespace Prisma {
     language?: string | null
     actionTaken?: string | null
     createdAt?: Date | string
+  }
+
+  export type UserPageVisitCreateManyUserInput = {
+    id?: string
+    path: string
+    title: string
+    visitedAt?: Date | string
   }
 
   export type FlashcardUpdateWithoutOwnerInput = {
@@ -29932,6 +31556,27 @@ export namespace Prisma {
     language?: NullableStringFieldUpdateOperationsInput | string | null
     actionTaken?: NullableStringFieldUpdateOperationsInput | string | null
     createdAt?: DateTimeFieldUpdateOperationsInput | Date | string
+  }
+
+  export type UserPageVisitUpdateWithoutUserInput = {
+    id?: StringFieldUpdateOperationsInput | string
+    path?: StringFieldUpdateOperationsInput | string
+    title?: StringFieldUpdateOperationsInput | string
+    visitedAt?: DateTimeFieldUpdateOperationsInput | Date | string
+  }
+
+  export type UserPageVisitUncheckedUpdateWithoutUserInput = {
+    id?: StringFieldUpdateOperationsInput | string
+    path?: StringFieldUpdateOperationsInput | string
+    title?: StringFieldUpdateOperationsInput | string
+    visitedAt?: DateTimeFieldUpdateOperationsInput | Date | string
+  }
+
+  export type UserPageVisitUncheckedUpdateManyWithoutUserInput = {
+    id?: StringFieldUpdateOperationsInput | string
+    path?: StringFieldUpdateOperationsInput | string
+    title?: StringFieldUpdateOperationsInput | string
+    visitedAt?: DateTimeFieldUpdateOperationsInput | Date | string
   }
 
   export type VersionItemCreateManyVersionInput = {

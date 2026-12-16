@@ -87,6 +87,28 @@ onMounted(async () => {
         </div>
       </NuxtLink>
 
+      <!-- French Verbs Activity Card -->
+      <NuxtLink
+        v-if="isActivityVisible('/activities/french-verbs', allowedLanguages)"
+        to="/activities/french-verbs"
+        class="group p-6 rounded-2xl bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 hover:border-gray-400 dark:hover:border-gray-500 hover:shadow-lg transition-all flex flex-col justify-between space-y-4"
+      >
+        <div class="space-y-3">
+          <div class="w-10 h-10 rounded-xl bg-gray-100 dark:bg-gray-700 text-gray-700 dark:text-gray-300 flex items-center justify-center">
+            <LanguageIcon class="w-6 h-6" />
+          </div>
+          <h3 class="text-lg font-bold text-gray-900 dark:text-white group-hover:text-gray-900 dark:group-hover:text-white transition-colors">
+            French Verbs
+          </h3>
+          <p class="text-xs sm:text-sm text-gray-600 dark:text-gray-400 leading-relaxed">
+            Master French verb conjugations across tenses and pronouns with interactive tables, test mode, and difficult word retesting.
+          </p>
+        </div>
+        <div class="flex items-center text-xs font-semibold text-gray-700 dark:text-gray-300 group-hover:translate-x-1 transition-transform">
+          <span>Open activity →</span>
+        </div>
+      </NuxtLink>
+
       <!-- Spanish Verbs Activity Card -->
       <NuxtLink
         v-if="isActivityVisible('/activities/spanish-verbs', allowedLanguages)"
@@ -102,6 +124,28 @@ onMounted(async () => {
           </h3>
           <p class="text-xs sm:text-sm text-gray-600 dark:text-gray-400 leading-relaxed">
             Master Spanish verb conjugations across tenses and pronouns with interactive tables, test mode, and difficult word retesting.
+          </p>
+        </div>
+        <div class="flex items-center text-xs font-semibold text-gray-700 dark:text-gray-300 group-hover:translate-x-1 transition-transform">
+          <span>Open activity →</span>
+        </div>
+      </NuxtLink>
+
+      <!-- Italian Verbs Activity Card -->
+      <NuxtLink
+        v-if="isActivityVisible('/activities/italian-verbs', allowedLanguages)"
+        to="/activities/italian-verbs"
+        class="group p-6 rounded-2xl bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 hover:border-gray-400 dark:hover:border-gray-500 hover:shadow-lg transition-all flex flex-col justify-between space-y-4"
+      >
+        <div class="space-y-3">
+          <div class="w-10 h-10 rounded-xl bg-gray-100 dark:bg-gray-700 text-gray-700 dark:text-gray-300 flex items-center justify-center">
+            <LanguageIcon class="w-6 h-6" />
+          </div>
+          <h3 class="text-lg font-bold text-gray-900 dark:text-white group-hover:text-gray-900 dark:group-hover:text-white transition-colors">
+            Italian Verbs
+          </h3>
+          <p class="text-xs sm:text-sm text-gray-600 dark:text-gray-400 leading-relaxed">
+            Master Italian verb conjugations across tenses and pronouns with interactive tables, test mode, and difficult word retesting.
           </p>
         </div>
         <div class="flex items-center text-xs font-semibold text-gray-700 dark:text-gray-300 group-hover:translate-x-1 transition-transform">

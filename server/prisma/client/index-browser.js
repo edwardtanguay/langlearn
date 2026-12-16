@@ -311,6 +311,14 @@ exports.Prisma.PointLogScalarFieldEnum = {
   createdAt: 'createdAt'
 };
 
+exports.Prisma.UserPageVisitScalarFieldEnum = {
+  id: 'id',
+  userId: 'userId',
+  path: 'path',
+  title: 'title',
+  visitedAt: 'visitedAt'
+};
+
 exports.Prisma.SortOrder = {
   asc: 'asc',
   desc: 'desc'
@@ -339,7 +347,8 @@ exports.Prisma.ModelName = {
   UserCorrectionSection: 'UserCorrectionSection',
   UserFlashcardBatch: 'UserFlashcardBatch',
   HowtoItem: 'HowtoItem',
-  PointLog: 'PointLog'
+  PointLog: 'PointLog',
+  UserPageVisit: 'UserPageVisit'
 };
 
 /**

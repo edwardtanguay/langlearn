@@ -214,6 +214,7 @@ async function saveEdit() {
           front: newFront,
           back: newBack,
           pronunciation: newPron,
+          source: 'Edit modal',
           memoryHook: newHook
         }
       })
@@ -336,7 +337,7 @@ async function handleDelete() {
   try {
     await $fetch(`/api/flashcards/${card.id}`, {
       method: 'PUT',
-      body: { status: 'DELETED' }
+      body: { status: 'DELETED', source: 'Edit modal' }
     })
     emit('tags-changed')
   } catch (err) {

@@ -53,6 +53,13 @@ const activities = [
     badgeColor: 'bg-emerald-50 dark:bg-emerald-950/40 text-emerald-600 dark:text-emerald-400 border-emerald-200/60 dark:border-emerald-900/40'
   },
   {
+    title: 'French Verbs',
+    path: '/activities/french-verbs',
+    description: 'Master French verb conjugations across tenses and pronouns with interactive tables, test mode, and difficult word retesting.',
+    icon: LanguageIcon,
+    badgeColor: 'bg-indigo-50 dark:bg-indigo-950/40 text-[#333388] dark:text-[#818cf8] border-indigo-200/60 dark:border-indigo-900/40'
+  },
+  {
     title: 'Spanish Verbs',
     path: '/activities/spanish-verbs',
     description: 'Master Spanish verb conjugations across tenses and pronouns with interactive tables, test mode, and difficult word retesting.',

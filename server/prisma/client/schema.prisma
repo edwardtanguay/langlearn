@@ -34,6 +34,7 @@ model User {
   basicWordInfos                BasicWordInfo[]
   correctionSections            UserCorrectionSection[]
   pointLogs                     PointLog[]
+  pageVisits                    UserPageVisit[]
 }
 
 model Link {
@@ -247,4 +248,16 @@ model PointLog {
   createdAt   DateTime @default(now())
 
   @@index([userId, createdAt])
+}
+
+model UserPageVisit {
+  id        String   @id @default(uuid())
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  path      String
+  title     String
+  visitedAt DateTime @default(now())
+
+  @@index([userId, visitedAt])
+  @@index([userId, path])
 }

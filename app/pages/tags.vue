@@ -44,6 +44,7 @@ interface Flashcard {
   memoryHook?: string | null
   status: string
   rank: number
+  nextTestTime?: string | null
   tags?: FlashcardTag[]
 }
 
@@ -75,6 +76,59 @@ const errorMessage = ref<string | null>(null)
 // Show vs Test switch
 const viewMode = ref<'show' | 'test'>('show')
 const revealedIds = ref<Set<string>>(new Set())
+
+// Filter & Sort switches
+const learnedFilter = ref<'show_all' | 'hide_learned'>('hide_learned')
+const sortMode = ref<'best_first' | 'untested_first'>('untested_first')
+
+type CardStudyState = 'new' | 'testing' | 'learned'
+
+function getCardStudyState(card: Flashcard): CardStudyState {
+  if (card.status === 'LEARNED') return 'learned'
+  if (!card.nextTestTime) return 'new'
+  return 'testing'
+}
+
+async function setCardStudyState(card: Flashcard, nextState: CardStudyState) {
+  const currentState = getCardStudyState(card)
+  if (currentState === nextState) return
+
+  const prevStatus = card.status
+  const prevNextTestTime = card.nextTestTime ?? null
+
+  const newStatus = nextState === 'learned' ? 'LEARNED' : 'LEARNING'
+  const newNextTestTime = nextState === 'new' ? null : (nextState === 'testing' ? new Date().toISOString() : (card.nextTestTime || new Date().toISOString()))
+
+  // Optimistic update
+  card.status = newStatus
+  card.nextTestTime = newNextTestTime
+  savingCardIds.value = { ...savingCardIds.value, [card.id]: true }
+
+  try {
+    const updated = await $fetch<Flashcard>(`/api/flashcards/${card.id}`, {
+      method: 'PUT',
+      body: {
+        status: newStatus,
+        nextTestTime: nextState === 'new' ? null : (nextState === 'testing' ? 'now' : undefined),
+        source: 'Tags page'
+      }
+    })
+    if (updated) {
+      card.status = updated.status
+      card.nextTestTime = updated.nextTestTime ?? null
+    }
+  } catch (err) {
+    // Revert on error
+    card.status = prevStatus
+    card.nextTestTime = prevNextTestTime
+    console.error('Failed to update card status on Tags page:', err)
+    errorMessage.value = 'Failed to update card status. Reverted.'
+  } finally {
+    const nextSaving = { ...savingCardIds.value }
+    delete nextSaving[card.id]
+    savingCardIds.value = nextSaving
+  }
+}
 
 // Permalink copy feedback
 const permalinkCopied = ref(false)
@@ -179,6 +233,9 @@ const filteredTagCards = computed(() => {
       c => (c.backLanguage || '').toLowerCase() === selectedLanguageFilter.value
     )
   }
+  if (learnedFilter.value === 'hide_learned') {
+    list = list.filter(c => c.status !== 'LEARNED')
+  }
   const q = searchQuery.value.trim().toLowerCase()
   if (q) {
     list = list.filter(c => {
@@ -188,7 +245,20 @@ const filteredTagCards = computed(() => {
       return front.includes(q) || back.includes(q) || pron.includes(q)
     })
   }
-  return list
+  const bucketRank = (c: Flashcard) => {
+    const st = getCardStudyState(c)
+    if (st === 'new') return 0
+    if (st === 'testing') return 1
+    return 2
+  }
+  return [...list].sort((a, b) => {
+    if (sortMode.value === 'untested_first') {
+      const ba = bucketRank(a)
+      const bb = bucketRank(b)
+      if (ba !== bb) return ba - bb
+    }
+    return (b.rank ?? 0) - (a.rank ?? 0)
+  })
 })
 
 let loadCardsReqId = 0
@@ -338,6 +408,10 @@ function toggleReveal(cardId: string) {
     next.delete(cardId)
   } else {
     next.add(cardId)
+    const card = tagCards.value.find(c => c.id === cardId)
+    if (card && getCardStudyState(card) === 'new') {
+      setCardStudyState(card, 'testing')
+    }
   }
   revealedIds.value = next
 }
@@ -728,6 +802,60 @@ onBeforeUnmount(() => {
 
         <!-- Phrases List for Selected Tag -->
         <div v-if="selectedTag" class="space-y-2 sm:space-y-3">
+          <!-- Top Filter & Sort Switches: [show all | hide learned] & [best first | untested first] -->
+          <div
+            v-if="!isLoadingCards && tagCards.length > 0"
+            class="flex flex-wrap items-center justify-center sm:justify-between gap-2 px-1"
+          >
+            <!-- [ show all | hide learned ] -->
+            <div class="inline-flex items-center rounded-lg bg-gray-100 dark:bg-gray-800/80 border border-gray-200 dark:border-gray-700/80 p-0.5 gap-0.5">
+              <button
+                type="button"
+                @click="learnedFilter = 'show_all'"
+                class="px-2.5 py-1 text-xs font-semibold rounded-md transition-colors cursor-pointer"
+                :class="learnedFilter === 'show_all'
+                  ? 'bg-white dark:bg-gray-900 text-gray-900 dark:text-white shadow-xs'
+                  : 'text-gray-500 dark:text-gray-400 hover:text-gray-800 dark:hover:text-gray-200'"
+              >
+                show all
+              </button>
+              <button
+                type="button"
+                @click="learnedFilter = 'hide_learned'"
+                class="px-2.5 py-1 text-xs font-semibold rounded-md transition-colors cursor-pointer"
+                :class="learnedFilter === 'hide_learned'
+                  ? 'bg-white dark:bg-gray-900 text-gray-900 dark:text-white shadow-xs'
+                  : 'text-gray-500 dark:text-gray-400 hover:text-gray-800 dark:hover:text-gray-200'"
+              >
+                hide learned
+              </button>
+            </div>
+
+            <!-- [ best first | untested first ] -->
+            <div class="inline-flex items-center rounded-lg bg-gray-100 dark:bg-gray-800/80 border border-gray-200 dark:border-gray-700/80 p-0.5 gap-0.5">
+              <button
+                type="button"
+                @click="sortMode = 'best_first'"
+                class="px-2.5 py-1 text-xs font-semibold rounded-md transition-colors cursor-pointer"
+                :class="sortMode === 'best_first'
+                  ? 'bg-white dark:bg-gray-900 text-gray-900 dark:text-white shadow-xs'
+                  : 'text-gray-500 dark:text-gray-400 hover:text-gray-800 dark:hover:text-gray-200'"
+              >
+                best first
+              </button>
+              <button
+                type="button"
+                @click="sortMode = 'untested_first'"
+                class="px-2.5 py-1 text-xs font-semibold rounded-md transition-colors cursor-pointer"
+                :class="sortMode === 'untested_first'
+                  ? 'bg-white dark:bg-gray-900 text-gray-900 dark:text-white shadow-xs'
+                  : 'text-gray-500 dark:text-gray-400 hover:text-gray-800 dark:hover:text-gray-200'"
+              >
+                untested first
+              </button>
+            </div>
+          </div>
+
           <!-- Search Bar (immediate filtering within displayed phrases) -->
           <div v-if="!isLoadingCards && tagCards.length > 0" class="relative">
             <svg
@@ -820,7 +948,6 @@ onBeforeUnmount(() => {
                     pulsingCardId === card.id ? 'tag-card-moved-pulse' : '',
                     !isSearchActive && viewMode === 'test' ? 'cursor-pointer' : ''
                   ]"
-                  :title="!isSearchActive && viewMode === 'test' ? (isCardRevealed(card.id) ? 'Click to hide' : 'Click to reveal') : undefined"
                   :style="{
                     backgroundColor: `color-mix(in srgb, ${getLanguageColor(card.backLanguage)} 18%, #111827)`
                   }"
@@ -842,17 +969,50 @@ onBeforeUnmount(() => {
                       ></span>
                     </div>
 
-                    <div class="text-xs sm:text-sm text-white font-normal leading-snug break-words">
-                      <span
-                        v-if="!isCardRevealed(card.id)"
-                        class="inline-block relative select-none"
-                        aria-hidden="true"
-                      ><span class="invisible">X</span><span class="absolute left-0 top-1/2 -translate-y-1/2 h-3.5 sm:h-4 w-32 sm:w-44 rounded bg-white/15" /></span>
-                      <span v-else><template v-for="(part, pIdx) in getHighlightedParts(stripStars(card.back))" :key="pIdx"><span v-if="part.match" class="bg-white/20 rounded-[2px]">{{ part.text }}</span><template v-else>{{ part.text }}</template></template></span>
+                    <div class="text-xs sm:text-sm text-white font-normal leading-snug break-words flex items-center justify-between gap-2">
+                      <div class="min-w-0">
+                        <span
+                          v-if="!isCardRevealed(card.id)"
+                          class="inline-block relative select-none"
+                          aria-hidden="true"
+                        ><span class="invisible">X</span><span class="absolute left-0 top-1/2 -translate-y-1/2 h-3.5 sm:h-4 w-32 sm:w-44 rounded bg-white/15" /></span>
+                        <span v-else><template v-for="(part, pIdx) in getHighlightedParts(stripStars(card.back))" :key="pIdx"><span v-if="part.match" class="bg-white/20 rounded-[2px]">{{ part.text }}</span><template v-else>{{ part.text }}</template></template></span>
+                        <div
+                          v-if="card.pronunciation && card.pronunciation.trim() && isCardRevealed(card.id)"
+                          class="text-yellow-400 text-[11px] sm:text-xs mt-0.5 font-mono"
+                        >[<template v-for="(part, pIdx) in getHighlightedParts(card.pronunciation)" :key="pIdx"><span v-if="part.match" class="bg-white/20 rounded-[2px]">{{ part.text }}</span><template v-else>{{ part.text }}</template></template>]</div>
+                      </div>
+
+                      <!-- 3-part status switch [new | testing | learned] -->
                       <div
-                        v-if="card.pronunciation && card.pronunciation.trim() && isCardRevealed(card.id)"
-                        class="text-yellow-400 text-[11px] sm:text-xs mt-0.5 font-mono"
-                      >[<template v-for="(part, pIdx) in getHighlightedParts(card.pronunciation)" :key="pIdx"><span v-if="part.match" class="bg-white/20 rounded-[2px]">{{ part.text }}</span><template v-else>{{ part.text }}</template></template>]</div>
+                        class="inline-flex items-center rounded-md bg-black/30 border border-white/10 p-0.5 text-[10px] font-semibold shrink-0"
+                        @click.stop
+                      >
+                        <button
+                          type="button"
+                          @click="setCardStudyState(card, 'new')"
+                          class="px-1.5 py-0.5 rounded transition-colors cursor-pointer"
+                          :class="getCardStudyState(card) === 'new' ? 'bg-white/25 text-white' : 'text-gray-400 hover:text-gray-200'"
+                        >
+                          new
+                        </button>
+                        <button
+                          type="button"
+                          @click="setCardStudyState(card, 'testing')"
+                          class="px-1.5 py-0.5 rounded transition-colors cursor-pointer"
+                          :class="getCardStudyState(card) === 'testing' ? 'bg-amber-500/30 text-amber-200' : 'text-gray-400 hover:text-gray-200'"
+                        >
+                          testing
+                        </button>
+                        <button
+                          type="button"
+                          @click="setCardStudyState(card, 'learned')"
+                          class="px-1.5 py-0.5 rounded transition-colors cursor-pointer"
+                          :class="getCardStudyState(card) === 'learned' ? 'bg-emerald-500/30 text-emerald-200' : 'text-gray-400 hover:text-gray-200'"
+                        >
+                          learned
+                        </button>
+                      </div>
                     </div>
                   </div>
                 </div>

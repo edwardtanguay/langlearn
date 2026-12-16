@@ -2,6 +2,7 @@
 import { ref, computed, onMounted, onBeforeUnmount, watch } from 'vue'
 import { languageColors, getLanguageColor, getLanguageContrastTextColor } from '~/utils/languageColors'
 import { getAllowedLanguages, isActivityVisible } from '~/utils/allowedLanguages'
+import { DEFAULT_POPULAR_PAGES } from '~/utils/pageCatalog'
 
 useHead({
   title: 'LangLearn - Flashcards Practice',
@@ -116,8 +117,10 @@ let activeBatchRequestId = 0
 
 // Random activities & Daily goal
 const allActivities = [
-  { title: 'Language Basics', path: '/activities/language-basics' },
+  { title: 'French Verbs', path: '/activities/french-verbs' },
   { title: 'Spanish Verbs', path: '/activities/spanish-verbs' },
+  { title: 'Italian Verbs', path: '/activities/italian-verbs' },
+  { title: 'Language Basics', path: '/activities/language-basics' },
   { title: 'Pronunciation Practice', path: '/activities/pronunciation-practice' },
   { title: 'Correction Journal', path: '/activities/correction-journal' },
   { title: 'Drag/Drop Highlighted Words', path: '/activities/starred-texts' },
@@ -127,7 +130,38 @@ const allActivities = [
 const allowedUserLanguages = ref<Set<string> | null>(null)
 const currentBatchRandomActivities = ref<Array<{ title: string; path: string }>>([])
 const batchCompleteRandomActivities = ref<Array<{ title: string; path: string }>>([])
+const topVisitedPages = ref<Array<{ path: string; title: string; count?: number }>>([])
 const userDailyGoal = ref(50)
+
+async function fetchTopVisitedPages() {
+  if (!loggedIn.value) return
+  try {
+    const res = await $fetch<{ pages: Array<{ path: string; title: string; count: number }> }>('/api/page-visits/top?limit=6')
+    topVisitedPages.value = res?.pages || []
+  } catch {
+    // Ignore errors, fallback defaults will be used
+  }
+}
+
+const topSixPopularLinks = computed(() => {
+  const result: Array<{ path: string; title: string }> = []
+  const seen = new Set<string>()
+  for (const p of topVisitedPages.value) {
+    if (!seen.has(p.path) && isActivityVisible(p.path, allowedUserLanguages.value)) {
+      seen.add(p.path)
+      result.push({ path: p.path, title: p.title })
+      if (result.length >= 6) return result
+    }
+  }
+  for (const fallback of DEFAULT_POPULAR_PAGES) {
+    if (!seen.has(fallback.path) && isActivityVisible(fallback.path, allowedUserLanguages.value)) {
+      seen.add(fallback.path)
+      result.push(fallback)
+      if (result.length >= 6) return result
+    }
+  }
+  return result
+})
 
 function pickRandomActivitiesForBatch() {
   const eligible = allActivities.filter(act => isActivityVisible(act.path, allowedUserLanguages.value))
@@ -148,6 +182,17 @@ interface TagSummary {
 const availableTags = ref<TagSummary[]>([])
 const isLoadingTags = ref(false)
 const selectedTag = ref<string | null>(null)
+const tagFilter = ref<'unlearned' | 'all'>('unlearned')
+
+function setTagFilter(mode: 'unlearned' | 'all') {
+  if (tagFilter.value === mode) return
+  tagFilter.value = mode
+  if (selectedTag.value && !isBatchComplete.value) {
+    onStrategyChange()
+  } else if (selectedTag.value) {
+    fetchBatchLanguages()
+  }
+}
 
 async function fetchAvailableTags() {
   if (availableTags.value.length === 0) isLoadingTags.value = true
@@ -183,7 +228,7 @@ const batchCompleteTags = computed(() =>
 )
 
 const effectiveStrategyKey = computed(() =>
-  selectedTag.value ? `tag:${selectedTag.value}` : selectedStrategy.value
+  selectedTag.value ? `tag:${selectedTag.value}:${tagFilter.value}` : selectedStrategy.value
 )
 
 const batchCompleteDestinations = computed(() => [
@@ -607,7 +652,7 @@ async function fetchBatchLanguages(reqId?: number) {
   const thisReqId = reqId ?? activeBatchRequestId
   isLoadingLanguages.value = true
   try {
-    const tagQuery = selectedTag.value ? `&tag=${encodeURIComponent(selectedTag.value)}` : ''
+    const tagQuery = selectedTag.value ? `&tag=${encodeURIComponent(selectedTag.value)}&tagFilter=${tagFilter.value}` : ''
     const res = await $fetch<{
       languages: BatchLanguageItem[]
       threshold: number
@@ -692,7 +737,7 @@ async function fetchBatch(excludePrevious: boolean = false, ignoreRouteId: boole
       ? `&language=${encodeURIComponent(selectedLanguage.value)}`
       : ''
 
-    const tagParam = selectedTag.value ? `&tag=${encodeURIComponent(selectedTag.value)}` : ''
+    const tagParam = selectedTag.value ? `&tag=${encodeURIComponent(selectedTag.value)}&tagFilter=${tagFilter.value}` : ''
     const batchUrl = `/api/flashcards/batch?strategy=${selectedStrategy.value}${langParam}${excludeParam}${tagParam}`
 
     if (cardIdFromRoute) {
@@ -1069,6 +1114,93 @@ const isFrenchCardWithVous = computed(() => {
   return lang === 'fr' && /\bvous\b/i.test(back)
 })
 
+const isItalianCardWithCi = computed(() => {
+  if (!currentCard.value) return false
+  const lang = (currentCard.value.backLanguage || currentCard.value.frontLanguage || '').toLowerCase()
+  if (lang !== 'it') return false
+  const cleanBack = stripAsterisks(currentCard.value.back || '')
+  return /(?:^|[^\p{L}])(?:(?:ci|ce)(?=[^\p{L}]|$)|c'(?=\p{L}))/iu.test(cleanBack)
+})
+
+const isItalianCardWithNe = computed(() => {
+  if (!currentCard.value) return false
+  const lang = (currentCard.value.backLanguage || currentCard.value.frontLanguage || '').toLowerCase()
+  if (lang !== 'it') return false
+  const cleanBack = stripAsterisks(currentCard.value.back || '')
+  return /(?:^|[^\p{L}])ne(?=[^\p{L}]|$)/iu.test(cleanBack)
+})
+
+// Card Status History (front of card)
+interface CardHistoryEntry {
+  id: string
+  whenActedUpon: string
+  actionTaken: string
+  actionDetails: string | null
+}
+const showCardHistory = ref(false)
+const cardHistoryLoading = ref(false)
+const cardHistoryEntries = ref<CardHistoryEntry[]>([])
+const cardHistoryCardId = ref<string | null>(null)
+
+watch(() => currentCard.value?.id, () => {
+  showCardHistory.value = false
+  cardHistoryEntries.value = []
+  cardHistoryCardId.value = null
+})
+
+async function toggleCardHistory() {
+  if (!currentCard.value) return
+  if (showCardHistory.value) {
+    showCardHistory.value = false
+    return
+  }
+  showCardHistory.value = true
+  const cardId = currentCard.value.id
+  if (cardHistoryCardId.value === cardId && cardHistoryEntries.value.length > 0) return
+  cardHistoryLoading.value = true
+  try {
+    const res = await $fetch<{ activities: CardHistoryEntry[] }>(`/api/flashcards/${cardId}/history`)
+    if (currentCard.value?.id === cardId) {
+      cardHistoryEntries.value = res?.activities || []
+      cardHistoryCardId.value = cardId
+    }
+  } catch (err) {
+    console.error('Failed to load card history:', err)
+  } finally {
+    cardHistoryLoading.value = false
+  }
+}
+
+function formatHistoryActionLabel(action: string): string {
+  switch (action) {
+    case 'IMPORTED': return 'Imported'
+    case 'MARKED_AS_LEARNED': return 'Marked as Learned'
+    case 'MARKED_AS_KEEP_TESTING': return 'Keep Testing'
+    case 'MARKED_AS_TESTING': return 'Marked as Testing'
+    case 'MARKED_AS_NEW': return 'Reset to New'
+    case 'MARKED_AS_PARKED':
+    case 'PARKED': return 'Parked'
+    case 'MARKED_AS_DELETED':
+    case 'DELETED': return 'Deleted'
+    case 'EDITED': return 'Edited'
+    case 'RANK_UPDATED': return 'Rank Updated'
+    case 'TESTED': return 'Tested'
+    default: return action.replace(/_/g, ' ').toLowerCase().replace(/^\w/, c => c.toUpperCase())
+  }
+}
+
+function formatHistoryTimestamp(iso: string): string {
+  const d = new Date(iso)
+  if (isNaN(d.getTime())) return ''
+  return d.toLocaleString(undefined, {
+    month: 'short',
+    day: 'numeric',
+    year: 'numeric',
+    hour: '2-digit',
+    minute: '2-digit'
+  })
+}
+
 const verbMatch = computed(() => {
   if (!currentCard.value?.back) return null
   const match = currentCard.value.back.match(/<([^>]+)>/)
@@ -1114,6 +1246,14 @@ function openVousToTuSearch() {
   if (!currentCard.value) return
   const cleanBack = stripAsterisks(currentCard.value.back)
   const query = `convert "vous" to "tu" for the following French phrase: "${cleanBack}"`
+  const url = `https://www.google.com/search?q=${encodeURIComponent(query)}`
+  window.open(url, '_blank')
+}
+
+function openItalianCiNeSearch(particle: 'ci' | 'ne') {
+  if (!currentCard.value) return
+  const cleanBack = stripAsterisks(currentCard.value.back)
+  const query = `explain in Italian why this phrase uses '${particle}': "${cleanBack}"`
   const url = `https://www.google.com/search?q=${encodeURIComponent(query)}`
   window.open(url, '_blank')
 }
@@ -1309,7 +1449,7 @@ function markAction(actionTaken: string, newStatus?: string) {
     }
     fetchCardStats()
     // Silent sync of batch language counts
-    const tagQuery = selectedTag.value ? `&tag=${encodeURIComponent(selectedTag.value)}` : ''
+    const tagQuery = selectedTag.value ? `&tag=${encodeURIComponent(selectedTag.value)}&tagFilter=${tagFilter.value}` : ''
     $fetch<{
       languages: BatchLanguageItem[]
       threshold: number
@@ -1610,6 +1750,7 @@ onMounted(async () => {
       await Promise.all([
         fetchTags(),
         fetchCardStats(),
+        fetchTopVisitedPages(),
         fetchBatchLanguages(reqId),
         fetchBatch(false, false, reqId)
       ])
@@ -1874,6 +2015,29 @@ onBeforeUnmount(() => {
                   </button>
                 </div>
               </div>
+            </div>
+          </div>
+
+          <!-- Tag group filter switch (unlearned | all) when a tag group is selected -->
+          <div v-if="selectedTag && activeSubTab === 'learn'" class="flex items-center justify-between gap-2 pt-1">
+            <span class="text-[11px] font-medium text-gray-500 dark:text-gray-400">Tag group cards:</span>
+            <div class="inline-flex rounded-lg bg-gray-100 dark:bg-gray-800 p-0.5 border border-gray-200 dark:border-gray-700 text-[11px] font-semibold">
+              <button
+                type="button"
+                @click="setTagFilter('unlearned')"
+                class="px-2.5 py-1 rounded-md transition-all cursor-pointer"
+                :class="tagFilter === 'unlearned' ? 'bg-white dark:bg-gray-900 text-gray-900 dark:text-white shadow-xs' : 'text-gray-500 dark:text-gray-400 hover:text-gray-800 dark:hover:text-gray-200'"
+              >
+                unlearned
+              </button>
+              <button
+                type="button"
+                @click="setTagFilter('all')"
+                class="px-2.5 py-1 rounded-md transition-all cursor-pointer"
+                :class="tagFilter === 'all' ? 'bg-white dark:bg-gray-900 text-gray-900 dark:text-white shadow-xs' : 'text-gray-500 dark:text-gray-400 hover:text-gray-800 dark:hover:text-gray-200'"
+              >
+                all
+              </button>
             </div>
           </div>
         </div>
@@ -2264,6 +2428,29 @@ onBeforeUnmount(() => {
                       </div>
                     </div>
 
+                    <!-- Tag Group Filter Switch (unlearned | all) on Batch Complete Screen -->
+                    <div v-if="batchCompleteSelection.startsWith('tag:')" class="w-full flex items-center justify-between px-2.5 py-1.5 bg-gray-50 dark:bg-gray-800/90 border border-gray-200 dark:border-gray-700/80 rounded-xl mb-2.5">
+                      <span class="text-xs font-medium text-gray-600 dark:text-gray-400">Include</span>
+                      <div class="inline-flex rounded-lg bg-gray-200/70 dark:bg-gray-900 p-0.5 text-xs font-semibold">
+                        <button
+                          type="button"
+                          @click="setTagFilter('unlearned')"
+                          class="px-2.5 py-1 rounded-md transition-all cursor-pointer"
+                          :class="tagFilter === 'unlearned' ? 'bg-white dark:bg-gray-800 text-gray-900 dark:text-white shadow-xs' : 'text-gray-500 dark:text-gray-400 hover:text-gray-800 dark:hover:text-gray-200'"
+                        >
+                          unlearned
+                        </button>
+                        <button
+                          type="button"
+                          @click="setTagFilter('all')"
+                          class="px-2.5 py-1 rounded-md transition-all cursor-pointer"
+                          :class="tagFilter === 'all' ? 'bg-white dark:bg-gray-800 text-gray-900 dark:text-white shadow-xs' : 'text-gray-500 dark:text-gray-400 hover:text-gray-800 dark:hover:text-gray-200'"
+                        >
+                          all
+                        </button>
+                      </div>
+                    </div>
+
                     <!-- Batch Size Stepper (1 to 7) -->
                     <div class="w-full flex items-center justify-between px-2 py-1.5 bg-gray-50 dark:bg-gray-800/90 border border-gray-200 dark:border-gray-700/80 rounded-xl mb-3">
                       <button
@@ -2291,19 +2478,19 @@ onBeforeUnmount(() => {
                       </button>
                     </div>
 
-                    <!-- Test next batch button at the bottom -->
+                    <!-- Test next batch button at the bottom — largest and most prominent -->
                     <button
                       type="button"
                       :disabled="isStartingNextBatch"
                       @click="startBatchFromComplete"
-                      class="w-full py-2.5 bg-emerald-600 hover:bg-emerald-700 active:bg-emerald-800 text-white font-semibold rounded-xl text-sm shadow-md transition-all flex items-center justify-center gap-2 cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed"
+                      class="w-full py-4 px-6 bg-emerald-600 hover:bg-emerald-700 active:bg-emerald-800 text-white font-extrabold rounded-2xl text-lg tracking-tight shadow-lg shadow-emerald-600/25 transition-all flex items-center justify-center gap-2.5 cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed"
                     >
-                      <svg v-if="isStartingNextBatch" class="w-4 h-4 animate-spin" fill="none" viewBox="0 0 24 24">
+                      <svg v-if="isStartingNextBatch" class="w-5 h-5 animate-spin" fill="none" viewBox="0 0 24 24">
                         <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4" />
                         <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4z" />
                       </svg>
                       <span>{{ isStartingNextBatch ? 'Starting next batch...' : 'Start next batch' }}</span>
-                      <svg v-if="!isStartingNextBatch" class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" /></svg>
+                      <svg v-if="!isStartingNextBatch" class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M14 5l7 7m0 0l-7 7m7-7H3" /></svg>
                     </button>
                   </div>
                 </div>
@@ -2356,6 +2543,48 @@ onBeforeUnmount(() => {
                 >
                   First letter
                 </button>
+                <button
+                  type="button"
+                  @click.stop="toggleCardHistory"
+                  class="px-4 sm:px-5 py-1.5 sm:py-2 text-[10px] font-bold rounded-xl transition-all cursor-pointer"
+                  :class="showCardHistory
+                    ? 'bg-gray-200 dark:bg-gray-700 text-gray-900 dark:text-white'
+                    : 'bg-gray-50 hover:bg-gray-100 dark:bg-gray-800/40 dark:hover:bg-gray-800/60 text-gray-600 hover:text-gray-800 dark:text-gray-400 dark:hover:text-gray-200'"
+                  title="Show status change history for this card"
+                >
+                  History
+                </button>
+              </div>
+
+              <!-- Collapsible Card Status History Area -->
+              <div
+                v-if="showCardHistory"
+                class="mt-1.5 pt-2 border-t border-gray-200 dark:border-gray-800 text-[11px] text-gray-600 dark:text-gray-300 max-h-40 overflow-y-auto space-y-1 px-1"
+              >
+                <div v-if="cardHistoryLoading" class="flex items-center justify-center py-2 text-gray-400">
+                  <svg class="w-3.5 h-3.5 animate-spin mr-1.5" fill="none" viewBox="0 0 24 24">
+                    <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4" />
+                    <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4z" />
+                  </svg>
+                  <span>Loading history...</span>
+                </div>
+                <div v-else-if="cardHistoryEntries.length === 0" class="text-center py-1 text-gray-400 dark:text-gray-500">
+                  No status changes recorded yet.
+                </div>
+                <div
+                  v-else
+                  v-for="entry in cardHistoryEntries"
+                  :key="entry.id"
+                  class="flex items-center justify-between gap-2 py-0.5"
+                >
+                  <span class="font-medium text-gray-700 dark:text-gray-200 truncate">
+                    {{ formatHistoryActionLabel(entry.actionTaken) }}
+                    <span v-if="entry.actionDetails" class="font-normal text-gray-400 dark:text-gray-500">— {{ entry.actionDetails }}</span>
+                  </span>
+                  <span class="text-[10px] font-mono text-gray-400 dark:text-gray-500 shrink-0">
+                    {{ formatHistoryTimestamp(entry.whenActedUpon) }}
+                  </span>
+                </div>
               </div>
 
               <!-- 2-second feedback note in yellow below buttons inside dark panel -->
@@ -2374,8 +2603,8 @@ onBeforeUnmount(() => {
                 <!-- Status buttons Section -->
                 <FlashcardStatusButtons :phrase="currentCard?.back" :action-note="backActionMessage" @action="markAction" @update-phrase="handleUpdatePhrase" @toggle-first-letter="toggleCurrentCardFirstLetter" />
 
-                <!-- Action Buttons Box (3 examples, convert vous to tu & verb conjugation) -->
-                <div v-if="showExampleSentencesButton || isFrenchCardWithVous || verbMatch" class="bg-gray-50 dark:bg-gray-950 p-2.5 rounded-xl border border-gray-100 dark:border-gray-800/60 flex flex-wrap gap-2 items-center justify-center">
+                <!-- Action Buttons Box (3 examples, convert vous to tu, Italian ci/ne & verb conjugation) -->
+                <div v-if="showExampleSentencesButton || isFrenchCardWithVous || isItalianCardWithCi || isItalianCardWithNe || verbMatch" class="bg-gray-50 dark:bg-gray-950 p-2.5 rounded-xl border border-gray-100 dark:border-gray-800/60 flex flex-wrap gap-2 items-center justify-center">
                   <button
                     v-if="showExampleSentencesButton"
                     @click.stop="openExampleSentences"
@@ -2393,6 +2622,26 @@ onBeforeUnmount(() => {
                   >
                     <span>convert vous to tu</span>
                     <svg class="w-3.5 h-3.5 text-amber-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                  </button>
+
+                  <button
+                    v-if="isItalianCardWithCi"
+                    @click.stop="openItalianCiNeSearch('ci')"
+                    class="text-xs px-3 py-1.5 rounded-lg border border-emerald-500/40 dark:border-emerald-500/30 bg-emerald-500/10 hover:bg-emerald-500/20 text-emerald-800 dark:text-emerald-300 font-semibold transition-all duration-150 flex items-center gap-1.5 cursor-pointer shadow-xs"
+                    title="Ask Google AI to explain in Italian why this phrase uses 'ci'"
+                  >
+                    <span>explain why 'ci'</span>
+                    <svg class="w-3.5 h-3.5 text-emerald-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                  </button>
+
+                  <button
+                    v-if="isItalianCardWithNe"
+                    @click.stop="openItalianCiNeSearch('ne')"
+                    class="text-xs px-3 py-1.5 rounded-lg border border-emerald-500/40 dark:border-emerald-500/30 bg-emerald-500/10 hover:bg-emerald-500/20 text-emerald-800 dark:text-emerald-300 font-semibold transition-all duration-150 flex items-center gap-1.5 cursor-pointer shadow-xs"
+                    title="Ask Google AI to explain in Italian why this phrase uses 'ne'"
+                  >
+                    <span>explain why 'ne'</span>
+                    <svg class="w-3.5 h-3.5 text-emerald-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
                   </button>
 
                   <!-- French Verb Conjugation Buttons -->
@@ -2442,20 +2691,22 @@ onBeforeUnmount(() => {
               </div>
             </Transition>
 
-            <!-- Random activity links after 50 cards tested -->
+            <!-- Six most-used pages/activities links when the front of the card is showing -->
             <div
-              v-if="hasReachedDailyGoal && currentBatchRandomActivities.length > 0 && !isBatchComplete"
-              class="w-full flex flex-col sm:flex-row items-center justify-center gap-1 sm:gap-2.5 pt-3 pb-1 text-sm text-gray-400 dark:text-gray-400"
+              v-if="!isLoadingQueue && currentCard && !isFlipped && !isEditing && !isBatchComplete && topSixPopularLinks.length > 0"
+              class="w-full pt-3 pb-1"
             >
-              <template v-for="(act, idx) in currentBatchRandomActivities" :key="act.path">
-                <NuxtLink
-                  :to="act.path"
-                  class="underline text-gray-400 hover:text-gray-200 dark:text-gray-400 dark:hover:text-gray-200 transition-colors"
-                >
-                  {{ act.title }}
-                </NuxtLink>
-                <span v-if="idx < currentBatchRandomActivities.length - 1" class="hidden sm:inline text-gray-500 opacity-60">|</span>
-              </template>
+              <div class="flex flex-wrap items-center justify-center gap-x-3 gap-y-1.5 text-xs sm:text-sm text-gray-500 dark:text-gray-400">
+                <template v-for="(item, idx) in topSixPopularLinks" :key="item.path">
+                  <NuxtLink
+                    :to="item.path"
+                    class="underline text-gray-600 hover:text-gray-900 dark:text-gray-300 dark:hover:text-white transition-colors"
+                  >
+                    {{ item.title }}
+                  </NuxtLink>
+                  <span v-if="idx < topSixPopularLinks.length - 1" class="hidden sm:inline text-gray-400 dark:text-gray-600 opacity-60">|</span>
+                </template>
+              </div>
             </div>
 
           </div>
