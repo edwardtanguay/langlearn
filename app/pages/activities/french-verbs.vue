@@ -2646,10 +2646,22 @@ onUnmounted(() => {
             <span class="text-[10px] font-mono opacity-70">({{ selectedVerbs.length }})</span>
           </button>
         </div>
-        <div class="flex flex-wrap items-baseline gap-x-2.5 gap-y-0.5">
+        <div class="flex flex-wrap items-center gap-x-2 gap-y-0.5">
           <h1 class="!mb-0 text-lg font-black text-gray-900 dark:text-white tracking-tight">
             <span class="text-[#333388] dark:text-[#818cf8]">French Verbs</span>
           </h1>
+          <div class="inline-flex items-center gap-1">
+            <NuxtLink
+              to="/activities/spanish-verbs"
+              class="inline-flex items-center px-1.5 py-0.5 rounded-full text-[10px] font-bold tracking-wide !text-white bg-[#be185d] opacity-85 hover:opacity-100 transition-opacity leading-none"
+              title="Switch to Spanish Verbs"
+            >ES</NuxtLink>
+            <NuxtLink
+              to="/activities/italian-verbs"
+              class="inline-flex items-center px-1.5 py-0.5 rounded-full text-[10px] font-bold tracking-wide !text-white bg-[#194d19] opacity-85 hover:opacity-100 transition-opacity leading-none"
+              title="Switch to Italian Verbs"
+            >IT</NuxtLink>
+          </div>
         </div>
       </div>
 
@@ -2683,7 +2695,7 @@ onUnmounted(() => {
             ? 'bg-[#333388] text-white border-[#333388] shadow-sm'
             : 'bg-white dark:bg-[#182030] text-gray-700 dark:text-gray-300 border-gray-300 dark:border-gray-700'"
         >
-          <span :class="isRandomTestMode && !isAndroidChrome ? 'inline-block -translate-y-[2px]' : ''">Random Testing</span>
+          <span :class="isRandomTestMode && !isAndroidChrome ? 'inline-block -translate-y-[1px]' : ''">Random Testing</span>
         </button>
       </div>
 
@@ -2781,10 +2793,22 @@ onUnmounted(() => {
           <AdjustmentsHorizontalIcon v-else class="w-5 h-5 text-[#333388] dark:text-[#818cf8]" />
         </button>
 
-        <div class="flex items-baseline gap-3">
+        <div class="flex items-center gap-2.5">
           <h1 class="text-3xl font-black text-gray-900 dark:text-white tracking-tight">
             <span class="text-[#333388] dark:text-[#818cf8]">French Verbs</span>
           </h1>
+          <div class="inline-flex items-center gap-1.5">
+            <NuxtLink
+              to="/activities/spanish-verbs"
+              class="inline-flex items-center px-2 py-0.5 rounded-full text-[10px] font-bold tracking-wide !text-white bg-[#be185d] opacity-85 hover:opacity-100 transition-opacity leading-none"
+              title="Switch to Spanish Verbs"
+            >ES</NuxtLink>
+            <NuxtLink
+              to="/activities/italian-verbs"
+              class="inline-flex items-center px-2 py-0.5 rounded-full text-[10px] font-bold tracking-wide !text-white bg-[#194d19] opacity-85 hover:opacity-100 transition-opacity leading-none"
+              title="Switch to Italian Verbs"
+            >IT</NuxtLink>
+          </div>
         </div>
       </div>
 
@@ -2818,19 +2842,9 @@ onUnmounted(() => {
             ? 'bg-[#333388] text-white border-[#333388] shadow-sm'
             : 'bg-white dark:bg-[#182030] text-gray-700 dark:text-gray-300 border-gray-300 dark:border-gray-700 hover:border-[#333388]'"
         >
-          <span :class="isRandomTestMode && !isAndroidChrome ? 'inline-block -translate-y-[2px]' : ''">Random Testing</span>
+          <span :class="isRandomTestMode && !isAndroidChrome ? 'inline-block -translate-y-[1px]' : ''">Random Testing</span>
         </button>
       </div>
-    </div>
-
-    <!-- Subtle Desktop Keyboard Shortcuts Note -->
-    <div class="hidden sm:flex flex-wrap items-center gap-x-4 gap-y-1 text-[11px] text-gray-400 dark:text-gray-500 px-1 select-none">
-      <span class="font-semibold text-gray-500 dark:text-gray-400">Shortcuts:</span>
-      <span><kbd class="px-1 py-0.5 rounded bg-gray-100 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 font-mono text-[10px]">Ctrl+Enter</kbd> peek</span>
-      <span><kbd class="px-1 py-0.5 rounded bg-gray-100 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 font-mono text-[10px]">Alt+Enter</kbd> examples</span>
-      <span><kbd class="px-1 py-0.5 rounded bg-gray-100 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 font-mono text-[10px]">Esc</kbd> hint / clear search</span>
-      <span><kbd class="px-1 py-0.5 rounded bg-gray-100 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 font-mono text-[10px]">Enter</kbd> check answer</span>
-      <span><kbd class="px-1 py-0.5 rounded bg-gray-100 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 font-mono text-[10px]">↑ ↓</kbd> move cells</span>
     </div>
 
     <!-- Controls Panel -->
@@ -4743,6 +4757,16 @@ onUnmounted(() => {
           </button>
         </div>
       </div>
+    </div>
+
+    <!-- Subtle Desktop Keyboard Shortcuts Note -->
+    <div class="hidden sm:flex flex-wrap items-center gap-x-4 gap-y-1 text-[11px] text-gray-400 dark:text-gray-500 px-1 pt-2 select-none">
+      <span class="font-semibold text-gray-500 dark:text-gray-400">Shortcuts:</span>
+      <span><kbd class="px-1 py-0.5 rounded bg-gray-100 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 font-mono text-[10px]">Ctrl+Enter</kbd> peek</span>
+      <span><kbd class="px-1 py-0.5 rounded bg-gray-100 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 font-mono text-[10px]">Alt+Enter</kbd> examples</span>
+      <span><kbd class="px-1 py-0.5 rounded bg-gray-100 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 font-mono text-[10px]">Esc</kbd> hint / clear search</span>
+      <span><kbd class="px-1 py-0.5 rounded bg-gray-100 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 font-mono text-[10px]">Enter</kbd> check answer</span>
+      <span><kbd class="px-1 py-0.5 rounded bg-gray-100 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 font-mono text-[10px]">↑ ↓</kbd> move cells</span>
     </div>
   </div>
 </template>

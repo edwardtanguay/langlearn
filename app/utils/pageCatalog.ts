@@ -33,7 +33,6 @@ export const DEFAULT_POPULAR_PAGES: PageCatalogItem[] = [
   { path: '/activities/language-basics', title: 'Language Basics' },
   { path: '/activities/correction-journal', title: 'Correction Journal' },
   { path: '/activities/starred-texts', title: 'Drag/Drop Highlighted Words' },
-  { path: '/import', title: 'Import' },
 ]
 
 export function getPageTitleForPath(rawPath: string): string {

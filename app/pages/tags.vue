@@ -80,6 +80,7 @@ const revealedIds = ref<Set<string>>(new Set())
 // Filter & Sort switches
 const learnedFilter = ref<'show_all' | 'hide_learned'>('hide_learned')
 const sortMode = ref<'best_first' | 'untested_first'>('untested_first')
+const bucketOrderSnapshot = ref<Record<string, number>>({})
 
 type CardStudyState = 'new' | 'testing' | 'learned'
 
@@ -87,6 +88,22 @@ function getCardStudyState(card: Flashcard): CardStudyState {
   if (card.status === 'LEARNED') return 'learned'
   if (!card.nextTestTime) return 'new'
   return 'testing'
+}
+
+function captureBucketSnapshot(cards: Flashcard[] = tagCards.value) {
+  const snap: Record<string, number> = {}
+  for (const c of cards) {
+    const st = getCardStudyState(c)
+    snap[c.id] = st === 'new' ? 0 : st === 'testing' ? 1 : 2
+  }
+  bucketOrderSnapshot.value = snap
+}
+
+function setSortMode(mode: 'best_first' | 'untested_first') {
+  sortMode.value = mode
+  if (mode === 'untested_first') {
+    captureBucketSnapshot()
+  }
 }
 
 async function setCardStudyState(card: Flashcard, nextState: CardStudyState) {
@@ -246,6 +263,8 @@ const filteredTagCards = computed(() => {
     })
   }
   const bucketRank = (c: Flashcard) => {
+    const snapped = bucketOrderSnapshot.value[c.id]
+    if (snapped !== undefined) return snapped
     const st = getCardStudyState(c)
     if (st === 'new') return 0
     if (st === 'testing') return 1
@@ -354,6 +373,7 @@ async function selectTag(abbreviation: string, initialLang: string | null = null
     const res = await $fetch<Flashcard[]>(`/api/flashcards?all=true&tag=${encodeURIComponent(abbreviation)}`)
     if (reqId !== loadCardsReqId) return
     tagCards.value = (res || []).filter(c => c.status !== 'DELETED')
+    captureBucketSnapshot(tagCards.value)
 
     // If a language filter was restored/provided but doesn't exist in this tag's cards, clear it
     if (
@@ -835,7 +855,7 @@ onBeforeUnmount(() => {
             <div class="inline-flex items-center rounded-lg bg-gray-100 dark:bg-gray-800/80 border border-gray-200 dark:border-gray-700/80 p-0.5 gap-0.5">
               <button
                 type="button"
-                @click="sortMode = 'best_first'"
+                @click="setSortMode('best_first')"
                 class="px-2.5 py-1 text-xs font-semibold rounded-md transition-colors cursor-pointer"
                 :class="sortMode === 'best_first'
                   ? 'bg-white dark:bg-gray-900 text-gray-900 dark:text-white shadow-xs'
@@ -845,7 +865,7 @@ onBeforeUnmount(() => {
               </button>
               <button
                 type="button"
-                @click="sortMode = 'untested_first'"
+                @click="setSortMode('untested_first')"
                 class="px-2.5 py-1 text-xs font-semibold rounded-md transition-colors cursor-pointer"
                 :class="sortMode === 'untested_first'
                   ? 'bg-white dark:bg-gray-900 text-gray-900 dark:text-white shadow-xs'
@@ -969,8 +989,8 @@ onBeforeUnmount(() => {
                       ></span>
                     </div>
 
-                    <div class="text-xs sm:text-sm text-white font-normal leading-snug break-words flex items-center justify-between gap-2">
-                      <div class="min-w-0">
+                    <div class="text-xs sm:text-sm text-white font-normal leading-snug break-words flex items-center justify-between gap-5 sm:gap-7">
+                      <div class="min-w-0 pr-1 sm:pr-2">
                         <span
                           v-if="!isCardRevealed(card.id)"
                           class="inline-block relative select-none"

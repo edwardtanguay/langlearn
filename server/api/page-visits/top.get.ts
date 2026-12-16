@@ -33,7 +33,15 @@ export default defineEventHandler(async (event) => {
 
     const map = new Map<string, { path: string; title: string; count: number; lastVisitedAt: Date }>()
     for (const v of visits) {
-      if (v.path === '/flashcards' || v.path.startsWith('/flashcards/') || v.path.startsWith('/flashcard')) {
+      if (
+        v.path === '/flashcards' ||
+        v.path.startsWith('/flashcards/') ||
+        v.path.startsWith('/flashcard') ||
+        v.path === '/about' ||
+        v.path.startsWith('/about/') ||
+        v.path === '/import' ||
+        v.path.startsWith('/import/')
+      ) {
         continue
       }
       const existing = map.get(v.path)

@@ -143,18 +143,22 @@ async function fetchTopVisitedPages() {
   }
 }
 
+const EXCLUDED_BOTTOM_LINK_PATHS = new Set(['/about', '/import'])
+
 const topSixPopularLinks = computed(() => {
   const result: Array<{ path: string; title: string }> = []
   const seen = new Set<string>()
+  const isExcluded = (path: string) =>
+    EXCLUDED_BOTTOM_LINK_PATHS.has(path) || path.startsWith('/about/') || path.startsWith('/import/')
   for (const p of topVisitedPages.value) {
-    if (!seen.has(p.path) && isActivityVisible(p.path, allowedUserLanguages.value)) {
+    if (!isExcluded(p.path) && !seen.has(p.path) && isActivityVisible(p.path, allowedUserLanguages.value)) {
       seen.add(p.path)
       result.push({ path: p.path, title: p.title })
       if (result.length >= 6) return result
     }
   }
   for (const fallback of DEFAULT_POPULAR_PAGES) {
-    if (!seen.has(fallback.path) && isActivityVisible(fallback.path, allowedUserLanguages.value)) {
+    if (!isExcluded(fallback.path) && !seen.has(fallback.path) && isActivityVisible(fallback.path, allowedUserLanguages.value)) {
       seen.add(fallback.path)
       result.push(fallback)
       if (result.length >= 6) return result
@@ -1189,6 +1193,52 @@ function formatHistoryActionLabel(action: string): string {
   }
 }
 
+function formatHistoryActionDetails(details: string | null): string {
+  if (!details) return ''
+  const trimmed = details.trim()
+  if (!trimmed) return ''
+
+  // Detect legacy JSON payloads like: Status/Details modified: {"front":"...","back":"..."}
+  const jsonPrefixMatch = trimmed.match(/^(?:Status\/Details modified:\s*)?(\{[\s\S]*\})$/)
+  if (jsonPrefixMatch && jsonPrefixMatch[1]) {
+    try {
+      const parsed = JSON.parse(jsonPrefixMatch[1]) as Record<string, unknown>
+      if (parsed && typeof parsed === 'object' && !Array.isArray(parsed)) {
+        const parts: string[] = []
+        const addText = (label: string, val: unknown) => {
+          if (typeof val === 'string') {
+            const clean = val.trim()
+            if (clean) parts.push(`${label}: "${clean}"`)
+          }
+        }
+        addText('front', parsed.front)
+        addText('back', parsed.back)
+        addText('pron', parsed.pronunciation)
+        addText('hook', parsed.memoryHook ?? parsed.mnemonic)
+        if (typeof parsed.status === 'string' && parsed.status.trim()) {
+          parts.push(`status: ${parsed.status.toLowerCase()}`)
+        }
+        if (typeof parsed.rank === 'number') {
+          parts.push(`rank: ${parsed.rank}`)
+        }
+        if (parts.length > 0) {
+          const source = typeof parsed.source === 'string' && parsed.source.trim() ? ` (${parsed.source.trim()})` : ''
+          return `${parts.join(' · ')}${source}`
+        }
+        // Fallback for any other JSON keys
+        const fallbackParts = Object.entries(parsed)
+          .filter(([, v]) => v !== null && v !== undefined && v !== '')
+          .map(([k, v]) => `${k}: ${typeof v === 'string' ? `"${v.trim()}"` : String(v)}`)
+        if (fallbackParts.length > 0) return fallbackParts.join(' · ')
+      }
+    } catch {
+      // Not valid JSON, fall through to raw text
+    }
+  }
+
+  return trimmed
+}
+
 function formatHistoryTimestamp(iso: string): string {
   const d = new Date(iso)
   if (isNaN(d.getTime())) return ''
@@ -1253,7 +1303,7 @@ function openVousToTuSearch() {
 function openItalianCiNeSearch(particle: 'ci' | 'ne') {
   if (!currentCard.value) return
   const cleanBack = stripAsterisks(currentCard.value.back)
-  const query = `explain in Italian why this phrase uses '${particle}': "${cleanBack}"`
+  const query = `explain in both Italian and English why this phrase uses '${particle}': "${cleanBack}"`
   const url = `https://www.google.com/search?q=${encodeURIComponent(query)}`
   window.open(url, '_blank')
 }
@@ -2575,13 +2625,13 @@ onBeforeUnmount(() => {
                   v-else
                   v-for="entry in cardHistoryEntries"
                   :key="entry.id"
-                  class="flex items-center justify-between gap-2 py-0.5"
+                  class="flex items-start justify-between gap-3 py-0.5"
                 >
-                  <span class="font-medium text-gray-700 dark:text-gray-200 truncate">
+                  <span class="font-medium text-gray-700 dark:text-gray-200 min-w-0 break-words leading-snug">
                     {{ formatHistoryActionLabel(entry.actionTaken) }}
-                    <span v-if="entry.actionDetails" class="font-normal text-gray-400 dark:text-gray-500">— {{ entry.actionDetails }}</span>
+                    <span v-if="formatHistoryActionDetails(entry.actionDetails)" class="font-normal text-gray-400 dark:text-gray-500">— {{ formatHistoryActionDetails(entry.actionDetails) }}</span>
                   </span>
-                  <span class="text-[10px] font-mono text-gray-400 dark:text-gray-500 shrink-0">
+                  <span class="text-[10px] font-mono text-gray-400 dark:text-gray-500 shrink-0 pt-0.5">
                     {{ formatHistoryTimestamp(entry.whenActedUpon) }}
                   </span>
                 </div>
@@ -2628,7 +2678,7 @@ onBeforeUnmount(() => {
                     v-if="isItalianCardWithCi"
                     @click.stop="openItalianCiNeSearch('ci')"
                     class="text-xs px-3 py-1.5 rounded-lg border border-emerald-500/40 dark:border-emerald-500/30 bg-emerald-500/10 hover:bg-emerald-500/20 text-emerald-800 dark:text-emerald-300 font-semibold transition-all duration-150 flex items-center gap-1.5 cursor-pointer shadow-xs"
-                    title="Ask Google AI to explain in Italian why this phrase uses 'ci'"
+                    title="Ask Google AI to explain in Italian and English why this phrase uses 'ci'"
                   >
                     <span>explain why 'ci'</span>
                     <svg class="w-3.5 h-3.5 text-emerald-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
@@ -2638,7 +2688,7 @@ onBeforeUnmount(() => {
                     v-if="isItalianCardWithNe"
                     @click.stop="openItalianCiNeSearch('ne')"
                     class="text-xs px-3 py-1.5 rounded-lg border border-emerald-500/40 dark:border-emerald-500/30 bg-emerald-500/10 hover:bg-emerald-500/20 text-emerald-800 dark:text-emerald-300 font-semibold transition-all duration-150 flex items-center gap-1.5 cursor-pointer shadow-xs"
-                    title="Ask Google AI to explain in Italian why this phrase uses 'ne'"
+                    title="Ask Google AI to explain in Italian and English why this phrase uses 'ne'"
                   >
                     <span>explain why 'ne'</span>
                     <svg class="w-3.5 h-3.5 text-emerald-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>

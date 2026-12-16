@@ -40,6 +40,8 @@ export default defineEventHandler(async (event) => {
       })
     }
 
+    const cleanText = (val: any) => typeof val === 'string' ? val.trim().replace(/\s+/g, ' ') : val
+
     // Determine the actionTaken and actionDetails for activity logging
     const sourceLabel = typeof body.source === 'string' && body.source.trim() ? body.source.trim() : null
     let actionTaken = 'EDITED'
@@ -65,13 +67,38 @@ export default defineEventHandler(async (event) => {
       actionDetails = sourceLabel ? `Changed to testing (${sourceLabel})` : 'Changed to testing'
     } else if (body.front !== undefined || body.back !== undefined || body.pronunciation !== undefined || body.memoryHook !== undefined || body.mnemonic !== undefined) {
       actionTaken = 'EDITED'
-      actionDetails = sourceLabel ? `Edited (${sourceLabel})` : 'Edited card details'
+      const changes: string[] = []
+      if (body.front !== undefined) {
+        const nextFront = cleanText(body.front)
+        if (nextFront !== (flashcard.front ?? '')) {
+          changes.push(`front → "${nextFront}"`)
+        }
+      }
+      if (body.back !== undefined) {
+        const nextBack = cleanText(body.back)
+        if (nextBack !== (flashcard.back ?? '')) {
+          changes.push(`back → "${nextBack}"`)
+        }
+      }
+      if (body.pronunciation !== undefined) {
+        const nextPron = cleanText(body.pronunciation) || null
+        if (nextPron !== (flashcard.pronunciation ?? null)) {
+          changes.push(nextPron ? `pron → "${nextPron}"` : 'pron cleared')
+        }
+      }
+      const rawHook = body.memoryHook !== undefined ? body.memoryHook : body.mnemonic
+      if (rawHook !== undefined) {
+        const nextHook = cleanText(rawHook) || null
+        if (nextHook !== (flashcard.memoryHook ?? null)) {
+          changes.push(nextHook ? `hook → "${nextHook}"` : 'hook cleared')
+        }
+      }
+      const summary = changes.length > 0 ? changes.join(' · ') : 'No field changes'
+      actionDetails = sourceLabel ? `${summary} (${sourceLabel})` : summary
     } else if (body.rank !== undefined) {
       actionTaken = 'RANK_UPDATED'
       actionDetails = `Rank updated to ${body.rank}`
     }
-
-    const cleanText = (val: any) => typeof val === 'string' ? val.trim().replace(/\s+/g, ' ') : val
 
     let nextTestTimeUpdate: Date | null | undefined = undefined
     if (body.nextTestTime === null) {
