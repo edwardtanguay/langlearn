@@ -2681,7 +2681,7 @@ onUnmounted(() => {
             ? 'bg-[#194d19] text-white border-[#194d19] shadow-sm'
             : 'bg-white dark:bg-[#182030] text-gray-700 dark:text-gray-300 border-gray-300 dark:border-gray-700'"
         >
-          <span :class="!isTestMode && !isRandomTestMode && !isAndroidChrome ? 'inline-block -translate-y-[2px]' : ''">Study Mode</span>
+          <span :class="!isTestMode && !isRandomTestMode && !isAndroidChrome ? 'inline-block -translate-y-[1px]' : ''">Study Mode</span>
         </button>
         <button
           type="button"
@@ -2691,7 +2691,7 @@ onUnmounted(() => {
             ? 'bg-[#194d19] text-white border-[#194d19] shadow-sm'
             : 'bg-white dark:bg-[#182030] text-gray-700 dark:text-gray-300 border-gray-300 dark:border-gray-700'"
         >
-          <span :class="isTestMode && !isAndroidChrome ? 'inline-block -translate-y-[2px]' : ''">Full Testing</span>
+          <span :class="isTestMode && !isAndroidChrome ? 'inline-block -translate-y-[1px]' : ''">Full Testing</span>
         </button>
         <button
           type="button"
@@ -2828,7 +2828,7 @@ onUnmounted(() => {
             ? 'bg-[#194d19] text-white border-[#194d19] shadow-sm'
             : 'bg-white dark:bg-[#182030] text-gray-700 dark:text-gray-300 border-gray-300 dark:border-gray-700 hover:border-[#194d19]'"
         >
-          <span :class="!isTestMode && !isRandomTestMode && !isAndroidChrome ? 'inline-block -translate-y-[2px]' : ''">Study Mode</span>
+          <span :class="!isTestMode && !isRandomTestMode && !isAndroidChrome ? 'inline-block -translate-y-[1px]' : ''">Study Mode</span>
         </button>
         <button
           type="button"
@@ -2838,7 +2838,7 @@ onUnmounted(() => {
             ? 'bg-[#194d19] text-white border-[#194d19] shadow-sm'
             : 'bg-white dark:bg-[#182030] text-gray-700 dark:text-gray-300 border-gray-300 dark:border-gray-700 hover:border-[#194d19]'"
         >
-          <span :class="isTestMode && !isAndroidChrome ? 'inline-block -translate-y-[2px]' : ''">Full Testing</span>
+          <span :class="isTestMode && !isAndroidChrome ? 'inline-block -translate-y-[1px]' : ''">Full Testing</span>
         </button>
         <button
           type="button"

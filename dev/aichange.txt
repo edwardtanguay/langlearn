@@ -13,20 +13,20 @@
 		----------------------------------
 		## Tags page
 		
-		- when "untested first" is selected, then clicking a card flips ALL of them! please change that so it works like the e.g. best first
-		- don't allow the "back" text of the flashcard to come so close to the "new" button, wrap it sooner
+		- x when "untested first" is selected, then clicking a card flips ALL of them! please change that so it works like the e.g. best first
+		- x don't allow the "back" text of the flashcard to come so close to the "new" button, wrap it sooner
 		
 		## Verb pages
 		
-		- move text "Random Testing" down 1px in button
-		- put the "shortcuts" info at the very bottom of the page
-		- put in very small links, e.g. pills [IT] [ES] to switch between the verb pages easily
+		- x move text "Random Testing" down 1px in button
+		- x put the "shortcuts" info at the very bottom of the page
+		- x put in very small links, e.g. pills [IT] [ES] to switch between the verb pages easily
 		
 		## Flashcard page
 		
-		- on history panel, for an edited entry, instead of showing JSON, sum it up as best and succinctly as you can, and wrap it nicely so the user doesn't see "..." and not know the change was
-		- for the six links at the bottom, don't include "About & Versions" or "Import"
-		- for the "ask about ci and ne" in a flashcard, change it so that it asks for an answer in both an Italian and English
+		- x on history panel, for an edited entry, instead of showing JSON, sum it up as best and succinctly as you can, and wrap it nicely so the user doesn't see "..." and not know the change was
+		- x for the six links at the bottom, don't include "About & Versions" or "Import"
+		- x for the "ask about ci and ne" in a flashcard, change it so that it asks for an answer in both an Italian and English
 		----------------------------------
 		
 		
