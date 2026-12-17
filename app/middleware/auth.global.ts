@@ -29,6 +29,7 @@ export default defineNuxtRouteMiddleware(async (to) => {
 
     const isUnknownAllowed = (path: string) => {
       if (path.startsWith('/version/') || path === '/version') return true
+      if (path === '/links' || path.startsWith('/links/')) return true
       const unknownAllowedPaths = [
         '/',
         '/links',
@@ -71,6 +72,7 @@ export default defineNuxtRouteMiddleware(async (to) => {
     if (path.startsWith('/flashcards') || path.startsWith('/flashcard')) return true
     if (path.startsWith('/activities')) return true
     if (path.startsWith('/version/') || path === '/version') return true
+    if (path === '/links' || path.startsWith('/links/')) return true
     const memberAllowedPaths = [
       '/member',
       '/batches',

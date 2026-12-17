@@ -11,7 +11,7 @@
 - %%langlearn
 	- ,, changes001
 		----------------------------------
-		## links page
+		##  links page
 		
 		- for all users, show all languages 
 		- make each language have a permalink icon and a permalink url
@@ -20,6 +20,21 @@
 		
 		- when width of browser is greater than 1200px, then instead of "Idea?" on the top header, show "Have an idea?"
 		
+		## activities page
+		
+		- make the hover a little bit more noticeable	
+		----------------------------------
+	- .. changes002
+		----------------------------------
+		## links page
+		
+		- make it so when the user clicks on a language, e.g. "Spanish", that it just shows the Spanish links; currently it shows the Spanish links, then the whole screen blinks and it shows it again
+		- on the language buttons, take off the background behind the number, just show, e.g. "Spanish 13"
+		
+		
+		## general
+		
+		- when width of browser is greater than 1200px, then instead of "Idea?" on the top header, show "Have an idea?"
 		## activities page
 		
 		- make the hover a little bit more noticeable	
