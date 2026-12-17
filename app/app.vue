@@ -5,7 +5,7 @@ const isInitialLoading = useState('isInitialLoading', () => true)
 <template>
   <UApp>
     <NuxtLayout>
-      <NuxtPage :page-key="route => route.fullPath" />
+      <NuxtPage :page-key="route => route.path.startsWith('/links') ? 'links' : route.fullPath" />
     </NuxtLayout>
   </UApp>
 </template>

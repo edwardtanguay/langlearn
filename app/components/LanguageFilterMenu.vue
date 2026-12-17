@@ -79,14 +79,7 @@ function getLangColor(code: string): string {
         backgroundColor: `color-mix(in srgb, ${getLangColor(item.code)} 10%, transparent)`
       }"
     >
-      <span>{{ item.label }}</span>
-      <span
-        v-if="item.badge !== undefined"
-        class="text-[11px] font-semibold px-1.5 py-0.2 rounded"
-        :class="modelValue.toLowerCase() === item.code ? 'bg-black/25 text-white/95' : 'bg-black/10 dark:bg-white/10 text-inherit'"
-      >
-        {{ item.badge }}
-      </span>
+      <span>{{ item.badge !== undefined ? `${item.label} ${item.badge}` : item.label }}</span>
       <slot name="badge" :item="item" :is-selected="modelValue.toLowerCase() === item.code" />
     </button>
   </div>
