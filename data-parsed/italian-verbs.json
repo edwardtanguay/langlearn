@@ -76,7 +76,63 @@
       "siano"
     ],
     "gerund": "essendo",
-    "pastParticiple": "stato"
+    "pastParticiple": "stato",
+    "irregularCells": [
+      "presente:0",
+      "presente:1",
+      "presente:2",
+      "presente:3",
+      "presente:4",
+      "presente:5",
+      "imperfetto:0",
+      "imperfetto:1",
+      "imperfetto:2",
+      "imperfetto:3",
+      "imperfetto:4",
+      "imperfetto:5",
+      "passatoProssimo:0",
+      "passatoProssimo:1",
+      "passatoProssimo:2",
+      "passatoProssimo:3",
+      "passatoProssimo:4",
+      "passatoProssimo:5",
+      "passatoRemoto:0",
+      "passatoRemoto:1",
+      "passatoRemoto:2",
+      "passatoRemoto:3",
+      "passatoRemoto:4",
+      "passatoRemoto:5",
+      "futuro:0",
+      "futuro:1",
+      "futuro:2",
+      "futuro:3",
+      "futuro:4",
+      "futuro:5",
+      "condizionale:0",
+      "condizionale:1",
+      "condizionale:2",
+      "condizionale:3",
+      "condizionale:4",
+      "condizionale:5",
+      "congiuntivoPresente:0",
+      "congiuntivoPresente:1",
+      "congiuntivoPresente:2",
+      "congiuntivoPresente:3",
+      "congiuntivoPresente:4",
+      "congiuntivoPresente:5",
+      "congiuntivoImperfetto:0",
+      "congiuntivoImperfetto:1",
+      "congiuntivoImperfetto:2",
+      "congiuntivoImperfetto:3",
+      "congiuntivoImperfetto:4",
+      "congiuntivoImperfetto:5",
+      "imperativo:1",
+      "imperativo:2",
+      "imperativo:3",
+      "imperativo:4",
+      "imperativo:5",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "avere",
@@ -155,7 +211,40 @@
       "abbiano"
     ],
     "gerund": "avendo",
-    "pastParticiple": "avuto"
+    "pastParticiple": "avuto",
+    "irregularCells": [
+      "presente:0",
+      "presente:1",
+      "presente:2",
+      "presente:3",
+      "presente:5",
+      "passatoRemoto:0",
+      "passatoRemoto:2",
+      "passatoRemoto:5",
+      "futuro:0",
+      "futuro:1",
+      "futuro:2",
+      "futuro:3",
+      "futuro:4",
+      "futuro:5",
+      "condizionale:0",
+      "condizionale:1",
+      "condizionale:2",
+      "condizionale:3",
+      "condizionale:4",
+      "condizionale:5",
+      "congiuntivoPresente:0",
+      "congiuntivoPresente:1",
+      "congiuntivoPresente:2",
+      "congiuntivoPresente:3",
+      "congiuntivoPresente:4",
+      "congiuntivoPresente:5",
+      "imperativo:1",
+      "imperativo:2",
+      "imperativo:3",
+      "imperativo:4",
+      "imperativo:5"
+    ]
   },
   {
     "verb": "fare",
@@ -234,7 +323,61 @@
       "facciano"
     ],
     "gerund": "facendo",
-    "pastParticiple": "fatto"
+    "pastParticiple": "fatto",
+    "irregularCells": [
+      "presente:0",
+      "presente:1",
+      "presente:3",
+      "presente:5",
+      "imperfetto:0",
+      "imperfetto:1",
+      "imperfetto:2",
+      "imperfetto:3",
+      "imperfetto:4",
+      "imperfetto:5",
+      "passatoProssimo:0",
+      "passatoProssimo:1",
+      "passatoProssimo:2",
+      "passatoProssimo:3",
+      "passatoProssimo:4",
+      "passatoProssimo:5",
+      "passatoRemoto:0",
+      "passatoRemoto:1",
+      "passatoRemoto:2",
+      "passatoRemoto:3",
+      "passatoRemoto:4",
+      "passatoRemoto:5",
+      "futuro:0",
+      "futuro:1",
+      "futuro:2",
+      "futuro:3",
+      "futuro:4",
+      "futuro:5",
+      "condizionale:0",
+      "condizionale:1",
+      "condizionale:2",
+      "condizionale:3",
+      "condizionale:4",
+      "condizionale:5",
+      "congiuntivoPresente:0",
+      "congiuntivoPresente:1",
+      "congiuntivoPresente:2",
+      "congiuntivoPresente:3",
+      "congiuntivoPresente:4",
+      "congiuntivoPresente:5",
+      "congiuntivoImperfetto:0",
+      "congiuntivoImperfetto:1",
+      "congiuntivoImperfetto:2",
+      "congiuntivoImperfetto:3",
+      "congiuntivoImperfetto:4",
+      "congiuntivoImperfetto:5",
+      "imperativo:1",
+      "imperativo:2",
+      "imperativo:3",
+      "imperativo:5",
+      "gerund",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "andare",
@@ -313,7 +456,32 @@
       "vadano"
     ],
     "gerund": "andando",
-    "pastParticiple": "andato"
+    "pastParticiple": "andato",
+    "irregularCells": [
+      "presente:0",
+      "presente:1",
+      "presente:2",
+      "presente:5",
+      "futuro:0",
+      "futuro:1",
+      "futuro:2",
+      "futuro:3",
+      "futuro:4",
+      "futuro:5",
+      "condizionale:0",
+      "condizionale:1",
+      "condizionale:2",
+      "condizionale:3",
+      "condizionale:4",
+      "condizionale:5",
+      "congiuntivoPresente:0",
+      "congiuntivoPresente:1",
+      "congiuntivoPresente:2",
+      "congiuntivoPresente:5",
+      "imperativo:1",
+      "imperativo:2",
+      "imperativo:5"
+    ]
   },
   {
     "verb": "stare",
@@ -392,7 +560,42 @@
       "stiano"
     ],
     "gerund": "stando",
-    "pastParticiple": "stato"
+    "pastParticiple": "stato",
+    "irregularCells": [
+      "presente:1",
+      "presente:5",
+      "passatoRemoto:0",
+      "passatoRemoto:1",
+      "passatoRemoto:2",
+      "passatoRemoto:3",
+      "passatoRemoto:4",
+      "passatoRemoto:5",
+      "futuro:0",
+      "futuro:1",
+      "futuro:2",
+      "futuro:3",
+      "futuro:4",
+      "futuro:5",
+      "condizionale:0",
+      "condizionale:1",
+      "condizionale:2",
+      "condizionale:3",
+      "condizionale:4",
+      "condizionale:5",
+      "congiuntivoPresente:0",
+      "congiuntivoPresente:1",
+      "congiuntivoPresente:2",
+      "congiuntivoPresente:5",
+      "congiuntivoImperfetto:0",
+      "congiuntivoImperfetto:1",
+      "congiuntivoImperfetto:2",
+      "congiuntivoImperfetto:3",
+      "congiuntivoImperfetto:4",
+      "congiuntivoImperfetto:5",
+      "imperativo:1",
+      "imperativo:2",
+      "imperativo:5"
+    ]
   },
   {
     "verb": "dare",
@@ -471,7 +674,43 @@
       "diano"
     ],
     "gerund": "dando",
-    "pastParticiple": "dato"
+    "pastParticiple": "dato",
+    "irregularCells": [
+      "presente:1",
+      "presente:2",
+      "presente:5",
+      "passatoRemoto:0",
+      "passatoRemoto:1",
+      "passatoRemoto:2",
+      "passatoRemoto:3",
+      "passatoRemoto:4",
+      "passatoRemoto:5",
+      "futuro:0",
+      "futuro:1",
+      "futuro:2",
+      "futuro:3",
+      "futuro:4",
+      "futuro:5",
+      "condizionale:0",
+      "condizionale:1",
+      "condizionale:2",
+      "condizionale:3",
+      "condizionale:4",
+      "condizionale:5",
+      "congiuntivoPresente:0",
+      "congiuntivoPresente:1",
+      "congiuntivoPresente:2",
+      "congiuntivoPresente:5",
+      "congiuntivoImperfetto:0",
+      "congiuntivoImperfetto:1",
+      "congiuntivoImperfetto:2",
+      "congiuntivoImperfetto:3",
+      "congiuntivoImperfetto:4",
+      "congiuntivoImperfetto:5",
+      "imperativo:1",
+      "imperativo:2",
+      "imperativo:5"
+    ]
   },
   {
     "verb": "dire",
@@ -550,7 +789,50 @@
       "dicano"
     ],
     "gerund": "dicendo",
-    "pastParticiple": "detto"
+    "pastParticiple": "detto",
+    "irregularCells": [
+      "presente:0",
+      "presente:1",
+      "presente:2",
+      "presente:3",
+      "presente:5",
+      "imperfetto:0",
+      "imperfetto:1",
+      "imperfetto:2",
+      "imperfetto:3",
+      "imperfetto:4",
+      "imperfetto:5",
+      "passatoProssimo:0",
+      "passatoProssimo:1",
+      "passatoProssimo:2",
+      "passatoProssimo:3",
+      "passatoProssimo:4",
+      "passatoProssimo:5",
+      "passatoRemoto:0",
+      "passatoRemoto:1",
+      "passatoRemoto:2",
+      "passatoRemoto:3",
+      "passatoRemoto:4",
+      "passatoRemoto:5",
+      "congiuntivoPresente:0",
+      "congiuntivoPresente:1",
+      "congiuntivoPresente:2",
+      "congiuntivoPresente:3",
+      "congiuntivoPresente:4",
+      "congiuntivoPresente:5",
+      "congiuntivoImperfetto:0",
+      "congiuntivoImperfetto:1",
+      "congiuntivoImperfetto:2",
+      "congiuntivoImperfetto:3",
+      "congiuntivoImperfetto:4",
+      "congiuntivoImperfetto:5",
+      "imperativo:1",
+      "imperativo:2",
+      "imperativo:3",
+      "imperativo:5",
+      "gerund",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "potere",
@@ -629,7 +911,32 @@
       "*"
     ],
     "gerund": "potendo",
-    "pastParticiple": "potuto"
+    "pastParticiple": "potuto",
+    "irregularCells": [
+      "presente:0",
+      "presente:1",
+      "presente:2",
+      "presente:3",
+      "presente:5",
+      "futuro:0",
+      "futuro:1",
+      "futuro:2",
+      "futuro:3",
+      "futuro:4",
+      "futuro:5",
+      "condizionale:0",
+      "condizionale:1",
+      "condizionale:2",
+      "condizionale:3",
+      "condizionale:4",
+      "condizionale:5",
+      "congiuntivoPresente:0",
+      "congiuntivoPresente:1",
+      "congiuntivoPresente:2",
+      "congiuntivoPresente:3",
+      "congiuntivoPresente:4",
+      "congiuntivoPresente:5"
+    ]
   },
   {
     "verb": "volere",
@@ -708,7 +1015,40 @@
       "vogliano"
     ],
     "gerund": "volendo",
-    "pastParticiple": "voluto"
+    "pastParticiple": "voluto",
+    "irregularCells": [
+      "presente:0",
+      "presente:1",
+      "presente:2",
+      "presente:3",
+      "presente:5",
+      "passatoRemoto:0",
+      "passatoRemoto:2",
+      "passatoRemoto:5",
+      "futuro:0",
+      "futuro:1",
+      "futuro:2",
+      "futuro:3",
+      "futuro:4",
+      "futuro:5",
+      "condizionale:0",
+      "condizionale:1",
+      "condizionale:2",
+      "condizionale:3",
+      "condizionale:4",
+      "condizionale:5",
+      "congiuntivoPresente:0",
+      "congiuntivoPresente:1",
+      "congiuntivoPresente:2",
+      "congiuntivoPresente:3",
+      "congiuntivoPresente:4",
+      "congiuntivoPresente:5",
+      "imperativo:1",
+      "imperativo:2",
+      "imperativo:3",
+      "imperativo:4",
+      "imperativo:5"
+    ]
   },
   {
     "verb": "dovere",
@@ -787,7 +1127,32 @@
       "*"
     ],
     "gerund": "dovendo",
-    "pastParticiple": "dovuto"
+    "pastParticiple": "dovuto",
+    "irregularCells": [
+      "presente:0",
+      "presente:1",
+      "presente:2",
+      "presente:3",
+      "presente:5",
+      "futuro:0",
+      "futuro:1",
+      "futuro:2",
+      "futuro:3",
+      "futuro:4",
+      "futuro:5",
+      "condizionale:0",
+      "condizionale:1",
+      "condizionale:2",
+      "condizionale:3",
+      "condizionale:4",
+      "condizionale:5",
+      "congiuntivoPresente:0",
+      "congiuntivoPresente:1",
+      "congiuntivoPresente:2",
+      "congiuntivoPresente:3",
+      "congiuntivoPresente:4",
+      "congiuntivoPresente:5"
+    ]
   },
   {
     "verb": "sapere",
@@ -866,7 +1231,40 @@
       "sappiano"
     ],
     "gerund": "sapendo",
-    "pastParticiple": "saputo"
+    "pastParticiple": "saputo",
+    "irregularCells": [
+      "presente:0",
+      "presente:1",
+      "presente:2",
+      "presente:3",
+      "presente:5",
+      "passatoRemoto:0",
+      "passatoRemoto:2",
+      "passatoRemoto:5",
+      "futuro:0",
+      "futuro:1",
+      "futuro:2",
+      "futuro:3",
+      "futuro:4",
+      "futuro:5",
+      "condizionale:0",
+      "condizionale:1",
+      "condizionale:2",
+      "condizionale:3",
+      "condizionale:4",
+      "condizionale:5",
+      "congiuntivoPresente:0",
+      "congiuntivoPresente:1",
+      "congiuntivoPresente:2",
+      "congiuntivoPresente:3",
+      "congiuntivoPresente:4",
+      "congiuntivoPresente:5",
+      "imperativo:1",
+      "imperativo:2",
+      "imperativo:3",
+      "imperativo:4",
+      "imperativo:5"
+    ]
   },
   {
     "verb": "venire",
@@ -945,7 +1343,42 @@
       "vengano"
     ],
     "gerund": "venendo",
-    "pastParticiple": "venuto"
+    "pastParticiple": "venuto",
+    "irregularCells": [
+      "presente:0",
+      "presente:1",
+      "presente:2",
+      "presente:5",
+      "passatoProssimo:0",
+      "passatoProssimo:1",
+      "passatoProssimo:2",
+      "passatoProssimo:3",
+      "passatoProssimo:4",
+      "passatoProssimo:5",
+      "passatoRemoto:0",
+      "passatoRemoto:2",
+      "passatoRemoto:5",
+      "futuro:0",
+      "futuro:1",
+      "futuro:2",
+      "futuro:3",
+      "futuro:4",
+      "futuro:5",
+      "condizionale:0",
+      "condizionale:1",
+      "condizionale:2",
+      "condizionale:3",
+      "condizionale:4",
+      "condizionale:5",
+      "congiuntivoPresente:0",
+      "congiuntivoPresente:1",
+      "congiuntivoPresente:2",
+      "congiuntivoPresente:5",
+      "imperativo:1",
+      "imperativo:2",
+      "imperativo:5",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "vedere",
@@ -1024,7 +1457,31 @@
       "vedano"
     ],
     "gerund": "vedendo",
-    "pastParticiple": "visto"
+    "pastParticiple": "visto",
+    "irregularCells": [
+      "passatoProssimo:0",
+      "passatoProssimo:1",
+      "passatoProssimo:2",
+      "passatoProssimo:3",
+      "passatoProssimo:4",
+      "passatoProssimo:5",
+      "passatoRemoto:0",
+      "passatoRemoto:2",
+      "passatoRemoto:5",
+      "futuro:0",
+      "futuro:1",
+      "futuro:2",
+      "futuro:3",
+      "futuro:4",
+      "futuro:5",
+      "condizionale:0",
+      "condizionale:1",
+      "condizionale:2",
+      "condizionale:3",
+      "condizionale:4",
+      "condizionale:5",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "prendere",
@@ -1103,7 +1560,19 @@
       "prendano"
     ],
     "gerund": "prendendo",
-    "pastParticiple": "preso"
+    "pastParticiple": "preso",
+    "irregularCells": [
+      "passatoProssimo:0",
+      "passatoProssimo:1",
+      "passatoProssimo:2",
+      "passatoProssimo:3",
+      "passatoProssimo:4",
+      "passatoProssimo:5",
+      "passatoRemoto:0",
+      "passatoRemoto:2",
+      "passatoRemoto:5",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "parlare",
@@ -1182,7 +1651,8 @@
       "parlino"
     ],
     "gerund": "parlando",
-    "pastParticiple": "parlato"
+    "pastParticiple": "parlato",
+    "irregularCells": []
   },
   {
     "verb": "mangiare",
@@ -1261,7 +1731,8 @@
       "mangino"
     ],
     "gerund": "mangiando",
-    "pastParticiple": "mangiato"
+    "pastParticiple": "mangiato",
+    "irregularCells": []
   },
   {
     "verb": "bere",
@@ -1340,7 +1811,64 @@
       "bevano"
     ],
     "gerund": "bevendo",
-    "pastParticiple": "bevuto"
+    "pastParticiple": "bevuto",
+    "irregularCells": [
+      "presente:0",
+      "presente:1",
+      "presente:2",
+      "presente:3",
+      "presente:4",
+      "presente:5",
+      "imperfetto:0",
+      "imperfetto:1",
+      "imperfetto:2",
+      "imperfetto:3",
+      "imperfetto:4",
+      "imperfetto:5",
+      "passatoProssimo:0",
+      "passatoProssimo:1",
+      "passatoProssimo:2",
+      "passatoProssimo:3",
+      "passatoProssimo:4",
+      "passatoProssimo:5",
+      "passatoRemoto:0",
+      "passatoRemoto:1",
+      "passatoRemoto:2",
+      "passatoRemoto:3",
+      "passatoRemoto:4",
+      "passatoRemoto:5",
+      "futuro:0",
+      "futuro:1",
+      "futuro:2",
+      "futuro:3",
+      "futuro:4",
+      "futuro:5",
+      "condizionale:0",
+      "condizionale:1",
+      "condizionale:2",
+      "condizionale:3",
+      "condizionale:4",
+      "condizionale:5",
+      "congiuntivoPresente:0",
+      "congiuntivoPresente:1",
+      "congiuntivoPresente:2",
+      "congiuntivoPresente:3",
+      "congiuntivoPresente:4",
+      "congiuntivoPresente:5",
+      "congiuntivoImperfetto:0",
+      "congiuntivoImperfetto:1",
+      "congiuntivoImperfetto:2",
+      "congiuntivoImperfetto:3",
+      "congiuntivoImperfetto:4",
+      "congiuntivoImperfetto:5",
+      "imperativo:1",
+      "imperativo:2",
+      "imperativo:3",
+      "imperativo:4",
+      "imperativo:5",
+      "gerund",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "uscire",
@@ -1419,7 +1947,20 @@
       "escano"
     ],
     "gerund": "uscendo",
-    "pastParticiple": "uscito"
+    "pastParticiple": "uscito",
+    "irregularCells": [
+      "presente:0",
+      "presente:1",
+      "presente:2",
+      "presente:5",
+      "congiuntivoPresente:0",
+      "congiuntivoPresente:1",
+      "congiuntivoPresente:2",
+      "congiuntivoPresente:5",
+      "imperativo:1",
+      "imperativo:2",
+      "imperativo:5"
+    ]
   },
   {
     "verb": "capire",
@@ -1498,7 +2039,8 @@
       "capiscano"
     ],
     "gerund": "capendo",
-    "pastParticiple": "capito"
+    "pastParticiple": "capito",
+    "irregularCells": []
   },
   {
     "verb": "trovare",
@@ -1577,7 +2119,8 @@
       "trovino"
     ],
     "gerund": "trovando",
-    "pastParticiple": "trovato"
+    "pastParticiple": "trovato",
+    "irregularCells": []
   },
   {
     "verb": "pensare",
@@ -1656,7 +2199,8 @@
       "pensino"
     ],
     "gerund": "pensando",
-    "pastParticiple": "pensato"
+    "pastParticiple": "pensato",
+    "irregularCells": []
   },
   {
     "verb": "conoscere",
@@ -1735,7 +2279,19 @@
       "conoscano"
     ],
     "gerund": "conoscendo",
-    "pastParticiple": "conosciuto"
+    "pastParticiple": "conosciuto",
+    "irregularCells": [
+      "passatoProssimo:0",
+      "passatoProssimo:1",
+      "passatoProssimo:2",
+      "passatoProssimo:3",
+      "passatoProssimo:4",
+      "passatoProssimo:5",
+      "passatoRemoto:0",
+      "passatoRemoto:2",
+      "passatoRemoto:5",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "rimanere",
@@ -1814,7 +2370,39 @@
       "rimangano"
     ],
     "gerund": "rimanendo",
-    "pastParticiple": "rimasto"
+    "pastParticiple": "rimasto",
+    "irregularCells": [
+      "presente:0",
+      "presente:5",
+      "passatoProssimo:0",
+      "passatoProssimo:1",
+      "passatoProssimo:2",
+      "passatoProssimo:3",
+      "passatoProssimo:4",
+      "passatoProssimo:5",
+      "passatoRemoto:0",
+      "passatoRemoto:2",
+      "passatoRemoto:5",
+      "futuro:0",
+      "futuro:1",
+      "futuro:2",
+      "futuro:3",
+      "futuro:4",
+      "futuro:5",
+      "condizionale:0",
+      "condizionale:1",
+      "condizionale:2",
+      "condizionale:3",
+      "condizionale:4",
+      "condizionale:5",
+      "congiuntivoPresente:0",
+      "congiuntivoPresente:1",
+      "congiuntivoPresente:2",
+      "congiuntivoPresente:5",
+      "imperativo:2",
+      "imperativo:5",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "chiedere",
@@ -1893,7 +2481,19 @@
       "chiedano"
     ],
     "gerund": "chiedendo",
-    "pastParticiple": "chiesto"
+    "pastParticiple": "chiesto",
+    "irregularCells": [
+      "passatoProssimo:0",
+      "passatoProssimo:1",
+      "passatoProssimo:2",
+      "passatoProssimo:3",
+      "passatoProssimo:4",
+      "passatoProssimo:5",
+      "passatoRemoto:0",
+      "passatoRemoto:2",
+      "passatoRemoto:5",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "cercare",
@@ -1972,7 +2572,8 @@
       "cerchino"
     ],
     "gerund": "cercando",
-    "pastParticiple": "cercato"
+    "pastParticiple": "cercato",
+    "irregularCells": []
   },
   {
     "verb": "mettere",
@@ -2051,7 +2652,19 @@
       "mettano"
     ],
     "gerund": "mettendo",
-    "pastParticiple": "messo"
+    "pastParticiple": "messo",
+    "irregularCells": [
+      "passatoProssimo:0",
+      "passatoProssimo:1",
+      "passatoProssimo:2",
+      "passatoProssimo:3",
+      "passatoProssimo:4",
+      "passatoProssimo:5",
+      "passatoRemoto:0",
+      "passatoRemoto:2",
+      "passatoRemoto:5",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "portare",
@@ -2130,7 +2743,8 @@
       "portino"
     ],
     "gerund": "portando",
-    "pastParticiple": "portato"
+    "pastParticiple": "portato",
+    "irregularCells": []
   },
   {
     "verb": "arrivare",
@@ -2209,7 +2823,8 @@
       "arrivino"
     ],
     "gerund": "arrivando",
-    "pastParticiple": "arrivato"
+    "pastParticiple": "arrivato",
+    "irregularCells": []
   },
   {
     "verb": "passare",
@@ -2288,7 +2903,8 @@
       "passino"
     ],
     "gerund": "passando",
-    "pastParticiple": "passato"
+    "pastParticiple": "passato",
+    "irregularCells": []
   },
   {
     "verb": "credere",
@@ -2367,7 +2983,8 @@
       "credano"
     ],
     "gerund": "credendo",
-    "pastParticiple": "creduto"
+    "pastParticiple": "creduto",
+    "irregularCells": []
   },
   {
     "verb": "sentire",
@@ -2446,7 +3063,8 @@
       "sentano"
     ],
     "gerund": "sentendo",
-    "pastParticiple": "sentito"
+    "pastParticiple": "sentito",
+    "irregularCells": []
   },
   {
     "verb": "lasciare",
@@ -2525,7 +3143,8 @@
       "lascino"
     ],
     "gerund": "lasciando",
-    "pastParticiple": "lasciato"
+    "pastParticiple": "lasciato",
+    "irregularCells": []
   },
   {
     "verb": "tornare",
@@ -2604,7 +3223,8 @@
       "tornino"
     ],
     "gerund": "tornando",
-    "pastParticiple": "tornato"
+    "pastParticiple": "tornato",
+    "irregularCells": []
   },
   {
     "verb": "sembrare",
@@ -2683,7 +3303,8 @@
       "sembrino"
     ],
     "gerund": "sembrando",
-    "pastParticiple": "sembrato"
+    "pastParticiple": "sembrato",
+    "irregularCells": []
   },
   {
     "verb": "tenere",
@@ -2762,7 +3383,35 @@
       "tengano"
     ],
     "gerund": "tenendo",
-    "pastParticiple": "tenuto"
+    "pastParticiple": "tenuto",
+    "irregularCells": [
+      "presente:0",
+      "presente:1",
+      "presente:2",
+      "presente:5",
+      "passatoRemoto:0",
+      "passatoRemoto:2",
+      "passatoRemoto:5",
+      "futuro:0",
+      "futuro:1",
+      "futuro:2",
+      "futuro:3",
+      "futuro:4",
+      "futuro:5",
+      "condizionale:0",
+      "condizionale:1",
+      "condizionale:2",
+      "condizionale:3",
+      "condizionale:4",
+      "condizionale:5",
+      "congiuntivoPresente:0",
+      "congiuntivoPresente:1",
+      "congiuntivoPresente:2",
+      "congiuntivoPresente:5",
+      "imperativo:1",
+      "imperativo:2",
+      "imperativo:5"
+    ]
   },
   {
     "verb": "chiamare",
@@ -2841,7 +3490,8 @@
       "chiamino"
     ],
     "gerund": "chiamando",
-    "pastParticiple": "chiamato"
+    "pastParticiple": "chiamato",
+    "irregularCells": []
   },
   {
     "verb": "vivere",
@@ -2920,7 +3570,31 @@
       "vivano"
     ],
     "gerund": "vivendo",
-    "pastParticiple": "vissuto"
+    "pastParticiple": "vissuto",
+    "irregularCells": [
+      "passatoProssimo:0",
+      "passatoProssimo:1",
+      "passatoProssimo:2",
+      "passatoProssimo:3",
+      "passatoProssimo:4",
+      "passatoProssimo:5",
+      "passatoRemoto:0",
+      "passatoRemoto:2",
+      "passatoRemoto:5",
+      "futuro:0",
+      "futuro:1",
+      "futuro:2",
+      "futuro:3",
+      "futuro:4",
+      "futuro:5",
+      "condizionale:0",
+      "condizionale:1",
+      "condizionale:2",
+      "condizionale:3",
+      "condizionale:4",
+      "condizionale:5",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "guardare",
@@ -2999,7 +3673,8 @@
       "guardino"
     ],
     "gerund": "guardando",
-    "pastParticiple": "guardato"
+    "pastParticiple": "guardato",
+    "irregularCells": []
   },
   {
     "verb": "scrivere",
@@ -3078,7 +3753,19 @@
       "scrivano"
     ],
     "gerund": "scrivendo",
-    "pastParticiple": "scritto"
+    "pastParticiple": "scritto",
+    "irregularCells": [
+      "passatoProssimo:0",
+      "passatoProssimo:1",
+      "passatoProssimo:2",
+      "passatoProssimo:3",
+      "passatoProssimo:4",
+      "passatoProssimo:5",
+      "passatoRemoto:0",
+      "passatoRemoto:2",
+      "passatoRemoto:5",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "leggere",
@@ -3157,7 +3844,19 @@
       "leggano"
     ],
     "gerund": "leggendo",
-    "pastParticiple": "letto"
+    "pastParticiple": "letto",
+    "irregularCells": [
+      "passatoProssimo:0",
+      "passatoProssimo:1",
+      "passatoProssimo:2",
+      "passatoProssimo:3",
+      "passatoProssimo:4",
+      "passatoProssimo:5",
+      "passatoRemoto:0",
+      "passatoRemoto:2",
+      "passatoRemoto:5",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "aprire",
@@ -3236,7 +3935,16 @@
       "aprano"
     ],
     "gerund": "aprendo",
-    "pastParticiple": "aperto"
+    "pastParticiple": "aperto",
+    "irregularCells": [
+      "passatoProssimo:0",
+      "passatoProssimo:1",
+      "passatoProssimo:2",
+      "passatoProssimo:3",
+      "passatoProssimo:4",
+      "passatoProssimo:5",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "chiudere",
@@ -3315,7 +4023,19 @@
       "chiudano"
     ],
     "gerund": "chiudendo",
-    "pastParticiple": "chiuso"
+    "pastParticiple": "chiuso",
+    "irregularCells": [
+      "passatoProssimo:0",
+      "passatoProssimo:1",
+      "passatoProssimo:2",
+      "passatoProssimo:3",
+      "passatoProssimo:4",
+      "passatoProssimo:5",
+      "passatoRemoto:0",
+      "passatoRemoto:2",
+      "passatoRemoto:5",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "cominciare",
@@ -3394,7 +4114,8 @@
       "comincino"
     ],
     "gerund": "cominciando",
-    "pastParticiple": "cominciato"
+    "pastParticiple": "cominciato",
+    "irregularCells": []
   },
   {
     "verb": "finire",
@@ -3473,7 +4194,8 @@
       "finiscano"
     ],
     "gerund": "finendo",
-    "pastParticiple": "finito"
+    "pastParticiple": "finito",
+    "irregularCells": []
   },
   {
     "verb": "lavorare",
@@ -3552,7 +4274,8 @@
       "lavorino"
     ],
     "gerund": "lavorando",
-    "pastParticiple": "lavorato"
+    "pastParticiple": "lavorato",
+    "irregularCells": []
   },
   {
     "verb": "studiare",
@@ -3631,7 +4354,8 @@
       "studino"
     ],
     "gerund": "studiando",
-    "pastParticiple": "studiato"
+    "pastParticiple": "studiato",
+    "irregularCells": []
   },
   {
     "verb": "imparare",
@@ -3710,7 +4434,8 @@
       "imparino"
     ],
     "gerund": "imparando",
-    "pastParticiple": "imparato"
+    "pastParticiple": "imparato",
+    "irregularCells": []
   },
   {
     "verb": "ricordare",
@@ -3789,7 +4514,8 @@
       "ricordino"
     ],
     "gerund": "ricordando",
-    "pastParticiple": "ricordato"
+    "pastParticiple": "ricordato",
+    "irregularCells": []
   },
   {
     "verb": "dimenticare",
@@ -3868,7 +4594,8 @@
       "dimentichino"
     ],
     "gerund": "dimenticando",
-    "pastParticiple": "dimenticato"
+    "pastParticiple": "dimenticato",
+    "irregularCells": []
   },
   {
     "verb": "aspettare",
@@ -3947,7 +4674,8 @@
       "aspettino"
     ],
     "gerund": "aspettando",
-    "pastParticiple": "aspettato"
+    "pastParticiple": "aspettato",
+    "irregularCells": []
   },
   {
     "verb": "usare",
@@ -4026,7 +4754,8 @@
       "usino"
     ],
     "gerund": "usando",
-    "pastParticiple": "usato"
+    "pastParticiple": "usato",
+    "irregularCells": []
   },
   {
     "verb": "comprare",
@@ -4105,7 +4834,8 @@
       "comprino"
     ],
     "gerund": "comprando",
-    "pastParticiple": "comprato"
+    "pastParticiple": "comprato",
+    "irregularCells": []
   },
   {
     "verb": "vendere",
@@ -4184,7 +4914,8 @@
       "vendano"
     ],
     "gerund": "vendendo",
-    "pastParticiple": "venduto"
+    "pastParticiple": "venduto",
+    "irregularCells": []
   },
   {
     "verb": "pagare",
@@ -4263,7 +4994,8 @@
       "paghino"
     ],
     "gerund": "pagando",
-    "pastParticiple": "pagato"
+    "pastParticiple": "pagato",
+    "irregularCells": []
   },
   {
     "verb": "aiutare",
@@ -4342,7 +5074,8 @@
       "aiutino"
     ],
     "gerund": "aiutando",
-    "pastParticiple": "aiutato"
+    "pastParticiple": "aiutato",
+    "irregularCells": []
   },
   {
     "verb": "giocare",
@@ -4421,7 +5154,8 @@
       "giochino"
     ],
     "gerund": "giocando",
-    "pastParticiple": "giocato"
+    "pastParticiple": "giocato",
+    "irregularCells": []
   },
   {
     "verb": "dormire",
@@ -4500,7 +5234,8 @@
       "dormano"
     ],
     "gerund": "dormendo",
-    "pastParticiple": "dormito"
+    "pastParticiple": "dormito",
+    "irregularCells": []
   },
   {
     "verb": "partire",
@@ -4579,7 +5314,8 @@
       "partano"
     ],
     "gerund": "partendo",
-    "pastParticiple": "partito"
+    "pastParticiple": "partito",
+    "irregularCells": []
   },
   {
     "verb": "entrare",
@@ -4658,7 +5394,8 @@
       "entrino"
     ],
     "gerund": "entrando",
-    "pastParticiple": "entrato"
+    "pastParticiple": "entrato",
+    "irregularCells": []
   },
   {
     "verb": "cadere",
@@ -4737,7 +5474,24 @@
       "cadano"
     ],
     "gerund": "cadendo",
-    "pastParticiple": "caduto"
+    "pastParticiple": "caduto",
+    "irregularCells": [
+      "passatoRemoto:0",
+      "passatoRemoto:2",
+      "passatoRemoto:5",
+      "futuro:0",
+      "futuro:1",
+      "futuro:2",
+      "futuro:3",
+      "futuro:4",
+      "futuro:5",
+      "condizionale:0",
+      "condizionale:1",
+      "condizionale:2",
+      "condizionale:3",
+      "condizionale:4",
+      "condizionale:5"
+    ]
   },
   {
     "verb": "correre",
@@ -4816,7 +5570,19 @@
       "corrano"
     ],
     "gerund": "correndo",
-    "pastParticiple": "corso"
+    "pastParticiple": "corso",
+    "irregularCells": [
+      "passatoProssimo:0",
+      "passatoProssimo:1",
+      "passatoProssimo:2",
+      "passatoProssimo:3",
+      "passatoProssimo:4",
+      "passatoProssimo:5",
+      "passatoRemoto:0",
+      "passatoRemoto:2",
+      "passatoRemoto:5",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "scegliere",
@@ -4895,7 +5661,33 @@
       "scelgano"
     ],
     "gerund": "scegliendo",
-    "pastParticiple": "scelto"
+    "pastParticiple": "scelto",
+    "irregularCells": [
+      "presente:0",
+      "presente:1",
+      "presente:3",
+      "presente:5",
+      "passatoProssimo:0",
+      "passatoProssimo:1",
+      "passatoProssimo:2",
+      "passatoProssimo:3",
+      "passatoProssimo:4",
+      "passatoProssimo:5",
+      "passatoRemoto:0",
+      "passatoRemoto:2",
+      "passatoRemoto:5",
+      "congiuntivoPresente:0",
+      "congiuntivoPresente:1",
+      "congiuntivoPresente:2",
+      "congiuntivoPresente:3",
+      "congiuntivoPresente:4",
+      "congiuntivoPresente:5",
+      "imperativo:1",
+      "imperativo:2",
+      "imperativo:3",
+      "imperativo:5",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "decidere",
@@ -4974,7 +5766,19 @@
       "decidano"
     ],
     "gerund": "decidendo",
-    "pastParticiple": "deciso"
+    "pastParticiple": "deciso",
+    "irregularCells": [
+      "passatoProssimo:0",
+      "passatoProssimo:1",
+      "passatoProssimo:2",
+      "passatoProssimo:3",
+      "passatoProssimo:4",
+      "passatoProssimo:5",
+      "passatoRemoto:0",
+      "passatoRemoto:2",
+      "passatoRemoto:5",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "rispondere",
@@ -5053,7 +5857,19 @@
       "rispondano"
     ],
     "gerund": "rispondendo",
-    "pastParticiple": "risposto"
+    "pastParticiple": "risposto",
+    "irregularCells": [
+      "passatoProssimo:0",
+      "passatoProssimo:1",
+      "passatoProssimo:2",
+      "passatoProssimo:3",
+      "passatoProssimo:4",
+      "passatoProssimo:5",
+      "passatoRemoto:0",
+      "passatoRemoto:2",
+      "passatoRemoto:5",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "spiegare",
@@ -5132,7 +5948,8 @@
       "spieghino"
     ],
     "gerund": "spiegando",
-    "pastParticiple": "spiegato"
+    "pastParticiple": "spiegato",
+    "irregularCells": []
   },
   {
     "verb": "provare",
@@ -5211,7 +6028,8 @@
       "provino"
     ],
     "gerund": "provando",
-    "pastParticiple": "provato"
+    "pastParticiple": "provato",
+    "irregularCells": []
   },
   {
     "verb": "cambiare",
@@ -5290,7 +6108,8 @@
       "cambino"
     ],
     "gerund": "cambiando",
-    "pastParticiple": "cambiato"
+    "pastParticiple": "cambiato",
+    "irregularCells": []
   },
   {
     "verb": "offrire",
@@ -5369,7 +6188,16 @@
       "offrano"
     ],
     "gerund": "offrendo",
-    "pastParticiple": "offerto"
+    "pastParticiple": "offerto",
+    "irregularCells": [
+      "passatoProssimo:0",
+      "passatoProssimo:1",
+      "passatoProssimo:2",
+      "passatoProssimo:3",
+      "passatoProssimo:4",
+      "passatoProssimo:5",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "perdere",
@@ -5448,7 +6276,19 @@
       "perdano"
     ],
     "gerund": "perdendo",
-    "pastParticiple": "perso"
+    "pastParticiple": "perso",
+    "irregularCells": [
+      "passatoProssimo:0",
+      "passatoProssimo:1",
+      "passatoProssimo:2",
+      "passatoProssimo:3",
+      "passatoProssimo:4",
+      "passatoProssimo:5",
+      "passatoRemoto:0",
+      "passatoRemoto:2",
+      "passatoRemoto:5",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "vincere",
@@ -5527,7 +6367,19 @@
       "vincano"
     ],
     "gerund": "vincendo",
-    "pastParticiple": "vinto"
+    "pastParticiple": "vinto",
+    "irregularCells": [
+      "passatoProssimo:0",
+      "passatoProssimo:1",
+      "passatoProssimo:2",
+      "passatoProssimo:3",
+      "passatoProssimo:4",
+      "passatoProssimo:5",
+      "passatoRemoto:0",
+      "passatoRemoto:2",
+      "passatoRemoto:5",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "morire",
@@ -5606,7 +6458,27 @@
       "muoiano"
     ],
     "gerund": "morendo",
-    "pastParticiple": "morto"
+    "pastParticiple": "morto",
+    "irregularCells": [
+      "presente:0",
+      "presente:1",
+      "presente:2",
+      "presente:5",
+      "passatoProssimo:0",
+      "passatoProssimo:1",
+      "passatoProssimo:2",
+      "passatoProssimo:3",
+      "passatoProssimo:4",
+      "passatoProssimo:5",
+      "congiuntivoPresente:0",
+      "congiuntivoPresente:1",
+      "congiuntivoPresente:2",
+      "congiuntivoPresente:5",
+      "imperativo:1",
+      "imperativo:2",
+      "imperativo:5",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "rendere",
@@ -5685,7 +6557,19 @@
       "rendano"
     ],
     "gerund": "rendendo",
-    "pastParticiple": "reso"
+    "pastParticiple": "reso",
+    "irregularCells": [
+      "passatoProssimo:0",
+      "passatoProssimo:1",
+      "passatoProssimo:2",
+      "passatoProssimo:3",
+      "passatoProssimo:4",
+      "passatoProssimo:5",
+      "passatoRemoto:0",
+      "passatoRemoto:2",
+      "passatoRemoto:5",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "scoprire",
@@ -5764,7 +6648,19 @@
       "scoprano"
     ],
     "gerund": "scoprendo",
-    "pastParticiple": "scoperto"
+    "pastParticiple": "scoperto",
+    "irregularCells": [
+      "passatoProssimo:0",
+      "passatoProssimo:1",
+      "passatoProssimo:2",
+      "passatoProssimo:3",
+      "passatoProssimo:4",
+      "passatoProssimo:5",
+      "passatoRemoto:0",
+      "passatoRemoto:2",
+      "passatoRemoto:5",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "ricevere",
@@ -5843,7 +6739,8 @@
       "ricevano"
     ],
     "gerund": "ricevendo",
-    "pastParticiple": "ricevuto"
+    "pastParticiple": "ricevuto",
+    "irregularCells": []
   },
   {
     "verb": "pilotare",
@@ -5922,7 +6819,8 @@
       "pilotino"
     ],
     "gerund": "pilotando",
-    "pastParticiple": "pilotato"
+    "pastParticiple": "pilotato",
+    "irregularCells": []
   },
   {
     "verb": "provenire",
@@ -6001,7 +6899,42 @@
       "provengano"
     ],
     "gerund": "provenendo",
-    "pastParticiple": "provenuto"
+    "pastParticiple": "provenuto",
+    "irregularCells": [
+      "presente:0",
+      "presente:1",
+      "presente:2",
+      "presente:5",
+      "passatoProssimo:0",
+      "passatoProssimo:1",
+      "passatoProssimo:2",
+      "passatoProssimo:3",
+      "passatoProssimo:4",
+      "passatoProssimo:5",
+      "passatoRemoto:0",
+      "passatoRemoto:2",
+      "passatoRemoto:5",
+      "futuro:0",
+      "futuro:1",
+      "futuro:2",
+      "futuro:3",
+      "futuro:4",
+      "futuro:5",
+      "condizionale:0",
+      "condizionale:1",
+      "condizionale:2",
+      "condizionale:3",
+      "condizionale:4",
+      "condizionale:5",
+      "congiuntivoPresente:0",
+      "congiuntivoPresente:1",
+      "congiuntivoPresente:2",
+      "congiuntivoPresente:5",
+      "imperativo:1",
+      "imperativo:2",
+      "imperativo:5",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "camminare",
@@ -6080,7 +7013,8 @@
       "camminino"
     ],
     "gerund": "camminando",
-    "pastParticiple": "camminato"
+    "pastParticiple": "camminato",
+    "irregularCells": []
   },
   {
     "verb": "creare",
@@ -6159,7 +7093,8 @@
       "creino"
     ],
     "gerund": "creando",
-    "pastParticiple": "creato"
+    "pastParticiple": "creato",
+    "irregularCells": []
   },
   {
     "verb": "apportare",
@@ -6238,7 +7173,8 @@
       "apportino"
     ],
     "gerund": "apportando",
-    "pastParticiple": "apportato"
+    "pastParticiple": "apportato",
+    "irregularCells": []
   },
   {
     "verb": "capitare",
@@ -6317,7 +7253,8 @@
       "capitino"
     ],
     "gerund": "capitando",
-    "pastParticiple": "capitato"
+    "pastParticiple": "capitato",
+    "irregularCells": []
   },
   {
     "verb": "attraversare",
@@ -6396,7 +7333,8 @@
       "attraversino"
     ],
     "gerund": "attraversando",
-    "pastParticiple": "attraversato"
+    "pastParticiple": "attraversato",
+    "irregularCells": []
   },
   {
     "verb": "condividere",
@@ -6475,7 +7413,19 @@
       "condividano"
     ],
     "gerund": "condividendo",
-    "pastParticiple": "condiviso"
+    "pastParticiple": "condiviso",
+    "irregularCells": [
+      "passatoProssimo:0",
+      "passatoProssimo:1",
+      "passatoProssimo:2",
+      "passatoProssimo:3",
+      "passatoProssimo:4",
+      "passatoProssimo:5",
+      "passatoRemoto:0",
+      "passatoRemoto:2",
+      "passatoRemoto:5",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "insegnare",
@@ -6554,7 +7504,8 @@
       "insegnino"
     ],
     "gerund": "insegnando",
-    "pastParticiple": "insegnato"
+    "pastParticiple": "insegnato",
+    "irregularCells": []
   },
   {
     "verb": "raggiungere",
@@ -6633,7 +7584,19 @@
       "raggiungano"
     ],
     "gerund": "raggiungendo",
-    "pastParticiple": "raggiunto"
+    "pastParticiple": "raggiunto",
+    "irregularCells": [
+      "passatoProssimo:0",
+      "passatoProssimo:1",
+      "passatoProssimo:2",
+      "passatoProssimo:3",
+      "passatoProssimo:4",
+      "passatoProssimo:5",
+      "passatoRemoto:0",
+      "passatoRemoto:2",
+      "passatoRemoto:5",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "cuocere",
@@ -6712,6 +7675,60 @@
       "cuociano"
     ],
     "gerund": "cocendo",
-    "pastParticiple": "cotto"
+    "pastParticiple": "cotto",
+    "irregularCells": [
+      "presente:0",
+      "presente:3",
+      "presente:4",
+      "presente:5",
+      "imperfetto:0",
+      "imperfetto:1",
+      "imperfetto:2",
+      "imperfetto:3",
+      "imperfetto:4",
+      "imperfetto:5",
+      "passatoProssimo:0",
+      "passatoProssimo:1",
+      "passatoProssimo:2",
+      "passatoProssimo:3",
+      "passatoProssimo:4",
+      "passatoProssimo:5",
+      "passatoRemoto:0",
+      "passatoRemoto:1",
+      "passatoRemoto:2",
+      "passatoRemoto:3",
+      "passatoRemoto:4",
+      "passatoRemoto:5",
+      "futuro:0",
+      "futuro:1",
+      "futuro:2",
+      "futuro:3",
+      "futuro:4",
+      "futuro:5",
+      "condizionale:0",
+      "condizionale:1",
+      "condizionale:2",
+      "condizionale:3",
+      "condizionale:4",
+      "condizionale:5",
+      "congiuntivoPresente:0",
+      "congiuntivoPresente:1",
+      "congiuntivoPresente:2",
+      "congiuntivoPresente:3",
+      "congiuntivoPresente:4",
+      "congiuntivoPresente:5",
+      "congiuntivoImperfetto:0",
+      "congiuntivoImperfetto:1",
+      "congiuntivoImperfetto:2",
+      "congiuntivoImperfetto:3",
+      "congiuntivoImperfetto:4",
+      "congiuntivoImperfetto:5",
+      "imperativo:2",
+      "imperativo:3",
+      "imperativo:4",
+      "imperativo:5",
+      "gerund",
+      "pastParticiple"
+    ]
   }
 ]

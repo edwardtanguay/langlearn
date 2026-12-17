@@ -26,10 +26,11 @@ interface FrenchVerb {
   futurSimple: string[]
   conditionnelPresent: string[]
   subjonctifPresent: string[]
-  plusQueParfait: string[]
+  subjonctifImparfait: string[]
   imperatif: string[]
   gerund: string
   pastParticiple: string
+  irregularCells?: string[]
 }
 
 interface DifficultWord {
@@ -65,6 +66,54 @@ function toggleEnglishReveal(verbName: string) {
 
 function isEnglishRevealed(verbName: string): boolean {
   return !!revealedEnglishVerbs.value[verbName]
+}
+
+// Per-verb irregular cells highlight toggle state
+const highlightedIrregularVerbs = ref<Record<string, boolean>>({})
+
+function toggleIrregularHighlight(verbName: string) {
+  highlightedIrregularVerbs.value[verbName] = !highlightedIrregularVerbs.value[verbName]
+}
+
+function isIrregularHighlighted(verbName: string): boolean {
+  return !!highlightedIrregularVerbs.value[verbName]
+}
+
+const STUDY_TENSE_KEY_MAP: Record<string, string> = {
+  'past-compose': 'passeCompose',
+  'past-imparfait': 'imparfait',
+  'past-simple': 'passeSimple',
+  'fut-simple': 'futurSimple',
+  'fut-present': 'present'
+}
+
+function isCellIrregularHighlighted(verb: FrenchVerb, tenseKey: string, pIdx?: number): boolean {
+  if (!isIrregularHighlighted(verb.verb) || !verb.irregularCells?.length) return false
+  const mappedKey = STUDY_TENSE_KEY_MAP[tenseKey] || tenseKey
+  const lookup = pIdx === undefined ? mappedKey : `${mappedKey}:${pIdx}`
+  return verb.irregularCells.includes(lookup)
+}
+
+function getIrregularCellHighlightClass(verb: FrenchVerb, tenseKey: string, pIdx?: number): string {
+  if (!isCellIrregularHighlighted(verb, tenseKey, pIdx)) return ''
+  return '!bg-amber-500/20 dark:!bg-amber-500/20 !border-amber-500/70 dark:!border-amber-400/70 !text-amber-900 dark:!text-amber-200 ring-1 ring-amber-400/40'
+}
+
+function getLawlessVerbSlug(verbName: string): string {
+  return verbName
+    .toLowerCase()
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '')
+}
+
+function scrollToVerbCard(verbName: string) {
+  if (typeof document === 'undefined') return
+  const el = document.getElementById(`verb-card-${verbName}`)
+  if (el) {
+    el.scrollIntoView({ behavior: 'smooth', block: 'start' })
+  }
 }
 
 // Verb addition request state (optimistic UI with spinner & error revert)
@@ -168,7 +217,7 @@ const FINITE_TENSES = [
   { key: 'futurSimple', label: 'Futur Simple' },
   { key: 'conditionnelPresent', label: 'Conditionnel' },
   { key: 'subjonctifPresent', label: 'Subjonctif Présent' },
-  { key: 'plusQueParfait', label: 'Plus-que-parfait' },
+  { key: 'subjonctifImparfait', label: 'Subjonctif Imparfait' },
   { key: 'imperatif', label: 'Impératif' }
 ] as const
 
@@ -180,7 +229,7 @@ const TENSES = [
   { key: 'futurSimple', label: 'Futur' },
   { key: 'conditionnelPresent', label: 'Conditionnel' },
   { key: 'subjonctifPresent', label: 'Subj. prés.' },
-  { key: 'plusQueParfait', label: 'Plus-que-p.' },
+  { key: 'subjonctifImparfait', label: 'Subj. imp.' },
   { key: 'imperatif', label: 'Impératif' },
   { key: 'gerund', label: 'Part. prés.' },
   { key: 'pastParticiple', label: 'Part. passé' }
@@ -783,10 +832,9 @@ const showStudyTenseSwitcher = computed(() => isSearching.value || (!isTestMode.
 const isPastOrFutureStudyView = computed(() => showStudyTenseSwitcher.value && studyTenseMode.value !== 'standard')
 
 const STANDARD_GROUP_STARTS = new Set(['imparfait', 'futurSimple', 'subjonctifPresent', 'imperatif'])
-const STANDARD_TINTED_GROUP_KEYS = new Set(['imparfait', 'passeCompose', 'passeSimple', 'subjonctifPresent', 'plusQueParfait'])
+const STANDARD_TINTED_GROUP_KEYS = new Set(['imparfait', 'passeCompose', 'passeSimple', 'subjonctifPresent', 'subjonctifImparfait'])
 const COMPOUND_TENSE_KEYS = new Set([
   'passeCompose',
-  'plusQueParfait',
   'past-compose',
   'past-recent',
   'past-pqp',
@@ -827,6 +875,8 @@ interface StudyRow {
 
 const VENIR_PRESENT = ['viens de', 'viens de', 'vient de', 'venons de', 'venez de', 'viennent de']
 const ALLER_PRESENT = ['vais', 'vas', 'va', 'allons', 'allez', 'vont']
+const AVOIR_IMPARFAIT = ['avais', 'avais', 'avait', 'avions', 'aviez', 'avaient']
+const ETRE_IMPARFAIT = ['étais', 'étais', 'était', 'étions', 'étiez', 'étaient']
 const AVOIR_FUTURE = ['aurai', 'auras', 'aura', 'aurons', 'aurez', 'auront']
 const ETRE_FUTURE = ['serai', 'seras', 'sera', 'serons', 'serez', 'seront']
 
@@ -856,10 +906,15 @@ function getStudyRowsForVerb(verb: FrenchVerb): StudyRow[] {
   const startsWithVowel = /^[aeiouhâêîôûéèëïü]/i.test(inf)
 
   if (studyTenseMode.value === 'past') {
+    const pqpAux = isEtre ? ETRE_IMPARFAIT : AVOIR_IMPARFAIT
+    const pqpForms = pqpAux.map((aux, idx) => {
+      if (verb.passeCompose?.[idx] === '*') return '*'
+      return `${aux} ${getAgreedParticiple(pp, idx, isEtre)}`
+    })
     return [
       { key: 'past-compose', label: 'completed, recent past (Passé Composé)', forms: verb.passeCompose || [] },
       { key: 'past-imparfait', label: 'habit, description, background (Imparfait)', forms: verb.imparfait || [] },
-      { key: 'past-pqp', label: 'had already done (Plus-que-parfait)', forms: verb.plusQueParfait || [] },
+      { key: 'past-pqp', label: 'had already done (Plus-que-parfait)', forms: pqpForms },
       { key: 'past-recent', label: 'just did (venir de)', forms: VENIR_PRESENT.map(v => startsWithVowel ? `${v.replace(/ de$/, " d'")}${inf}` : `${v} ${inf}`) },
       { key: 'past-simple', label: 'literary past (Passé Simple)', forms: verb.passeSimple || [] },
     ]
@@ -1699,7 +1754,8 @@ function loadSelectionState() {
         selectedVerbs.value = parsed.selectedVerbs.filter((v: string) => validVerbSet.has(v))
       }
       if (Array.isArray(parsed.selectedTenses)) {
-        selectedTenses.value = parsed.selectedTenses.filter((t: string) => validTenseSet.has(t as TenseKey))
+        const migrated = parsed.selectedTenses.map((t: string) => t === 'plusQueParfait' ? 'subjonctifImparfait' : t)
+        selectedTenses.value = Array.from(new Set(migrated)).filter((t: string) => validTenseSet.has(t as TenseKey))
       }
       if (Array.isArray(parsed.selectedPronouns)) {
         selectedPronouns.value = parsed.selectedPronouns.filter((p: number) => validPronounSet.has(p))
@@ -2650,15 +2706,15 @@ onUnmounted(() => {
           <h1 class="!mb-0 text-lg font-black text-gray-900 dark:text-white tracking-tight">
             <span class="text-[#333388] dark:text-[#818cf8]">French Verbs</span>
           </h1>
-          <div class="inline-flex items-center gap-1">
+          <div class="inline-flex items-center gap-2">
             <NuxtLink
               to="/activities/spanish-verbs"
-              class="inline-flex items-center px-1.5 py-0.5 rounded-full text-[10px] font-bold tracking-wide !text-white bg-[#be185d] opacity-85 hover:opacity-100 transition-opacity leading-none"
+              class="inline-flex items-center justify-center min-w-[64px] px-4 py-1.5 rounded-full text-xs font-bold tracking-wide !text-white bg-[#be185d] opacity-85 hover:opacity-100 transition-opacity leading-none"
               title="Switch to Spanish Verbs"
             >ES</NuxtLink>
             <NuxtLink
               to="/activities/italian-verbs"
-              class="inline-flex items-center px-1.5 py-0.5 rounded-full text-[10px] font-bold tracking-wide !text-white bg-[#194d19] opacity-85 hover:opacity-100 transition-opacity leading-none"
+              class="inline-flex items-center justify-center min-w-[64px] px-4 py-1.5 rounded-full text-xs font-bold tracking-wide !text-white bg-[#194d19] opacity-85 hover:opacity-100 transition-opacity leading-none"
               title="Switch to Italian Verbs"
             >IT</NuxtLink>
           </div>
@@ -2797,15 +2853,15 @@ onUnmounted(() => {
           <h1 class="text-3xl font-black text-gray-900 dark:text-white tracking-tight">
             <span class="text-[#333388] dark:text-[#818cf8]">French Verbs</span>
           </h1>
-          <div class="inline-flex items-center gap-1.5">
+          <div class="inline-flex items-center gap-2">
             <NuxtLink
               to="/activities/spanish-verbs"
-              class="inline-flex items-center px-2 py-0.5 rounded-full text-[10px] font-bold tracking-wide !text-white bg-[#be185d] opacity-85 hover:opacity-100 transition-opacity leading-none"
+              class="inline-flex items-center justify-center min-w-[74px] px-5 py-2 rounded-full text-sm font-bold tracking-wide !text-white bg-[#be185d] opacity-85 hover:opacity-100 transition-opacity leading-none"
               title="Switch to Spanish Verbs"
             >ES</NuxtLink>
             <NuxtLink
               to="/activities/italian-verbs"
-              class="inline-flex items-center px-2 py-0.5 rounded-full text-[10px] font-bold tracking-wide !text-white bg-[#194d19] opacity-85 hover:opacity-100 transition-opacity leading-none"
+              class="inline-flex items-center justify-center min-w-[74px] px-5 py-2 rounded-full text-sm font-bold tracking-wide !text-white bg-[#194d19] opacity-85 hover:opacity-100 transition-opacity leading-none"
               title="Switch to Italian Verbs"
             >IT</NuxtLink>
           </div>
@@ -3371,6 +3427,24 @@ onUnmounted(() => {
               {{ currentRandomTarget.verb.verb }}
             </h2>
             <button
+              v-if="currentRandomTarget.verb.kind === 'irregular'"
+              type="button"
+              @click.stop="toggleIrregularHighlight(currentRandomTarget.verb.verb)"
+              class="text-[11px] font-semibold px-1.5 py-0.5 rounded-md border transition-colors cursor-pointer select-none"
+              :class="isIrregularHighlighted(currentRandomTarget.verb.verb)
+                ? 'bg-amber-500/20 border-amber-500/70 text-amber-700 dark:text-amber-300'
+                : 'border-transparent text-gray-400 dark:text-gray-500 hover:text-amber-600 dark:hover:text-amber-400 hover:bg-amber-500/10'"
+              :title="isIrregularHighlighted(currentRandomTarget.verb.verb) ? 'Hide irregular form highlights' : 'Highlight irregular forms'"
+            >
+              irregular
+            </button>
+            <span
+              v-else
+              class="text-[11px] font-medium text-gray-400 dark:text-gray-500 select-none"
+            >
+              regular
+            </span>
+            <button
               v-if="currentRandomTarget.verb.english"
               type="button"
               @click.stop="toggleEnglishReveal(currentRandomTarget.verb.verb)"
@@ -3862,6 +3936,24 @@ onUnmounted(() => {
           >
             Reverso ↗
           </a>
+          <a
+            :href="`https://www.lawlessfrench.com/verb-conjugations/${getLawlessVerbSlug(currentRandomTarget.verb.verb)}`"
+            target="_blank"
+            rel="noopener noreferrer"
+            @click.stop
+            class="font-semibold !text-gray-700 dark:!text-gray-200 hover:!text-gray-900 dark:hover:!text-white hover:underline inline-flex items-center gap-1 transition-colors"
+          >
+            Lawless ↗
+          </a>
+          <a
+            href="https://tanguay.info/fv"
+            target="_blank"
+            rel="noopener noreferrer"
+            @click.stop
+            class="font-semibold !text-gray-700 dark:!text-gray-200 hover:!text-gray-900 dark:hover:!text-white hover:underline inline-flex items-center gap-1 transition-colors"
+          >
+            Verb Groups ↗
+          </a>
         </div>
       </div>
     </div>
@@ -3997,14 +4089,15 @@ onUnmounted(() => {
         v-if="!isSearching && selectedVerbs.length > 1 && selectedVerbs.length < verbs.length"
         :class="[activeVerbListTextClass, 'font-black tracking-wider text-center text-[#333388] dark:text-[#818cf8] leading-snug']"
       >
-        <span v-if="activeExactGroupName" class="uppercase text-gray-900 dark:text-white">{{ activeExactGroupName }}: </span><span class="lowercase">{{ activeVerbDisplayNames.join(', ') }}</span>
+        <span v-if="activeExactGroupName" class="uppercase text-gray-900 dark:text-white">{{ activeExactGroupName }}: </span><span class="lowercase"><template v-for="(vName, idx) in activeVerbDisplayNames" :key="vName"><button type="button" @click="scrollToVerbCard(vName)" class="hover:underline cursor-pointer bg-transparent border-0 p-0 font-inherit text-inherit" :title="`Scroll to ${vName}`">{{ vName }}</button><span v-if="idx < activeVerbDisplayNames.length - 1">, </span></template></span>
       </div>
 
       <div
         v-for="(verb, verbIdx) in displayedVerbList"
         :key="verb.verb"
+        :id="`verb-card-${verb.verb}`"
         @click="handleVerbCardClick(verb.verb)"
-        class="bg-white dark:bg-[#182030] rounded-2xl border-2 border-gray-200 dark:border-gray-700 shadow-sm overflow-hidden transition-all cursor-pointer"
+        class="bg-white dark:bg-[#182030] rounded-2xl border-2 border-gray-200 dark:border-gray-700 shadow-sm overflow-hidden transition-all cursor-pointer scroll-mt-24"
         :class="activeStudyVerb === verb.verb ? 'ring-2 ring-[#333388]/40' : ''"
       >
         <!-- Verb Header & Action Buttons (Mobile) -->
@@ -4025,6 +4118,24 @@ onUnmounted(() => {
             >
               {{ verb.verb }}
             </h2>
+            <button
+              v-if="verb.kind === 'irregular'"
+              type="button"
+              @click.stop="toggleIrregularHighlight(verb.verb)"
+              class="text-[11px] font-semibold px-1.5 py-0.5 rounded-md border transition-colors cursor-pointer select-none"
+              :class="isIrregularHighlighted(verb.verb)
+                ? 'bg-amber-500/20 border-amber-500/70 text-amber-700 dark:text-amber-300'
+                : 'border-transparent text-gray-400 dark:text-gray-500 hover:text-amber-600 dark:hover:text-amber-400 hover:bg-amber-500/10'"
+              :title="isIrregularHighlighted(verb.verb) ? 'Hide irregular form highlights' : 'Highlight irregular forms'"
+            >
+              irregular
+            </button>
+            <span
+              v-else
+              class="text-[11px] font-medium text-gray-400 dark:text-gray-500 select-none"
+            >
+              regular
+            </span>
             <button
               v-if="verb.english"
               type="button"
@@ -4168,7 +4279,7 @@ onUnmounted(() => {
                   v-else
                   @click.stop="openGoogleExamples(verb.gerund, { verb: verb.verb, tenseKey: 'gerund', tenseLabel: 'Part. prés.' })"
                   class="px-1.5 pt-[1px] pb-[3px] rounded-md text-[11px] font-bold border min-w-[50px] text-center cursor-pointer"
-                  :class="getSearchCellClass(verb.gerund)"
+                  :class="[getSearchCellClass(verb.gerund), getIrregularCellHighlightClass(verb, 'gerund')]"
                   v-html="highlightText(verb.gerund)"
                 >
                 </span>
@@ -4229,7 +4340,7 @@ onUnmounted(() => {
                   v-else
                   @click.stop="openGoogleExamples(verb.pastParticiple, { verb: verb.verb, tenseKey: 'pastParticiple', tenseLabel: 'Part. passé' })"
                   class="px-1.5 pt-[1px] pb-[3px] rounded-md text-[11px] font-bold border min-w-[50px] text-center cursor-pointer"
-                  :class="getSearchCellClass(verb.pastParticiple)"
+                  :class="[getSearchCellClass(verb.pastParticiple), getIrregularCellHighlightClass(verb, 'pastParticiple')]"
                   v-html="highlightText(verb.pastParticiple)"
                 >
                 </span>
@@ -4359,7 +4470,7 @@ onUnmounted(() => {
                           v-else
                           @click.stop="openGoogleExamples(verb.gerund, { verb: verb.verb, tenseKey: 'gerund', tenseLabel: 'Part. prés.' })"
                           class="px-1.5 pt-[1px] pb-[3px] rounded-md text-[11px] font-bold border min-w-[54px] text-center cursor-pointer"
-                          :class="getSearchCellClass(verb.gerund)"
+                          :class="[getSearchCellClass(verb.gerund), getIrregularCellHighlightClass(verb, 'gerund')]"
                           v-html="highlightText(verb.gerund)"
                         >
                         </span>
@@ -4424,7 +4535,7 @@ onUnmounted(() => {
                           v-else
                           @click.stop="openGoogleExamples(verb.pastParticiple, { verb: verb.verb, tenseKey: 'pastParticiple', tenseLabel: 'Part. passé' })"
                           class="px-1.5 pt-[1px] pb-[3px] rounded-md text-[11px] font-bold border min-w-[54px] text-center cursor-pointer"
-                          :class="getSearchCellClass(verb.pastParticiple)"
+                          :class="[getSearchCellClass(verb.pastParticiple), getIrregularCellHighlightClass(verb, 'pastParticiple')]"
                           v-html="highlightText(verb.pastParticiple)"
                         >
                         </span>
@@ -4540,6 +4651,7 @@ onUnmounted(() => {
                           type="button"
                           @click.stop="openGoogleExamples(((verb as any)[tense.key] || [])[p.idx], { verb: verb.verb, tenseKey: tense.key, tenseLabel: tense.label, pronounLabel: p.label })"
                           class="w-full min-h-[26px] px-2 py-1 text-xs leading-tight font-bold rounded-lg bg-gray-100/90 dark:bg-gray-800/80 border border-gray-200/80 dark:border-gray-700/80 text-gray-900 dark:text-white inline-flex items-center justify-center font-mono cursor-pointer hover:bg-gray-200/80 dark:hover:bg-gray-700/80 transition-colors"
+                          :class="getIrregularCellHighlightClass(verb, tense.key, p.idx)"
                           title="Click for 3 example sentences"
                         >
                           {{ (((verb as any)[tense.key] || [])[p.idx] || '—').split('/')[0].trim() }}
@@ -4581,7 +4693,7 @@ onUnmounted(() => {
                         isVerbPeeking(verb.verb)
                           ? 'text-amber-500 dark:text-amber-400 italic'
                           : isMobileCellRevealed(getCellKey(verb.verb, tense.key, p.idx))
-                            ? 'text-gray-900 dark:text-white'
+                            ? ['text-gray-900 dark:text-white', getIrregularCellHighlightClass(verb, tense.key, p.idx)]
                             : 'text-gray-400 dark:text-gray-500 hover:bg-gray-200/80 dark:hover:bg-gray-700/80'
                       ]"
                     >
@@ -4593,7 +4705,7 @@ onUnmounted(() => {
                       v-else
                       @click.stop="openGoogleExamples(tense.forms[p.idx], { verb: verb.verb, tenseKey: tense.key, tenseLabel: tense.label, pronounLabel: p.label })"
                       class="inline-flex items-center justify-center w-full min-h-[28px] px-1.5 py-1 sm:px-2 sm:py-1.5 leading-tight rounded-md sm:rounded-xl text-[11px] sm:text-xs font-bold border text-center cursor-pointer"
-                      :class="getSearchCellClass(tense.forms[p.idx])"
+                      :class="[getSearchCellClass(tense.forms[p.idx]), getIrregularCellHighlightClass(verb, tense.key, p.idx)]"
                       v-html="highlightText(tense.forms[p.idx] || '—')"
                     >
                     </span>
@@ -4615,6 +4727,24 @@ onUnmounted(() => {
             class="font-semibold !text-gray-700 dark:!text-gray-200 hover:!text-gray-900 dark:hover:!text-white hover:underline inline-flex items-center gap-1 transition-colors"
           >
             Reverso ↗
+          </a>
+          <a
+            :href="`https://www.lawlessfrench.com/verb-conjugations/${getLawlessVerbSlug(verb.verb)}`"
+            target="_blank"
+            rel="noopener noreferrer"
+            @click.stop
+            class="font-semibold !text-gray-700 dark:!text-gray-200 hover:!text-gray-900 dark:hover:!text-white hover:underline inline-flex items-center gap-1 transition-colors"
+          >
+            Lawless ↗
+          </a>
+          <a
+            href="https://tanguay.info/fv"
+            target="_blank"
+            rel="noopener noreferrer"
+            @click.stop
+            class="font-semibold !text-gray-700 dark:!text-gray-200 hover:!text-gray-900 dark:hover:!text-white hover:underline inline-flex items-center gap-1 transition-colors"
+          >
+            Verb Groups ↗
           </a>
         </div>
       </div>

@@ -97,9 +97,35 @@ const tagBreakdown = computed(() => {
 })
 
 const selectedImportFilter = ref<string>('all')
+const searchQuery = ref('')
+
+function normalizeSearchText(str: string): string {
+  return str
+    .toLowerCase()
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+}
+
+function cardMatchesSearch(card: PreviewCardItem, normalizedQuery: string): boolean {
+  const fields = [
+    card.front || '',
+    card.back || '',
+    card.pronunciation || '',
+    card.memoryHook || '',
+    card.reason || '',
+    ...(card.tags || [])
+  ]
+  return fields.some(f => normalizeSearchText(f).includes(normalizedQuery))
+}
+
+const isSearchingPreview = computed(() => searchQuery.value.trim().length > 0)
 
 const filteredWillImport = computed(() => {
   if (!previewResult.value?.willImport) return []
+  const q = normalizeSearchText(searchQuery.value.trim())
+  if (q) {
+    return previewResult.value.willImport.filter(card => cardMatchesSearch(card, q))
+  }
   if (selectedImportFilter.value === 'skip') return []
   if (selectedImportFilter.value === 'all') return previewResult.value.willImport
   if (selectedImportFilter.value.startsWith('tag:')) {
@@ -116,6 +142,10 @@ const filteredWillImport = computed(() => {
 
 const filteredWillNotImport = computed(() => {
   if (!previewResult.value?.willNotImport) return []
+  const q = normalizeSearchText(searchQuery.value.trim())
+  if (q) {
+    return previewResult.value.willNotImport.filter(card => cardMatchesSearch(card, q))
+  }
   if (selectedImportFilter.value === 'skip') return previewResult.value.willNotImport
   return []
 })
@@ -163,6 +193,8 @@ const runPreview = async (textToPreview: string) => {
       body: { mobileImportText: text, preview: true, tz, lowercaseFirst: lowercaseFirst.value }
     })
     previewResult.value = res
+    searchQuery.value = ''
+    selectedImportFilter.value = 'all'
   } catch (err: any) {
     console.error('Failed import preview:', err)
     importError.value = err.data?.statusMessage || err.message || 'Failed to parse import text.'
@@ -226,6 +258,7 @@ const handleConfirmImport = async () => {
     inputText.value = ''
     uploadedFileName.value = null
     previewResult.value = null
+    searchQuery.value = ''
     if (fileInput.value) {
       fileInput.value.value = ''
     }
@@ -239,6 +272,7 @@ const handleConfirmImport = async () => {
 
 const cancelPreview = () => {
   previewResult.value = null
+  searchQuery.value = ''
   importError.value = null
   if (!isMobile.value) {
     inputText.value = ''
@@ -251,6 +285,7 @@ const cancelPreview = () => {
 
 const resetToInitial = () => {
   previewResult.value = null
+  searchQuery.value = ''
   importSuccessStats.value = null
   inputText.value = ''
   uploadedFileName.value = null
@@ -496,6 +531,42 @@ onBeforeUnmount(() => {
               </div>
             </div>
 
+            <!-- (1.5) Reactive Search Bar -->
+            <div class="relative">
+              <div class="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none text-gray-400">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 104.5 4.5a7.5 7.5 0 0012.15 12.15z" />
+                </svg>
+              </div>
+              <input
+                v-model="searchQuery"
+                type="text"
+                placeholder="Search preview cards (front, back, pronunciation, tags)..."
+                autocomplete="off"
+                spellcheck="false"
+                @keydown.esc="searchQuery = ''"
+                class="w-full pl-10 pr-10 py-2.5 text-sm rounded-xl border border-gray-300 dark:border-gray-700 bg-white dark:bg-gray-900 text-gray-900 dark:text-white placeholder-gray-400 dark:placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-gray-500 dark:focus:ring-gray-400 transition-all shadow-xs"
+              />
+              <button
+                v-if="searchQuery"
+                type="button"
+                @click="searchQuery = ''"
+                class="absolute inset-y-0 right-0 px-3 flex items-center justify-center text-gray-400 hover:text-gray-700 dark:hover:text-white cursor-pointer"
+                title="Clear search"
+              >
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+                </svg>
+              </button>
+            </div>
+            <div v-if="isSearchingPreview" class="text-xs text-gray-500 dark:text-gray-400 -mt-3 px-1">
+              Found <span class="font-bold text-emerald-500">{{ filteredWillImport.length }}</span> to import
+              <template v-if="previewResult.willNotImport.length > 0">
+                and <span class="font-bold text-rose-400">{{ filteredWillNotImport.length }}</span> to skip
+              </template>
+              matching "{{ searchQuery.trim() }}"
+            </div>
+
             <!-- (2) Language Filter Tabs directly below summary -->
             <div class="flex flex-wrap items-center gap-2 pt-0.5 border-b border-gray-200 dark:border-gray-800 pb-2">
               <button
@@ -555,6 +626,14 @@ onBeforeUnmount(() => {
               </div>
             </div>
 
+            <!-- Empty Search Result Notice -->
+            <div
+              v-if="isSearchingPreview && filteredWillImport.length === 0 && filteredWillNotImport.length === 0"
+              class="p-6 text-center rounded-2xl border border-gray-200 dark:border-gray-800 bg-gray-50/50 dark:bg-gray-900/50 text-xs text-gray-500 dark:text-gray-400"
+            >
+              No cards in this import match "{{ searchQuery.trim() }}".
+            </div>
+
             <!-- (3) Cards that WILL NOT be imported -->
             <div v-if="filteredWillNotImport.length > 0" class="space-y-3">
 
@@ -592,7 +671,7 @@ onBeforeUnmount(() => {
 
                     <div v-if="card.pronunciation" class="flex gap-2">
                       <span class="font-bold text-gray-500 dark:text-gray-400 w-24 shrink-0">Pronunciation:</span>
-                      <span class="font-mono text-yellow-600 dark:text-yellow-400 font-medium">[{{ card.pronunciation }}]</span>
+                      <span class="font-mono text-yellow-600 dark:text-yellow-400 font-medium">[<span v-html="formatPronunciationHtml(card.pronunciation)"></span>]</span>
                     </div>
                   </div>
                 </div>
@@ -642,7 +721,7 @@ onBeforeUnmount(() => {
 
                     <div v-if="card.pronunciation" class="flex gap-2">
                       <span class="font-bold text-gray-500 dark:text-gray-400 w-24 shrink-0">Pronunciation:</span>
-                      <span class="font-mono text-yellow-600 dark:text-yellow-400 font-medium">[{{ card.pronunciation }}]</span>
+                      <span class="font-mono text-yellow-600 dark:text-yellow-400 font-medium">[<span v-html="formatPronunciationHtml(card.pronunciation)"></span>]</span>
                     </div>
 
                     <!-- Rank as a number inside a filled horizontal bar -->

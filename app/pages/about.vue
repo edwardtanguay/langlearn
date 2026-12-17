@@ -754,13 +754,17 @@ const saveAdminVersion = async () => {
   }
   showEditVersionModal.value = false
 
+  let activeCreatedVersionId: string | null = tempVersionId
   if (tempVersionId) {
     recentlyEditedVersionId.value = tempVersionId
     nextTick(() => {
       scrollToVersion(tempVersionId!)
     })
     setTimeout(() => {
-      if (recentlyEditedVersionId.value === tempVersionId) {
+      if (
+        recentlyEditedVersionId.value === tempVersionId ||
+        (activeCreatedVersionId && recentlyEditedVersionId.value === activeCreatedVersionId)
+      ) {
         recentlyEditedVersionId.value = null
       }
     }, 1000)
@@ -773,6 +777,7 @@ const saveAdminVersion = async () => {
         body: payload
       })
       if (created?.id && tempVersionId) {
+        activeCreatedVersionId = created.id
         const found = versions.value.find(v => v.id === tempVersionId)
         if (found) {
           found.id = created.id
@@ -2024,14 +2029,14 @@ async function moveItemRank(item: VersionItem, direction: 'up' | 'down', list: V
             @click="handleVersionCardClick(ver, $event)"
             class="bg-white dark:bg-gray-800 rounded-xl overflow-hidden shadow-md scroll-mt-24 transition-all"
             :class="[
-              recentlyEditedVersionId === ver.id
-                ? 'border-4 border-dashed border-amber-500 dark:border-amber-600'
-                : isSearchActive
-                  ? 'border-2 border-orange-500'
-                  : (ver.status === 'INCOMING' || ver.status === 'PROPOSED_ITEMS' || ver.versionNumber === '0.0.0')
-                    ? 'border-2 border-dashed border-red-500 dark:border-red-600'
-                    : (isAdmin && adminEditMode && !isSingleVersionView && ver.id === nextInProgressVersionId)
-                      ? 'border-2 border-dashed border-emerald-500 dark:border-emerald-500'
+              (isAdmin && adminEditMode && !isSingleVersionView && ver.id === nextInProgressVersionId)
+                ? 'border-2 border-dashed border-emerald-500 dark:border-emerald-500'
+                : recentlyEditedVersionId === ver.id
+                  ? 'border-4 border-dashed border-amber-500 dark:border-amber-600'
+                  : isSearchActive
+                    ? 'border-2 border-orange-500'
+                    : (ver.status === 'INCOMING' || ver.status === 'PROPOSED_ITEMS' || ver.versionNumber === '0.0.0')
+                      ? 'border-2 border-dashed border-red-500 dark:border-red-600'
                       : (isAdmin && adminEditMode && !isSingleVersionView && ver.status === 'IN_PROGRESS')
                         ? 'border-2 border-dashed border-amber-500 dark:border-amber-600'
                         : 'border border-gray-200 dark:border-gray-700/80',

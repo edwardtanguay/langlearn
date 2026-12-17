@@ -30,6 +30,7 @@ interface ItalianVerb {
   imperativo: string[]
   gerund: string
   pastParticiple: string
+  irregularCells?: string[]
 }
 
 interface DifficultWord {
@@ -65,6 +66,45 @@ function toggleEnglishReveal(verbName: string) {
 
 function isEnglishRevealed(verbName: string): boolean {
   return !!revealedEnglishVerbs.value[verbName]
+}
+
+// Per-verb irregular cells highlight toggle state
+const highlightedIrregularVerbs = ref<Record<string, boolean>>({})
+
+function toggleIrregularHighlight(verbName: string) {
+  highlightedIrregularVerbs.value[verbName] = !highlightedIrregularVerbs.value[verbName]
+}
+
+function isIrregularHighlighted(verbName: string): boolean {
+  return !!highlightedIrregularVerbs.value[verbName]
+}
+
+const STUDY_TENSE_KEY_MAP: Record<string, string> = {
+  'past-prossimo': 'passatoProssimo',
+  'past-imperfetto': 'imperfetto',
+  'past-remoto': 'passatoRemoto',
+  'fut-semplice': 'futuro',
+  'fut-present': 'presente'
+}
+
+function isCellIrregularHighlighted(verb: ItalianVerb, tenseKey: string, pIdx?: number): boolean {
+  if (!isIrregularHighlighted(verb.verb) || !verb.irregularCells?.length) return false
+  const mappedKey = STUDY_TENSE_KEY_MAP[tenseKey] || tenseKey
+  const lookup = pIdx === undefined ? mappedKey : `${mappedKey}:${pIdx}`
+  return verb.irregularCells.includes(lookup)
+}
+
+function getIrregularCellHighlightClass(verb: ItalianVerb, tenseKey: string, pIdx?: number): string {
+  if (!isCellIrregularHighlighted(verb, tenseKey, pIdx)) return ''
+  return '!bg-amber-500/20 dark:!bg-amber-500/20 !border-amber-500/70 dark:!border-amber-400/70 !text-amber-900 dark:!text-amber-200 ring-1 ring-amber-400/40'
+}
+
+function scrollToVerbCard(verbName: string) {
+  if (typeof document === 'undefined') return
+  const el = document.getElementById(`verb-card-${verbName}`)
+  if (el) {
+    el.scrollIntoView({ behavior: 'smooth', block: 'start' })
+  }
 }
 
 // Verb addition request state (optimistic UI with spinner & error revert)
@@ -2656,15 +2696,15 @@ onUnmounted(() => {
           <h1 class="!mb-0 text-lg font-black text-gray-900 dark:text-white tracking-tight">
             <span class="text-[#194d19] dark:text-[#4ade80]">Italian Verbs</span>
           </h1>
-          <div class="inline-flex items-center gap-1">
+          <div class="inline-flex items-center gap-2">
             <NuxtLink
               to="/activities/french-verbs"
-              class="inline-flex items-center px-1.5 py-0.5 rounded-full text-[10px] font-bold tracking-wide !text-white bg-[#333388] opacity-85 hover:opacity-100 transition-opacity leading-none"
+              class="inline-flex items-center justify-center min-w-[64px] px-4 py-1.5 rounded-full text-xs font-bold tracking-wide !text-white bg-[#333388] opacity-85 hover:opacity-100 transition-opacity leading-none"
               title="Switch to French Verbs"
             >FR</NuxtLink>
             <NuxtLink
               to="/activities/spanish-verbs"
-              class="inline-flex items-center px-1.5 py-0.5 rounded-full text-[10px] font-bold tracking-wide !text-white bg-[#be185d] opacity-85 hover:opacity-100 transition-opacity leading-none"
+              class="inline-flex items-center justify-center min-w-[64px] px-4 py-1.5 rounded-full text-xs font-bold tracking-wide !text-white bg-[#be185d] opacity-85 hover:opacity-100 transition-opacity leading-none"
               title="Switch to Spanish Verbs"
             >ES</NuxtLink>
           </div>
@@ -2803,15 +2843,15 @@ onUnmounted(() => {
           <h1 class="text-3xl font-black text-gray-900 dark:text-white tracking-tight">
             <span class="text-[#194d19] dark:text-[#4ade80]">Italian Verbs</span>
           </h1>
-          <div class="inline-flex items-center gap-1.5">
+          <div class="inline-flex items-center gap-2">
             <NuxtLink
               to="/activities/french-verbs"
-              class="inline-flex items-center px-2 py-0.5 rounded-full text-[10px] font-bold tracking-wide !text-white bg-[#333388] opacity-85 hover:opacity-100 transition-opacity leading-none"
+              class="inline-flex items-center justify-center min-w-[74px] px-5 py-2 rounded-full text-sm font-bold tracking-wide !text-white bg-[#333388] opacity-85 hover:opacity-100 transition-opacity leading-none"
               title="Switch to French Verbs"
             >FR</NuxtLink>
             <NuxtLink
               to="/activities/spanish-verbs"
-              class="inline-flex items-center px-2 py-0.5 rounded-full text-[10px] font-bold tracking-wide !text-white bg-[#be185d] opacity-85 hover:opacity-100 transition-opacity leading-none"
+              class="inline-flex items-center justify-center min-w-[74px] px-5 py-2 rounded-full text-sm font-bold tracking-wide !text-white bg-[#be185d] opacity-85 hover:opacity-100 transition-opacity leading-none"
               title="Switch to Spanish Verbs"
             >ES</NuxtLink>
           </div>
@@ -3376,6 +3416,24 @@ onUnmounted(() => {
             >
               {{ currentRandomTarget.verb.verb }}
             </h2>
+            <button
+              v-if="currentRandomTarget.verb.kind === 'irregular'"
+              type="button"
+              @click.stop="toggleIrregularHighlight(currentRandomTarget.verb.verb)"
+              class="text-[11px] font-semibold px-1.5 py-0.5 rounded-md border transition-colors cursor-pointer select-none"
+              :class="isIrregularHighlighted(currentRandomTarget.verb.verb)
+                ? 'bg-amber-500/20 border-amber-500/70 text-amber-700 dark:text-amber-300'
+                : 'border-transparent text-gray-400 dark:text-gray-500 hover:text-amber-600 dark:hover:text-amber-400 hover:bg-amber-500/10'"
+              :title="isIrregularHighlighted(currentRandomTarget.verb.verb) ? 'Hide irregular form highlights' : 'Highlight irregular forms'"
+            >
+              irregular
+            </button>
+            <span
+              v-else
+              class="text-[11px] font-medium text-gray-400 dark:text-gray-500 select-none"
+            >
+              regular
+            </span>
             <button
               v-if="currentRandomTarget.verb.english"
               type="button"
@@ -4003,14 +4061,15 @@ onUnmounted(() => {
         v-if="!isSearching && selectedVerbs.length > 1 && selectedVerbs.length < verbs.length"
         :class="[activeVerbListTextClass, 'font-black tracking-wider text-center text-[#194d19] dark:text-[#4ade80] leading-snug']"
       >
-        <span v-if="activeExactGroupName" class="uppercase text-gray-900 dark:text-white">{{ activeExactGroupName }}: </span><span class="lowercase">{{ activeVerbDisplayNames.join(', ') }}</span>
+        <span v-if="activeExactGroupName" class="uppercase text-gray-900 dark:text-white">{{ activeExactGroupName }}: </span><span class="lowercase"><template v-for="(vName, idx) in activeVerbDisplayNames" :key="vName"><button type="button" @click="scrollToVerbCard(vName)" class="hover:underline cursor-pointer bg-transparent border-0 p-0 font-inherit text-inherit" :title="`Scroll to ${vName}`">{{ vName }}</button><span v-if="idx < activeVerbDisplayNames.length - 1">, </span></template></span>
       </div>
 
       <div
         v-for="(verb, verbIdx) in displayedVerbList"
         :key="verb.verb"
+        :id="`verb-card-${verb.verb}`"
         @click="handleVerbCardClick(verb.verb)"
-        class="bg-white dark:bg-[#182030] rounded-2xl border-2 border-gray-200 dark:border-gray-700 shadow-sm overflow-hidden transition-all cursor-pointer"
+        class="bg-white dark:bg-[#182030] rounded-2xl border-2 border-gray-200 dark:border-gray-700 shadow-sm overflow-hidden transition-all cursor-pointer scroll-mt-24"
         :class="activeStudyVerb === verb.verb ? 'ring-2 ring-[#194d19]/40' : ''"
       >
         <!-- Verb Header & Action Buttons (Mobile) -->
@@ -4031,6 +4090,24 @@ onUnmounted(() => {
             >
               {{ verb.verb }}
             </h2>
+            <button
+              v-if="verb.kind === 'irregular'"
+              type="button"
+              @click.stop="toggleIrregularHighlight(verb.verb)"
+              class="text-[11px] font-semibold px-1.5 py-0.5 rounded-md border transition-colors cursor-pointer select-none"
+              :class="isIrregularHighlighted(verb.verb)
+                ? 'bg-amber-500/20 border-amber-500/70 text-amber-700 dark:text-amber-300'
+                : 'border-transparent text-gray-400 dark:text-gray-500 hover:text-amber-600 dark:hover:text-amber-400 hover:bg-amber-500/10'"
+              :title="isIrregularHighlighted(verb.verb) ? 'Hide irregular form highlights' : 'Highlight irregular forms'"
+            >
+              irregular
+            </button>
+            <span
+              v-else
+              class="text-[11px] font-medium text-gray-400 dark:text-gray-500 select-none"
+            >
+              regular
+            </span>
             <button
               v-if="verb.english"
               type="button"
@@ -4174,7 +4251,7 @@ onUnmounted(() => {
                   v-else
                   @click.stop="openGoogleExamples(verb.gerund, { verb: verb.verb, tenseKey: 'gerund', tenseLabel: 'Gerundio' })"
                   class="px-1.5 pt-[1px] pb-[3px] rounded-md text-[11px] font-bold border min-w-[50px] text-center cursor-pointer"
-                  :class="getSearchCellClass(verb.gerund)"
+                  :class="[getSearchCellClass(verb.gerund), getIrregularCellHighlightClass(verb, 'gerund')]"
                   v-html="highlightText(verb.gerund)"
                 >
                 </span>
@@ -4235,7 +4312,7 @@ onUnmounted(() => {
                   v-else
                   @click.stop="openGoogleExamples(verb.pastParticiple, { verb: verb.verb, tenseKey: 'pastParticiple', tenseLabel: 'Participio' })"
                   class="px-1.5 pt-[1px] pb-[3px] rounded-md text-[11px] font-bold border min-w-[50px] text-center cursor-pointer"
-                  :class="getSearchCellClass(verb.pastParticiple)"
+                  :class="[getSearchCellClass(verb.pastParticiple), getIrregularCellHighlightClass(verb, 'pastParticiple')]"
                   v-html="highlightText(verb.pastParticiple)"
                 >
                 </span>
@@ -4365,7 +4442,7 @@ onUnmounted(() => {
                           v-else
                           @click.stop="openGoogleExamples(verb.gerund, { verb: verb.verb, tenseKey: 'gerund', tenseLabel: 'Gerundio' })"
                           class="px-1.5 pt-[1px] pb-[3px] rounded-md text-[11px] font-bold border min-w-[54px] text-center cursor-pointer"
-                          :class="getSearchCellClass(verb.gerund)"
+                          :class="[getSearchCellClass(verb.gerund), getIrregularCellHighlightClass(verb, 'gerund')]"
                           v-html="highlightText(verb.gerund)"
                         >
                         </span>
@@ -4430,7 +4507,7 @@ onUnmounted(() => {
                           v-else
                           @click.stop="openGoogleExamples(verb.pastParticiple, { verb: verb.verb, tenseKey: 'pastParticiple', tenseLabel: 'Participio' })"
                           class="px-1.5 pt-[1px] pb-[3px] rounded-md text-[11px] font-bold border min-w-[54px] text-center cursor-pointer"
-                          :class="getSearchCellClass(verb.pastParticiple)"
+                          :class="[getSearchCellClass(verb.pastParticiple), getIrregularCellHighlightClass(verb, 'pastParticiple')]"
                           v-html="highlightText(verb.pastParticiple)"
                         >
                         </span>
@@ -4546,6 +4623,7 @@ onUnmounted(() => {
                           type="button"
                           @click.stop="openGoogleExamples(((verb as any)[tense.key] || [])[p.idx], { verb: verb.verb, tenseKey: tense.key, tenseLabel: tense.label, pronounLabel: p.label })"
                           class="w-full min-h-[26px] px-2 py-1 text-xs leading-tight font-bold rounded-lg bg-gray-100/90 dark:bg-gray-800/80 border border-gray-200/80 dark:border-gray-700/80 text-gray-900 dark:text-white inline-flex items-center justify-center font-mono cursor-pointer hover:bg-gray-200/80 dark:hover:bg-gray-700/80 transition-colors"
+                          :class="getIrregularCellHighlightClass(verb, tense.key, p.idx)"
                           title="Click for 3 example sentences"
                         >
                           {{ (((verb as any)[tense.key] || [])[p.idx] || '—').split('/')[0].trim() }}
@@ -4587,7 +4665,7 @@ onUnmounted(() => {
                         isVerbPeeking(verb.verb)
                           ? 'text-amber-500 dark:text-amber-400 italic'
                           : isMobileCellRevealed(getCellKey(verb.verb, tense.key, p.idx))
-                            ? 'text-gray-900 dark:text-white'
+                            ? ['text-gray-900 dark:text-white', getIrregularCellHighlightClass(verb, tense.key, p.idx)]
                             : 'text-gray-400 dark:text-gray-500 hover:bg-gray-200/80 dark:hover:bg-gray-700/80'
                       ]"
                     >
@@ -4599,7 +4677,7 @@ onUnmounted(() => {
                       v-else
                       @click.stop="openGoogleExamples(tense.forms[p.idx], { verb: verb.verb, tenseKey: tense.key, tenseLabel: tense.label, pronounLabel: p.label })"
                       class="inline-flex items-center justify-center w-full min-h-[28px] px-1.5 py-1 sm:px-2 sm:py-1.5 leading-tight rounded-md sm:rounded-xl text-[11px] sm:text-xs font-bold border text-center cursor-pointer"
-                      :class="getSearchCellClass(tense.forms[p.idx])"
+                      :class="[getSearchCellClass(tense.forms[p.idx]), getIrregularCellHighlightClass(verb, tense.key, p.idx)]"
                       v-html="highlightText(tense.forms[p.idx] || '—')"
                     >
                     </span>

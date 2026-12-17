@@ -11,22 +11,18 @@
 - %%langlearn
 	- ,, changes001
 		----------------------------------
-		## Tags page
+		## links page
 		
-		- x when "untested first" is selected, then clicking a card flips ALL of them! please change that so it works like the e.g. best first
-		- x don't allow the "back" text of the flashcard to come so close to the "new" button, wrap it sooner
+		- for all users, show all languages 
+		- make each language have a permalink icon and a permalink url
 		
-		## Verb pages
+		## general
 		
-		- x move text "Random Testing" down 1px in button
-		- x put the "shortcuts" info at the very bottom of the page
-		- x put in very small links, e.g. pills [IT] [ES] to switch between the verb pages easily
+		- when width of browser is greater than 1200px, then instead of "Idea?" on the top header, show "Have an idea?"
 		
-		## Flashcard page
+		## activities page
 		
-		- x on history panel, for an edited entry, instead of showing JSON, sum it up as best and succinctly as you can, and wrap it nicely so the user doesn't see "..." and not know the change was
-		- x for the six links at the bottom, don't include "About & Versions" or "Import"
-		- x for the "ask about ci and ne" in a flashcard, change it so that it asks for an answer in both an Italian and English
+		- make the hover a little bit more noticeable	
 		----------------------------------
 		
 		
@@ -38,39 +34,10 @@
  
 
 - %%language-learning-activities
-	- .. TODO
-		----------------------------------
-		## flashcards
+
 		
-		- add a rank to each card
-		- and show the top 10 phrases, then click to see "next 10"
 		
-		## general
 		
-		- make it possible for each day or user: reset all to testing, or set all to learned
-		
-		## user page
-		
-		- if a day is waiting, then indicate here
-		
-		## day page
-		
-		- if a day is waiting, then replace on the breadcrumb bar the hammer with a yellow clock
-		- put numbers vertically centered in pill, e.g. 0 of 18
-		
-		## activity menu page
-		
-		- create a small toggle button that shows the activity ideas from data\activity-ideas.dp.txt
-		
-		## notes
-		
-		- add a search
-		
-		## new features
-		
-		- allow to give each a rank
-		- a random test of all (weighted most important)
-		----------------------------------
 
 
 

@@ -59,13 +59,13 @@
       "parliez",
       "parlent"
     ],
-    "plusQueParfait": [
-      "avais parlé",
-      "avais parlé",
-      "avait parlé",
-      "avions parlé",
-      "aviez parlé",
-      "avaient parlé"
+    "subjonctifImparfait": [
+      "parlasse",
+      "parlasses",
+      "parlât",
+      "parlassions",
+      "parlassiez",
+      "parlassent"
     ],
     "imperatif": [
       "*",
@@ -76,7 +76,8 @@
       "*"
     ],
     "gerund": "parlant",
-    "pastParticiple": "parlé"
+    "pastParticiple": "parlé",
+    "irregularCells": []
   },
   {
     "verb": "aimer",
@@ -138,13 +139,13 @@
       "aimiez",
       "aiment"
     ],
-    "plusQueParfait": [
-      "avais aimé",
-      "avais aimé",
-      "avait aimé",
-      "avions aimé",
-      "aviez aimé",
-      "avaient aimé"
+    "subjonctifImparfait": [
+      "aimasse",
+      "aimasses",
+      "aimât",
+      "aimassions",
+      "aimassiez",
+      "aimassent"
     ],
     "imperatif": [
       "*",
@@ -155,7 +156,8 @@
       "*"
     ],
     "gerund": "aimant",
-    "pastParticiple": "aimé"
+    "pastParticiple": "aimé",
+    "irregularCells": []
   },
   {
     "verb": "donner",
@@ -217,13 +219,13 @@
       "donniez",
       "donnent"
     ],
-    "plusQueParfait": [
-      "avais donné",
-      "avais donné",
-      "avait donné",
-      "avions donné",
-      "aviez donné",
-      "avaient donné"
+    "subjonctifImparfait": [
+      "donnasse",
+      "donnasses",
+      "donnât",
+      "donnassions",
+      "donnassiez",
+      "donnassent"
     ],
     "imperatif": [
       "*",
@@ -234,7 +236,8 @@
       "*"
     ],
     "gerund": "donnant",
-    "pastParticiple": "donné"
+    "pastParticiple": "donné",
+    "irregularCells": []
   },
   {
     "verb": "trouver",
@@ -296,13 +299,13 @@
       "trouviez",
       "trouvent"
     ],
-    "plusQueParfait": [
-      "avais trouvé",
-      "avais trouvé",
-      "avait trouvé",
-      "avions trouvé",
-      "aviez trouvé",
-      "avaient trouvé"
+    "subjonctifImparfait": [
+      "trouvasse",
+      "trouvasses",
+      "trouvât",
+      "trouvassions",
+      "trouvassiez",
+      "trouvassent"
     ],
     "imperatif": [
       "*",
@@ -313,7 +316,8 @@
       "*"
     ],
     "gerund": "trouvant",
-    "pastParticiple": "trouvé"
+    "pastParticiple": "trouvé",
+    "irregularCells": []
   },
   {
     "verb": "demander",
@@ -375,13 +379,13 @@
       "demandiez",
       "demandent"
     ],
-    "plusQueParfait": [
-      "avais demandé",
-      "avais demandé",
-      "avait demandé",
-      "avions demandé",
-      "aviez demandé",
-      "avaient demandé"
+    "subjonctifImparfait": [
+      "demandasse",
+      "demandasses",
+      "demandât",
+      "demandassions",
+      "demandassiez",
+      "demandassent"
     ],
     "imperatif": [
       "*",
@@ -392,7 +396,8 @@
       "*"
     ],
     "gerund": "demandant",
-    "pastParticiple": "demandé"
+    "pastParticiple": "demandé",
+    "irregularCells": []
   },
   {
     "verb": "passer",
@@ -454,13 +459,13 @@
       "passiez",
       "passent"
     ],
-    "plusQueParfait": [
-      "avais passé",
-      "avais passé",
-      "avait passé",
-      "avions passé",
-      "aviez passé",
-      "avaient passé"
+    "subjonctifImparfait": [
+      "passasse",
+      "passasses",
+      "passât",
+      "passassions",
+      "passassiez",
+      "passassent"
     ],
     "imperatif": [
       "*",
@@ -471,7 +476,8 @@
       "*"
     ],
     "gerund": "passant",
-    "pastParticiple": "passé"
+    "pastParticiple": "passé",
+    "irregularCells": []
   },
   {
     "verb": "rester",
@@ -533,13 +539,13 @@
       "restiez",
       "restent"
     ],
-    "plusQueParfait": [
-      "étais resté",
-      "étais resté",
-      "était resté",
-      "étions restés",
-      "étiez restés",
-      "étaient restés"
+    "subjonctifImparfait": [
+      "restasse",
+      "restasses",
+      "restât",
+      "restassions",
+      "restassiez",
+      "restassent"
     ],
     "imperatif": [
       "*",
@@ -550,7 +556,8 @@
       "*"
     ],
     "gerund": "restant",
-    "pastParticiple": "resté"
+    "pastParticiple": "resté",
+    "irregularCells": []
   },
   {
     "verb": "porter",
@@ -612,13 +619,13 @@
       "portiez",
       "portent"
     ],
-    "plusQueParfait": [
-      "avais porté",
-      "avais porté",
-      "avait porté",
-      "avions porté",
-      "aviez porté",
-      "avaient porté"
+    "subjonctifImparfait": [
+      "portasse",
+      "portasses",
+      "portât",
+      "portassions",
+      "portassiez",
+      "portassent"
     ],
     "imperatif": [
       "*",
@@ -629,7 +636,8 @@
       "*"
     ],
     "gerund": "portant",
-    "pastParticiple": "porté"
+    "pastParticiple": "porté",
+    "irregularCells": []
   },
   {
     "verb": "penser",
@@ -691,13 +699,13 @@
       "pensiez",
       "pensent"
     ],
-    "plusQueParfait": [
-      "avais pensé",
-      "avais pensé",
-      "avait pensé",
-      "avions pensé",
-      "aviez pensé",
-      "avaient pensé"
+    "subjonctifImparfait": [
+      "pensasse",
+      "pensasses",
+      "pensât",
+      "pensassions",
+      "pensassiez",
+      "pensassent"
     ],
     "imperatif": [
       "*",
@@ -708,7 +716,8 @@
       "*"
     ],
     "gerund": "pensant",
-    "pastParticiple": "pensé"
+    "pastParticiple": "pensé",
+    "irregularCells": []
   },
   {
     "verb": "arriver",
@@ -770,13 +779,13 @@
       "arriviez",
       "arrivent"
     ],
-    "plusQueParfait": [
-      "étais arrivé",
-      "étais arrivé",
-      "était arrivé",
-      "étions arrivés",
-      "étiez arrivés",
-      "étaient arrivés"
+    "subjonctifImparfait": [
+      "arrivasse",
+      "arrivasses",
+      "arrivât",
+      "arrivassions",
+      "arrivassiez",
+      "arrivassent"
     ],
     "imperatif": [
       "*",
@@ -787,7 +796,8 @@
       "*"
     ],
     "gerund": "arrivant",
-    "pastParticiple": "arrivé"
+    "pastParticiple": "arrivé",
+    "irregularCells": []
   },
   {
     "verb": "regarder",
@@ -849,13 +859,13 @@
       "regardiez",
       "regardent"
     ],
-    "plusQueParfait": [
-      "avais regardé",
-      "avais regardé",
-      "avait regardé",
-      "avions regardé",
-      "aviez regardé",
-      "avaient regardé"
+    "subjonctifImparfait": [
+      "regardasse",
+      "regardasses",
+      "regardât",
+      "regardassions",
+      "regardassiez",
+      "regardassent"
     ],
     "imperatif": [
       "*",
@@ -866,7 +876,8 @@
       "*"
     ],
     "gerund": "regardant",
-    "pastParticiple": "regardé"
+    "pastParticiple": "regardé",
+    "irregularCells": []
   },
   {
     "verb": "travailler",
@@ -928,13 +939,13 @@
       "travailliez",
       "travaillent"
     ],
-    "plusQueParfait": [
-      "avais travaillé",
-      "avais travaillé",
-      "avait travaillé",
-      "avions travaillé",
-      "aviez travaillé",
-      "avaient travaillé"
+    "subjonctifImparfait": [
+      "travaillasse",
+      "travaillasses",
+      "travaillât",
+      "travaillassions",
+      "travaillassiez",
+      "travaillassent"
     ],
     "imperatif": [
       "*",
@@ -945,7 +956,8 @@
       "*"
     ],
     "gerund": "travaillant",
-    "pastParticiple": "travaillé"
+    "pastParticiple": "travaillé",
+    "irregularCells": []
   },
   {
     "verb": "écouter",
@@ -1007,13 +1019,13 @@
       "écoutiez",
       "écoutent"
     ],
-    "plusQueParfait": [
-      "avais écouté",
-      "avais écouté",
-      "avait écouté",
-      "avions écouté",
-      "aviez écouté",
-      "avaient écouté"
+    "subjonctifImparfait": [
+      "écoutasse",
+      "écoutasses",
+      "écoutât",
+      "écoutassions",
+      "écoutassiez",
+      "écoutassent"
     ],
     "imperatif": [
       "*",
@@ -1024,7 +1036,8 @@
       "*"
     ],
     "gerund": "écoutant",
-    "pastParticiple": "écouté"
+    "pastParticiple": "écouté",
+    "irregularCells": []
   },
   {
     "verb": "jouer",
@@ -1086,13 +1099,13 @@
       "jouiez",
       "jouent"
     ],
-    "plusQueParfait": [
-      "avais joué",
-      "avais joué",
-      "avait joué",
-      "avions joué",
-      "aviez joué",
-      "avaient joué"
+    "subjonctifImparfait": [
+      "jouasse",
+      "jouasses",
+      "jouât",
+      "jouassions",
+      "jouassiez",
+      "jouassent"
     ],
     "imperatif": [
       "*",
@@ -1103,7 +1116,8 @@
       "*"
     ],
     "gerund": "jouant",
-    "pastParticiple": "joué"
+    "pastParticiple": "joué",
+    "irregularCells": []
   },
   {
     "verb": "marcher",
@@ -1165,13 +1179,13 @@
       "marchiez",
       "marchent"
     ],
-    "plusQueParfait": [
-      "avais marché",
-      "avais marché",
-      "avait marché",
-      "avions marché",
-      "aviez marché",
-      "avaient marché"
+    "subjonctifImparfait": [
+      "marchasse",
+      "marchasses",
+      "marchât",
+      "marchassions",
+      "marchassiez",
+      "marchassent"
     ],
     "imperatif": [
       "*",
@@ -1182,7 +1196,8 @@
       "*"
     ],
     "gerund": "marchant",
-    "pastParticiple": "marché"
+    "pastParticiple": "marché",
+    "irregularCells": []
   },
   {
     "verb": "habiter",
@@ -1244,13 +1259,13 @@
       "habitiez",
       "habitent"
     ],
-    "plusQueParfait": [
-      "avais habité",
-      "avais habité",
-      "avait habité",
-      "avions habité",
-      "aviez habité",
-      "avaient habité"
+    "subjonctifImparfait": [
+      "habitasse",
+      "habitasses",
+      "habitât",
+      "habitassions",
+      "habitassiez",
+      "habitassent"
     ],
     "imperatif": [
       "*",
@@ -1261,7 +1276,8 @@
       "*"
     ],
     "gerund": "habitant",
-    "pastParticiple": "habité"
+    "pastParticiple": "habité",
+    "irregularCells": []
   },
   {
     "verb": "chercher",
@@ -1323,13 +1339,13 @@
       "cherchiez",
       "cherchent"
     ],
-    "plusQueParfait": [
-      "avais cherché",
-      "avais cherché",
-      "avait cherché",
-      "avions cherché",
-      "aviez cherché",
-      "avaient cherché"
+    "subjonctifImparfait": [
+      "cherchasse",
+      "cherchasses",
+      "cherchât",
+      "cherchassions",
+      "cherchassiez",
+      "cherchassent"
     ],
     "imperatif": [
       "*",
@@ -1340,7 +1356,8 @@
       "*"
     ],
     "gerund": "cherchant",
-    "pastParticiple": "cherché"
+    "pastParticiple": "cherché",
+    "irregularCells": []
   },
   {
     "verb": "entrer",
@@ -1402,13 +1419,13 @@
       "entriez",
       "entrent"
     ],
-    "plusQueParfait": [
-      "étais entré",
-      "étais entré",
-      "était entré",
-      "étions entrés",
-      "étiez entrés",
-      "étaient entrés"
+    "subjonctifImparfait": [
+      "entrasse",
+      "entrasses",
+      "entrât",
+      "entrassions",
+      "entrassiez",
+      "entrassent"
     ],
     "imperatif": [
       "*",
@@ -1419,7 +1436,8 @@
       "*"
     ],
     "gerund": "entrant",
-    "pastParticiple": "entré"
+    "pastParticiple": "entré",
+    "irregularCells": []
   },
   {
     "verb": "tomber",
@@ -1481,13 +1499,13 @@
       "tombiez",
       "tombent"
     ],
-    "plusQueParfait": [
-      "étais tombé",
-      "étais tombé",
-      "était tombé",
-      "étions tombés",
-      "étiez tombés",
-      "étaient tombés"
+    "subjonctifImparfait": [
+      "tombasse",
+      "tombasses",
+      "tombât",
+      "tombassions",
+      "tombassiez",
+      "tombassent"
     ],
     "imperatif": [
       "*",
@@ -1498,7 +1516,8 @@
       "*"
     ],
     "gerund": "tombant",
-    "pastParticiple": "tombé"
+    "pastParticiple": "tombé",
+    "irregularCells": []
   },
   {
     "verb": "montrer",
@@ -1560,13 +1579,13 @@
       "montriez",
       "montrent"
     ],
-    "plusQueParfait": [
-      "avais montré",
-      "avais montré",
-      "avait montré",
-      "avions montré",
-      "aviez montré",
-      "avaient montré"
+    "subjonctifImparfait": [
+      "montrasse",
+      "montrasses",
+      "montrât",
+      "montrassions",
+      "montrassiez",
+      "montrassent"
     ],
     "imperatif": [
       "*",
@@ -1577,7 +1596,8 @@
       "*"
     ],
     "gerund": "montrant",
-    "pastParticiple": "montré"
+    "pastParticiple": "montré",
+    "irregularCells": []
   },
   {
     "verb": "finir",
@@ -1639,13 +1659,13 @@
       "finissiez",
       "finissent"
     ],
-    "plusQueParfait": [
-      "avais fini",
-      "avais fini",
-      "avait fini",
-      "avions fini",
-      "aviez fini",
-      "avaient fini"
+    "subjonctifImparfait": [
+      "finisse",
+      "finisses",
+      "finît",
+      "finissions",
+      "finissiez",
+      "finissent"
     ],
     "imperatif": [
       "*",
@@ -1656,7 +1676,8 @@
       "*"
     ],
     "gerund": "finissant",
-    "pastParticiple": "fini"
+    "pastParticiple": "fini",
+    "irregularCells": []
   },
   {
     "verb": "choisir",
@@ -1718,13 +1739,13 @@
       "choisissiez",
       "choisissent"
     ],
-    "plusQueParfait": [
-      "avais choisi",
-      "avais choisi",
-      "avait choisi",
-      "avions choisi",
-      "aviez choisi",
-      "avaient choisi"
+    "subjonctifImparfait": [
+      "choisisse",
+      "choisisses",
+      "choisît",
+      "choisissions",
+      "choisissiez",
+      "choisissent"
     ],
     "imperatif": [
       "*",
@@ -1735,7 +1756,8 @@
       "*"
     ],
     "gerund": "choisissant",
-    "pastParticiple": "choisi"
+    "pastParticiple": "choisi",
+    "irregularCells": []
   },
   {
     "verb": "réussir",
@@ -1797,13 +1819,13 @@
       "réussissiez",
       "réussissent"
     ],
-    "plusQueParfait": [
-      "avais réussi",
-      "avais réussi",
-      "avait réussi",
-      "avions réussi",
-      "aviez réussi",
-      "avaient réussi"
+    "subjonctifImparfait": [
+      "réussisse",
+      "réussisses",
+      "réussît",
+      "réussissions",
+      "réussissiez",
+      "réussissent"
     ],
     "imperatif": [
       "*",
@@ -1814,7 +1836,8 @@
       "*"
     ],
     "gerund": "réussissant",
-    "pastParticiple": "réussi"
+    "pastParticiple": "réussi",
+    "irregularCells": []
   },
   {
     "verb": "remplir",
@@ -1876,13 +1899,13 @@
       "remplissiez",
       "remplissent"
     ],
-    "plusQueParfait": [
-      "avais rempli",
-      "avais rempli",
-      "avait rempli",
-      "avions rempli",
-      "aviez rempli",
-      "avaient rempli"
+    "subjonctifImparfait": [
+      "remplisse",
+      "remplisses",
+      "remplît",
+      "remplissions",
+      "remplissiez",
+      "remplissent"
     ],
     "imperatif": [
       "*",
@@ -1893,7 +1916,8 @@
       "*"
     ],
     "gerund": "remplissant",
-    "pastParticiple": "rempli"
+    "pastParticiple": "rempli",
+    "irregularCells": []
   },
   {
     "verb": "réfléchir",
@@ -1955,13 +1979,13 @@
       "réfléchissiez",
       "réfléchissent"
     ],
-    "plusQueParfait": [
-      "avais réfléchi",
-      "avais réfléchi",
-      "avait réfléchi",
-      "avions réfléchi",
-      "aviez réfléchi",
-      "avaient réfléchi"
+    "subjonctifImparfait": [
+      "réfléchisse",
+      "réfléchisses",
+      "réfléchît",
+      "réfléchissions",
+      "réfléchissiez",
+      "réfléchissent"
     ],
     "imperatif": [
       "*",
@@ -1972,7 +1996,8 @@
       "*"
     ],
     "gerund": "réfléchissant",
-    "pastParticiple": "réfléchi"
+    "pastParticiple": "réfléchi",
+    "irregularCells": []
   },
   {
     "verb": "attendre",
@@ -2034,13 +2059,13 @@
       "attendiez",
       "attendent"
     ],
-    "plusQueParfait": [
-      "avais attendu",
-      "avais attendu",
-      "avait attendu",
-      "avions attendu",
-      "aviez attendu",
-      "avaient attendu"
+    "subjonctifImparfait": [
+      "attendisse",
+      "attendisses",
+      "attendît",
+      "attendissions",
+      "attendissiez",
+      "attendissent"
     ],
     "imperatif": [
       "*",
@@ -2051,7 +2076,8 @@
       "*"
     ],
     "gerund": "attendant",
-    "pastParticiple": "attendu"
+    "pastParticiple": "attendu",
+    "irregularCells": []
   },
   {
     "verb": "entendre",
@@ -2113,13 +2139,13 @@
       "entendiez",
       "entendent"
     ],
-    "plusQueParfait": [
-      "avais entendu",
-      "avais entendu",
-      "avait entendu",
-      "avions entendu",
-      "aviez entendu",
-      "avaient entendu"
+    "subjonctifImparfait": [
+      "entendisse",
+      "entendisses",
+      "entendît",
+      "entendissions",
+      "entendissiez",
+      "entendissent"
     ],
     "imperatif": [
       "*",
@@ -2130,7 +2156,8 @@
       "*"
     ],
     "gerund": "entendant",
-    "pastParticiple": "entendu"
+    "pastParticiple": "entendu",
+    "irregularCells": []
   },
   {
     "verb": "répondre",
@@ -2192,13 +2219,13 @@
       "répondiez",
       "répondent"
     ],
-    "plusQueParfait": [
-      "avais répondu",
-      "avais répondu",
-      "avait répondu",
-      "avions répondu",
-      "aviez répondu",
-      "avaient répondu"
+    "subjonctifImparfait": [
+      "répondisse",
+      "répondisses",
+      "répondît",
+      "répondissions",
+      "répondissiez",
+      "répondissent"
     ],
     "imperatif": [
       "*",
@@ -2209,7 +2236,8 @@
       "*"
     ],
     "gerund": "répondant",
-    "pastParticiple": "répondu"
+    "pastParticiple": "répondu",
+    "irregularCells": []
   },
   {
     "verb": "vendre",
@@ -2271,13 +2299,13 @@
       "vendiez",
       "vendent"
     ],
-    "plusQueParfait": [
-      "avais vendu",
-      "avais vendu",
-      "avait vendu",
-      "avions vendu",
-      "aviez vendu",
-      "avaient vendu"
+    "subjonctifImparfait": [
+      "vendisse",
+      "vendisses",
+      "vendît",
+      "vendissions",
+      "vendissiez",
+      "vendissent"
     ],
     "imperatif": [
       "*",
@@ -2288,7 +2316,8 @@
       "*"
     ],
     "gerund": "vendant",
-    "pastParticiple": "vendu"
+    "pastParticiple": "vendu",
+    "irregularCells": []
   },
   {
     "verb": "perdre",
@@ -2350,13 +2379,13 @@
       "perdiez",
       "perdent"
     ],
-    "plusQueParfait": [
-      "avais perdu",
-      "avais perdu",
-      "avait perdu",
-      "avions perdu",
-      "aviez perdu",
-      "avaient perdu"
+    "subjonctifImparfait": [
+      "perdisse",
+      "perdisses",
+      "perdît",
+      "perdissions",
+      "perdissiez",
+      "perdissent"
     ],
     "imperatif": [
       "*",
@@ -2367,7 +2396,8 @@
       "*"
     ],
     "gerund": "perdant",
-    "pastParticiple": "perdu"
+    "pastParticiple": "perdu",
+    "irregularCells": []
   },
   {
     "verb": "être",
@@ -2429,13 +2459,13 @@
       "soyez",
       "soient"
     ],
-    "plusQueParfait": [
-      "avais été",
-      "avais été",
-      "avait été",
-      "avions été",
-      "aviez été",
-      "avaient été"
+    "subjonctifImparfait": [
+      "fusse",
+      "fusses",
+      "fût",
+      "fussions",
+      "fussiez",
+      "fussent"
     ],
     "imperatif": [
       "*",
@@ -2446,7 +2476,62 @@
       "*"
     ],
     "gerund": "étant",
-    "pastParticiple": "été"
+    "pastParticiple": "été",
+    "irregularCells": [
+      "present:0",
+      "present:1",
+      "present:2",
+      "present:3",
+      "present:4",
+      "present:5",
+      "imparfait:0",
+      "imparfait:1",
+      "imparfait:2",
+      "imparfait:3",
+      "imparfait:4",
+      "imparfait:5",
+      "passeCompose:0",
+      "passeCompose:1",
+      "passeCompose:2",
+      "passeCompose:3",
+      "passeCompose:4",
+      "passeCompose:5",
+      "passeSimple:0",
+      "passeSimple:1",
+      "passeSimple:2",
+      "passeSimple:3",
+      "passeSimple:4",
+      "passeSimple:5",
+      "futurSimple:0",
+      "futurSimple:1",
+      "futurSimple:2",
+      "futurSimple:3",
+      "futurSimple:4",
+      "futurSimple:5",
+      "conditionnelPresent:0",
+      "conditionnelPresent:1",
+      "conditionnelPresent:2",
+      "conditionnelPresent:3",
+      "conditionnelPresent:4",
+      "conditionnelPresent:5",
+      "subjonctifPresent:0",
+      "subjonctifPresent:1",
+      "subjonctifPresent:2",
+      "subjonctifPresent:3",
+      "subjonctifPresent:4",
+      "subjonctifPresent:5",
+      "subjonctifImparfait:0",
+      "subjonctifImparfait:1",
+      "subjonctifImparfait:2",
+      "subjonctifImparfait:3",
+      "subjonctifImparfait:4",
+      "subjonctifImparfait:5",
+      "imperatif:1",
+      "imperatif:3",
+      "imperatif:4",
+      "gerund",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "avoir",
@@ -2508,13 +2593,13 @@
       "ayez",
       "aient"
     ],
-    "plusQueParfait": [
-      "avais eu",
-      "avais eu",
-      "avait eu",
-      "avions eu",
-      "aviez eu",
-      "avaient eu"
+    "subjonctifImparfait": [
+      "eusse",
+      "eusses",
+      "eût",
+      "eussions",
+      "eussiez",
+      "eussent"
     ],
     "imperatif": [
       "*",
@@ -2525,7 +2610,56 @@
       "*"
     ],
     "gerund": "ayant",
-    "pastParticiple": "eu"
+    "pastParticiple": "eu",
+    "irregularCells": [
+      "present:0",
+      "present:1",
+      "present:2",
+      "present:3",
+      "present:4",
+      "present:5",
+      "passeCompose:0",
+      "passeCompose:1",
+      "passeCompose:2",
+      "passeCompose:3",
+      "passeCompose:4",
+      "passeCompose:5",
+      "passeSimple:0",
+      "passeSimple:1",
+      "passeSimple:2",
+      "passeSimple:3",
+      "passeSimple:4",
+      "passeSimple:5",
+      "futurSimple:0",
+      "futurSimple:1",
+      "futurSimple:2",
+      "futurSimple:3",
+      "futurSimple:4",
+      "futurSimple:5",
+      "conditionnelPresent:0",
+      "conditionnelPresent:1",
+      "conditionnelPresent:2",
+      "conditionnelPresent:3",
+      "conditionnelPresent:4",
+      "conditionnelPresent:5",
+      "subjonctifPresent:0",
+      "subjonctifPresent:1",
+      "subjonctifPresent:2",
+      "subjonctifPresent:3",
+      "subjonctifPresent:4",
+      "subjonctifPresent:5",
+      "subjonctifImparfait:0",
+      "subjonctifImparfait:1",
+      "subjonctifImparfait:2",
+      "subjonctifImparfait:3",
+      "subjonctifImparfait:4",
+      "subjonctifImparfait:5",
+      "imperatif:1",
+      "imperatif:3",
+      "imperatif:4",
+      "gerund",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "faire",
@@ -2587,13 +2721,13 @@
       "fassiez",
       "fassent"
     ],
-    "plusQueParfait": [
-      "avais fait",
-      "avais fait",
-      "avait fait",
-      "avions fait",
-      "aviez fait",
-      "avaient fait"
+    "subjonctifImparfait": [
+      "fisse",
+      "fisses",
+      "fît",
+      "fissions",
+      "fissiez",
+      "fissent"
     ],
     "imperatif": [
       "*",
@@ -2604,7 +2738,59 @@
       "*"
     ],
     "gerund": "faisant",
-    "pastParticiple": "fait"
+    "pastParticiple": "fait",
+    "irregularCells": [
+      "present:2",
+      "present:3",
+      "present:4",
+      "present:5",
+      "imparfait:0",
+      "imparfait:1",
+      "imparfait:2",
+      "imparfait:3",
+      "imparfait:4",
+      "imparfait:5",
+      "passeCompose:0",
+      "passeCompose:1",
+      "passeCompose:2",
+      "passeCompose:3",
+      "passeCompose:4",
+      "passeCompose:5",
+      "passeSimple:0",
+      "passeSimple:1",
+      "passeSimple:2",
+      "passeSimple:3",
+      "passeSimple:4",
+      "passeSimple:5",
+      "futurSimple:0",
+      "futurSimple:1",
+      "futurSimple:2",
+      "futurSimple:3",
+      "futurSimple:4",
+      "futurSimple:5",
+      "conditionnelPresent:0",
+      "conditionnelPresent:1",
+      "conditionnelPresent:2",
+      "conditionnelPresent:3",
+      "conditionnelPresent:4",
+      "conditionnelPresent:5",
+      "subjonctifPresent:0",
+      "subjonctifPresent:1",
+      "subjonctifPresent:2",
+      "subjonctifPresent:3",
+      "subjonctifPresent:4",
+      "subjonctifPresent:5",
+      "subjonctifImparfait:0",
+      "subjonctifImparfait:1",
+      "subjonctifImparfait:2",
+      "subjonctifImparfait:3",
+      "subjonctifImparfait:4",
+      "subjonctifImparfait:5",
+      "imperatif:3",
+      "imperatif:4",
+      "gerund",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "dire",
@@ -2666,13 +2852,13 @@
       "disiez",
       "disent"
     ],
-    "plusQueParfait": [
-      "avais dit",
-      "avais dit",
-      "avait dit",
-      "avions dit",
-      "aviez dit",
-      "avaient dit"
+    "subjonctifImparfait": [
+      "disse",
+      "disses",
+      "dît",
+      "dissions",
+      "dissiez",
+      "dissent"
     ],
     "imperatif": [
       "*",
@@ -2683,7 +2869,47 @@
       "*"
     ],
     "gerund": "disant",
-    "pastParticiple": "dit"
+    "pastParticiple": "dit",
+    "irregularCells": [
+      "present:2",
+      "present:3",
+      "present:4",
+      "present:5",
+      "imparfait:0",
+      "imparfait:1",
+      "imparfait:2",
+      "imparfait:3",
+      "imparfait:4",
+      "imparfait:5",
+      "passeCompose:0",
+      "passeCompose:1",
+      "passeCompose:2",
+      "passeCompose:3",
+      "passeCompose:4",
+      "passeCompose:5",
+      "passeSimple:0",
+      "passeSimple:1",
+      "passeSimple:2",
+      "passeSimple:3",
+      "passeSimple:4",
+      "passeSimple:5",
+      "subjonctifPresent:0",
+      "subjonctifPresent:1",
+      "subjonctifPresent:2",
+      "subjonctifPresent:3",
+      "subjonctifPresent:4",
+      "subjonctifPresent:5",
+      "subjonctifImparfait:0",
+      "subjonctifImparfait:1",
+      "subjonctifImparfait:2",
+      "subjonctifImparfait:3",
+      "subjonctifImparfait:4",
+      "subjonctifImparfait:5",
+      "imperatif:3",
+      "imperatif:4",
+      "gerund",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "pouvoir",
@@ -2745,13 +2971,13 @@
       "puissiez",
       "puissent"
     ],
-    "plusQueParfait": [
-      "avais pu",
-      "avais pu",
-      "avait pu",
-      "avions pu",
-      "aviez pu",
-      "avaient pu"
+    "subjonctifImparfait": [
+      "pusse",
+      "pusses",
+      "pût",
+      "pussions",
+      "pussiez",
+      "pussent"
     ],
     "imperatif": [
       "*",
@@ -2762,7 +2988,52 @@
       "*"
     ],
     "gerund": "pouvant",
-    "pastParticiple": "pu"
+    "pastParticiple": "pu",
+    "irregularCells": [
+      "present:0",
+      "present:1",
+      "present:2",
+      "present:3",
+      "present:4",
+      "present:5",
+      "passeCompose:0",
+      "passeCompose:1",
+      "passeCompose:2",
+      "passeCompose:3",
+      "passeCompose:4",
+      "passeCompose:5",
+      "passeSimple:0",
+      "passeSimple:1",
+      "passeSimple:2",
+      "passeSimple:3",
+      "passeSimple:4",
+      "passeSimple:5",
+      "futurSimple:0",
+      "futurSimple:1",
+      "futurSimple:2",
+      "futurSimple:3",
+      "futurSimple:4",
+      "futurSimple:5",
+      "conditionnelPresent:0",
+      "conditionnelPresent:1",
+      "conditionnelPresent:2",
+      "conditionnelPresent:3",
+      "conditionnelPresent:4",
+      "conditionnelPresent:5",
+      "subjonctifPresent:0",
+      "subjonctifPresent:1",
+      "subjonctifPresent:2",
+      "subjonctifPresent:3",
+      "subjonctifPresent:4",
+      "subjonctifPresent:5",
+      "subjonctifImparfait:0",
+      "subjonctifImparfait:1",
+      "subjonctifImparfait:2",
+      "subjonctifImparfait:3",
+      "subjonctifImparfait:4",
+      "subjonctifImparfait:5",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "aller",
@@ -2824,13 +3095,13 @@
       "alliez",
       "aillent"
     ],
-    "plusQueParfait": [
-      "étais allé",
-      "étais allé",
-      "était allé",
-      "étions allés",
-      "étiez allés",
-      "étaient allés"
+    "subjonctifImparfait": [
+      "allasse",
+      "allasses",
+      "allât",
+      "allassions",
+      "allassiez",
+      "allassent"
     ],
     "imperatif": [
       "*",
@@ -2841,7 +3112,30 @@
       "*"
     ],
     "gerund": "allant",
-    "pastParticiple": "allé"
+    "pastParticiple": "allé",
+    "irregularCells": [
+      "present:0",
+      "present:1",
+      "present:2",
+      "present:5",
+      "futurSimple:0",
+      "futurSimple:1",
+      "futurSimple:2",
+      "futurSimple:3",
+      "futurSimple:4",
+      "futurSimple:5",
+      "conditionnelPresent:0",
+      "conditionnelPresent:1",
+      "conditionnelPresent:2",
+      "conditionnelPresent:3",
+      "conditionnelPresent:4",
+      "conditionnelPresent:5",
+      "subjonctifPresent:0",
+      "subjonctifPresent:1",
+      "subjonctifPresent:2",
+      "subjonctifPresent:5",
+      "imperatif:1"
+    ]
   },
   {
     "verb": "voir",
@@ -2903,13 +3197,13 @@
       "voyiez",
       "voient"
     ],
-    "plusQueParfait": [
-      "avais vu",
-      "avais vu",
-      "avait vu",
-      "avions vu",
-      "aviez vu",
-      "avaient vu"
+    "subjonctifImparfait": [
+      "visse",
+      "visses",
+      "vît",
+      "vissions",
+      "vissiez",
+      "vissent"
     ],
     "imperatif": [
       "*",
@@ -2920,7 +3214,62 @@
       "*"
     ],
     "gerund": "voyant",
-    "pastParticiple": "vu"
+    "pastParticiple": "vu",
+    "irregularCells": [
+      "present:0",
+      "present:1",
+      "present:2",
+      "present:3",
+      "present:4",
+      "present:5",
+      "imparfait:0",
+      "imparfait:1",
+      "imparfait:2",
+      "imparfait:3",
+      "imparfait:4",
+      "imparfait:5",
+      "passeCompose:0",
+      "passeCompose:1",
+      "passeCompose:2",
+      "passeCompose:3",
+      "passeCompose:4",
+      "passeCompose:5",
+      "passeSimple:0",
+      "passeSimple:1",
+      "passeSimple:2",
+      "passeSimple:3",
+      "passeSimple:4",
+      "passeSimple:5",
+      "futurSimple:0",
+      "futurSimple:1",
+      "futurSimple:2",
+      "futurSimple:3",
+      "futurSimple:4",
+      "futurSimple:5",
+      "conditionnelPresent:0",
+      "conditionnelPresent:1",
+      "conditionnelPresent:2",
+      "conditionnelPresent:3",
+      "conditionnelPresent:4",
+      "conditionnelPresent:5",
+      "subjonctifPresent:0",
+      "subjonctifPresent:1",
+      "subjonctifPresent:2",
+      "subjonctifPresent:3",
+      "subjonctifPresent:4",
+      "subjonctifPresent:5",
+      "subjonctifImparfait:0",
+      "subjonctifImparfait:1",
+      "subjonctifImparfait:2",
+      "subjonctifImparfait:3",
+      "subjonctifImparfait:4",
+      "subjonctifImparfait:5",
+      "imperatif:1",
+      "imperatif:3",
+      "imperatif:4",
+      "gerund",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "savoir",
@@ -2982,13 +3331,13 @@
       "sachiez",
       "sachent"
     ],
-    "plusQueParfait": [
-      "avais su",
-      "avais su",
-      "avait su",
-      "avions su",
-      "aviez su",
-      "avaient su"
+    "subjonctifImparfait": [
+      "susse",
+      "susses",
+      "sût",
+      "sussions",
+      "sussiez",
+      "sussent"
     ],
     "imperatif": [
       "*",
@@ -2999,7 +3348,56 @@
       "*"
     ],
     "gerund": "sachant",
-    "pastParticiple": "su"
+    "pastParticiple": "su",
+    "irregularCells": [
+      "present:0",
+      "present:1",
+      "present:2",
+      "present:3",
+      "present:4",
+      "present:5",
+      "passeCompose:0",
+      "passeCompose:1",
+      "passeCompose:2",
+      "passeCompose:3",
+      "passeCompose:4",
+      "passeCompose:5",
+      "passeSimple:0",
+      "passeSimple:1",
+      "passeSimple:2",
+      "passeSimple:3",
+      "passeSimple:4",
+      "passeSimple:5",
+      "futurSimple:0",
+      "futurSimple:1",
+      "futurSimple:2",
+      "futurSimple:3",
+      "futurSimple:4",
+      "futurSimple:5",
+      "conditionnelPresent:0",
+      "conditionnelPresent:1",
+      "conditionnelPresent:2",
+      "conditionnelPresent:3",
+      "conditionnelPresent:4",
+      "conditionnelPresent:5",
+      "subjonctifPresent:0",
+      "subjonctifPresent:1",
+      "subjonctifPresent:2",
+      "subjonctifPresent:3",
+      "subjonctifPresent:4",
+      "subjonctifPresent:5",
+      "subjonctifImparfait:0",
+      "subjonctifImparfait:1",
+      "subjonctifImparfait:2",
+      "subjonctifImparfait:3",
+      "subjonctifImparfait:4",
+      "subjonctifImparfait:5",
+      "imperatif:1",
+      "imperatif:3",
+      "imperatif:4",
+      "gerund",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "vouloir",
@@ -3061,13 +3459,13 @@
       "vouliez",
       "veuillent"
     ],
-    "plusQueParfait": [
-      "avais voulu",
-      "avais voulu",
-      "avait voulu",
-      "avions voulu",
-      "aviez voulu",
-      "avaient voulu"
+    "subjonctifImparfait": [
+      "voulusse",
+      "voulusses",
+      "voulût",
+      "voulussions",
+      "voulussiez",
+      "voulussent"
     ],
     "imperatif": [
       "*",
@@ -3078,7 +3476,55 @@
       "*"
     ],
     "gerund": "voulant",
-    "pastParticiple": "voulu"
+    "pastParticiple": "voulu",
+    "irregularCells": [
+      "present:0",
+      "present:1",
+      "present:2",
+      "present:3",
+      "present:4",
+      "present:5",
+      "passeCompose:0",
+      "passeCompose:1",
+      "passeCompose:2",
+      "passeCompose:3",
+      "passeCompose:4",
+      "passeCompose:5",
+      "passeSimple:0",
+      "passeSimple:1",
+      "passeSimple:2",
+      "passeSimple:3",
+      "passeSimple:4",
+      "passeSimple:5",
+      "futurSimple:0",
+      "futurSimple:1",
+      "futurSimple:2",
+      "futurSimple:3",
+      "futurSimple:4",
+      "futurSimple:5",
+      "conditionnelPresent:0",
+      "conditionnelPresent:1",
+      "conditionnelPresent:2",
+      "conditionnelPresent:3",
+      "conditionnelPresent:4",
+      "conditionnelPresent:5",
+      "subjonctifPresent:0",
+      "subjonctifPresent:1",
+      "subjonctifPresent:2",
+      "subjonctifPresent:3",
+      "subjonctifPresent:4",
+      "subjonctifPresent:5",
+      "subjonctifImparfait:0",
+      "subjonctifImparfait:1",
+      "subjonctifImparfait:2",
+      "subjonctifImparfait:3",
+      "subjonctifImparfait:4",
+      "subjonctifImparfait:5",
+      "imperatif:1",
+      "imperatif:3",
+      "imperatif:4",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "venir",
@@ -3140,13 +3586,13 @@
       "veniez",
       "viennent"
     ],
-    "plusQueParfait": [
-      "étais venu",
-      "étais venu",
-      "était venu",
-      "étions venus",
-      "étiez venus",
-      "étaient venus"
+    "subjonctifImparfait": [
+      "vinsse",
+      "vinsses",
+      "vînt",
+      "vinssions",
+      "vinssiez",
+      "vinssent"
     ],
     "imperatif": [
       "*",
@@ -3157,7 +3603,62 @@
       "*"
     ],
     "gerund": "venant",
-    "pastParticiple": "venu"
+    "pastParticiple": "venu",
+    "irregularCells": [
+      "present:0",
+      "present:1",
+      "present:2",
+      "present:3",
+      "present:4",
+      "present:5",
+      "imparfait:0",
+      "imparfait:1",
+      "imparfait:2",
+      "imparfait:3",
+      "imparfait:4",
+      "imparfait:5",
+      "passeCompose:0",
+      "passeCompose:1",
+      "passeCompose:2",
+      "passeCompose:3",
+      "passeCompose:4",
+      "passeCompose:5",
+      "passeSimple:0",
+      "passeSimple:1",
+      "passeSimple:2",
+      "passeSimple:3",
+      "passeSimple:4",
+      "passeSimple:5",
+      "futurSimple:0",
+      "futurSimple:1",
+      "futurSimple:2",
+      "futurSimple:3",
+      "futurSimple:4",
+      "futurSimple:5",
+      "conditionnelPresent:0",
+      "conditionnelPresent:1",
+      "conditionnelPresent:2",
+      "conditionnelPresent:3",
+      "conditionnelPresent:4",
+      "conditionnelPresent:5",
+      "subjonctifPresent:0",
+      "subjonctifPresent:1",
+      "subjonctifPresent:2",
+      "subjonctifPresent:3",
+      "subjonctifPresent:4",
+      "subjonctifPresent:5",
+      "subjonctifImparfait:0",
+      "subjonctifImparfait:1",
+      "subjonctifImparfait:2",
+      "subjonctifImparfait:3",
+      "subjonctifImparfait:4",
+      "subjonctifImparfait:5",
+      "imperatif:1",
+      "imperatif:3",
+      "imperatif:4",
+      "gerund",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "devoir",
@@ -3219,13 +3720,13 @@
       "deviez",
       "doivent"
     ],
-    "plusQueParfait": [
-      "avais dû",
-      "avais dû",
-      "avait dû",
-      "avions dû",
-      "aviez dû",
-      "avaient dû"
+    "subjonctifImparfait": [
+      "dusse",
+      "dusses",
+      "dût",
+      "dussions",
+      "dussiez",
+      "dussent"
     ],
     "imperatif": [
       "*",
@@ -3236,7 +3737,55 @@
       "*"
     ],
     "gerund": "devant",
-    "pastParticiple": "dû"
+    "pastParticiple": "dû",
+    "irregularCells": [
+      "present:0",
+      "present:1",
+      "present:2",
+      "present:3",
+      "present:4",
+      "present:5",
+      "passeCompose:0",
+      "passeCompose:1",
+      "passeCompose:2",
+      "passeCompose:3",
+      "passeCompose:4",
+      "passeCompose:5",
+      "passeSimple:0",
+      "passeSimple:1",
+      "passeSimple:2",
+      "passeSimple:3",
+      "passeSimple:4",
+      "passeSimple:5",
+      "futurSimple:0",
+      "futurSimple:1",
+      "futurSimple:2",
+      "futurSimple:3",
+      "futurSimple:4",
+      "futurSimple:5",
+      "conditionnelPresent:0",
+      "conditionnelPresent:1",
+      "conditionnelPresent:2",
+      "conditionnelPresent:3",
+      "conditionnelPresent:4",
+      "conditionnelPresent:5",
+      "subjonctifPresent:0",
+      "subjonctifPresent:1",
+      "subjonctifPresent:2",
+      "subjonctifPresent:3",
+      "subjonctifPresent:4",
+      "subjonctifPresent:5",
+      "subjonctifImparfait:0",
+      "subjonctifImparfait:1",
+      "subjonctifImparfait:2",
+      "subjonctifImparfait:3",
+      "subjonctifImparfait:4",
+      "subjonctifImparfait:5",
+      "imperatif:1",
+      "imperatif:3",
+      "imperatif:4",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "prendre",
@@ -3298,13 +3847,13 @@
       "preniez",
       "prennent"
     ],
-    "plusQueParfait": [
-      "avais pris",
-      "avais pris",
-      "avait pris",
-      "avions pris",
-      "aviez pris",
-      "avaient pris"
+    "subjonctifImparfait": [
+      "prisse",
+      "prisses",
+      "prît",
+      "prissions",
+      "prissiez",
+      "prissent"
     ],
     "imperatif": [
       "*",
@@ -3315,7 +3864,46 @@
       "*"
     ],
     "gerund": "prenant",
-    "pastParticiple": "pris"
+    "pastParticiple": "pris",
+    "irregularCells": [
+      "present:3",
+      "present:4",
+      "present:5",
+      "imparfait:0",
+      "imparfait:1",
+      "imparfait:2",
+      "imparfait:3",
+      "imparfait:4",
+      "imparfait:5",
+      "passeCompose:0",
+      "passeCompose:1",
+      "passeCompose:2",
+      "passeCompose:3",
+      "passeCompose:4",
+      "passeCompose:5",
+      "passeSimple:0",
+      "passeSimple:1",
+      "passeSimple:2",
+      "passeSimple:3",
+      "passeSimple:4",
+      "passeSimple:5",
+      "subjonctifPresent:0",
+      "subjonctifPresent:1",
+      "subjonctifPresent:2",
+      "subjonctifPresent:3",
+      "subjonctifPresent:4",
+      "subjonctifPresent:5",
+      "subjonctifImparfait:0",
+      "subjonctifImparfait:1",
+      "subjonctifImparfait:2",
+      "subjonctifImparfait:3",
+      "subjonctifImparfait:4",
+      "subjonctifImparfait:5",
+      "imperatif:3",
+      "imperatif:4",
+      "gerund",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "mettre",
@@ -3377,13 +3965,13 @@
       "mettiez",
       "mettent"
     ],
-    "plusQueParfait": [
-      "avais mis",
-      "avais mis",
-      "avait mis",
-      "avions mis",
-      "aviez mis",
-      "avaient mis"
+    "subjonctifImparfait": [
+      "misse",
+      "misses",
+      "mît",
+      "missions",
+      "missiez",
+      "missent"
     ],
     "imperatif": [
       "*",
@@ -3394,7 +3982,32 @@
       "*"
     ],
     "gerund": "mettant",
-    "pastParticiple": "mis"
+    "pastParticiple": "mis",
+    "irregularCells": [
+      "present:0",
+      "present:1",
+      "present:2",
+      "passeCompose:0",
+      "passeCompose:1",
+      "passeCompose:2",
+      "passeCompose:3",
+      "passeCompose:4",
+      "passeCompose:5",
+      "passeSimple:0",
+      "passeSimple:1",
+      "passeSimple:2",
+      "passeSimple:3",
+      "passeSimple:4",
+      "passeSimple:5",
+      "subjonctifImparfait:0",
+      "subjonctifImparfait:1",
+      "subjonctifImparfait:2",
+      "subjonctifImparfait:3",
+      "subjonctifImparfait:4",
+      "subjonctifImparfait:5",
+      "imperatif:1",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "tenir",
@@ -3456,13 +4069,13 @@
       "teniez",
       "tiennent"
     ],
-    "plusQueParfait": [
-      "avais tenu",
-      "avais tenu",
-      "avait tenu",
-      "avions tenu",
-      "aviez tenu",
-      "avaient tenu"
+    "subjonctifImparfait": [
+      "tinsse",
+      "tinsses",
+      "tînt",
+      "tinssions",
+      "tinssiez",
+      "tinssent"
     ],
     "imperatif": [
       "*",
@@ -3473,7 +4086,62 @@
       "*"
     ],
     "gerund": "tenant",
-    "pastParticiple": "tenu"
+    "pastParticiple": "tenu",
+    "irregularCells": [
+      "present:0",
+      "present:1",
+      "present:2",
+      "present:3",
+      "present:4",
+      "present:5",
+      "imparfait:0",
+      "imparfait:1",
+      "imparfait:2",
+      "imparfait:3",
+      "imparfait:4",
+      "imparfait:5",
+      "passeCompose:0",
+      "passeCompose:1",
+      "passeCompose:2",
+      "passeCompose:3",
+      "passeCompose:4",
+      "passeCompose:5",
+      "passeSimple:0",
+      "passeSimple:1",
+      "passeSimple:2",
+      "passeSimple:3",
+      "passeSimple:4",
+      "passeSimple:5",
+      "futurSimple:0",
+      "futurSimple:1",
+      "futurSimple:2",
+      "futurSimple:3",
+      "futurSimple:4",
+      "futurSimple:5",
+      "conditionnelPresent:0",
+      "conditionnelPresent:1",
+      "conditionnelPresent:2",
+      "conditionnelPresent:3",
+      "conditionnelPresent:4",
+      "conditionnelPresent:5",
+      "subjonctifPresent:0",
+      "subjonctifPresent:1",
+      "subjonctifPresent:2",
+      "subjonctifPresent:3",
+      "subjonctifPresent:4",
+      "subjonctifPresent:5",
+      "subjonctifImparfait:0",
+      "subjonctifImparfait:1",
+      "subjonctifImparfait:2",
+      "subjonctifImparfait:3",
+      "subjonctifImparfait:4",
+      "subjonctifImparfait:5",
+      "imperatif:1",
+      "imperatif:3",
+      "imperatif:4",
+      "gerund",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "croire",
@@ -3535,13 +4203,13 @@
       "croyiez",
       "croient"
     ],
-    "plusQueParfait": [
-      "avais cru",
-      "avais cru",
-      "avait cru",
-      "avions cru",
-      "aviez cru",
-      "avaient cru"
+    "subjonctifImparfait": [
+      "crusse",
+      "crusses",
+      "crût",
+      "crussions",
+      "crussiez",
+      "crussent"
     ],
     "imperatif": [
       "*",
@@ -3552,7 +4220,42 @@
       "*"
     ],
     "gerund": "croyant",
-    "pastParticiple": "cru"
+    "pastParticiple": "cru",
+    "irregularCells": [
+      "present:2",
+      "present:3",
+      "present:4",
+      "imparfait:0",
+      "imparfait:1",
+      "imparfait:2",
+      "imparfait:3",
+      "imparfait:4",
+      "imparfait:5",
+      "passeCompose:0",
+      "passeCompose:1",
+      "passeCompose:2",
+      "passeCompose:3",
+      "passeCompose:4",
+      "passeCompose:5",
+      "passeSimple:0",
+      "passeSimple:1",
+      "passeSimple:2",
+      "passeSimple:3",
+      "passeSimple:4",
+      "passeSimple:5",
+      "subjonctifPresent:3",
+      "subjonctifPresent:4",
+      "subjonctifImparfait:0",
+      "subjonctifImparfait:1",
+      "subjonctifImparfait:2",
+      "subjonctifImparfait:3",
+      "subjonctifImparfait:4",
+      "subjonctifImparfait:5",
+      "imperatif:3",
+      "imperatif:4",
+      "gerund",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "connaître",
@@ -3614,13 +4317,13 @@
       "connaissiez",
       "connaissent"
     ],
-    "plusQueParfait": [
-      "avais connu",
-      "avais connu",
-      "avait connu",
-      "avions connu",
-      "aviez connu",
-      "avaient connu"
+    "subjonctifImparfait": [
+      "connusse",
+      "connusses",
+      "connût",
+      "connussions",
+      "connussiez",
+      "connussent"
     ],
     "imperatif": [
       "*",
@@ -3631,7 +4334,49 @@
       "*"
     ],
     "gerund": "connaissant",
-    "pastParticiple": "connu"
+    "pastParticiple": "connu",
+    "irregularCells": [
+      "present:0",
+      "present:1",
+      "present:3",
+      "present:4",
+      "present:5",
+      "imparfait:0",
+      "imparfait:1",
+      "imparfait:2",
+      "imparfait:3",
+      "imparfait:4",
+      "imparfait:5",
+      "passeCompose:0",
+      "passeCompose:1",
+      "passeCompose:2",
+      "passeCompose:3",
+      "passeCompose:4",
+      "passeCompose:5",
+      "passeSimple:0",
+      "passeSimple:1",
+      "passeSimple:2",
+      "passeSimple:3",
+      "passeSimple:4",
+      "passeSimple:5",
+      "subjonctifPresent:0",
+      "subjonctifPresent:1",
+      "subjonctifPresent:2",
+      "subjonctifPresent:3",
+      "subjonctifPresent:4",
+      "subjonctifPresent:5",
+      "subjonctifImparfait:0",
+      "subjonctifImparfait:1",
+      "subjonctifImparfait:2",
+      "subjonctifImparfait:3",
+      "subjonctifImparfait:4",
+      "subjonctifImparfait:5",
+      "imperatif:1",
+      "imperatif:3",
+      "imperatif:4",
+      "gerund",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "partir",
@@ -3693,13 +4438,13 @@
       "partiez",
       "partent"
     ],
-    "plusQueParfait": [
-      "étais parti",
-      "étais parti",
-      "était parti",
-      "étions partis",
-      "étiez partis",
-      "étaient partis"
+    "subjonctifImparfait": [
+      "partisse",
+      "partisses",
+      "partît",
+      "partissions",
+      "partissiez",
+      "partissent"
     ],
     "imperatif": [
       "*",
@@ -3710,7 +4455,31 @@
       "*"
     ],
     "gerund": "partant",
-    "pastParticiple": "parti"
+    "pastParticiple": "parti",
+    "irregularCells": [
+      "present:0",
+      "present:1",
+      "present:2",
+      "present:3",
+      "present:4",
+      "present:5",
+      "imparfait:0",
+      "imparfait:1",
+      "imparfait:2",
+      "imparfait:3",
+      "imparfait:4",
+      "imparfait:5",
+      "subjonctifPresent:0",
+      "subjonctifPresent:1",
+      "subjonctifPresent:2",
+      "subjonctifPresent:3",
+      "subjonctifPresent:4",
+      "subjonctifPresent:5",
+      "imperatif:1",
+      "imperatif:3",
+      "imperatif:4",
+      "gerund"
+    ]
   },
   {
     "verb": "sortir",
@@ -3772,13 +4541,13 @@
       "sortiez",
       "sortent"
     ],
-    "plusQueParfait": [
-      "étais sorti",
-      "étais sorti",
-      "était sorti",
-      "étions sortis",
-      "étiez sortis",
-      "étaient sortis"
+    "subjonctifImparfait": [
+      "sortisse",
+      "sortisses",
+      "sortît",
+      "sortissions",
+      "sortissiez",
+      "sortissent"
     ],
     "imperatif": [
       "*",
@@ -3789,7 +4558,31 @@
       "*"
     ],
     "gerund": "sortant",
-    "pastParticiple": "sorti"
+    "pastParticiple": "sorti",
+    "irregularCells": [
+      "present:0",
+      "present:1",
+      "present:2",
+      "present:3",
+      "present:4",
+      "present:5",
+      "imparfait:0",
+      "imparfait:1",
+      "imparfait:2",
+      "imparfait:3",
+      "imparfait:4",
+      "imparfait:5",
+      "subjonctifPresent:0",
+      "subjonctifPresent:1",
+      "subjonctifPresent:2",
+      "subjonctifPresent:3",
+      "subjonctifPresent:4",
+      "subjonctifPresent:5",
+      "imperatif:1",
+      "imperatif:3",
+      "imperatif:4",
+      "gerund"
+    ]
   },
   {
     "verb": "suivre",
@@ -3851,13 +4644,13 @@
       "suiviez",
       "suivent"
     ],
-    "plusQueParfait": [
-      "avais suivi",
-      "avais suivi",
-      "avait suivi",
-      "avions suivi",
-      "aviez suivi",
-      "avaient suivi"
+    "subjonctifImparfait": [
+      "suivisse",
+      "suivisses",
+      "suivît",
+      "suivissions",
+      "suivissiez",
+      "suivissent"
     ],
     "imperatif": [
       "*",
@@ -3868,7 +4661,20 @@
       "*"
     ],
     "gerund": "suivant",
-    "pastParticiple": "suivi"
+    "pastParticiple": "suivi",
+    "irregularCells": [
+      "present:0",
+      "present:1",
+      "present:2",
+      "passeCompose:0",
+      "passeCompose:1",
+      "passeCompose:2",
+      "passeCompose:3",
+      "passeCompose:4",
+      "passeCompose:5",
+      "imperatif:1",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "vivre",
@@ -3930,13 +4736,13 @@
       "viviez",
       "vivent"
     ],
-    "plusQueParfait": [
-      "avais vécu",
-      "avais vécu",
-      "avait vécu",
-      "avions vécu",
-      "aviez vécu",
-      "avaient vécu"
+    "subjonctifImparfait": [
+      "vécusse",
+      "vécusses",
+      "vécût",
+      "vécussions",
+      "vécussiez",
+      "vécussent"
     ],
     "imperatif": [
       "*",
@@ -3947,7 +4753,32 @@
       "*"
     ],
     "gerund": "vivant",
-    "pastParticiple": "vécu"
+    "pastParticiple": "vécu",
+    "irregularCells": [
+      "present:0",
+      "present:1",
+      "present:2",
+      "passeCompose:0",
+      "passeCompose:1",
+      "passeCompose:2",
+      "passeCompose:3",
+      "passeCompose:4",
+      "passeCompose:5",
+      "passeSimple:0",
+      "passeSimple:1",
+      "passeSimple:2",
+      "passeSimple:3",
+      "passeSimple:4",
+      "passeSimple:5",
+      "subjonctifImparfait:0",
+      "subjonctifImparfait:1",
+      "subjonctifImparfait:2",
+      "subjonctifImparfait:3",
+      "subjonctifImparfait:4",
+      "subjonctifImparfait:5",
+      "imperatif:1",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "écrire",
@@ -4009,13 +4840,13 @@
       "écriviez",
       "écrivent"
     ],
-    "plusQueParfait": [
-      "avais écrit",
-      "avais écrit",
-      "avait écrit",
-      "avions écrit",
-      "aviez écrit",
-      "avaient écrit"
+    "subjonctifImparfait": [
+      "écrivisse",
+      "écrivisses",
+      "écrivît",
+      "écrivissions",
+      "écrivissiez",
+      "écrivissent"
     ],
     "imperatif": [
       "*",
@@ -4026,7 +4857,47 @@
       "*"
     ],
     "gerund": "écrivant",
-    "pastParticiple": "écrit"
+    "pastParticiple": "écrit",
+    "irregularCells": [
+      "present:2",
+      "present:3",
+      "present:4",
+      "present:5",
+      "imparfait:0",
+      "imparfait:1",
+      "imparfait:2",
+      "imparfait:3",
+      "imparfait:4",
+      "imparfait:5",
+      "passeCompose:0",
+      "passeCompose:1",
+      "passeCompose:2",
+      "passeCompose:3",
+      "passeCompose:4",
+      "passeCompose:5",
+      "passeSimple:0",
+      "passeSimple:1",
+      "passeSimple:2",
+      "passeSimple:3",
+      "passeSimple:4",
+      "passeSimple:5",
+      "subjonctifPresent:0",
+      "subjonctifPresent:1",
+      "subjonctifPresent:2",
+      "subjonctifPresent:3",
+      "subjonctifPresent:4",
+      "subjonctifPresent:5",
+      "subjonctifImparfait:0",
+      "subjonctifImparfait:1",
+      "subjonctifImparfait:2",
+      "subjonctifImparfait:3",
+      "subjonctifImparfait:4",
+      "subjonctifImparfait:5",
+      "imperatif:3",
+      "imperatif:4",
+      "gerund",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "lire",
@@ -4088,13 +4959,13 @@
       "lisiez",
       "lisent"
     ],
-    "plusQueParfait": [
-      "avais lu",
-      "avais lu",
-      "avait lu",
-      "avions lu",
-      "aviez lu",
-      "avaient lu"
+    "subjonctifImparfait": [
+      "lusse",
+      "lusses",
+      "lût",
+      "lussions",
+      "lussiez",
+      "lussent"
     ],
     "imperatif": [
       "*",
@@ -4105,7 +4976,47 @@
       "*"
     ],
     "gerund": "lisant",
-    "pastParticiple": "lu"
+    "pastParticiple": "lu",
+    "irregularCells": [
+      "present:2",
+      "present:3",
+      "present:4",
+      "present:5",
+      "imparfait:0",
+      "imparfait:1",
+      "imparfait:2",
+      "imparfait:3",
+      "imparfait:4",
+      "imparfait:5",
+      "passeCompose:0",
+      "passeCompose:1",
+      "passeCompose:2",
+      "passeCompose:3",
+      "passeCompose:4",
+      "passeCompose:5",
+      "passeSimple:0",
+      "passeSimple:1",
+      "passeSimple:2",
+      "passeSimple:3",
+      "passeSimple:4",
+      "passeSimple:5",
+      "subjonctifPresent:0",
+      "subjonctifPresent:1",
+      "subjonctifPresent:2",
+      "subjonctifPresent:3",
+      "subjonctifPresent:4",
+      "subjonctifPresent:5",
+      "subjonctifImparfait:0",
+      "subjonctifImparfait:1",
+      "subjonctifImparfait:2",
+      "subjonctifImparfait:3",
+      "subjonctifImparfait:4",
+      "subjonctifImparfait:5",
+      "imperatif:3",
+      "imperatif:4",
+      "gerund",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "boire",
@@ -4167,13 +5078,13 @@
       "buviez",
       "boivent"
     ],
-    "plusQueParfait": [
-      "avais bu",
-      "avais bu",
-      "avait bu",
-      "avions bu",
-      "aviez bu",
-      "avaient bu"
+    "subjonctifImparfait": [
+      "busse",
+      "busses",
+      "bût",
+      "bussions",
+      "bussiez",
+      "bussent"
     ],
     "imperatif": [
       "*",
@@ -4184,7 +5095,47 @@
       "*"
     ],
     "gerund": "buvant",
-    "pastParticiple": "bu"
+    "pastParticiple": "bu",
+    "irregularCells": [
+      "present:2",
+      "present:3",
+      "present:4",
+      "present:5",
+      "imparfait:0",
+      "imparfait:1",
+      "imparfait:2",
+      "imparfait:3",
+      "imparfait:4",
+      "imparfait:5",
+      "passeCompose:0",
+      "passeCompose:1",
+      "passeCompose:2",
+      "passeCompose:3",
+      "passeCompose:4",
+      "passeCompose:5",
+      "passeSimple:0",
+      "passeSimple:1",
+      "passeSimple:2",
+      "passeSimple:3",
+      "passeSimple:4",
+      "passeSimple:5",
+      "subjonctifPresent:0",
+      "subjonctifPresent:1",
+      "subjonctifPresent:2",
+      "subjonctifPresent:3",
+      "subjonctifPresent:4",
+      "subjonctifPresent:5",
+      "subjonctifImparfait:0",
+      "subjonctifImparfait:1",
+      "subjonctifImparfait:2",
+      "subjonctifImparfait:3",
+      "subjonctifImparfait:4",
+      "subjonctifImparfait:5",
+      "imperatif:3",
+      "imperatif:4",
+      "gerund",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "recevoir",
@@ -4246,13 +5197,13 @@
       "receviez",
       "reçoivent"
     ],
-    "plusQueParfait": [
-      "avais reçu",
-      "avais reçu",
-      "avait reçu",
-      "avions reçu",
-      "aviez reçu",
-      "avaient reçu"
+    "subjonctifImparfait": [
+      "reçusse",
+      "reçusses",
+      "reçût",
+      "reçussions",
+      "reçussiez",
+      "reçussent"
     ],
     "imperatif": [
       "*",
@@ -4263,7 +5214,55 @@
       "*"
     ],
     "gerund": "recevant",
-    "pastParticiple": "reçu"
+    "pastParticiple": "reçu",
+    "irregularCells": [
+      "present:0",
+      "present:1",
+      "present:2",
+      "present:3",
+      "present:4",
+      "present:5",
+      "passeCompose:0",
+      "passeCompose:1",
+      "passeCompose:2",
+      "passeCompose:3",
+      "passeCompose:4",
+      "passeCompose:5",
+      "passeSimple:0",
+      "passeSimple:1",
+      "passeSimple:2",
+      "passeSimple:3",
+      "passeSimple:4",
+      "passeSimple:5",
+      "futurSimple:0",
+      "futurSimple:1",
+      "futurSimple:2",
+      "futurSimple:3",
+      "futurSimple:4",
+      "futurSimple:5",
+      "conditionnelPresent:0",
+      "conditionnelPresent:1",
+      "conditionnelPresent:2",
+      "conditionnelPresent:3",
+      "conditionnelPresent:4",
+      "conditionnelPresent:5",
+      "subjonctifPresent:0",
+      "subjonctifPresent:1",
+      "subjonctifPresent:2",
+      "subjonctifPresent:3",
+      "subjonctifPresent:4",
+      "subjonctifPresent:5",
+      "subjonctifImparfait:0",
+      "subjonctifImparfait:1",
+      "subjonctifImparfait:2",
+      "subjonctifImparfait:3",
+      "subjonctifImparfait:4",
+      "subjonctifImparfait:5",
+      "imperatif:1",
+      "imperatif:3",
+      "imperatif:4",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "ouvrir",
@@ -4325,13 +5324,13 @@
       "ouvriez",
       "ouvrent"
     ],
-    "plusQueParfait": [
-      "avais ouvert",
-      "avais ouvert",
-      "avait ouvert",
-      "avions ouvert",
-      "aviez ouvert",
-      "avaient ouvert"
+    "subjonctifImparfait": [
+      "ouvrisse",
+      "ouvrisses",
+      "ouvrît",
+      "ouvrissions",
+      "ouvrissiez",
+      "ouvrissent"
     ],
     "imperatif": [
       "*",
@@ -4342,7 +5341,38 @@
       "*"
     ],
     "gerund": "ouvrant",
-    "pastParticiple": "ouvert"
+    "pastParticiple": "ouvert",
+    "irregularCells": [
+      "present:0",
+      "present:1",
+      "present:2",
+      "present:3",
+      "present:4",
+      "present:5",
+      "imparfait:0",
+      "imparfait:1",
+      "imparfait:2",
+      "imparfait:3",
+      "imparfait:4",
+      "imparfait:5",
+      "passeCompose:0",
+      "passeCompose:1",
+      "passeCompose:2",
+      "passeCompose:3",
+      "passeCompose:4",
+      "passeCompose:5",
+      "subjonctifPresent:0",
+      "subjonctifPresent:1",
+      "subjonctifPresent:2",
+      "subjonctifPresent:3",
+      "subjonctifPresent:4",
+      "subjonctifPresent:5",
+      "imperatif:1",
+      "imperatif:3",
+      "imperatif:4",
+      "gerund",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "offrir",
@@ -4404,13 +5434,13 @@
       "offriez",
       "offrent"
     ],
-    "plusQueParfait": [
-      "avais offert",
-      "avais offert",
-      "avait offert",
-      "avions offert",
-      "aviez offert",
-      "avaient offert"
+    "subjonctifImparfait": [
+      "offrisse",
+      "offrisses",
+      "offrît",
+      "offrissions",
+      "offrissiez",
+      "offrissent"
     ],
     "imperatif": [
       "*",
@@ -4421,7 +5451,38 @@
       "*"
     ],
     "gerund": "offrant",
-    "pastParticiple": "offert"
+    "pastParticiple": "offert",
+    "irregularCells": [
+      "present:0",
+      "present:1",
+      "present:2",
+      "present:3",
+      "present:4",
+      "present:5",
+      "imparfait:0",
+      "imparfait:1",
+      "imparfait:2",
+      "imparfait:3",
+      "imparfait:4",
+      "imparfait:5",
+      "passeCompose:0",
+      "passeCompose:1",
+      "passeCompose:2",
+      "passeCompose:3",
+      "passeCompose:4",
+      "passeCompose:5",
+      "subjonctifPresent:0",
+      "subjonctifPresent:1",
+      "subjonctifPresent:2",
+      "subjonctifPresent:3",
+      "subjonctifPresent:4",
+      "subjonctifPresent:5",
+      "imperatif:1",
+      "imperatif:3",
+      "imperatif:4",
+      "gerund",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "souffrir",
@@ -4483,13 +5544,13 @@
       "souffriez",
       "souffrent"
     ],
-    "plusQueParfait": [
-      "avais souffert",
-      "avais souffert",
-      "avait souffert",
-      "avions souffert",
-      "aviez souffert",
-      "avaient souffert"
+    "subjonctifImparfait": [
+      "souffrisse",
+      "souffrisses",
+      "souffrît",
+      "souffrissions",
+      "souffrissiez",
+      "souffrissent"
     ],
     "imperatif": [
       "*",
@@ -4500,7 +5561,38 @@
       "*"
     ],
     "gerund": "souffrant",
-    "pastParticiple": "souffert"
+    "pastParticiple": "souffert",
+    "irregularCells": [
+      "present:0",
+      "present:1",
+      "present:2",
+      "present:3",
+      "present:4",
+      "present:5",
+      "imparfait:0",
+      "imparfait:1",
+      "imparfait:2",
+      "imparfait:3",
+      "imparfait:4",
+      "imparfait:5",
+      "passeCompose:0",
+      "passeCompose:1",
+      "passeCompose:2",
+      "passeCompose:3",
+      "passeCompose:4",
+      "passeCompose:5",
+      "subjonctifPresent:0",
+      "subjonctifPresent:1",
+      "subjonctifPresent:2",
+      "subjonctifPresent:3",
+      "subjonctifPresent:4",
+      "subjonctifPresent:5",
+      "imperatif:1",
+      "imperatif:3",
+      "imperatif:4",
+      "gerund",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "couvrir",
@@ -4562,13 +5654,13 @@
       "couvriez",
       "couvrent"
     ],
-    "plusQueParfait": [
-      "avais couvert",
-      "avais couvert",
-      "avait couvert",
-      "avions couvert",
-      "aviez couvert",
-      "avaient couvert"
+    "subjonctifImparfait": [
+      "couvrisse",
+      "couvrisses",
+      "couvrît",
+      "couvrissions",
+      "couvrissiez",
+      "couvrissent"
     ],
     "imperatif": [
       "*",
@@ -4579,7 +5671,38 @@
       "*"
     ],
     "gerund": "couvrant",
-    "pastParticiple": "couvert"
+    "pastParticiple": "couvert",
+    "irregularCells": [
+      "present:0",
+      "present:1",
+      "present:2",
+      "present:3",
+      "present:4",
+      "present:5",
+      "imparfait:0",
+      "imparfait:1",
+      "imparfait:2",
+      "imparfait:3",
+      "imparfait:4",
+      "imparfait:5",
+      "passeCompose:0",
+      "passeCompose:1",
+      "passeCompose:2",
+      "passeCompose:3",
+      "passeCompose:4",
+      "passeCompose:5",
+      "subjonctifPresent:0",
+      "subjonctifPresent:1",
+      "subjonctifPresent:2",
+      "subjonctifPresent:3",
+      "subjonctifPresent:4",
+      "subjonctifPresent:5",
+      "imperatif:1",
+      "imperatif:3",
+      "imperatif:4",
+      "gerund",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "découvrir",
@@ -4641,13 +5764,13 @@
       "découvriez",
       "découvrent"
     ],
-    "plusQueParfait": [
-      "avais découvert",
-      "avais découvert",
-      "avait découvert",
-      "avions découvert",
-      "aviez découvert",
-      "avaient découvert"
+    "subjonctifImparfait": [
+      "découvrisse",
+      "découvrisses",
+      "découvrît",
+      "découvrissions",
+      "découvrissiez",
+      "découvrissent"
     ],
     "imperatif": [
       "*",
@@ -4658,7 +5781,38 @@
       "*"
     ],
     "gerund": "découvrant",
-    "pastParticiple": "découvert"
+    "pastParticiple": "découvert",
+    "irregularCells": [
+      "present:0",
+      "present:1",
+      "present:2",
+      "present:3",
+      "present:4",
+      "present:5",
+      "imparfait:0",
+      "imparfait:1",
+      "imparfait:2",
+      "imparfait:3",
+      "imparfait:4",
+      "imparfait:5",
+      "passeCompose:0",
+      "passeCompose:1",
+      "passeCompose:2",
+      "passeCompose:3",
+      "passeCompose:4",
+      "passeCompose:5",
+      "subjonctifPresent:0",
+      "subjonctifPresent:1",
+      "subjonctifPresent:2",
+      "subjonctifPresent:3",
+      "subjonctifPresent:4",
+      "subjonctifPresent:5",
+      "imperatif:1",
+      "imperatif:3",
+      "imperatif:4",
+      "gerund",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "dormir",
@@ -4720,13 +5874,13 @@
       "dormiez",
       "dorment"
     ],
-    "plusQueParfait": [
-      "avais dormi",
-      "avais dormi",
-      "avait dormi",
-      "avions dormi",
-      "aviez dormi",
-      "avaient dormi"
+    "subjonctifImparfait": [
+      "dormisse",
+      "dormisses",
+      "dormît",
+      "dormissions",
+      "dormissiez",
+      "dormissent"
     ],
     "imperatif": [
       "*",
@@ -4737,7 +5891,31 @@
       "*"
     ],
     "gerund": "dormant",
-    "pastParticiple": "dormi"
+    "pastParticiple": "dormi",
+    "irregularCells": [
+      "present:0",
+      "present:1",
+      "present:2",
+      "present:3",
+      "present:4",
+      "present:5",
+      "imparfait:0",
+      "imparfait:1",
+      "imparfait:2",
+      "imparfait:3",
+      "imparfait:4",
+      "imparfait:5",
+      "subjonctifPresent:0",
+      "subjonctifPresent:1",
+      "subjonctifPresent:2",
+      "subjonctifPresent:3",
+      "subjonctifPresent:4",
+      "subjonctifPresent:5",
+      "imperatif:1",
+      "imperatif:3",
+      "imperatif:4",
+      "gerund"
+    ]
   },
   {
     "verb": "sentir",
@@ -4799,13 +5977,13 @@
       "sentiez",
       "sentent"
     ],
-    "plusQueParfait": [
-      "avais senti",
-      "avais senti",
-      "avait senti",
-      "avions senti",
-      "aviez senti",
-      "avaient senti"
+    "subjonctifImparfait": [
+      "sentisse",
+      "sentisses",
+      "sentît",
+      "sentissions",
+      "sentissiez",
+      "sentissent"
     ],
     "imperatif": [
       "*",
@@ -4816,7 +5994,31 @@
       "*"
     ],
     "gerund": "sentant",
-    "pastParticiple": "senti"
+    "pastParticiple": "senti",
+    "irregularCells": [
+      "present:0",
+      "present:1",
+      "present:2",
+      "present:3",
+      "present:4",
+      "present:5",
+      "imparfait:0",
+      "imparfait:1",
+      "imparfait:2",
+      "imparfait:3",
+      "imparfait:4",
+      "imparfait:5",
+      "subjonctifPresent:0",
+      "subjonctifPresent:1",
+      "subjonctifPresent:2",
+      "subjonctifPresent:3",
+      "subjonctifPresent:4",
+      "subjonctifPresent:5",
+      "imperatif:1",
+      "imperatif:3",
+      "imperatif:4",
+      "gerund"
+    ]
   },
   {
     "verb": "servir",
@@ -4878,13 +6080,13 @@
       "serviez",
       "servent"
     ],
-    "plusQueParfait": [
-      "avais servi",
-      "avais servi",
-      "avait servi",
-      "avions servi",
-      "aviez servi",
-      "avaient servi"
+    "subjonctifImparfait": [
+      "servisse",
+      "servisses",
+      "servît",
+      "servissions",
+      "servissiez",
+      "servissent"
     ],
     "imperatif": [
       "*",
@@ -4895,7 +6097,31 @@
       "*"
     ],
     "gerund": "servant",
-    "pastParticiple": "servi"
+    "pastParticiple": "servi",
+    "irregularCells": [
+      "present:0",
+      "present:1",
+      "present:2",
+      "present:3",
+      "present:4",
+      "present:5",
+      "imparfait:0",
+      "imparfait:1",
+      "imparfait:2",
+      "imparfait:3",
+      "imparfait:4",
+      "imparfait:5",
+      "subjonctifPresent:0",
+      "subjonctifPresent:1",
+      "subjonctifPresent:2",
+      "subjonctifPresent:3",
+      "subjonctifPresent:4",
+      "subjonctifPresent:5",
+      "imperatif:1",
+      "imperatif:3",
+      "imperatif:4",
+      "gerund"
+    ]
   },
   {
     "verb": "mentir",
@@ -4957,13 +6183,13 @@
       "mentiez",
       "mentent"
     ],
-    "plusQueParfait": [
-      "avais menti",
-      "avais menti",
-      "avait menti",
-      "avions menti",
-      "aviez menti",
-      "avaient menti"
+    "subjonctifImparfait": [
+      "mentisse",
+      "mentisses",
+      "mentît",
+      "mentissions",
+      "mentissiez",
+      "mentissent"
     ],
     "imperatif": [
       "*",
@@ -4974,7 +6200,31 @@
       "*"
     ],
     "gerund": "mentant",
-    "pastParticiple": "menti"
+    "pastParticiple": "menti",
+    "irregularCells": [
+      "present:0",
+      "present:1",
+      "present:2",
+      "present:3",
+      "present:4",
+      "present:5",
+      "imparfait:0",
+      "imparfait:1",
+      "imparfait:2",
+      "imparfait:3",
+      "imparfait:4",
+      "imparfait:5",
+      "subjonctifPresent:0",
+      "subjonctifPresent:1",
+      "subjonctifPresent:2",
+      "subjonctifPresent:3",
+      "subjonctifPresent:4",
+      "subjonctifPresent:5",
+      "imperatif:1",
+      "imperatif:3",
+      "imperatif:4",
+      "gerund"
+    ]
   },
   {
     "verb": "courir",
@@ -5036,13 +6286,13 @@
       "couriez",
       "courent"
     ],
-    "plusQueParfait": [
-      "avais couru",
-      "avais couru",
-      "avait couru",
-      "avions couru",
-      "aviez couru",
-      "avaient couru"
+    "subjonctifImparfait": [
+      "courusse",
+      "courusses",
+      "courût",
+      "courussions",
+      "courussiez",
+      "courussent"
     ],
     "imperatif": [
       "*",
@@ -5053,7 +6303,62 @@
       "*"
     ],
     "gerund": "courant",
-    "pastParticiple": "couru"
+    "pastParticiple": "couru",
+    "irregularCells": [
+      "present:0",
+      "present:1",
+      "present:2",
+      "present:3",
+      "present:4",
+      "present:5",
+      "imparfait:0",
+      "imparfait:1",
+      "imparfait:2",
+      "imparfait:3",
+      "imparfait:4",
+      "imparfait:5",
+      "passeCompose:0",
+      "passeCompose:1",
+      "passeCompose:2",
+      "passeCompose:3",
+      "passeCompose:4",
+      "passeCompose:5",
+      "passeSimple:0",
+      "passeSimple:1",
+      "passeSimple:2",
+      "passeSimple:3",
+      "passeSimple:4",
+      "passeSimple:5",
+      "futurSimple:0",
+      "futurSimple:1",
+      "futurSimple:2",
+      "futurSimple:3",
+      "futurSimple:4",
+      "futurSimple:5",
+      "conditionnelPresent:0",
+      "conditionnelPresent:1",
+      "conditionnelPresent:2",
+      "conditionnelPresent:3",
+      "conditionnelPresent:4",
+      "conditionnelPresent:5",
+      "subjonctifPresent:0",
+      "subjonctifPresent:1",
+      "subjonctifPresent:2",
+      "subjonctifPresent:3",
+      "subjonctifPresent:4",
+      "subjonctifPresent:5",
+      "subjonctifImparfait:0",
+      "subjonctifImparfait:1",
+      "subjonctifImparfait:2",
+      "subjonctifImparfait:3",
+      "subjonctifImparfait:4",
+      "subjonctifImparfait:5",
+      "imperatif:1",
+      "imperatif:3",
+      "imperatif:4",
+      "gerund",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "mourir",
@@ -5115,13 +6420,13 @@
       "mouriez",
       "meurent"
     ],
-    "plusQueParfait": [
-      "étais mort",
-      "étais mort",
-      "était mort",
-      "étions morts",
-      "étiez morts",
-      "étaient morts"
+    "subjonctifImparfait": [
+      "mourusse",
+      "mourusses",
+      "mourût",
+      "mourussions",
+      "mourussiez",
+      "mourussent"
     ],
     "imperatif": [
       "*",
@@ -5132,7 +6437,62 @@
       "*"
     ],
     "gerund": "mourant",
-    "pastParticiple": "mort"
+    "pastParticiple": "mort",
+    "irregularCells": [
+      "present:0",
+      "present:1",
+      "present:2",
+      "present:3",
+      "present:4",
+      "present:5",
+      "imparfait:0",
+      "imparfait:1",
+      "imparfait:2",
+      "imparfait:3",
+      "imparfait:4",
+      "imparfait:5",
+      "passeCompose:0",
+      "passeCompose:1",
+      "passeCompose:2",
+      "passeCompose:3",
+      "passeCompose:4",
+      "passeCompose:5",
+      "passeSimple:0",
+      "passeSimple:1",
+      "passeSimple:2",
+      "passeSimple:3",
+      "passeSimple:4",
+      "passeSimple:5",
+      "futurSimple:0",
+      "futurSimple:1",
+      "futurSimple:2",
+      "futurSimple:3",
+      "futurSimple:4",
+      "futurSimple:5",
+      "conditionnelPresent:0",
+      "conditionnelPresent:1",
+      "conditionnelPresent:2",
+      "conditionnelPresent:3",
+      "conditionnelPresent:4",
+      "conditionnelPresent:5",
+      "subjonctifPresent:0",
+      "subjonctifPresent:1",
+      "subjonctifPresent:2",
+      "subjonctifPresent:3",
+      "subjonctifPresent:4",
+      "subjonctifPresent:5",
+      "subjonctifImparfait:0",
+      "subjonctifImparfait:1",
+      "subjonctifImparfait:2",
+      "subjonctifImparfait:3",
+      "subjonctifImparfait:4",
+      "subjonctifImparfait:5",
+      "imperatif:1",
+      "imperatif:3",
+      "imperatif:4",
+      "gerund",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "naître",
@@ -5194,13 +6554,13 @@
       "naissiez",
       "naissent"
     ],
-    "plusQueParfait": [
-      "étais né",
-      "étais né",
-      "était né",
-      "étions nés",
-      "étiez nés",
-      "étaient nés"
+    "subjonctifImparfait": [
+      "naquisse",
+      "naquisses",
+      "naquît",
+      "naquissions",
+      "naquissiez",
+      "naquissent"
     ],
     "imperatif": [
       "*",
@@ -5211,7 +6571,49 @@
       "*"
     ],
     "gerund": "naissant",
-    "pastParticiple": "né"
+    "pastParticiple": "né",
+    "irregularCells": [
+      "present:0",
+      "present:1",
+      "present:3",
+      "present:4",
+      "present:5",
+      "imparfait:0",
+      "imparfait:1",
+      "imparfait:2",
+      "imparfait:3",
+      "imparfait:4",
+      "imparfait:5",
+      "passeCompose:0",
+      "passeCompose:1",
+      "passeCompose:2",
+      "passeCompose:3",
+      "passeCompose:4",
+      "passeCompose:5",
+      "passeSimple:0",
+      "passeSimple:1",
+      "passeSimple:2",
+      "passeSimple:3",
+      "passeSimple:4",
+      "passeSimple:5",
+      "subjonctifPresent:0",
+      "subjonctifPresent:1",
+      "subjonctifPresent:2",
+      "subjonctifPresent:3",
+      "subjonctifPresent:4",
+      "subjonctifPresent:5",
+      "subjonctifImparfait:0",
+      "subjonctifImparfait:1",
+      "subjonctifImparfait:2",
+      "subjonctifImparfait:3",
+      "subjonctifImparfait:4",
+      "subjonctifImparfait:5",
+      "imperatif:1",
+      "imperatif:3",
+      "imperatif:4",
+      "gerund",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "paraître",
@@ -5273,13 +6675,13 @@
       "paraissiez",
       "paraissent"
     ],
-    "plusQueParfait": [
-      "avais paru",
-      "avais paru",
-      "avait paru",
-      "avions paru",
-      "aviez paru",
-      "avaient paru"
+    "subjonctifImparfait": [
+      "parusse",
+      "parusses",
+      "parût",
+      "parussions",
+      "parussiez",
+      "parussent"
     ],
     "imperatif": [
       "*",
@@ -5290,7 +6692,49 @@
       "*"
     ],
     "gerund": "paraissant",
-    "pastParticiple": "paru"
+    "pastParticiple": "paru",
+    "irregularCells": [
+      "present:0",
+      "present:1",
+      "present:3",
+      "present:4",
+      "present:5",
+      "imparfait:0",
+      "imparfait:1",
+      "imparfait:2",
+      "imparfait:3",
+      "imparfait:4",
+      "imparfait:5",
+      "passeCompose:0",
+      "passeCompose:1",
+      "passeCompose:2",
+      "passeCompose:3",
+      "passeCompose:4",
+      "passeCompose:5",
+      "passeSimple:0",
+      "passeSimple:1",
+      "passeSimple:2",
+      "passeSimple:3",
+      "passeSimple:4",
+      "passeSimple:5",
+      "subjonctifPresent:0",
+      "subjonctifPresent:1",
+      "subjonctifPresent:2",
+      "subjonctifPresent:3",
+      "subjonctifPresent:4",
+      "subjonctifPresent:5",
+      "subjonctifImparfait:0",
+      "subjonctifImparfait:1",
+      "subjonctifImparfait:2",
+      "subjonctifImparfait:3",
+      "subjonctifImparfait:4",
+      "subjonctifImparfait:5",
+      "imperatif:1",
+      "imperatif:3",
+      "imperatif:4",
+      "gerund",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "apparaître",
@@ -5352,13 +6796,13 @@
       "apparaissiez",
       "apparaissent"
     ],
-    "plusQueParfait": [
-      "étais apparu",
-      "étais apparu",
-      "était apparu",
-      "étions apparus",
-      "étiez apparus",
-      "étaient apparus"
+    "subjonctifImparfait": [
+      "apparusse",
+      "apparusses",
+      "apparût",
+      "apparussions",
+      "apparussiez",
+      "apparussent"
     ],
     "imperatif": [
       "*",
@@ -5369,7 +6813,49 @@
       "*"
     ],
     "gerund": "apparaissant",
-    "pastParticiple": "apparu"
+    "pastParticiple": "apparu",
+    "irregularCells": [
+      "present:0",
+      "present:1",
+      "present:3",
+      "present:4",
+      "present:5",
+      "imparfait:0",
+      "imparfait:1",
+      "imparfait:2",
+      "imparfait:3",
+      "imparfait:4",
+      "imparfait:5",
+      "passeCompose:0",
+      "passeCompose:1",
+      "passeCompose:2",
+      "passeCompose:3",
+      "passeCompose:4",
+      "passeCompose:5",
+      "passeSimple:0",
+      "passeSimple:1",
+      "passeSimple:2",
+      "passeSimple:3",
+      "passeSimple:4",
+      "passeSimple:5",
+      "subjonctifPresent:0",
+      "subjonctifPresent:1",
+      "subjonctifPresent:2",
+      "subjonctifPresent:3",
+      "subjonctifPresent:4",
+      "subjonctifPresent:5",
+      "subjonctifImparfait:0",
+      "subjonctifImparfait:1",
+      "subjonctifImparfait:2",
+      "subjonctifImparfait:3",
+      "subjonctifImparfait:4",
+      "subjonctifImparfait:5",
+      "imperatif:1",
+      "imperatif:3",
+      "imperatif:4",
+      "gerund",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "disparaître",
@@ -5431,13 +6917,13 @@
       "disparaissiez",
       "disparaissent"
     ],
-    "plusQueParfait": [
-      "avais disparu",
-      "avais disparu",
-      "avait disparu",
-      "avions disparu",
-      "aviez disparu",
-      "avaient disparu"
+    "subjonctifImparfait": [
+      "disparusse",
+      "disparusses",
+      "disparût",
+      "disparussions",
+      "disparussiez",
+      "disparussent"
     ],
     "imperatif": [
       "*",
@@ -5448,7 +6934,49 @@
       "*"
     ],
     "gerund": "disparaissant",
-    "pastParticiple": "disparu"
+    "pastParticiple": "disparu",
+    "irregularCells": [
+      "present:0",
+      "present:1",
+      "present:3",
+      "present:4",
+      "present:5",
+      "imparfait:0",
+      "imparfait:1",
+      "imparfait:2",
+      "imparfait:3",
+      "imparfait:4",
+      "imparfait:5",
+      "passeCompose:0",
+      "passeCompose:1",
+      "passeCompose:2",
+      "passeCompose:3",
+      "passeCompose:4",
+      "passeCompose:5",
+      "passeSimple:0",
+      "passeSimple:1",
+      "passeSimple:2",
+      "passeSimple:3",
+      "passeSimple:4",
+      "passeSimple:5",
+      "subjonctifPresent:0",
+      "subjonctifPresent:1",
+      "subjonctifPresent:2",
+      "subjonctifPresent:3",
+      "subjonctifPresent:4",
+      "subjonctifPresent:5",
+      "subjonctifImparfait:0",
+      "subjonctifImparfait:1",
+      "subjonctifImparfait:2",
+      "subjonctifImparfait:3",
+      "subjonctifImparfait:4",
+      "subjonctifImparfait:5",
+      "imperatif:1",
+      "imperatif:3",
+      "imperatif:4",
+      "gerund",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "comprendre",
@@ -5510,13 +7038,13 @@
       "compreniez",
       "comprennent"
     ],
-    "plusQueParfait": [
-      "avais compris",
-      "avais compris",
-      "avait compris",
-      "avions compris",
-      "aviez compris",
-      "avaient compris"
+    "subjonctifImparfait": [
+      "comprisse",
+      "comprisses",
+      "comprît",
+      "comprissions",
+      "comprissiez",
+      "comprissent"
     ],
     "imperatif": [
       "*",
@@ -5527,7 +7055,46 @@
       "*"
     ],
     "gerund": "comprenant",
-    "pastParticiple": "compris"
+    "pastParticiple": "compris",
+    "irregularCells": [
+      "present:3",
+      "present:4",
+      "present:5",
+      "imparfait:0",
+      "imparfait:1",
+      "imparfait:2",
+      "imparfait:3",
+      "imparfait:4",
+      "imparfait:5",
+      "passeCompose:0",
+      "passeCompose:1",
+      "passeCompose:2",
+      "passeCompose:3",
+      "passeCompose:4",
+      "passeCompose:5",
+      "passeSimple:0",
+      "passeSimple:1",
+      "passeSimple:2",
+      "passeSimple:3",
+      "passeSimple:4",
+      "passeSimple:5",
+      "subjonctifPresent:0",
+      "subjonctifPresent:1",
+      "subjonctifPresent:2",
+      "subjonctifPresent:3",
+      "subjonctifPresent:4",
+      "subjonctifPresent:5",
+      "subjonctifImparfait:0",
+      "subjonctifImparfait:1",
+      "subjonctifImparfait:2",
+      "subjonctifImparfait:3",
+      "subjonctifImparfait:4",
+      "subjonctifImparfait:5",
+      "imperatif:3",
+      "imperatif:4",
+      "gerund",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "apprendre",
@@ -5589,13 +7156,13 @@
       "appreniez",
       "apprennent"
     ],
-    "plusQueParfait": [
-      "avais appris",
-      "avais appris",
-      "avait appris",
-      "avions appris",
-      "aviez appris",
-      "avaient appris"
+    "subjonctifImparfait": [
+      "apprisse",
+      "apprisses",
+      "apprît",
+      "apprissions",
+      "apprissiez",
+      "apprissent"
     ],
     "imperatif": [
       "*",
@@ -5606,7 +7173,46 @@
       "*"
     ],
     "gerund": "apprenant",
-    "pastParticiple": "appris"
+    "pastParticiple": "appris",
+    "irregularCells": [
+      "present:3",
+      "present:4",
+      "present:5",
+      "imparfait:0",
+      "imparfait:1",
+      "imparfait:2",
+      "imparfait:3",
+      "imparfait:4",
+      "imparfait:5",
+      "passeCompose:0",
+      "passeCompose:1",
+      "passeCompose:2",
+      "passeCompose:3",
+      "passeCompose:4",
+      "passeCompose:5",
+      "passeSimple:0",
+      "passeSimple:1",
+      "passeSimple:2",
+      "passeSimple:3",
+      "passeSimple:4",
+      "passeSimple:5",
+      "subjonctifPresent:0",
+      "subjonctifPresent:1",
+      "subjonctifPresent:2",
+      "subjonctifPresent:3",
+      "subjonctifPresent:4",
+      "subjonctifPresent:5",
+      "subjonctifImparfait:0",
+      "subjonctifImparfait:1",
+      "subjonctifImparfait:2",
+      "subjonctifImparfait:3",
+      "subjonctifImparfait:4",
+      "subjonctifImparfait:5",
+      "imperatif:3",
+      "imperatif:4",
+      "gerund",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "reprendre",
@@ -5668,13 +7274,13 @@
       "repreniez",
       "reprennent"
     ],
-    "plusQueParfait": [
-      "avais repris",
-      "avais repris",
-      "avait repris",
-      "avions repris",
-      "aviez repris",
-      "avaient repris"
+    "subjonctifImparfait": [
+      "reprisse",
+      "reprisses",
+      "reprît",
+      "reprissions",
+      "reprissiez",
+      "reprissent"
     ],
     "imperatif": [
       "*",
@@ -5685,7 +7291,46 @@
       "*"
     ],
     "gerund": "reprenant",
-    "pastParticiple": "repris"
+    "pastParticiple": "repris",
+    "irregularCells": [
+      "present:3",
+      "present:4",
+      "present:5",
+      "imparfait:0",
+      "imparfait:1",
+      "imparfait:2",
+      "imparfait:3",
+      "imparfait:4",
+      "imparfait:5",
+      "passeCompose:0",
+      "passeCompose:1",
+      "passeCompose:2",
+      "passeCompose:3",
+      "passeCompose:4",
+      "passeCompose:5",
+      "passeSimple:0",
+      "passeSimple:1",
+      "passeSimple:2",
+      "passeSimple:3",
+      "passeSimple:4",
+      "passeSimple:5",
+      "subjonctifPresent:0",
+      "subjonctifPresent:1",
+      "subjonctifPresent:2",
+      "subjonctifPresent:3",
+      "subjonctifPresent:4",
+      "subjonctifPresent:5",
+      "subjonctifImparfait:0",
+      "subjonctifImparfait:1",
+      "subjonctifImparfait:2",
+      "subjonctifImparfait:3",
+      "subjonctifImparfait:4",
+      "subjonctifImparfait:5",
+      "imperatif:3",
+      "imperatif:4",
+      "gerund",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "permettre",
@@ -5747,13 +7392,13 @@
       "permettiez",
       "permettent"
     ],
-    "plusQueParfait": [
-      "avais permis",
-      "avais permis",
-      "avait permis",
-      "avions permis",
-      "aviez permis",
-      "avaient permis"
+    "subjonctifImparfait": [
+      "permisse",
+      "permisses",
+      "permît",
+      "permissions",
+      "permissiez",
+      "permissent"
     ],
     "imperatif": [
       "*",
@@ -5764,7 +7409,32 @@
       "*"
     ],
     "gerund": "permettant",
-    "pastParticiple": "permis"
+    "pastParticiple": "permis",
+    "irregularCells": [
+      "present:0",
+      "present:1",
+      "present:2",
+      "passeCompose:0",
+      "passeCompose:1",
+      "passeCompose:2",
+      "passeCompose:3",
+      "passeCompose:4",
+      "passeCompose:5",
+      "passeSimple:0",
+      "passeSimple:1",
+      "passeSimple:2",
+      "passeSimple:3",
+      "passeSimple:4",
+      "passeSimple:5",
+      "subjonctifImparfait:0",
+      "subjonctifImparfait:1",
+      "subjonctifImparfait:2",
+      "subjonctifImparfait:3",
+      "subjonctifImparfait:4",
+      "subjonctifImparfait:5",
+      "imperatif:1",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "promettre",
@@ -5826,13 +7496,13 @@
       "promettiez",
       "promettent"
     ],
-    "plusQueParfait": [
-      "avais promis",
-      "avais promis",
-      "avait promis",
-      "avions promis",
-      "aviez promis",
-      "avaient promis"
+    "subjonctifImparfait": [
+      "promisse",
+      "promisses",
+      "promît",
+      "promissions",
+      "promissiez",
+      "promissent"
     ],
     "imperatif": [
       "*",
@@ -5843,7 +7513,32 @@
       "*"
     ],
     "gerund": "promettant",
-    "pastParticiple": "promis"
+    "pastParticiple": "promis",
+    "irregularCells": [
+      "present:0",
+      "present:1",
+      "present:2",
+      "passeCompose:0",
+      "passeCompose:1",
+      "passeCompose:2",
+      "passeCompose:3",
+      "passeCompose:4",
+      "passeCompose:5",
+      "passeSimple:0",
+      "passeSimple:1",
+      "passeSimple:2",
+      "passeSimple:3",
+      "passeSimple:4",
+      "passeSimple:5",
+      "subjonctifImparfait:0",
+      "subjonctifImparfait:1",
+      "subjonctifImparfait:2",
+      "subjonctifImparfait:3",
+      "subjonctifImparfait:4",
+      "subjonctifImparfait:5",
+      "imperatif:1",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "remettre",
@@ -5905,13 +7600,13 @@
       "remettiez",
       "remettent"
     ],
-    "plusQueParfait": [
-      "avais remis",
-      "avais remis",
-      "avait remis",
-      "avions remis",
-      "aviez remis",
-      "avaient remis"
+    "subjonctifImparfait": [
+      "remisse",
+      "remisses",
+      "remît",
+      "remissions",
+      "remissiez",
+      "remissent"
     ],
     "imperatif": [
       "*",
@@ -5922,7 +7617,32 @@
       "*"
     ],
     "gerund": "remettant",
-    "pastParticiple": "remis"
+    "pastParticiple": "remis",
+    "irregularCells": [
+      "present:0",
+      "present:1",
+      "present:2",
+      "passeCompose:0",
+      "passeCompose:1",
+      "passeCompose:2",
+      "passeCompose:3",
+      "passeCompose:4",
+      "passeCompose:5",
+      "passeSimple:0",
+      "passeSimple:1",
+      "passeSimple:2",
+      "passeSimple:3",
+      "passeSimple:4",
+      "passeSimple:5",
+      "subjonctifImparfait:0",
+      "subjonctifImparfait:1",
+      "subjonctifImparfait:2",
+      "subjonctifImparfait:3",
+      "subjonctifImparfait:4",
+      "subjonctifImparfait:5",
+      "imperatif:1",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "devenir",
@@ -5984,13 +7704,13 @@
       "deveniez",
       "deviennent"
     ],
-    "plusQueParfait": [
-      "étais devenu",
-      "étais devenu",
-      "était devenu",
-      "étions devenus",
-      "étiez devenus",
-      "étaient devenus"
+    "subjonctifImparfait": [
+      "devinsse",
+      "devinsses",
+      "devînt",
+      "devinssions",
+      "devinssiez",
+      "devinssent"
     ],
     "imperatif": [
       "*",
@@ -6001,7 +7721,62 @@
       "*"
     ],
     "gerund": "devenant",
-    "pastParticiple": "devenu"
+    "pastParticiple": "devenu",
+    "irregularCells": [
+      "present:0",
+      "present:1",
+      "present:2",
+      "present:3",
+      "present:4",
+      "present:5",
+      "imparfait:0",
+      "imparfait:1",
+      "imparfait:2",
+      "imparfait:3",
+      "imparfait:4",
+      "imparfait:5",
+      "passeCompose:0",
+      "passeCompose:1",
+      "passeCompose:2",
+      "passeCompose:3",
+      "passeCompose:4",
+      "passeCompose:5",
+      "passeSimple:0",
+      "passeSimple:1",
+      "passeSimple:2",
+      "passeSimple:3",
+      "passeSimple:4",
+      "passeSimple:5",
+      "futurSimple:0",
+      "futurSimple:1",
+      "futurSimple:2",
+      "futurSimple:3",
+      "futurSimple:4",
+      "futurSimple:5",
+      "conditionnelPresent:0",
+      "conditionnelPresent:1",
+      "conditionnelPresent:2",
+      "conditionnelPresent:3",
+      "conditionnelPresent:4",
+      "conditionnelPresent:5",
+      "subjonctifPresent:0",
+      "subjonctifPresent:1",
+      "subjonctifPresent:2",
+      "subjonctifPresent:3",
+      "subjonctifPresent:4",
+      "subjonctifPresent:5",
+      "subjonctifImparfait:0",
+      "subjonctifImparfait:1",
+      "subjonctifImparfait:2",
+      "subjonctifImparfait:3",
+      "subjonctifImparfait:4",
+      "subjonctifImparfait:5",
+      "imperatif:1",
+      "imperatif:3",
+      "imperatif:4",
+      "gerund",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "revenir",
@@ -6063,13 +7838,13 @@
       "reveniez",
       "reviennent"
     ],
-    "plusQueParfait": [
-      "étais revenu",
-      "étais revenu",
-      "était revenu",
-      "étions revenus",
-      "étiez revenus",
-      "étaient revenus"
+    "subjonctifImparfait": [
+      "revinsse",
+      "revinsses",
+      "revînt",
+      "revinssions",
+      "revinssiez",
+      "revinssent"
     ],
     "imperatif": [
       "*",
@@ -6080,7 +7855,62 @@
       "*"
     ],
     "gerund": "revenant",
-    "pastParticiple": "revenu"
+    "pastParticiple": "revenu",
+    "irregularCells": [
+      "present:0",
+      "present:1",
+      "present:2",
+      "present:3",
+      "present:4",
+      "present:5",
+      "imparfait:0",
+      "imparfait:1",
+      "imparfait:2",
+      "imparfait:3",
+      "imparfait:4",
+      "imparfait:5",
+      "passeCompose:0",
+      "passeCompose:1",
+      "passeCompose:2",
+      "passeCompose:3",
+      "passeCompose:4",
+      "passeCompose:5",
+      "passeSimple:0",
+      "passeSimple:1",
+      "passeSimple:2",
+      "passeSimple:3",
+      "passeSimple:4",
+      "passeSimple:5",
+      "futurSimple:0",
+      "futurSimple:1",
+      "futurSimple:2",
+      "futurSimple:3",
+      "futurSimple:4",
+      "futurSimple:5",
+      "conditionnelPresent:0",
+      "conditionnelPresent:1",
+      "conditionnelPresent:2",
+      "conditionnelPresent:3",
+      "conditionnelPresent:4",
+      "conditionnelPresent:5",
+      "subjonctifPresent:0",
+      "subjonctifPresent:1",
+      "subjonctifPresent:2",
+      "subjonctifPresent:3",
+      "subjonctifPresent:4",
+      "subjonctifPresent:5",
+      "subjonctifImparfait:0",
+      "subjonctifImparfait:1",
+      "subjonctifImparfait:2",
+      "subjonctifImparfait:3",
+      "subjonctifImparfait:4",
+      "subjonctifImparfait:5",
+      "imperatif:1",
+      "imperatif:3",
+      "imperatif:4",
+      "gerund",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "obtenir",
@@ -6142,13 +7972,13 @@
       "obteniez",
       "obtiennent"
     ],
-    "plusQueParfait": [
-      "avais obtenu",
-      "avais obtenu",
-      "avait obtenu",
-      "avions obtenu",
-      "aviez obtenu",
-      "avaient obtenu"
+    "subjonctifImparfait": [
+      "obtinsse",
+      "obtinsses",
+      "obtînt",
+      "obtinssions",
+      "obtinssiez",
+      "obtinssent"
     ],
     "imperatif": [
       "*",
@@ -6159,7 +7989,62 @@
       "*"
     ],
     "gerund": "obtenant",
-    "pastParticiple": "obtenu"
+    "pastParticiple": "obtenu",
+    "irregularCells": [
+      "present:0",
+      "present:1",
+      "present:2",
+      "present:3",
+      "present:4",
+      "present:5",
+      "imparfait:0",
+      "imparfait:1",
+      "imparfait:2",
+      "imparfait:3",
+      "imparfait:4",
+      "imparfait:5",
+      "passeCompose:0",
+      "passeCompose:1",
+      "passeCompose:2",
+      "passeCompose:3",
+      "passeCompose:4",
+      "passeCompose:5",
+      "passeSimple:0",
+      "passeSimple:1",
+      "passeSimple:2",
+      "passeSimple:3",
+      "passeSimple:4",
+      "passeSimple:5",
+      "futurSimple:0",
+      "futurSimple:1",
+      "futurSimple:2",
+      "futurSimple:3",
+      "futurSimple:4",
+      "futurSimple:5",
+      "conditionnelPresent:0",
+      "conditionnelPresent:1",
+      "conditionnelPresent:2",
+      "conditionnelPresent:3",
+      "conditionnelPresent:4",
+      "conditionnelPresent:5",
+      "subjonctifPresent:0",
+      "subjonctifPresent:1",
+      "subjonctifPresent:2",
+      "subjonctifPresent:3",
+      "subjonctifPresent:4",
+      "subjonctifPresent:5",
+      "subjonctifImparfait:0",
+      "subjonctifImparfait:1",
+      "subjonctifImparfait:2",
+      "subjonctifImparfait:3",
+      "subjonctifImparfait:4",
+      "subjonctifImparfait:5",
+      "imperatif:1",
+      "imperatif:3",
+      "imperatif:4",
+      "gerund",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "maintenir",
@@ -6221,13 +8106,13 @@
       "mainteniez",
       "maintiennent"
     ],
-    "plusQueParfait": [
-      "avais maintenu",
-      "avais maintenu",
-      "avait maintenu",
-      "avions maintenu",
-      "aviez maintenu",
-      "avaient maintenu"
+    "subjonctifImparfait": [
+      "maintinsse",
+      "maintinsses",
+      "maintînt",
+      "maintinssions",
+      "maintinssiez",
+      "maintinssent"
     ],
     "imperatif": [
       "*",
@@ -6238,7 +8123,62 @@
       "*"
     ],
     "gerund": "maintenant",
-    "pastParticiple": "maintenu"
+    "pastParticiple": "maintenu",
+    "irregularCells": [
+      "present:0",
+      "present:1",
+      "present:2",
+      "present:3",
+      "present:4",
+      "present:5",
+      "imparfait:0",
+      "imparfait:1",
+      "imparfait:2",
+      "imparfait:3",
+      "imparfait:4",
+      "imparfait:5",
+      "passeCompose:0",
+      "passeCompose:1",
+      "passeCompose:2",
+      "passeCompose:3",
+      "passeCompose:4",
+      "passeCompose:5",
+      "passeSimple:0",
+      "passeSimple:1",
+      "passeSimple:2",
+      "passeSimple:3",
+      "passeSimple:4",
+      "passeSimple:5",
+      "futurSimple:0",
+      "futurSimple:1",
+      "futurSimple:2",
+      "futurSimple:3",
+      "futurSimple:4",
+      "futurSimple:5",
+      "conditionnelPresent:0",
+      "conditionnelPresent:1",
+      "conditionnelPresent:2",
+      "conditionnelPresent:3",
+      "conditionnelPresent:4",
+      "conditionnelPresent:5",
+      "subjonctifPresent:0",
+      "subjonctifPresent:1",
+      "subjonctifPresent:2",
+      "subjonctifPresent:3",
+      "subjonctifPresent:4",
+      "subjonctifPresent:5",
+      "subjonctifImparfait:0",
+      "subjonctifImparfait:1",
+      "subjonctifImparfait:2",
+      "subjonctifImparfait:3",
+      "subjonctifImparfait:4",
+      "subjonctifImparfait:5",
+      "imperatif:1",
+      "imperatif:3",
+      "imperatif:4",
+      "gerund",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "retenir",
@@ -6300,13 +8240,13 @@
       "reteniez",
       "retiennent"
     ],
-    "plusQueParfait": [
-      "avais retenu",
-      "avais retenu",
-      "avait retenu",
-      "avions retenu",
-      "aviez retenu",
-      "avaient retenu"
+    "subjonctifImparfait": [
+      "retinsse",
+      "retinsses",
+      "retînt",
+      "retinssions",
+      "retinssiez",
+      "retinssent"
     ],
     "imperatif": [
       "*",
@@ -6317,7 +8257,62 @@
       "*"
     ],
     "gerund": "retenant",
-    "pastParticiple": "retenu"
+    "pastParticiple": "retenu",
+    "irregularCells": [
+      "present:0",
+      "present:1",
+      "present:2",
+      "present:3",
+      "present:4",
+      "present:5",
+      "imparfait:0",
+      "imparfait:1",
+      "imparfait:2",
+      "imparfait:3",
+      "imparfait:4",
+      "imparfait:5",
+      "passeCompose:0",
+      "passeCompose:1",
+      "passeCompose:2",
+      "passeCompose:3",
+      "passeCompose:4",
+      "passeCompose:5",
+      "passeSimple:0",
+      "passeSimple:1",
+      "passeSimple:2",
+      "passeSimple:3",
+      "passeSimple:4",
+      "passeSimple:5",
+      "futurSimple:0",
+      "futurSimple:1",
+      "futurSimple:2",
+      "futurSimple:3",
+      "futurSimple:4",
+      "futurSimple:5",
+      "conditionnelPresent:0",
+      "conditionnelPresent:1",
+      "conditionnelPresent:2",
+      "conditionnelPresent:3",
+      "conditionnelPresent:4",
+      "conditionnelPresent:5",
+      "subjonctifPresent:0",
+      "subjonctifPresent:1",
+      "subjonctifPresent:2",
+      "subjonctifPresent:3",
+      "subjonctifPresent:4",
+      "subjonctifPresent:5",
+      "subjonctifImparfait:0",
+      "subjonctifImparfait:1",
+      "subjonctifImparfait:2",
+      "subjonctifImparfait:3",
+      "subjonctifImparfait:4",
+      "subjonctifImparfait:5",
+      "imperatif:1",
+      "imperatif:3",
+      "imperatif:4",
+      "gerund",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "soutenir",
@@ -6379,13 +8374,13 @@
       "souteniez",
       "soutiennent"
     ],
-    "plusQueParfait": [
-      "avais soutenu",
-      "avais soutenu",
-      "avait soutenu",
-      "avions soutenu",
-      "aviez soutenu",
-      "avaient soutenu"
+    "subjonctifImparfait": [
+      "soutinsse",
+      "soutinsses",
+      "soutînt",
+      "soutinssions",
+      "soutinssiez",
+      "soutinssent"
     ],
     "imperatif": [
       "*",
@@ -6396,7 +8391,62 @@
       "*"
     ],
     "gerund": "soutenant",
-    "pastParticiple": "soutenu"
+    "pastParticiple": "soutenu",
+    "irregularCells": [
+      "present:0",
+      "present:1",
+      "present:2",
+      "present:3",
+      "present:4",
+      "present:5",
+      "imparfait:0",
+      "imparfait:1",
+      "imparfait:2",
+      "imparfait:3",
+      "imparfait:4",
+      "imparfait:5",
+      "passeCompose:0",
+      "passeCompose:1",
+      "passeCompose:2",
+      "passeCompose:3",
+      "passeCompose:4",
+      "passeCompose:5",
+      "passeSimple:0",
+      "passeSimple:1",
+      "passeSimple:2",
+      "passeSimple:3",
+      "passeSimple:4",
+      "passeSimple:5",
+      "futurSimple:0",
+      "futurSimple:1",
+      "futurSimple:2",
+      "futurSimple:3",
+      "futurSimple:4",
+      "futurSimple:5",
+      "conditionnelPresent:0",
+      "conditionnelPresent:1",
+      "conditionnelPresent:2",
+      "conditionnelPresent:3",
+      "conditionnelPresent:4",
+      "conditionnelPresent:5",
+      "subjonctifPresent:0",
+      "subjonctifPresent:1",
+      "subjonctifPresent:2",
+      "subjonctifPresent:3",
+      "subjonctifPresent:4",
+      "subjonctifPresent:5",
+      "subjonctifImparfait:0",
+      "subjonctifImparfait:1",
+      "subjonctifImparfait:2",
+      "subjonctifImparfait:3",
+      "subjonctifImparfait:4",
+      "subjonctifImparfait:5",
+      "imperatif:1",
+      "imperatif:3",
+      "imperatif:4",
+      "gerund",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "conduire",
@@ -6458,13 +8508,13 @@
       "conduisiez",
       "conduisent"
     ],
-    "plusQueParfait": [
-      "avais conduit",
-      "avais conduit",
-      "avait conduit",
-      "avions conduit",
-      "aviez conduit",
-      "avaient conduit"
+    "subjonctifImparfait": [
+      "conduisisse",
+      "conduisisses",
+      "conduisît",
+      "conduisissions",
+      "conduisissiez",
+      "conduisissent"
     ],
     "imperatif": [
       "*",
@@ -6475,7 +8525,47 @@
       "*"
     ],
     "gerund": "conduisant",
-    "pastParticiple": "conduit"
+    "pastParticiple": "conduit",
+    "irregularCells": [
+      "present:2",
+      "present:3",
+      "present:4",
+      "present:5",
+      "imparfait:0",
+      "imparfait:1",
+      "imparfait:2",
+      "imparfait:3",
+      "imparfait:4",
+      "imparfait:5",
+      "passeCompose:0",
+      "passeCompose:1",
+      "passeCompose:2",
+      "passeCompose:3",
+      "passeCompose:4",
+      "passeCompose:5",
+      "passeSimple:0",
+      "passeSimple:1",
+      "passeSimple:2",
+      "passeSimple:3",
+      "passeSimple:4",
+      "passeSimple:5",
+      "subjonctifPresent:0",
+      "subjonctifPresent:1",
+      "subjonctifPresent:2",
+      "subjonctifPresent:3",
+      "subjonctifPresent:4",
+      "subjonctifPresent:5",
+      "subjonctifImparfait:0",
+      "subjonctifImparfait:1",
+      "subjonctifImparfait:2",
+      "subjonctifImparfait:3",
+      "subjonctifImparfait:4",
+      "subjonctifImparfait:5",
+      "imperatif:3",
+      "imperatif:4",
+      "gerund",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "produire",
@@ -6537,13 +8627,13 @@
       "produisiez",
       "produisent"
     ],
-    "plusQueParfait": [
-      "avais produit",
-      "avais produit",
-      "avait produit",
-      "avions produit",
-      "aviez produit",
-      "avaient produit"
+    "subjonctifImparfait": [
+      "produisisse",
+      "produisisses",
+      "produisît",
+      "produisissions",
+      "produisissiez",
+      "produisissent"
     ],
     "imperatif": [
       "*",
@@ -6554,7 +8644,47 @@
       "*"
     ],
     "gerund": "produisant",
-    "pastParticiple": "produit"
+    "pastParticiple": "produit",
+    "irregularCells": [
+      "present:2",
+      "present:3",
+      "present:4",
+      "present:5",
+      "imparfait:0",
+      "imparfait:1",
+      "imparfait:2",
+      "imparfait:3",
+      "imparfait:4",
+      "imparfait:5",
+      "passeCompose:0",
+      "passeCompose:1",
+      "passeCompose:2",
+      "passeCompose:3",
+      "passeCompose:4",
+      "passeCompose:5",
+      "passeSimple:0",
+      "passeSimple:1",
+      "passeSimple:2",
+      "passeSimple:3",
+      "passeSimple:4",
+      "passeSimple:5",
+      "subjonctifPresent:0",
+      "subjonctifPresent:1",
+      "subjonctifPresent:2",
+      "subjonctifPresent:3",
+      "subjonctifPresent:4",
+      "subjonctifPresent:5",
+      "subjonctifImparfait:0",
+      "subjonctifImparfait:1",
+      "subjonctifImparfait:2",
+      "subjonctifImparfait:3",
+      "subjonctifImparfait:4",
+      "subjonctifImparfait:5",
+      "imperatif:3",
+      "imperatif:4",
+      "gerund",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "traduire",
@@ -6616,13 +8746,13 @@
       "traduisiez",
       "traduisent"
     ],
-    "plusQueParfait": [
-      "avais traduit",
-      "avais traduit",
-      "avait traduit",
-      "avions traduit",
-      "aviez traduit",
-      "avaient traduit"
+    "subjonctifImparfait": [
+      "traduisisse",
+      "traduisisses",
+      "traduisît",
+      "traduisissions",
+      "traduisissiez",
+      "traduisissent"
     ],
     "imperatif": [
       "*",
@@ -6633,7 +8763,47 @@
       "*"
     ],
     "gerund": "traduisant",
-    "pastParticiple": "traduit"
+    "pastParticiple": "traduit",
+    "irregularCells": [
+      "present:2",
+      "present:3",
+      "present:4",
+      "present:5",
+      "imparfait:0",
+      "imparfait:1",
+      "imparfait:2",
+      "imparfait:3",
+      "imparfait:4",
+      "imparfait:5",
+      "passeCompose:0",
+      "passeCompose:1",
+      "passeCompose:2",
+      "passeCompose:3",
+      "passeCompose:4",
+      "passeCompose:5",
+      "passeSimple:0",
+      "passeSimple:1",
+      "passeSimple:2",
+      "passeSimple:3",
+      "passeSimple:4",
+      "passeSimple:5",
+      "subjonctifPresent:0",
+      "subjonctifPresent:1",
+      "subjonctifPresent:2",
+      "subjonctifPresent:3",
+      "subjonctifPresent:4",
+      "subjonctifPresent:5",
+      "subjonctifImparfait:0",
+      "subjonctifImparfait:1",
+      "subjonctifImparfait:2",
+      "subjonctifImparfait:3",
+      "subjonctifImparfait:4",
+      "subjonctifImparfait:5",
+      "imperatif:3",
+      "imperatif:4",
+      "gerund",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "construire",
@@ -6695,13 +8865,13 @@
       "construisiez",
       "construisent"
     ],
-    "plusQueParfait": [
-      "avais construit",
-      "avais construit",
-      "avait construit",
-      "avions construit",
-      "aviez construit",
-      "avaient construit"
+    "subjonctifImparfait": [
+      "construisisse",
+      "construisisses",
+      "construisît",
+      "construisissions",
+      "construisissiez",
+      "construisissent"
     ],
     "imperatif": [
       "*",
@@ -6712,7 +8882,47 @@
       "*"
     ],
     "gerund": "construisant",
-    "pastParticiple": "construit"
+    "pastParticiple": "construit",
+    "irregularCells": [
+      "present:2",
+      "present:3",
+      "present:4",
+      "present:5",
+      "imparfait:0",
+      "imparfait:1",
+      "imparfait:2",
+      "imparfait:3",
+      "imparfait:4",
+      "imparfait:5",
+      "passeCompose:0",
+      "passeCompose:1",
+      "passeCompose:2",
+      "passeCompose:3",
+      "passeCompose:4",
+      "passeCompose:5",
+      "passeSimple:0",
+      "passeSimple:1",
+      "passeSimple:2",
+      "passeSimple:3",
+      "passeSimple:4",
+      "passeSimple:5",
+      "subjonctifPresent:0",
+      "subjonctifPresent:1",
+      "subjonctifPresent:2",
+      "subjonctifPresent:3",
+      "subjonctifPresent:4",
+      "subjonctifPresent:5",
+      "subjonctifImparfait:0",
+      "subjonctifImparfait:1",
+      "subjonctifImparfait:2",
+      "subjonctifImparfait:3",
+      "subjonctifImparfait:4",
+      "subjonctifImparfait:5",
+      "imperatif:3",
+      "imperatif:4",
+      "gerund",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "détruire",
@@ -6774,13 +8984,13 @@
       "détruisiez",
       "détruisent"
     ],
-    "plusQueParfait": [
-      "avais détruit",
-      "avais détruit",
-      "avait détruit",
-      "avions détruit",
-      "aviez détruit",
-      "avaient détruit"
+    "subjonctifImparfait": [
+      "détruisisse",
+      "détruisisses",
+      "détruisît",
+      "détruisissions",
+      "détruisissiez",
+      "détruisissent"
     ],
     "imperatif": [
       "*",
@@ -6791,7 +9001,47 @@
       "*"
     ],
     "gerund": "détruisant",
-    "pastParticiple": "détruit"
+    "pastParticiple": "détruit",
+    "irregularCells": [
+      "present:2",
+      "present:3",
+      "present:4",
+      "present:5",
+      "imparfait:0",
+      "imparfait:1",
+      "imparfait:2",
+      "imparfait:3",
+      "imparfait:4",
+      "imparfait:5",
+      "passeCompose:0",
+      "passeCompose:1",
+      "passeCompose:2",
+      "passeCompose:3",
+      "passeCompose:4",
+      "passeCompose:5",
+      "passeSimple:0",
+      "passeSimple:1",
+      "passeSimple:2",
+      "passeSimple:3",
+      "passeSimple:4",
+      "passeSimple:5",
+      "subjonctifPresent:0",
+      "subjonctifPresent:1",
+      "subjonctifPresent:2",
+      "subjonctifPresent:3",
+      "subjonctifPresent:4",
+      "subjonctifPresent:5",
+      "subjonctifImparfait:0",
+      "subjonctifImparfait:1",
+      "subjonctifImparfait:2",
+      "subjonctifImparfait:3",
+      "subjonctifImparfait:4",
+      "subjonctifImparfait:5",
+      "imperatif:3",
+      "imperatif:4",
+      "gerund",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "craindre",
@@ -6853,13 +9103,13 @@
       "craigniez",
       "craignent"
     ],
-    "plusQueParfait": [
-      "avais craint",
-      "avais craint",
-      "avait craint",
-      "avions craint",
-      "aviez craint",
-      "avaient craint"
+    "subjonctifImparfait": [
+      "craignisse",
+      "craignisses",
+      "craignît",
+      "craignissions",
+      "craignissiez",
+      "craignissent"
     ],
     "imperatif": [
       "*",
@@ -6870,7 +9120,50 @@
       "*"
     ],
     "gerund": "craignant",
-    "pastParticiple": "craint"
+    "pastParticiple": "craint",
+    "irregularCells": [
+      "present:0",
+      "present:1",
+      "present:2",
+      "present:3",
+      "present:4",
+      "present:5",
+      "imparfait:0",
+      "imparfait:1",
+      "imparfait:2",
+      "imparfait:3",
+      "imparfait:4",
+      "imparfait:5",
+      "passeCompose:0",
+      "passeCompose:1",
+      "passeCompose:2",
+      "passeCompose:3",
+      "passeCompose:4",
+      "passeCompose:5",
+      "passeSimple:0",
+      "passeSimple:1",
+      "passeSimple:2",
+      "passeSimple:3",
+      "passeSimple:4",
+      "passeSimple:5",
+      "subjonctifPresent:0",
+      "subjonctifPresent:1",
+      "subjonctifPresent:2",
+      "subjonctifPresent:3",
+      "subjonctifPresent:4",
+      "subjonctifPresent:5",
+      "subjonctifImparfait:0",
+      "subjonctifImparfait:1",
+      "subjonctifImparfait:2",
+      "subjonctifImparfait:3",
+      "subjonctifImparfait:4",
+      "subjonctifImparfait:5",
+      "imperatif:1",
+      "imperatif:3",
+      "imperatif:4",
+      "gerund",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "atteindre",
@@ -6932,13 +9225,13 @@
       "atteigniez",
       "atteignent"
     ],
-    "plusQueParfait": [
-      "avais atteint",
-      "avais atteint",
-      "avait atteint",
-      "avions atteint",
-      "aviez atteint",
-      "avaient atteint"
+    "subjonctifImparfait": [
+      "atteignisse",
+      "atteignisses",
+      "atteignît",
+      "atteignissions",
+      "atteignissiez",
+      "atteignissent"
     ],
     "imperatif": [
       "*",
@@ -6949,7 +9242,50 @@
       "*"
     ],
     "gerund": "atteignant",
-    "pastParticiple": "atteint"
+    "pastParticiple": "atteint",
+    "irregularCells": [
+      "present:0",
+      "present:1",
+      "present:2",
+      "present:3",
+      "present:4",
+      "present:5",
+      "imparfait:0",
+      "imparfait:1",
+      "imparfait:2",
+      "imparfait:3",
+      "imparfait:4",
+      "imparfait:5",
+      "passeCompose:0",
+      "passeCompose:1",
+      "passeCompose:2",
+      "passeCompose:3",
+      "passeCompose:4",
+      "passeCompose:5",
+      "passeSimple:0",
+      "passeSimple:1",
+      "passeSimple:2",
+      "passeSimple:3",
+      "passeSimple:4",
+      "passeSimple:5",
+      "subjonctifPresent:0",
+      "subjonctifPresent:1",
+      "subjonctifPresent:2",
+      "subjonctifPresent:3",
+      "subjonctifPresent:4",
+      "subjonctifPresent:5",
+      "subjonctifImparfait:0",
+      "subjonctifImparfait:1",
+      "subjonctifImparfait:2",
+      "subjonctifImparfait:3",
+      "subjonctifImparfait:4",
+      "subjonctifImparfait:5",
+      "imperatif:1",
+      "imperatif:3",
+      "imperatif:4",
+      "gerund",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "éteindre",
@@ -7011,13 +9347,13 @@
       "éteigniez",
       "éteignent"
     ],
-    "plusQueParfait": [
-      "avais éteint",
-      "avais éteint",
-      "avait éteint",
-      "avions éteint",
-      "aviez éteint",
-      "avaient éteint"
+    "subjonctifImparfait": [
+      "éteignisse",
+      "éteignisses",
+      "éteignît",
+      "éteignissions",
+      "éteignissiez",
+      "éteignissent"
     ],
     "imperatif": [
       "*",
@@ -7028,7 +9364,50 @@
       "*"
     ],
     "gerund": "éteignant",
-    "pastParticiple": "éteint"
+    "pastParticiple": "éteint",
+    "irregularCells": [
+      "present:0",
+      "present:1",
+      "present:2",
+      "present:3",
+      "present:4",
+      "present:5",
+      "imparfait:0",
+      "imparfait:1",
+      "imparfait:2",
+      "imparfait:3",
+      "imparfait:4",
+      "imparfait:5",
+      "passeCompose:0",
+      "passeCompose:1",
+      "passeCompose:2",
+      "passeCompose:3",
+      "passeCompose:4",
+      "passeCompose:5",
+      "passeSimple:0",
+      "passeSimple:1",
+      "passeSimple:2",
+      "passeSimple:3",
+      "passeSimple:4",
+      "passeSimple:5",
+      "subjonctifPresent:0",
+      "subjonctifPresent:1",
+      "subjonctifPresent:2",
+      "subjonctifPresent:3",
+      "subjonctifPresent:4",
+      "subjonctifPresent:5",
+      "subjonctifImparfait:0",
+      "subjonctifImparfait:1",
+      "subjonctifImparfait:2",
+      "subjonctifImparfait:3",
+      "subjonctifImparfait:4",
+      "subjonctifImparfait:5",
+      "imperatif:1",
+      "imperatif:3",
+      "imperatif:4",
+      "gerund",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "peindre",
@@ -7090,13 +9469,13 @@
       "peigniez",
       "peignent"
     ],
-    "plusQueParfait": [
-      "avais peint",
-      "avais peint",
-      "avait peint",
-      "avions peint",
-      "aviez peint",
-      "avaient peint"
+    "subjonctifImparfait": [
+      "peignisse",
+      "peignisses",
+      "peignît",
+      "peignissions",
+      "peignissiez",
+      "peignissent"
     ],
     "imperatif": [
       "*",
@@ -7107,7 +9486,50 @@
       "*"
     ],
     "gerund": "peignant",
-    "pastParticiple": "peint"
+    "pastParticiple": "peint",
+    "irregularCells": [
+      "present:0",
+      "present:1",
+      "present:2",
+      "present:3",
+      "present:4",
+      "present:5",
+      "imparfait:0",
+      "imparfait:1",
+      "imparfait:2",
+      "imparfait:3",
+      "imparfait:4",
+      "imparfait:5",
+      "passeCompose:0",
+      "passeCompose:1",
+      "passeCompose:2",
+      "passeCompose:3",
+      "passeCompose:4",
+      "passeCompose:5",
+      "passeSimple:0",
+      "passeSimple:1",
+      "passeSimple:2",
+      "passeSimple:3",
+      "passeSimple:4",
+      "passeSimple:5",
+      "subjonctifPresent:0",
+      "subjonctifPresent:1",
+      "subjonctifPresent:2",
+      "subjonctifPresent:3",
+      "subjonctifPresent:4",
+      "subjonctifPresent:5",
+      "subjonctifImparfait:0",
+      "subjonctifImparfait:1",
+      "subjonctifImparfait:2",
+      "subjonctifImparfait:3",
+      "subjonctifImparfait:4",
+      "subjonctifImparfait:5",
+      "imperatif:1",
+      "imperatif:3",
+      "imperatif:4",
+      "gerund",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "rejoindre",
@@ -7169,13 +9591,13 @@
       "rejoigniez",
       "rejoignent"
     ],
-    "plusQueParfait": [
-      "avais rejoint",
-      "avais rejoint",
-      "avait rejoint",
-      "avions rejoint",
-      "aviez rejoint",
-      "avaient rejoint"
+    "subjonctifImparfait": [
+      "rejoignisse",
+      "rejoignisses",
+      "rejoignît",
+      "rejoignissions",
+      "rejoignissiez",
+      "rejoignissent"
     ],
     "imperatif": [
       "*",
@@ -7186,7 +9608,50 @@
       "*"
     ],
     "gerund": "rejoignant",
-    "pastParticiple": "rejoint"
+    "pastParticiple": "rejoint",
+    "irregularCells": [
+      "present:0",
+      "present:1",
+      "present:2",
+      "present:3",
+      "present:4",
+      "present:5",
+      "imparfait:0",
+      "imparfait:1",
+      "imparfait:2",
+      "imparfait:3",
+      "imparfait:4",
+      "imparfait:5",
+      "passeCompose:0",
+      "passeCompose:1",
+      "passeCompose:2",
+      "passeCompose:3",
+      "passeCompose:4",
+      "passeCompose:5",
+      "passeSimple:0",
+      "passeSimple:1",
+      "passeSimple:2",
+      "passeSimple:3",
+      "passeSimple:4",
+      "passeSimple:5",
+      "subjonctifPresent:0",
+      "subjonctifPresent:1",
+      "subjonctifPresent:2",
+      "subjonctifPresent:3",
+      "subjonctifPresent:4",
+      "subjonctifPresent:5",
+      "subjonctifImparfait:0",
+      "subjonctifImparfait:1",
+      "subjonctifImparfait:2",
+      "subjonctifImparfait:3",
+      "subjonctifImparfait:4",
+      "subjonctifImparfait:5",
+      "imperatif:1",
+      "imperatif:3",
+      "imperatif:4",
+      "gerund",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "rire",
@@ -7248,13 +9713,13 @@
       "riiez",
       "rient"
     ],
-    "plusQueParfait": [
-      "avais ri",
-      "avais ri",
-      "avait ri",
-      "avions ri",
-      "aviez ri",
-      "avaient ri"
+    "subjonctifImparfait": [
+      "risse",
+      "risses",
+      "rît",
+      "rissions",
+      "rissiez",
+      "rissent"
     ],
     "imperatif": [
       "*",
@@ -7265,7 +9730,29 @@
       "*"
     ],
     "gerund": "riant",
-    "pastParticiple": "ri"
+    "pastParticiple": "ri",
+    "irregularCells": [
+      "present:2",
+      "passeCompose:0",
+      "passeCompose:1",
+      "passeCompose:2",
+      "passeCompose:3",
+      "passeCompose:4",
+      "passeCompose:5",
+      "passeSimple:0",
+      "passeSimple:1",
+      "passeSimple:2",
+      "passeSimple:3",
+      "passeSimple:4",
+      "passeSimple:5",
+      "subjonctifImparfait:0",
+      "subjonctifImparfait:1",
+      "subjonctifImparfait:2",
+      "subjonctifImparfait:3",
+      "subjonctifImparfait:4",
+      "subjonctifImparfait:5",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "sourire",
@@ -7327,13 +9814,13 @@
       "souriiez",
       "sourient"
     ],
-    "plusQueParfait": [
-      "avais souri",
-      "avais souri",
-      "avait souri",
-      "avions souri",
-      "aviez souri",
-      "avaient souri"
+    "subjonctifImparfait": [
+      "sourisse",
+      "sourisses",
+      "sourît",
+      "sourissions",
+      "sourissiez",
+      "sourissent"
     ],
     "imperatif": [
       "*",
@@ -7344,7 +9831,29 @@
       "*"
     ],
     "gerund": "souriant",
-    "pastParticiple": "souri"
+    "pastParticiple": "souri",
+    "irregularCells": [
+      "present:2",
+      "passeCompose:0",
+      "passeCompose:1",
+      "passeCompose:2",
+      "passeCompose:3",
+      "passeCompose:4",
+      "passeCompose:5",
+      "passeSimple:0",
+      "passeSimple:1",
+      "passeSimple:2",
+      "passeSimple:3",
+      "passeSimple:4",
+      "passeSimple:5",
+      "subjonctifImparfait:0",
+      "subjonctifImparfait:1",
+      "subjonctifImparfait:2",
+      "subjonctifImparfait:3",
+      "subjonctifImparfait:4",
+      "subjonctifImparfait:5",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "battre",
@@ -7406,13 +9915,13 @@
       "battiez",
       "battent"
     ],
-    "plusQueParfait": [
-      "avais battu",
-      "avais battu",
-      "avait battu",
-      "avions battu",
-      "aviez battu",
-      "avaient battu"
+    "subjonctifImparfait": [
+      "battisse",
+      "battisses",
+      "battît",
+      "battissions",
+      "battissiez",
+      "battissent"
     ],
     "imperatif": [
       "*",
@@ -7423,7 +9932,13 @@
       "*"
     ],
     "gerund": "battant",
-    "pastParticiple": "battu"
+    "pastParticiple": "battu",
+    "irregularCells": [
+      "present:0",
+      "present:1",
+      "present:2",
+      "imperatif:1"
+    ]
   },
   {
     "verb": "plaire",
@@ -7485,13 +10000,13 @@
       "plaisiez",
       "plaisent"
     ],
-    "plusQueParfait": [
-      "avais plu",
-      "avais plu",
-      "avait plu",
-      "avions plu",
-      "aviez plu",
-      "avaient plu"
+    "subjonctifImparfait": [
+      "plusse",
+      "plusses",
+      "plût",
+      "plussions",
+      "plussiez",
+      "plussent"
     ],
     "imperatif": [
       "*",
@@ -7502,7 +10017,47 @@
       "*"
     ],
     "gerund": "plaisant",
-    "pastParticiple": "plu"
+    "pastParticiple": "plu",
+    "irregularCells": [
+      "present:2",
+      "present:3",
+      "present:4",
+      "present:5",
+      "imparfait:0",
+      "imparfait:1",
+      "imparfait:2",
+      "imparfait:3",
+      "imparfait:4",
+      "imparfait:5",
+      "passeCompose:0",
+      "passeCompose:1",
+      "passeCompose:2",
+      "passeCompose:3",
+      "passeCompose:4",
+      "passeCompose:5",
+      "passeSimple:0",
+      "passeSimple:1",
+      "passeSimple:2",
+      "passeSimple:3",
+      "passeSimple:4",
+      "passeSimple:5",
+      "subjonctifPresent:0",
+      "subjonctifPresent:1",
+      "subjonctifPresent:2",
+      "subjonctifPresent:3",
+      "subjonctifPresent:4",
+      "subjonctifPresent:5",
+      "subjonctifImparfait:0",
+      "subjonctifImparfait:1",
+      "subjonctifImparfait:2",
+      "subjonctifImparfait:3",
+      "subjonctifImparfait:4",
+      "subjonctifImparfait:5",
+      "imperatif:3",
+      "imperatif:4",
+      "gerund",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "valoir",
@@ -7564,13 +10119,13 @@
       "valiez",
       "vaillent"
     ],
-    "plusQueParfait": [
-      "avais valu",
-      "avais valu",
-      "avait valu",
-      "avions valu",
-      "aviez valu",
-      "avaient valu"
+    "subjonctifImparfait": [
+      "valusse",
+      "valusses",
+      "valût",
+      "valussions",
+      "valussiez",
+      "valussent"
     ],
     "imperatif": [
       "*",
@@ -7581,7 +10136,55 @@
       "*"
     ],
     "gerund": "valant",
-    "pastParticiple": "valu"
+    "pastParticiple": "valu",
+    "irregularCells": [
+      "present:0",
+      "present:1",
+      "present:2",
+      "present:3",
+      "present:4",
+      "present:5",
+      "passeCompose:0",
+      "passeCompose:1",
+      "passeCompose:2",
+      "passeCompose:3",
+      "passeCompose:4",
+      "passeCompose:5",
+      "passeSimple:0",
+      "passeSimple:1",
+      "passeSimple:2",
+      "passeSimple:3",
+      "passeSimple:4",
+      "passeSimple:5",
+      "futurSimple:0",
+      "futurSimple:1",
+      "futurSimple:2",
+      "futurSimple:3",
+      "futurSimple:4",
+      "futurSimple:5",
+      "conditionnelPresent:0",
+      "conditionnelPresent:1",
+      "conditionnelPresent:2",
+      "conditionnelPresent:3",
+      "conditionnelPresent:4",
+      "conditionnelPresent:5",
+      "subjonctifPresent:0",
+      "subjonctifPresent:1",
+      "subjonctifPresent:2",
+      "subjonctifPresent:3",
+      "subjonctifPresent:4",
+      "subjonctifPresent:5",
+      "subjonctifImparfait:0",
+      "subjonctifImparfait:1",
+      "subjonctifImparfait:2",
+      "subjonctifImparfait:3",
+      "subjonctifImparfait:4",
+      "subjonctifImparfait:5",
+      "imperatif:1",
+      "imperatif:3",
+      "imperatif:4",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "envoyer",
@@ -7643,13 +10246,13 @@
       "envoyiez",
       "envoient"
     ],
-    "plusQueParfait": [
-      "avais envoyé",
-      "avais envoyé",
-      "avait envoyé",
-      "avions envoyé",
-      "aviez envoyé",
-      "avaient envoyé"
+    "subjonctifImparfait": [
+      "envoyasse",
+      "envoyasses",
+      "envoyât",
+      "envoyassions",
+      "envoyassiez",
+      "envoyassent"
     ],
     "imperatif": [
       "*",
@@ -7660,7 +10263,30 @@
       "*"
     ],
     "gerund": "envoyant",
-    "pastParticiple": "envoyé"
+    "pastParticiple": "envoyé",
+    "irregularCells": [
+      "present:0",
+      "present:1",
+      "present:2",
+      "present:5",
+      "futurSimple:0",
+      "futurSimple:1",
+      "futurSimple:2",
+      "futurSimple:3",
+      "futurSimple:4",
+      "futurSimple:5",
+      "conditionnelPresent:0",
+      "conditionnelPresent:1",
+      "conditionnelPresent:2",
+      "conditionnelPresent:3",
+      "conditionnelPresent:4",
+      "conditionnelPresent:5",
+      "subjonctifPresent:0",
+      "subjonctifPresent:1",
+      "subjonctifPresent:2",
+      "subjonctifPresent:5",
+      "imperatif:1"
+    ]
   },
   {
     "verb": "acheter",
@@ -7722,13 +10348,13 @@
       "achetiez",
       "achètent"
     ],
-    "plusQueParfait": [
-      "avais acheté",
-      "avais acheté",
-      "avait acheté",
-      "avions acheté",
-      "aviez acheté",
-      "avaient acheté"
+    "subjonctifImparfait": [
+      "achetasse",
+      "achetasses",
+      "achetât",
+      "achetassions",
+      "achetassiez",
+      "achetassent"
     ],
     "imperatif": [
       "*",
@@ -7739,7 +10365,30 @@
       "*"
     ],
     "gerund": "achetant",
-    "pastParticiple": "acheté"
+    "pastParticiple": "acheté",
+    "irregularCells": [
+      "present:0",
+      "present:1",
+      "present:2",
+      "present:5",
+      "futurSimple:0",
+      "futurSimple:1",
+      "futurSimple:2",
+      "futurSimple:3",
+      "futurSimple:4",
+      "futurSimple:5",
+      "conditionnelPresent:0",
+      "conditionnelPresent:1",
+      "conditionnelPresent:2",
+      "conditionnelPresent:3",
+      "conditionnelPresent:4",
+      "conditionnelPresent:5",
+      "subjonctifPresent:0",
+      "subjonctifPresent:1",
+      "subjonctifPresent:2",
+      "subjonctifPresent:5",
+      "imperatif:1"
+    ]
   },
   {
     "verb": "appeler",
@@ -7801,13 +10450,13 @@
       "appeliez",
       "appellent"
     ],
-    "plusQueParfait": [
-      "avais appelé",
-      "avais appelé",
-      "avait appelé",
-      "avions appelé",
-      "aviez appelé",
-      "avaient appelé"
+    "subjonctifImparfait": [
+      "appelasse",
+      "appelasses",
+      "appelât",
+      "appelassions",
+      "appelassiez",
+      "appelassent"
     ],
     "imperatif": [
       "*",
@@ -7818,7 +10467,30 @@
       "*"
     ],
     "gerund": "appelant",
-    "pastParticiple": "appelé"
+    "pastParticiple": "appelé",
+    "irregularCells": [
+      "present:0",
+      "present:1",
+      "present:2",
+      "present:5",
+      "futurSimple:0",
+      "futurSimple:1",
+      "futurSimple:2",
+      "futurSimple:3",
+      "futurSimple:4",
+      "futurSimple:5",
+      "conditionnelPresent:0",
+      "conditionnelPresent:1",
+      "conditionnelPresent:2",
+      "conditionnelPresent:3",
+      "conditionnelPresent:4",
+      "conditionnelPresent:5",
+      "subjonctifPresent:0",
+      "subjonctifPresent:1",
+      "subjonctifPresent:2",
+      "subjonctifPresent:5",
+      "imperatif:1"
+    ]
   },
   {
     "verb": "manger",
@@ -7880,13 +10552,13 @@
       "mangiez",
       "mangent"
     ],
-    "plusQueParfait": [
-      "avais mangé",
-      "avais mangé",
-      "avait mangé",
-      "avions mangé",
-      "aviez mangé",
-      "avaient mangé"
+    "subjonctifImparfait": [
+      "mangeasse",
+      "mangeasses",
+      "mangeât",
+      "mangeassions",
+      "mangeassiez",
+      "mangeassent"
     ],
     "imperatif": [
       "*",
@@ -7897,6 +10569,428 @@
       "*"
     ],
     "gerund": "mangeant",
-    "pastParticiple": "mangé"
+    "pastParticiple": "mangé",
+    "irregularCells": [
+      "present:3",
+      "imparfait:0",
+      "imparfait:1",
+      "imparfait:2",
+      "imparfait:5",
+      "passeSimple:0",
+      "passeSimple:1",
+      "passeSimple:2",
+      "passeSimple:3",
+      "passeSimple:4",
+      "subjonctifImparfait:0",
+      "subjonctifImparfait:1",
+      "subjonctifImparfait:2",
+      "subjonctifImparfait:3",
+      "subjonctifImparfait:4",
+      "subjonctifImparfait:5",
+      "imperatif:3",
+      "gerund"
+    ]
+  },
+  {
+    "verb": "pleuvoir",
+    "kind": "irregular",
+    "english": "to rain",
+    "present": [
+      "*",
+      "*",
+      "pleut",
+      "*",
+      "*",
+      "*"
+    ],
+    "imparfait": [
+      "*",
+      "*",
+      "pleuvait",
+      "*",
+      "*",
+      "*"
+    ],
+    "passeCompose": [
+      "*",
+      "*",
+      "a plu",
+      "*",
+      "*",
+      "*"
+    ],
+    "passeSimple": [
+      "*",
+      "*",
+      "plut",
+      "*",
+      "*",
+      "*"
+    ],
+    "futurSimple": [
+      "*",
+      "*",
+      "pleuvra",
+      "*",
+      "*",
+      "*"
+    ],
+    "conditionnelPresent": [
+      "*",
+      "*",
+      "pleuvrait",
+      "*",
+      "*",
+      "*"
+    ],
+    "subjonctifPresent": [
+      "*",
+      "*",
+      "pleuve",
+      "*",
+      "*",
+      "*"
+    ],
+    "subjonctifImparfait": [
+      "*",
+      "*",
+      "plût",
+      "*",
+      "*",
+      "*"
+    ],
+    "imperatif": [
+      "*",
+      "*",
+      "*",
+      "*",
+      "*",
+      "*"
+    ],
+    "gerund": "pleuvant",
+    "pastParticiple": "plu",
+    "irregularCells": [
+      "present:2",
+      "passeCompose:2",
+      "passeSimple:2",
+      "futurSimple:2",
+      "conditionnelPresent:2",
+      "subjonctifPresent:2",
+      "subjonctifImparfait:2",
+      "pastParticiple"
+    ]
+  },
+  {
+    "verb": "fouiller",
+    "kind": "regular",
+    "english": "to search, to rummage, to dig through",
+    "present": [
+      "fouille",
+      "fouilles",
+      "fouille",
+      "fouillons",
+      "fouillez",
+      "fouillent"
+    ],
+    "imparfait": [
+      "fouillais",
+      "fouillais",
+      "fouillait",
+      "fouillions",
+      "fouilliez",
+      "fouillaient"
+    ],
+    "passeCompose": [
+      "ai fouillé",
+      "as fouillé",
+      "a fouillé",
+      "avons fouillé",
+      "avez fouillé",
+      "ont fouillé"
+    ],
+    "passeSimple": [
+      "fouillai",
+      "fouillas",
+      "fouilla",
+      "fouillâmes",
+      "fouillâtes",
+      "fouillèrent"
+    ],
+    "futurSimple": [
+      "fouillerai",
+      "fouilleras",
+      "fouillera",
+      "fouillerons",
+      "fouillerez",
+      "fouilleront"
+    ],
+    "conditionnelPresent": [
+      "fouillerais",
+      "fouillerais",
+      "fouillerait",
+      "fouillerions",
+      "fouilleriez",
+      "fouilleraient"
+    ],
+    "subjonctifPresent": [
+      "fouille",
+      "fouilles",
+      "fouille",
+      "fouillions",
+      "fouilliez",
+      "fouillent"
+    ],
+    "subjonctifImparfait": [
+      "fouillasse",
+      "fouillasses",
+      "fouillât",
+      "fouillassions",
+      "fouillassiez",
+      "fouillassent"
+    ],
+    "imperatif": [
+      "*",
+      "fouille",
+      "*",
+      "fouillons",
+      "fouillez",
+      "*"
+    ],
+    "gerund": "fouillant",
+    "pastParticiple": "fouillé",
+    "irregularCells": []
+  },
+  {
+    "verb": "commencer",
+    "kind": "irregular",
+    "english": "to begin, to start",
+    "present": [
+      "commence",
+      "commences",
+      "commence",
+      "commençons",
+      "commencez",
+      "commencent"
+    ],
+    "imparfait": [
+      "commençais",
+      "commençais",
+      "commençait",
+      "commencions",
+      "commenciez",
+      "commençaient"
+    ],
+    "passeCompose": [
+      "ai commencé",
+      "as commencé",
+      "a commencé",
+      "avons commencé",
+      "avez commencé",
+      "ont commencé"
+    ],
+    "passeSimple": [
+      "commençai",
+      "commenças",
+      "commença",
+      "commençâmes",
+      "commençâtes",
+      "commencèrent"
+    ],
+    "futurSimple": [
+      "commencerai",
+      "commenceras",
+      "commencera",
+      "commencerons",
+      "commencerez",
+      "commenceront"
+    ],
+    "conditionnelPresent": [
+      "commencerais",
+      "commencerais",
+      "commencerait",
+      "commencerions",
+      "commenceriez",
+      "commenceraient"
+    ],
+    "subjonctifPresent": [
+      "commence",
+      "commences",
+      "commence",
+      "commencions",
+      "commenciez",
+      "commencent"
+    ],
+    "subjonctifImparfait": [
+      "commençasse",
+      "commençasses",
+      "commençât",
+      "commençassions",
+      "commençassiez",
+      "commençassent"
+    ],
+    "imperatif": [
+      "*",
+      "commence",
+      "*",
+      "commençons",
+      "commencez",
+      "*"
+    ],
+    "gerund": "commençant",
+    "pastParticiple": "commencé",
+    "irregularCells": [
+      "present:3",
+      "imparfait:0",
+      "imparfait:1",
+      "imparfait:2",
+      "imparfait:5",
+      "passeSimple:0",
+      "passeSimple:1",
+      "passeSimple:2",
+      "passeSimple:3",
+      "passeSimple:4",
+      "subjonctifImparfait:0",
+      "subjonctifImparfait:1",
+      "subjonctifImparfait:2",
+      "subjonctifImparfait:3",
+      "subjonctifImparfait:4",
+      "subjonctifImparfait:5",
+      "imperatif:3",
+      "gerund"
+    ]
+  },
+  {
+    "verb": "contenir",
+    "kind": "irregular",
+    "english": "to contain",
+    "present": [
+      "contiens",
+      "contiens",
+      "contient",
+      "contenons",
+      "contenez",
+      "contiennent"
+    ],
+    "imparfait": [
+      "contenais",
+      "contenais",
+      "contenait",
+      "contenions",
+      "conteniez",
+      "contenaient"
+    ],
+    "passeCompose": [
+      "ai contenu",
+      "as contenu",
+      "a contenu",
+      "avons contenu",
+      "avez contenu",
+      "ont contenu"
+    ],
+    "passeSimple": [
+      "contins",
+      "contins",
+      "contint",
+      "contînmes",
+      "contîntes",
+      "continrent"
+    ],
+    "futurSimple": [
+      "contiendrai",
+      "contiendras",
+      "contiendra",
+      "contiendrons",
+      "contiendrez",
+      "contiendront"
+    ],
+    "conditionnelPresent": [
+      "contiendrais",
+      "contiendrais",
+      "contiendrait",
+      "contiendrions",
+      "contiendriez",
+      "contiendraient"
+    ],
+    "subjonctifPresent": [
+      "contienne",
+      "contiennes",
+      "contienne",
+      "contenions",
+      "conteniez",
+      "contiennent"
+    ],
+    "subjonctifImparfait": [
+      "continsse",
+      "continsses",
+      "contînt",
+      "continssions",
+      "continssiez",
+      "continssent"
+    ],
+    "imperatif": [
+      "*",
+      "contiens",
+      "*",
+      "contenons",
+      "contenez",
+      "*"
+    ],
+    "gerund": "contenant",
+    "pastParticiple": "contenu",
+    "irregularCells": [
+      "present:0",
+      "present:1",
+      "present:2",
+      "present:3",
+      "present:4",
+      "present:5",
+      "imparfait:0",
+      "imparfait:1",
+      "imparfait:2",
+      "imparfait:3",
+      "imparfait:4",
+      "imparfait:5",
+      "passeCompose:0",
+      "passeCompose:1",
+      "passeCompose:2",
+      "passeCompose:3",
+      "passeCompose:4",
+      "passeCompose:5",
+      "passeSimple:0",
+      "passeSimple:1",
+      "passeSimple:2",
+      "passeSimple:3",
+      "passeSimple:4",
+      "passeSimple:5",
+      "futurSimple:0",
+      "futurSimple:1",
+      "futurSimple:2",
+      "futurSimple:3",
+      "futurSimple:4",
+      "futurSimple:5",
+      "conditionnelPresent:0",
+      "conditionnelPresent:1",
+      "conditionnelPresent:2",
+      "conditionnelPresent:3",
+      "conditionnelPresent:4",
+      "conditionnelPresent:5",
+      "subjonctifPresent:0",
+      "subjonctifPresent:1",
+      "subjonctifPresent:2",
+      "subjonctifPresent:3",
+      "subjonctifPresent:4",
+      "subjonctifPresent:5",
+      "subjonctifImparfait:0",
+      "subjonctifImparfait:1",
+      "subjonctifImparfait:2",
+      "subjonctifImparfait:3",
+      "subjonctifImparfait:4",
+      "subjonctifImparfait:5",
+      "imperatif:1",
+      "imperatif:3",
+      "imperatif:4",
+      "gerund",
+      "pastParticiple"
+    ]
   }
 ]

@@ -44,92 +44,92 @@
 		- viviendo, vivido
 		- en: to live
 	- ir (irregular)
-		- voy, vas, va, vamos, vais, van
-		- iba, ibas, iba, íbamos, ibais, iban
-		- fui, fuiste, fue, fuimos, fuisteis, fueron
+		- !voy, !vas, !va, !vamos, !vais, !van
+		- !iba, !ibas, !iba, !íbamos, !ibais, !iban
+		- !fui, !fuiste, !fue, !fuimos, !fuisteis, !fueron
 		- iré, irás, irá, iremos, iréis, irán
 		- iría, irías, iría, iríamos, iríais, irían
-		- vaya, vayas, vaya, vayamos, vayáis, vayan
-		- fuera, fueras, fuera, fuéramos, fuerais, fueran
-		- *, ve, vaya, vamos, id, vayan
-		- yendo, ido
+		- !vaya, !vayas, !vaya, !vayamos, !vayáis, !vayan
+		- !fuera, !fueras, !fuera, !fuéramos, !fuerais, !fueran
+		- *, !ve, !vaya, !vamos, id, !vayan
+		- !yendo, ido
 		- en: to go
 	- ser (irregular)
-		- soy, eres, es, somos, sois, son
-		- era, eras, era, éramos, erais, eran
-		- fui, fuiste, fue, fuimos, fuisteis, fueron
+		- !soy, !eres, !es, !somos, !sois, !son
+		- !era, !eras, !era, !éramos, !erais, !eran
+		- !fui, !fuiste, !fue, !fuimos, !fuisteis, !fueron
 		- seré, serás, será, seremos, seréis, serán
 		- sería, serías, sería, seríamos, seríais, serían
-		- sea, seas, sea, seamos, seáis, sean
-		- fuera, fueras, fuera, fuéramos, fuerais, fueran
-		- *, sé, sea, seamos, sed, sean
+		- !sea, !seas, !sea, !seamos, !seáis, !sean
+		- !fuera, !fueras, !fuera, !fuéramos, !fuerais, !fueran
+		- *, !sé, !sea, !seamos, sed, !sean
 		- siendo, sido
 		- en: to be (permanent)
 	- estar (irregular)
-		- estoy, estás, está, estamos, estáis, están
+		- !estoy, !estás, !está, estamos, estáis, !están
 		- estaba, estabas, estaba, estábamos, estabais, estaban
-		- estuve, estuviste, estuvo, estuvimos, estuvisteis, estuvieron
+		- !estuve, !estuviste, !estuvo, !estuvimos, !estuvisteis, !estuvieron
 		- estaré, estarás, estará, estaremos, estaréis, estarán
 		- estaría, estarías, estaría, estaríamos, estaríais, estarían
-		- esté, estés, esté, estemos, estéis, estén
-		- estuviera, estuvieras, estuviera, estuviéramos, estuvierais, estuvieran
-		- *, está, esté, estemos, estad, estén
+		- !esté, !estés, !esté, estemos, estéis, !estén
+		- !estuviera, !estuvieras, !estuviera, !estuviéramos, !estuvierais, !estuvieran
+		- *, !está, !esté, estemos, estad, !estén
 		- estando, estado
 		- en: to be (state/location)
 	- haber (irregular)
-		- he, has, ha/hay, hemos, habéis, han
+		- !he, !has, !ha/hay, !hemos, habéis, !han
 		- había, habías, había, habíamos, habíais, habían
-		- hube, hubiste, hubo, hubimos, hubisteis, hubieron
-		- habré, habrás, habrá, habremos, habréis, habrán
-		- habría, habrías, habría, habríamos, habríais, habrían
-		- haya, hayas, haya, hayamos, hayáis, hayan
-		- hubiera, hubieras, hubiera, hubiéramos, hubierais, hubieran
-		- *, *, haya, *, *, hayan
+		- !hube, !hubiste, !hubo, !hubimos, !hubisteis, !hubieron
+		- !habré, !habrás, !habrá, !habremos, !habréis, !habrán
+		- !habría, !habrías, !habría, !habríamos, !habríais, !habrían
+		- !haya, !hayas, !haya, !hayamos, !hayáis, !hayan
+		- !hubiera, !hubieras, !hubiera, !hubiéramos, !hubierais, !hubieran
+		- *, *, !haya, *, *, !hayan
 		- habiendo, habido
 		- en: to have (auxiliary)
 	- tener (irregular)
-		- tengo, tienes, tiene, tenemos, tenéis, tienen
+		- !tengo, !tienes, !tiene, tenemos, tenéis, !tienen
 		- tenía, tenías, tenía, teníamos, teníais, tenían
-		- tuve, tuviste, tuvo, tuvimos, tuvisteis, tuvieron
-		- tendré, tendrás, tendrá, tendremos, tendréis, tendrán
-		- tendría, tendrías, tendría, tendríamos, tendríais, tendrían
-		- tenga, tengas, tenga, tengamos, tengáis, tengan
-		- tuviera, tuvieras, tuviera, tuviéramos, tuvierais, tuvieran
-		- *, ten, tenga, tengamos, tened, tengan
+		- !tuve, !tuviste, !tuvo, !tuvimos, !tuvisteis, !tuvieron
+		- !tendré, !tendrás, !tendrá, !tendremos, !tendréis, !tendrán
+		- !tendría, !tendrías, !tendría, !tendríamos, !tendríais, !tendrían
+		- !tenga, !tengas, !tenga, !tengamos, !tengáis, !tengan
+		- !tuviera, !tuvieras, !tuviera, !tuviéramos, !tuvierais, !tuvieran
+		- *, !ten, !tenga, !tengamos, tened, !tengan
 		- teniendo, tenido
 		- en: to have
 	- hacer (irregular)
-		- hago, haces, hace, hacemos, hacéis, hacen
+		- !hago, haces, hace, hacemos, hacéis, hacen
 		- hacía, hacías, hacía, hacíamos, hacíais, hacían
-		- hice, hiciste, hizo, hicimos, hicisteis, hicieron
-		- haré, harás, hará, haremos, haréis, harán
-		- haría, harías, haría, haríamos, haríais, harían
-		- haga, hagas, haga, hagamos, hagáis, hagan
-		- hiciera, hicieras, hiciera, hiciéramos, hicierais, hicieran
-		- *, haz, haga, hagamos, haced, hagan
-		- haciendo, hecho
+		- !hice, !hiciste, !hizo, !hicimos, !hicisteis, !hicieron
+		- !haré, !harás, !hará, !haremos, !haréis, !harán
+		- !haría, !harías, !haría, !haríamos, !haríais, !harían
+		- !haga, !hagas, !haga, !hagamos, !hagáis, !hagan
+		- !hiciera, !hicieras, !hiciera, !hiciéramos, !hicierais, !hicieran
+		- *, !haz, !haga, !hagamos, haced, !hagan
+		- haciendo, !hecho
 		- en: to do, to make
 	- dar (irregular)
-		- doy, das, da, damos, daís, dan
+		- !doy, das, da, damos, !daís, dan
 		- daba, dabas, daba, dábamos, dabais, daban
-		- di, diste, dio, dimos, disteis, dieron
+		- !di, !diste, !dio, !dimos, !disteis, !dieron
 		- daré, darás, dará, daremos, daréis, darán
 		- daría, darías, daría, daríamos, daríais, darían
-		- dé, des, dé, demos, deis, den
-		- diera, dieras, diera, diéramos, dierais, dieran
-		- *, da, dé, demos, dad, den
+		- !dé, des, !dé, demos, !deis, den
+		- !diera, !dieras, !diera, !diéramos, !dierais, !dieran
+		- *, da, !dé, demos, dad, den
 		- dando, dado
 		- en: to give
 	- ver (irregular)
-		- veo, ves, ve, vemos, veis, ven
-		- veía, veías, veía, veíamos, veíais, veían
-		- vi, viste, vio, vimos, visteis, vieron
+		- !veo, ves, ve, vemos, !veis, ven
+		- !veía, !veías, !veía, !veíamos, !veíais, !veían
+		- !vi, viste, !vio, vimos, visteis, vieron
 		- veré, verás, verá, veremos, veréis, verán
 		- vería, verías, vería, veríamos, veríais, verían
-		- vea, veas, vea, veamos, veáis, vean
+		- !vea, !veas, !vea, !veamos, !veáis, !vean
 		- viera, vieras, viera, viéramos, vierais, vieran
-		- *, ve, vea, veamos, ved, vean
-		- viendo, visto
+		- *, ve, !vea, !veamos, ved, !vean
+		- viendo, !visto
 		- en: to see
 	- quedar (regular)
 		- quedo, quedas, queda, quedamos, quedáis, quedan
@@ -154,48 +154,48 @@
 		- quedándose, quedado
 		- en: to stay (remain)
 	- irse (irregular)
-		- me voy, te vas, se va, nos vamos, os vais, se van
-		- me iba, te ibas, se iba, nos íbamos, os ibais, se iban
-		- me fui, te fuiste, se fue, nos fuimos, os fuisteis, se fueron
-		- me iré, te irás, se irá, nos iremos, os iréis, se irán
-		- me iría, te irías, se iría, nos iríamos, os iríais, se irían
-		- me vaya, te vayas, se vaya, nos vayamos, os vayáis, se vayan
-		- me fuera, te fueras, se fuera, nos fuéramos, os fuerais, se fueran
-		- *, vete, váyase, vámonos, idos, váyanse
-		- yéndose, ido
+		- !me voy, !te vas, !se va, !nos vamos, !os vais, !se van
+		- !me iba, !te ibas, !se iba, !nos íbamos, !os ibais, !se iban
+		- !me fui, !te fuiste, !se fue, !nos fuimos, !os fuisteis, !se fueron
+		- !me iré, !te irás, !se irá, !nos iremos, !os iréis, !se irán
+		- !me iría, !te irías, !se iría, !nos iríamos, !os iríais, !se irían
+		- !me vaya, !te vayas, !se vaya, !nos vayamos, !os vayáis, !se vayan
+		- !me fuera, !te fueras, !se fuera, !nos fuéramos, !os fuerais, !se fueran
+		- *, !vete, !váyase, !vámonos, !idos, !váyanse
+		- !yéndose, ido
 		- en: to leave, to go away
 	- ponerse (irregular)
-		- me pongo, te pones, se pone, nos ponemos, os ponéis, se ponen
-		- me ponía, te ponías, se ponía, nos poníamos, os poníais, se ponían
-		- me puse, te pusiste, se puso, nos pusimos, os pusisteis, se pusieron
-		- me pondré, te pondrás, se pondrá, nos pondremos, os pondréis, se pondrán
-		- me pondría, te pondrías, se pondría, nos pondríamos, os pondríais, se pondrían
-		- me ponga, te pongas, se ponga, nos pongamos, os pongáis, se pongan
-		- me pusiera, te pusieras, se pusiera, nos pusiéramos, os pusierais, se pusieran
-		- *, ponte, póngase, pongámonos, poneos, pónganse
-		- poniéndose, puesto
+		- !me pongo, !te pones, !se pone, !nos ponemos, !os ponéis, !se ponen
+		- !me ponía, !te ponías, !se ponía, !nos poníamos, !os poníais, !se ponían
+		- !me puse, !te pusiste, !se puso, !nos pusimos, !os pusisteis, !se pusieron
+		- !me pondré, !te pondrás, !se pondrá, !nos pondremos, !os pondréis, !se pondrán
+		- !me pondría, !te pondrías, !se pondría, !nos pondríamos, !os pondríais, !se pondrían
+		- !me ponga, !te pongas, !se ponga, !nos pongamos, !os pongáis, !se pongan
+		- !me pusiera, !te pusieras, !se pusiera, !nos pusiéramos, !os pusierais, !se pusieran
+		- *, !ponte, !póngase, !pongámonos, !poneos, !pónganse
+		- !poniéndose, !puesto
 		- en: to put on, to become
 	- sentirse (irregular)
-		- me siento, te sientes, se siente, nos sentimos, os sentís, se sienten
-		- me sentía, te sentías, se sentía, nos sentíamos, os sentíais, se sentían
-		- me sentí, te sentiste, se sintió, nos sentimos, os sentisteis, se sintieron
-		- me sentiré, te sentirás, se sentirá, nos sentiremos, os sentiréis, se sentirán
-		- me sentiría, te sentirías, se sentiría, nos sentiríamos, os sentiríais, se sentirían
-		- me sienta, te sientas, se sienta, nos sintamos, os sintáis, se sientan
-		- me sintiera, te sintieras, se sintiera, nos sintiéramos, os sintierais, se sintieran
-		- *, siéntete, siéntase, sintámonos, sentíos, siéntanse
-		- sintiéndose, sentido
+		- !me siento, !te sientes, !se siente, !nos sentimos, !os sentís, !se sienten
+		- !me sentía, !te sentías, !se sentía, !nos sentíamos, !os sentíais, !se sentían
+		- !me sentí, !te sentiste, !se sintió, !nos sentimos, !os sentisteis, !se sintieron
+		- !me sentiré, !te sentirás, !se sentirá, !nos sentiremos, !os sentiréis, !se sentirán
+		- !me sentiría, !te sentirías, !se sentiría, !nos sentiríamos, !os sentiríais, !se sentirían
+		- !me sienta, !te sientas, !se sienta, !nos sintamos, !os sintáis, !se sientan
+		- !me sintiera, !te sintieras, !se sintiera, !nos sintiéramos, !os sintierais, !se sintieran
+		- *, !siéntete, !siéntase, !sintámonos, !sentíos, !siéntanse
+		- !sintiéndose, sentido
 		- en: to feel
 	- darse (irregular)
-		- me doy, te das, se da, nos damos, os dais, se dan
-		- me daba, te dabas, se daba, nos dábamos, os dabais, se daban
-		- me di, te diste, se dio, nos dimos, os disteis, se dieron
-		- me daré, te darás, se dará, nos daremos, os daréis, se darán
-		- me daría, te darías, se daría, nos daríamos, os daríais, se darían
-		- me dé, te des, se dé, nos demos, os deis, se den
-		- me diera, te dieras, se diera, nos diéramos, os dierais, se dieran
-		- *, date, dese, démonos, daos, dense
-		- dándose, dado
+		- !me doy, !te das, !se da, !nos damos, !os dais, !se dan
+		- !me daba, !te dabas, !se daba, !nos dábamos, !os dabais, !se daban
+		- !me di, !te diste, !se dio, !nos dimos, !os disteis, !se dieron
+		- !me daré, !te darás, !se dará, !nos daremos, !os daréis, !se darán
+		- !me daría, !te darías, !se daría, !nos daríamos, !os daríais, !se darían
+		- !me dé, !te des, !se dé, !nos demos, !os deis, !se den
+		- !me diera, !te dieras, !se diera, !nos diéramos, !os dierais, !se dieran
+		- *, !date, !dese, !démonos, !daos, !dense
+		- !dándose, dado
 		- en: to give oneself, to realize
 	- enterarse (regular)
 		- me entero, te enteras, se entera, nos enteramos, os enteráis, se enteran
@@ -209,48 +209,48 @@
 		- enterándose, enterado
 		- en: to find out
 	- sentarse (irregular)
-		- me siento, te sientas, se sienta, nos sentamos, os sentáis, se sientan
-		- me sentaba, te sentabas, se sentaba, nos sentábamos, os sentabais, se sentaban
-		- me senté, te sentaste, se sentó, nos sentamos, os sentasteis, se sentaron
-		- me sentaré, te sentarás, se sentará, nos sentaremos, os sentaréis, se sentarán
-		- me sentaría, te sentarías, se sentaría, nos sentaríamos, os sentaríais, se sentarían
-		- me siente, te sientes, se siente, nos sentemos, os sentéis, se sienten
-		- me sentara, te sentaras, se sentara, nos sentáramos, os sentarais, se sentaran
-		- *, siéntate, siéntese, sentémonos, sentaos, siéntense
-		- sentándose, sentado
+		- !me siento, !te sientas, !se sienta, !nos sentamos, !os sentáis, !se sientan
+		- !me sentaba, !te sentabas, !se sentaba, !nos sentábamos, !os sentabais, !se sentaban
+		- !me senté, !te sentaste, !se sentó, !nos sentamos, !os sentasteis, !se sentaron
+		- !me sentaré, !te sentarás, !se sentará, !nos sentaremos, !os sentaréis, !se sentarán
+		- !me sentaría, !te sentarías, !se sentaría, !nos sentaríamos, !os sentaríais, !se sentarían
+		- !me siente, !te sientes, !se siente, !nos sentemos, !os sentéis, !se sienten
+		- !me sentara, !te sentaras, !se sentara, !nos sentáramos, !os sentarais, !se sentaran
+		- *, !siéntate, !siéntese, !sentémonos, !sentaos, !siéntense
+		- !sentándose, sentado
 		- en: to sit down
 	- acordarse (irregular)
-		- me acuerdo, te acuerdas, se acuerda, nos acordamos, os acordáis, se acuerdan
-		- me acordaba, te acordabas, se acordaba, nos acordábamos, os acordabais, se acordaban
-		- me acordé, te acordaste, se acordó, nos acordamos, os acordasteis, se acordaron
-		- me acordaré, te acordarás, se acordará, nos acordaremos, os acordaréis, se acordarán
-		- me acordaría, te acordarías, se acordaría, nos acordaríamos, os acordaríais, se acordarían
-		- me acuerde, te acuerdes, se acuerde, nos acordemos, os acordéis, se acuerden
-		- me acordara, te acordaras, se acordara, nos acordáramos, os acordarais, se acordaran
-		- *, acuérdate, acuérdese, acordémonos, acordaos, acuérdense
-		- acordándose, acordado
+		- !me acuerdo, !te acuerdas, !se acuerda, !nos acordamos, !os acordáis, !se acuerdan
+		- !me acordaba, !te acordabas, !se acordaba, !nos acordábamos, !os acordabais, !se acordaban
+		- !me acordé, !te acordaste, !se acordó, !nos acordamos, !os acordasteis, !se acordaron
+		- !me acordaré, !te acordarás, !se acordará, !nos acordaremos, !os acordaréis, !se acordarán
+		- !me acordaría, !te acordarías, !se acordaría, !nos acordaríamos, !os acordaríais, !se acordarían
+		- !me acuerde, !te acuerdes, !se acuerde, !nos acordemos, !os acordéis, !se acuerden
+		- !me acordara, !te acordaras, !se acordara, !nos acordáramos, !os acordarais, !se acordaran
+		- *, !acuérdate, !acuérdese, !acordémonos, !acordaos, !acuérdense
+		- !acordándose, acordado
 		- en: to remember
 	- verse (irregular)
-		- me veo, te ves, se ve, nos vemos, os veis, se ven
-		- me veía, te veías, se veía, nos veíamos, os veíais, se veían
-		- me vi, te viste, se vio, nos vimos, os visteis, se vieron
-		- me veré, te verás, se verá, nos veremos, os veréis, se verán
-		- me vería, te verías, se vería, nos veríamos, os veríais, se verían
-		- me vea, te veas, se vea, nos veamos, os veáis, se vean
-		- me viera, te vieras, se viera, nos viéramos, os vierais, se vieran
-		- *, vete, véase, veámonos, veos, véanse
-		- viéndose, visto
+		- !me veo, !te ves, !se ve, !nos vemos, !os veis, !se ven
+		- !me veía, !te veías, !se veía, !nos veíamos, !os veíais, !se veían
+		- !me vi, !te viste, !se vio, !nos vimos, !os visteis, !se vieron
+		- !me veré, !te verás, !se verá, !nos veremos, !os veréis, !se verán
+		- !me vería, !te verías, !se vería, !nos veríamos, !os veríais, !se verían
+		- !me vea, !te veas, !se vea, !nos veamos, !os veáis, !se vean
+		- !me viera, !te vieras, !se viera, !nos viéramos, !os vierais, !se vieran
+		- *, !vete, !véase, !veámonos, !veos, !véanse
+		- !viéndose, !visto
 		- en: to see oneself, to look
 	- venir (irregular)
-		- vengo, vienes, viene, venimos, venís, vienen
+		- !vengo, !vienes, !viene, venimos, venís, !vienen
 		- venía, venías, venía, veníamos, veníais, venían
-		- vine, viniste, vino, vinimos, vinisteis, vinieron
-		- vendré, vendrás, vendrá, vendremos, vendréis, vendrán
-		- vendría, vendrías, vendría, vendríamos, vendríais, vendrían
-		- venga, vengas, venga, vengamos, vengáis, vengan
-		- viniera, vinieras, viniera, viniéramos, vinierais, vinieran
-		- *, ven, venga, vengamos, venid, vengan
-		- viniendo, venido
+		- !vine, !viniste, !vino, !vinimos, !vinisteis, !vinieron
+		- !vendré, !vendrás, !vendrá, !vendremos, !vendréis, !vendrán
+		- !vendría, !vendrías, !vendría, !vendríamos, !vendríais, !vendrían
+		- !venga, !vengas, !venga, !vengamos, !vengáis, !vengan
+		- !viniera, !vinieras, !viniera, !viniéramos, !vinierais, !vinieran
+		- *, !ven, !venga, !vengamos, venid, !vengan
+		- !viniendo, venido
 		- en: to come
 	- deber (regular)
 		- debo, debes, debe, debemos, debéis, deben
@@ -264,92 +264,92 @@
 		- debiendo, debido
 		- en: to must, to owe
 	- poder (irregular)
-		- puedo, puedes, puede, podemos, podéis, pueden
+		- !puedo, !puedes, !puede, podemos, podéis, !pueden
 		- podía, podías, podía, podíamos, podíais, podían
-		- pude, pudiste, pudo, pudimos, pudisteis, pudieron
-		- podré, podrás, podrá, podremos, podréis, podrán
-		- podría, podrías, podría, podríamos, podríais, podrían
-		- pueda, puedas, pueda, podamos, podáis, puedan
-		- pudiera, pudieras, pudiera, pudiéramos, pudierais, pudieran
-		- *, puede, pueda, podamos, poded, puedan
-		- pudiendo, podido
+		- !pude, !pudiste, !pudo, !pudimos, !pudisteis, !pudieron
+		- !podré, !podrás, !podrá, !podremos, !podréis, !podrán
+		- !podría, !podrías, !podría, !podríamos, !podríais, !podrían
+		- !pueda, !puedas, !pueda, podamos, podáis, !puedan
+		- !pudiera, !pudieras, !pudiera, !pudiéramos, !pudierais, !pudieran
+		- *, !puede, !pueda, podamos, poded, !puedan
+		- !pudiendo, podido
 		- en: to be able to, can
 	- poner (irregular)
-		- pongo, pones, pone, ponemos, ponéis, ponen
+		- !pongo, pones, pone, ponemos, ponéis, ponen
 		- ponía, ponías, ponía, poníamos, poníais, ponían
-		- puse, pusiste, puso, pusimos, pusisteis, pusieron
-		- pondré, pondrás, pondrá, pondremos, pondréis, pondrán
-		- pondría, pondrías, pondría, pondríamos, pondríais, pondrían
-		- ponga, pongas, ponga, pongamos, pongáis, pongan
-		- pusiera, pusieras, pusiera, pusiéramos, pusierais, pusieran
-		- *, pon, ponga, pongamos, poned, pongan
-		- poniendo, puesto
+		- !puse, !pusiste, !puso, !pusimos, !pusisteis, !pusieron
+		- !pondré, !pondrás, !pondrá, !pondremos, !pondréis, !pondrán
+		- !pondría, !pondrías, !pondría, !pondríamos, !pondríais, !pondrían
+		- !ponga, !pongas, !ponga, !pongamos, !pongáis, !pongan
+		- !pusiera, !pusieras, !pusiera, !pusiéramos, !pusierais, !pusieran
+		- *, !pon, !ponga, !pongamos, poned, !pongan
+		- poniendo, !puesto
 		- en: to put
 	- salir (irregular)
-		- salgo, sales, sale, salimos, salís, salen
+		- !salgo, sales, sale, salimos, salís, salen
 		- salía, salías, salía, salíamos, salíais, salían
 		- salí, saliste, salió, salimos, salisteis, salieron
-		- saldré, saldrás, saldrá, saldremos, saldréis, saldrán
-		- saldría, saldrías, saldría, saldríamos, saldríais, saldrían
-		- salga, salgas, salga, salgamos, salgáis, salgan
+		- !saldré, !saldrás, !saldrá, !saldremos, !saldréis, !saldrán
+		- !saldría, !saldrías, !saldría, !saldríamos, !saldríais, !saldrían
+		- !salga, !salgas, !salga, !salgamos, !salgáis, !salgan
 		- saliera, salieras, saliera, saliéramos, salierais, salieran
-		- *, sal, salga, salgamos, salid, salgan
+		- *, !sal, !salga, !salgamos, salid, !salgan
 		- saliendo, salido
 		- en: to go out, to leave
 	- decir (irregular)
-		- digo, dices, dice, decimos, decís, dicen
+		- !digo, !dices, !dice, decimos, decís, !dicen
 		- decía, decías, decía, decíamos, decíais, decían
-		- dije, dijiste, dijo, dijimos, dijisteis, dijeron
-		- diré, dirás, dirá, diremos, diréis, dirán
-		- diría, dirías, diría, diríamos, diríais, dirían
-		- diga, digas, diga, digamos, digáis, digan
-		- dijera, dijeras, dijera, dijéramos, dijerais, dijeran
-		- *, di, diga, digamos, decid, digan
-		- diciendo, dicho
+		- !dije, !dijiste, !dijo, !dijimos, !dijisteis, !dijeron
+		- !diré, !dirás, !dirá, !diremos, !diréis, !dirán
+		- !diría, !dirías, !diría, !diríamos, !diríais, !dirían
+		- !diga, !digas, !diga, !digamos, !digáis, !digan
+		- !dijera, !dijeras, !dijera, !dijéramos, !dijerais, !dijeran
+		- *, !di, !diga, !digamos, decid, !digan
+		- !diciendo, !dicho
 		- en: to say, to tell
 	- saber (irregular)
-		- sé, sabes, sabe, sabemos, sabéis, saben
+		- !sé, sabes, sabe, sabemos, sabéis, saben
 		- sabía, sabías, sabía, sabíamos, sabíais, sabían
-		- supe, supiste, supo, supimos, supisteis, supieron
-		- sabré, sabrás, sabrá, sabremos, sabréis, sabrán
-		- sabría, sabrías, sabría, sabríamos, sabríais, sabrían
-		- sepa, sepas, sepa, sepamos, sepáis, sepan
-		- supiera, supieras, supiera, supiéramos, supierais, supieran
-		- *, sabe, sepa, sepamos, sabed, sepan
+		- !supe, !supiste, !supo, !supimos, !supisteis, !supieron
+		- !sabré, !sabrás, !sabrá, !sabremos, !sabréis, !sabrán
+		- !sabría, !sabrías, !sabría, !sabríamos, !sabríais, !sabrían
+		- !sepa, !sepas, !sepa, !sepamos, !sepáis, !sepan
+		- !supiera, !supieras, !supiera, !supiéramos, !supierais, !supieran
+		- *, sabe, !sepa, !sepamos, sabed, !sepan
 		- sabiendo, sabido
 		- en: to know (facts), to know how
 	- dormir (irregular)
-		- duermo, duermes, duerme, dormimos, dormís, duermen
+		- !duermo, !duermes, !duerme, dormimos, dormís, !duermen
 		- dormía, dormías, dormía, dormíamos, dormíais, dormían
-		- dormí, dormiste, durmió, dormimos, dormisteis, durmieron
+		- dormí, dormiste, !durmió, dormimos, dormisteis, !durmieron
 		- dormiré, dormirás, dormirá, dormiremos, dormiréis, dormirán
 		- dormiría, dormirías, dormiría, dormiríamos, dormiríais, dormirían
-		- duerma, duermas, duerma, durmamos, durmáis, duerman
-		- durmiera, durmieras, durmiera, durmiéramos, durmierais, durmieran
-		- *, duerme, duerma, durmamos, dormid, duerman
-		- durmiendo, dormido
+		- !duerma, !duermas, !duerma, !durmamos, !durmáis, !duerman
+		- !durmiera, !durmieras, !durmiera, !durmiéramos, !durmierais, !durmieran
+		- *, !duerme, !duerma, !durmamos, dormid, !duerman
+		- !durmiendo, dormido
 		- en: to sleep
 	- oír (irregular)
-		- oigo, oyes, oye, oímos, oís, oyen
+		- !oigo, !oyes, !oye, !oímos, oís, !oyen
 		- oía, oías, oía, oíamos, oíais, oían
-		- oí, oíste, oyó, oímos, oísteis, oyeron
-		- oiré, oirás, oirá, oiremos, oiréis, oirán
-		- oiría, oirías, oiría, oiríamos, oiríais, oirían
-		- oiga, oigas, oiga, oigamos, oigáis, oigan
-		- oyera, oyeras, oyera, oyéramos, oyerais, oyeran
-		- *, oye, oiga, oigamos, oíd, oigan
-		- oyendo, oído
+		- oí, !oíste, !oyó, !oímos, !oísteis, !oyeron
+		- !oiré, !oirás, !oirá, !oiremos, !oiréis, !oirán
+		- !oiría, !oirías, !oiría, !oiríamos, !oiríais, !oirían
+		- !oiga, !oigas, !oiga, !oigamos, !oigáis, !oigan
+		- !oyera, !oyeras, !oyera, !oyéramos, !oyerais, !oyeran
+		- *, !oye, !oiga, !oigamos, !oíd, !oigan
+		- !oyendo, !oído
 		- en: to hear
 	- corregir (irregular)
-		- corrijo, corriges, corrige, corregimos, corregís, corrigen
+		- !corrijo, !corriges, !corrige, corregimos, corregís, !corrigen
 		- corregía, corregías, corregía, corregíamos, corregíais, corregían
-		- corregí, corregiste, corrigió, corregimos, corregisteis, corrigieron
+		- corregí, corregiste, !corrigió, corregimos, corregisteis, !corrigieron
 		- corregiré, corregirás, corregirá, corregiremos, corregiréis, corregirán
 		- corregiría, corregirías, corregiría, corregiríamos, corregiríais, corregirían
-		- corrija, corrijas, corrija, corrijamos, corrijáis, corrijan
-		- corrigiera, corrigieras, corrigiera, corrigiéramos, corrigierais, corrigieran
-		- *, corrige, corrija, corrijamos, corregid, corrijan
-		- corrigiendo, corregido
+		- !corrija, !corrijas, !corrija, !corrijamos, !corrijáis, !corrijan
+		- !corrigiera, !corrigieras, !corrigiera, !corrigiéramos, !corrigierais, !corrigieran
+		- *, !corrige, !corrija, !corrijamos, corregid, !corrijan
+		- !corrigiendo, corregido
 		- en: to correct
 	- prohibir (regular)
 		- prohíbo, prohíbes, prohíbe, prohibimos, prohibís, prohíben
@@ -374,34 +374,34 @@
 		- practicando, practicado
 		- en: to practice
 	- caer (irregular)
-		- caigo, caes, cae, caemos, caéis, caen
+		- !caigo, caes, cae, caemos, caéis, caen
 		- caía, caías, caía, caíamos, caíais, caían
-		- caí, caíste, cayó, caímos, caísteis, cayeron
+		- caí, !caíste, !cayó, !caímos, !caísteis, !cayeron
 		- caeré, caerás, caerá, caeremos, caeréis, caerán
 		- caería, caerías, caería, caeríamos, caeríais, caerían
-		- caiga, caigas, caiga, caigamos, caigáis, caigan
-		- cayera, cayeras, cayera, cayéramos, cayerais, cayeran
-		- *, cae, caiga, caigamos, caed, caigan
-		- cayendo, caído
+		- !caiga, !caigas, !caiga, !caigamos, !caigáis, !caigan
+		- !cayera, !cayeras, !cayera, !cayéramos, !cayerais, !cayeran
+		- *, cae, !caiga, !caigamos, caed, !caigan
+		- !cayendo, !caído
 		- en: to fall
 	- querer (irregular)
-		- quiero, quieres, quiere, queremos, queréis, quieren
+		- !quiero, !quieres, !quiere, queremos, queréis, !quieren
 		- quería, querías, quería, queríamos, queríais, querían
-		- quise, quisiste, quiso, quisimos, quisisteis, quisieron
-		- querré, querrás, querrá, querremos, querréis, querrán
-		- querría, querrías, querría, querríamos, querríais, querrían
-		- quiera, quieras, quiera, queramos, queráis, quieran
-		- quisiera, quisieras, quisiera, quisiéramos, quisierais, quisieran
-		- *, quiere, quiera, queramos, quered, quieran
+		- !quise, !quisiste, !quiso, !quisimos, !quisisteis, !quisieron
+		- !querré, !querrás, !querrá, !querremos, !querréis, !querrán
+		- !querría, !querrías, !querría, !querríamos, !querríais, !querrían
+		- !quiera, !quieras, !quiera, queramos, queráis, !quieran
+		- !quisiera, !quisieras, !quisiera, !quisiéramos, !quisierais, !quisieran
+		- *, !quiere, !quiera, queramos, quered, !quieran
 		- queriendo, querido
 		- en: to want, to love
 	- soler (irregular)
-		- suelo, sueles, suele, solemos, soléis, suelen
+		- !suelo, !sueles, !suele, solemos, soléis, !suelen
 		- solía, solías, solía, solíamos, solíais, solían
 		- solí, soliste, solió, solimos, solisteis, solieron
 		- soleré, solerás, solerá, soleremos, soleréis, solerán
 		- solería, solerías, solería, soleríamos, soleríais, solerían
-		- suela, suelas, suela, solamos, soláis, suelan
+		- !suela, !suelas, !suela, solamos, soláis, !suelan
 		- soliera, solieras, soliera, soliéramos, solierais, solieran
 		- *, *, *, *, *, *
 		- soliendo, solido
@@ -550,14 +550,14 @@
 		- llorando, llorado
 		- en: to cry
 	- llover (irregular)
-		- -, -, llueve, -, -, -
+		- -, -, !llueve, -, -, -
 		- -, -, llovía, -, -, -
 		- -, -, llovió, -, -, -
 		- -, -, lloverá, -, -, -
 		- -, -, llovería, -, -, -
-		- -, -, llueva, -, -, -
+		- -, -, !llueva, -, -, -
 		- -, -, lloviera, -, -, -
-		- *, *, llueva, *, *, lluevan
+		- *, *, !llueva, *, *, !lluevan
 		- lloviendo, llovido
 		- en: to rain
 	- echar (regular)
@@ -660,14 +660,14 @@
 		- estudiando, estudiado
 		- en: to study
 	- entender (irregular)
-		- entiendo, entiendes, entiende, entendemos, entendéis, entienden
+		- !entiendo, !entiendes, !entiende, entendemos, entendéis, !entienden
 		- entendía, entendías, entendía, entendíamos, entendíais, entendían
 		- entendí, entendiste, entendió, entendimos, entendisteis, entendieron
 		- entenderé, entenderás, entenderá, entenderemos, entenderéis, entenderán
 		- entendería, entenderías, entendería, entenderíamos, entenderíais, entenderían
-		- entienda, entiendas, entienda, entendamos, entendáis, entiendan
+		- !entienda, !entiendas, !entienda, entendamos, entendáis, !entiendan
 		- entendiera, entendieras, entendiera, entendiéramos, entendierais, entendieran
-		- *, entiende, entienda, entendamos, entended, entiendan
+		- *, !entiende, !entienda, entendamos, entended, !entiendan
 		- entendiendo, entendido
 		- en: to understand
 	- comprender (regular)
@@ -693,14 +693,14 @@
 		- escuchando, escuchado
 		- en: to listen
 	- comenzar (irregular)
-		- comienzo, comienzas, comienza, comenzamos, comenzáis, comienzan
+		- !comienzo, !comienzas, !comienza, comenzamos, comenzáis, !comienzan
 		- comenzaba, comenzabas, comenzaba, comenzábamos, comenzabais, comenzaban
-		- comencé, comenzaste, comenzó, comenzamos, comenzasteis, comenzaron
+		- !comencé, comenzaste, comenzó, comenzamos, comenzasteis, comenzaron
 		- comenzaré, comenzarás, comenzará, comenzaremos, comenzaréis, comenzarán
 		- comenzaría, comenzarías, comenzaría, comenzaríamos, comenzaríais, comenzarían
-		- comience, comiences, comience, comencemos, comencéis, comiencen
+		- !comience, !comiences, !comience, !comencemos, !comencéis, !comiencen
 		- comenzara, comenzaras, comenzara, comenzáramos, comenzarais, comenzaran
-		- *, comienza, comience, comencemos, comenzad, comiencen
+		- *, !comienza, !comience, !comencemos, comenzad, !comiencen
 		- comenzando, comenzado
 		- en: to begin
 	- molestar (regular)
@@ -748,15 +748,15 @@
 		- invitando, invitado
 		- en: to invite
 	- sentir (irregular)
-		- siento, sientes, siente, sentimos, sentís, sienten
+		- !siento, !sientes, !siente, sentimos, sentís, !sienten
 		- sentía, sentías, sentía, sentíamos, sentíais, sentían
-		- sentí, sentiste, sintió, sentimos, sentisteis, sintieron
+		- sentí, sentiste, !sintió, sentimos, sentisteis, !sintieron
 		- sentiré, sentirás, sentirá, sentiremos, sentiréis, sentirán
 		- sentiría, sentirías, sentiría, sentiríamos, sentiríais, sentirían
-		- sienta, sientas, sienta, sintamos, sintáis, sientan
-		- sintiera, sintieras, sintiera, sintiéramos, sintierais, sintieran
-		- *, siente, sienta, sintamos, sentid, sientan
-		- sintiendo, sentido
+		- !sienta, !sientas, !sienta, !sintamos, !sintáis, !sientan
+		- !sintiera, !sintieras, !sintiera, !sintiéramos, !sintierais, !sintieran
+		- *, !siente, !sienta, !sintamos, sentid, !sientan
+		- !sintiendo, sentido
 		- en: to feel, to regret
 	- lastimar (regular)
 		- lastimo, lastimas, lastima, lastimamos, lastimáis, lastiman
@@ -847,69 +847,69 @@
 		- dejando, dejado
 		- en: to leave, to let
 	- seguir (irregular)
-		- sigo, sigues, sigue, seguimos, seguís, siguen
+		- !sigo, !sigues, !sigue, seguimos, seguís, !siguen
 		- seguía, seguías, seguía, seguíamos, seguíais, seguían
-		- seguí, seguiste, siguió, seguimos, seguisteis, siguieron
+		- seguí, seguiste, !siguió, seguimos, seguisteis, !siguieron
 		- seguiré, seguirás, seguirá, seguiremos, seguiréis, seguirán
 		- seguiría, seguirías, seguiría, seguiríamos, seguiríais, seguirían
-		- siga, sigas, siga, sigamos, sigáis, sigan
-		- siguiera, siguieras, siguiera, siguiéramos, siguierais, siguieran
-		- *, sigue, siga, sigamos, seguid, sigan
-		- siguiendo, seguido
+		- !siga, !sigas, !siga, !sigamos, !sigáis, !sigan
+		- !siguiera, !siguieras, !siguiera, !siguiéramos, !siguierais, !siguieran
+		- *, !sigue, !siga, !sigamos, seguid, !sigan
+		- !siguiendo, seguido
 		- en: to follow, to continue
 	- encontrar (irregular)
-		- encuentro, encuentras, encuentra, encontramos, encontráis, encuentran
+		- !encuentro, !encuentras, !encuentra, encontramos, encontráis, !encuentran
 		- encontraba, encontrabas, encontraba, encontrábamos, encontrabais, encontraban
 		- encontré, encontraste, encontró, encontramos, encontrasteis, encontraron
 		- encontraré, encontrarás, encontrará, encontraremos, encontraréis, encontrarán
 		- encontraría, encontrarías, encontraría, encontraríamos, encontraríais, encontrarían
-		- encuentre, encuentres, encuentre, encontremos, encontréis, encuentren
+		- !encuentre, !encuentres, !encuentre, encontremos, encontréis, !encuentren
 		- encontrara, encontraras, encontrara, encontráramos, encontrarais, encontraran
-		- *, encuentra, encuentre, encontremos, encontrad, encuentren
+		- *, !encuentra, !encuentre, encontremos, encontrad, !encuentren
 		- encontrando, encontrado
 		- en: to find
 	- pensar (irregular)
-		- pienso, piensas, piensa, pensamos, pensáis, piensan
+		- !pienso, !piensas, !piensa, pensamos, pensáis, !piensan
 		- pensaba, pensabas, pensaba, pensábamos, pensabais, pensaban
 		- pensé, pensaste, pensó, pensamos, pensasteis, pensaron
 		- pensaré, pensarás, pensará, pensaremos, pensaréis, pensarán
 		- pensaría, pensarías, pensaría, pensaríamos, pensaríais, pensarían
-		- piense, pienses, piense, pensemos, penséis, piensen
+		- !piense, !pienses, !piense, pensemos, penséis, !piensen
 		- pensara, pensaras, pensara, pensáramos, pensarais, pensaran
-		- *, piensa, piense, pensemos, pensad, piensen
+		- *, !piensa, !piense, pensemos, pensad, !piensen
 		- pensando, pensado
 		- en: to think
 	- volver (irregular)
-		- vuelvo, vuelves, vuelve, volvemos, volvéis, vuelven
+		- !vuelvo, !vuelves, !vuelve, volvemos, volvéis, !vuelven
 		- volvía, volvías, volvía, volvíamos, volvíais, volvían
 		- volví, volviste, volvió, volvimos, volvisteis, volvieron
 		- volveré, volverás, volverá, volveremos, volveréis, volverán
 		- volvería, volverías, volvería, volveríamos, volveríais, volverían
-		- vuelva, vuelvas, vuelva, volvamos, volváis, vuelvan
+		- !vuelva, !vuelvas, !vuelva, volvamos, volváis, !vuelvan
 		- volviera, volvieras, volviera, volviéramos, volvierais, volvieran
-		- *, vuelve, vuelva, volvamos, volved, vuelvan
-		- volviendo, vuelto
+		- *, !vuelve, !vuelva, volvamos, volved, !vuelvan
+		- volviendo, !vuelto
 		- en: to return
 	- conocer (irregular)
-		- conozco, conoces, conoce, conocemos, conocéis, conocen
+		- !conozco, conoces, conoce, conocemos, conocéis, conocen
 		- conocía, conocías, conocía, conocíamos, conocíais, conocían
 		- conocí, conociste, conoció, conocimos, conocisteis, conocieron
 		- conoceré, conocerás, conocerá, conoceremos, conoceréis, conocerán
 		- conocería, conocerías, conocería, conoceríamos, conoceríais, conocerían
-		- conozca, conozcas, conozca, conozcamos, conozcáis, conozcan
+		- !conozca, !conozcas, !conozca, !conozcamos, !conozcáis, !conozcan
 		- conociera, conocieras, conociera, conociéramos, conocierais, conocieran
-		- *, conoce, conozca, conozcamos, conoced, conozcan
+		- *, conoce, !conozca, !conozcamos, conoced, !conozcan
 		- conociendo, conocido
 		- en: to know (people/places), to meet
 	- parecer (irregular)
-		- parezco, pareces, parece, parecemos, parecéis, parecen
+		- !parezco, pareces, parece, parecemos, parecéis, parecen
 		- parecía, parecías, parecía, parecíamos, parecíais, parecían
 		- parecí, pareciste, pareció, parecimos, parecisteis, parecieron
 		- pareceré, parecerás, parecerá, pareceremos, pareceréis, parecerán
 		- parecería, parecerías, parecería, pareceríamos, pareceríais, parecerían
-		- parezca, parezcas, parezca, parezcamos, parezcáis, parezcan
+		- !parezca, !parezcas, !parezca, !parezcamos, !parezcáis, !parezcan
 		- pareciera, parecieras, pareciera, pareciéramos, parecierais, parecieran
-		- *, parece, parezca, parezcamos, pareced, parezcan
+		- *, parece, !parezca, !parezcamos, pareced, !parezcan
 		- pareciendo, parecido
 		- en: to seem
 	- mirar (regular)
@@ -957,36 +957,36 @@
 		- comprando, comprado
 		- en: to buy
 	- contar (irregular)
-		- cuento, cuentas, cuenta, contamos, contáis, cuentan
+		- !cuento, !cuentas, !cuenta, contamos, contáis, !cuentan
 		- contaba, contabas, contaba, contábamos, contabais, contaban
 		- conté, contaste, contó, contamos, contasteis, contaron
 		- contaré, contarás, contará, contaremos, contaréis, contarán
 		- contaría, contarías, contaría, contaríamos, contaríais, contarían
-		- cuente, cuentes, cuente, contemos, contéis, cuenten
+		- !cuente, !cuentes, !cuente, contemos, contéis, !cuenten
 		- contara, contaras, contara, contáramos, contarais, contaran
-		- *, cuenta, cuente, contemos, contad, cuenten
+		- *, !cuenta, !cuente, contemos, contad, !cuenten
 		- contando, contado
 		- en: to count, to tell
 	- empezar (irregular)
-		- empiezo, empiezas, empieza, empezamos, empezáis, empiezan
+		- !empiezo, !empiezas, !empieza, empezamos, empezáis, !empiezan
 		- empezaba, empezabas, empezaba, empezábamos, empezabais, empezaban
-		- empecé, empezaste, empezó, empezamos, empezasteis, empezaron
+		- !empecé, empezaste, empezó, empezamos, empezasteis, empezaron
 		- empezaré, empezarás, empezará, empezaremos, empezaréis, empezarán
 		- empezaría, empezarías, empezaría, empezaríamos, empezaríais, empezarían
-		- empiece, empieces, empiece, empecemos, empecéis, empiecen
+		- !empiece, !empieces, !empiece, !empecemos, !empecéis, !empiecen
 		- empezara, empezaras, empezara, empezáramos, empezarais, empezaran
-		- *, empieza, empiece, empecemos, empezad, empiecen
+		- *, !empieza, !empiece, !empecemos, empezad, !empiecen
 		- empezando, empezado
 		- en: to start
 	- recordar (irregular)
-		- recuerdo, recuerdas, recuerda, recordamos, recordáis, recuerdan
+		- !recuerdo, !recuerdas, !recuerda, recordamos, recordáis, !recuerdan
 		- recordaba, recordabas, recordaba, recordábamos, recordabais, recordaban
 		- recordé, recordaste, recordó, recordamos, recordasteis, recordaron
 		- recordaré, recordarás, recordará, recordaremos, recordaréis, recordarán
 		- recordaría, recordarías, recordaría, recordaríamos, recordaríais, recordarían
-		- recuerde, recuerdes, recuerde, recordemos, recordéis, recuerden
+		- !recuerde, !recuerdes, !recuerde, recordemos, recordéis, !recuerden
 		- recordara, recordaras, recordara, recordáramos, recordarais, recordaran
-		- *, recuerda, recuerde, recordemos, recordad, recuerden
+		- *, !recuerda, !recuerde, recordemos, recordad, !recuerden
 		- recordando, recordado
 		- en: to remember
 	- terminar (regular)
@@ -1012,26 +1012,26 @@
 		- permitiendo, permitido
 		- en: to allow
 	- aparecer (irregular)
-		- aparezco, apareces, aparece, aparecemos, aparecéis, aparecen
+		- !aparezco, apareces, aparece, aparecemos, aparecéis, aparecen
 		- aparecía, aparecías, aparecía, aparecíamos, aparecíais, aparecían
 		- aparecí, apareciste, apareció, aparecimos, aparecisteis, aparecieron
 		- apareceré, aparecerás, aparecerá, apareceremos, apareceréis, aparecerán
 		- aparecería, aparecerías, aparecería, apareceríamos, apareceríais, aparecerían
-		- aparezca, aparezcas, aparezca, aparezcamos, aparezcáis, aparezcan
+		- !aparezca, !aparezcas, !aparezca, !aparezcamos, !aparezcáis, !aparezcan
 		- apareciera, aparecieras, apareciera, apareciéramos, aparecierais, aparecieran
-		- *, aparece, aparezca, aparezcamos, apareced, aparezcan
+		- *, aparece, !aparezca, !aparezcamos, apareced, !aparezcan
 		- apareciendo, aparecido
 		- en: to appear
 	- conseguir (irregular)
-		- consigo, consigues, consigue, conseguimos, conseguís, consiguen
+		- !consigo, !consigues, !consigue, conseguimos, conseguís, !consiguen
 		- conseguía, conseguías, conseguía, conseguíamos, conseguíais, conseguían
-		- conseguí, conseguiste, consiguió, conseguimos, conseguisteis, consiguieron
+		- conseguí, conseguiste, !consiguió, conseguimos, conseguisteis, !consiguieron
 		- conseguiré, conseguirás, conseguirá, conseguiremos, conseguiréis, conseguirán
 		- conseguiría, conseguirías, conseguiría, conseguiríamos, conseguiríais, conseguirían
-		- consiga, consigas, consiga, consigamos, consigáis, consigan
-		- consiguiera, consiguieras, consiguiera, consiguiéramos, consiguierais, consiguieran
-		- *, consigue, consiga, consigamos, conseguid, consigan
-		- consiguiendo, conseguido
+		- !consiga, !consigas, !consiga, !consigamos, !consigáis, !consigan
+		- !consiguiera, !consiguieras, !consiguiera, !consiguiéramos, !consiguierais, !consiguieran
+		- *, !consigue, !consiga, !consigamos, conseguid, !consigan
+		- !consiguiendo, conseguido
 		- en: to get, to achieve
 	- usar (regular)
 		- uso, usas, usa, usamos, usáis, usan
@@ -1045,14 +1045,14 @@
 		- usando, usado
 		- en: to use
 	- mantener (irregular)
-		- mantengo, mantienes, mantiene, mantenemos, mantenéis, mantienen
+		- !mantengo, !mantienes, !mantiene, mantenemos, mantenéis, !mantienen
 		- mantenía, mantenías, mantenía, manteníamos, manteníais, mantenían
-		- mantuve, mantuviste, mantuvo, mantuvimos, mantuvisteis, mantuvieron
-		- mantendré, mantendrás, mantendrá, mantendremos, mantendréis, mantendrán
-		- mantendría, mantendrías, mantendría, mantendríamos, mantendríais, mantendrían
-		- mantenga, mantengas, mantenga, mantengamos, mantengáis, mantengan
-		- mantuviera, mantuvieras, mantuviera, mantuviéramos, mantuvierais, mantuvieran
-		- *, mantén, mantenga, mantengamos, mantened, mantengan
+		- !mantuve, !mantuviste, !mantuvo, !mantuvimos, !mantuvisteis, !mantuvieron
+		- !mantendré, !mantendrás, !mantendrá, !mantendremos, !mantendréis, !mantendrán
+		- !mantendría, !mantendrías, !mantendría, !mantendríamos, !mantendríais, !mantendrían
+		- !mantenga, !mantengas, !mantenga, !mantengamos, !mantengáis, !mantengan
+		- !mantuviera, !mantuvieras, !mantuviera, !mantuviéramos, !mantuvierais, !mantuvieran
+		- *, !mantén, !mantenga, !mantengamos, mantened, !mantengan
 		- manteniendo, mantenido
 		- en: to maintain, to keep
 	- resultar (regular)
@@ -1069,13 +1069,13 @@
 	- leer (irregular)
 		- leo, lees, lee, leemos, leéis, leen
 		- leía, leías, leía, leíamos, leíais, leían
-		- leí, leíste, leyó, leímos, leísteis, leyeron
+		- leí, !leíste, !leyó, !leímos, !leísteis, !leyeron
 		- leeré, leerás, leerá, leeremos, leeréis, leerán
 		- leería, leerías, leería, leeríamos, leeríais, leerían
 		- lea, leas, lea, leamos, leáis, lean
-		- leyera, leyeras, leyera, leyéramos, leyerais, leyeran
+		- !leyera, !leyeras, !leyera, !leyéramos, !leyerais, !leyeran
 		- *, lee, lea, leamos, leed, lean
-		- leyendo, leído
+		- !leyendo, !leído
 		- en: to read
 	- cambiar (regular)
 		- cambio, cambias, cambia, cambiamos, cambiáis, cambian
@@ -1144,15 +1144,15 @@
 		- vendiendo, vendido
 		- en: to sell
 	- traer (irregular)
-		- traigo, traes, trae, traemos, traéis, traen
+		- !traigo, traes, trae, traemos, traéis, traen
 		- traía, traías, traía, traíamos, traíais, traían
-		- traje, trajiste, trajo, trajimos, trajisteis, trajeron
+		- !traje, !trajiste, !trajo, !trajimos, !trajisteis, !trajeron
 		- traeré, traerás, traerá, traeremos, traeréis, traerán
 		- traería, traerías, traería, traeríamos, traeríais, traerían
-		- traiga, traigas, traiga, traigamos, traigáis, traigan
-		- trajera, trajeras, trajera, trajéramos, trajerais, trajeran
-		- *, trae, traiga, traigamos, traed, traigan
-		- trayendo, traído
+		- !traiga, !traigas, !traiga, !traigamos, !traigáis, !traigan
+		- !trajera, !trajeras, !trajera, !trajéramos, !trajerais, !trajeran
+		- *, trae, !traiga, !traigamos, traed, !traigan
+		- !trayendo, !traído
 		- en: to bring
 	- partir (regular)
 		- parto, partes, parte, partimos, partís, parten
@@ -1166,15 +1166,15 @@
 		- partiendo, partido
 		- en: to depart, to split
 	- morir (irregular)
-		- muero, mueres, muere, morimos, morís, mueren
+		- !muero, !mueres, !muere, morimos, morís, !mueren
 		- moría, morías, moría, moríamos, moríais, morían
-		- morí, moriste, murió, morimos, moristeis, murieron
+		- morí, moriste, !murió, morimos, moristeis, !murieron
 		- moriré, morirás, morirá, moriremos, moriréis, morirán
 		- moriría, morirías, moriría, moriríamos, moriríais, morirían
-		- muera, mueras, muera, muramos, muráis, mueran
-		- muriera, murieras, muriera, muriéramos, murierais, murieran
-		- *, muere, muera, muramos, morid, mueran
-		- muriendo, muerto
+		- !muera, !mueras, !muera, !muramos, !muráis, !mueran
+		- !muriera, !murieras, !muriera, !muriéramos, !murierais, !murieran
+		- *, !muere, !muera, !muramos, morid, !mueran
+		- !muriendo, !muerto
 		- en: to die
 	- aceptar (regular)
 		- acepto, aceptas, acepta, aceptamos, aceptáis, aceptan
@@ -1199,15 +1199,15 @@
 		- realizando, realizado
 		- en: to carry out, to achieve
 	- suponer (irregular)
-		- supongo, supones, supone, suponemos, suponéis, suponen
+		- !supongo, supones, supone, suponemos, suponéis, suponen
 		- suponía, suponías, suponía, suponíamos, suponíais, suponían
-		- supuse, supusiste, supuso, supusimos, supusisteis, supusieron
-		- supondré, supondrás, supondrá, supondremos, supondréis, supondrán
-		- supondría, supondrías, supondría, supondríamos, supondríais, supondrían
-		- suponga, supongas, suponga, supongamos, supongáis, supongan
-		- supusiera, supusieras, supusiera, supusiéramos, supusierais, supusieran
-		- *, supón, suponga, supongamos, suponed, supongan
-		- suponiendo, supuesto
+		- !supuse, !supusiste, !supuso, !supusimos, !supusisteis, !supusieron
+		- !supondré, !supondrás, !supondrá, !supondremos, !supondréis, !supondrán
+		- !supondría, !supondrías, !supondría, !supondríamos, !supondríais, !supondrían
+		- !suponga, !supongas, !suponga, !supongamos, !supongáis, !supongan
+		- !supusiera, !supusieras, !supusiera, !supusiéramos, !supusierais, !supusieran
+		- *, !supón, !suponga, !supongamos, suponed, !supongan
+		- suponiendo, !supuesto
 		- en: to suppose
 	- lograr (regular)
 		- logro, logras, logra, logramos, lográis, logran
@@ -1254,26 +1254,26 @@
 		- tocando, tocado
 		- en: to touch, to play (instrument)
 	- reconocer (irregular)
-		- reconozco, reconoces, reconoce, reconocemos, reconocéis, reconocen
+		- !reconozco, reconoces, reconoce, reconocemos, reconocéis, reconocen
 		- reconocía, reconocías, reconocía, reconocíamos, reconocíais, reconocían
 		- reconocí, reconociste, reconoció, reconocimos, reconocisteis, reconocieron
 		- reconoceré, reconocerás, reconocerá, reconoceremos, reconoceréis, reconocerán
 		- reconocería, reconocerías, reconocería, reconoceríamos, reconoceríais, reconocerían
-		- reconozca, reconozcas, reconozca, reconozcamos, reconozcáis, reconozcan
+		- !reconozca, !reconozcas, !reconozca, !reconozcamos, !reconozcáis, !reconozcan
 		- reconociera, reconocieras, reconociera, reconociéramos, reconocierais, reconocieran
-		- *, reconoce, reconozca, reconozcamos, reconoced, reconozcan
+		- *, reconoce, !reconozca, !reconozcamos, reconoced, !reconozcan
 		- reconociendo, reconocido
 		- en: to recognize
 	- pedir (irregular)
-		- pido, pides, pide, pedimos, pedís, piden
+		- !pido, !pides, !pide, pedimos, pedís, !piden
 		- pedía, pedías, pedía, pedíamos, pedíais, pedían
-		- pedí, pediste, pidió, pedimos, pedisteis, pidieron
+		- pedí, pediste, !pidió, pedimos, pedisteis, !pidieron
 		- pediré, pedirás, pedirá, pediremos, pediréis, pedirán
 		- pediría, pedirías, pediría, pediríamos, pediríais, pedirían
-		- pida, pidas, pida, pidamos, pidáis, pidan
-		- pidiera, pidieras, pidiera, pidiéramos, pidierais, pidieran
-		- *, pide, pida, pidamos, pedid, pidan
-		- pidiendo, pedido
+		- !pida, !pidas, !pida, !pidamos, !pidáis, !pidan
+		- !pidiera, !pidieras, !pidiera, !pidiéramos, !pidierais, !pidieran
+		- *, !pide, !pida, !pidamos, pedid, !pidan
+		- !pidiendo, pedido
 		- en: to ask for, to order
 	- recibir (regular)
 		- recibo, recibes, recibe, recibimos, recibís, reciben
@@ -1287,25 +1287,25 @@
 		- recibiendo, recibido
 		- en: to receive
 	- perder (irregular)
-		- pierdo, pierdes, pierde, perdemos, perdéis, pierden
+		- !pierdo, !pierdes, !pierde, perdemos, perdéis, !pierden
 		- perdía, perdías, perdía, perdíamos, perdíais, perdían
 		- perdí, perdiste, perdió, perdimos, perdisteis, perdieron
 		- perderé, perderás, perderá, perderemos, perderéis, perderán
 		- perdería, perderías, perdería, perderíamos, perderíais, perderían
-		- pierda, pierdas, pierda, perdamos, perdáis, pierdan
+		- !pierda, !pierdas, !pierda, perdamos, perdáis, !pierdan
 		- perdiera, perdieras, perdiera, perdiéramos, perdierais, perdieran
-		- *, pierde, pierda, perdamos, perded, pierdan
+		- *, !pierde, !pierda, perdamos, perded, !pierdan
 		- perdiendo, perdido
 		- en: to lose, to miss
 	- producir (irregular)
-		- produzco, produces, produce, producimos, producís, producen
+		- !produzco, produces, produce, producimos, producís, producen
 		- producía, producías, producía, producíamos, producíais, producían
-		- produje, produjiste, produjo, produjimos, produjisteis, produjeron
+		- !produje, !produjiste, !produjo, !produjimos, !produjisteis, !produjeron
 		- produciré, producirás, producirá, produciremos, produciréis, producirán
 		- produciría, producirías, produciría, produciríamos, produciríais, producirían
-		- produzca, produzcas, produzca, produzcamos, produzcáis, produzcan
-		- produjera, produjeras, produjera, produjéramos, produjerais, produjeran
-		- *, produce, produzca, produzcamos, producid, produzcan
+		- !produzca, !produzcas, !produzca, !produzcamos, !produzcáis, !produzcan
+		- !produjera, !produjeras, !produjera, !produjéramos, !produjerais, !produjeran
+		- *, produce, !produzca, !produzcamos, producid, !produzcan
 		- produciendo, producido
 		- en: to produce
 	- ocurrir (regular)
@@ -1320,36 +1320,36 @@
 		- ocurriendo, ocurrido
 		- en: to occur, to happen
 	- mostrar (irregular)
-		- muestro, muestras, muestra, mostramos, mostráis, muestran
+		- !muestro, !muestras, !muestra, mostramos, mostráis, !muestran
 		- mostraba, mostrabas, mostraba, mostrábamos, mostrabais, mostraban
 		- mostré, mostraste, mostró, mostramos, mostrasteis, mostraron
 		- mostraré, mostrarás, mostrará, mostraremos, mostraréis, mostrarán
 		- mostraría, mostrarías, mostraría, mostraríamos, mostraríais, mostrarían
-		- muestre, muestres, muestre, mostremos, mostréis, muestren
+		- !muestre, !muestres, !muestre, mostremos, mostréis, !muestren
 		- mostrara, mostraras, mostrara, mostráramos, mostrarais, mostraran
-		- *, muestra, muestre, mostremos, mostrad, muestren
+		- *, !muestra, !muestre, mostremos, mostrad, !muestren
 		- mostrando, mostrado
 		- en: to show
 	- mover (irregular)
-		- muevo, mueves, mueve, movemos, movéis, mueven
+		- !muevo, !mueves, !mueve, movemos, movéis, !mueven
 		- movía, movías, movía, movíamos, movíais, movían
 		- moví, moviste, movió, movimos, movisteis, movieron
 		- moveré, moverás, moverá, moveremos, moveréis, moverán
 		- movería, moverías, movería, moveríamos, moveríais, moverían
-		- mueva, muevas, mueva, movamos, mováis, muevan
+		- !mueva, !muevas, !mueva, movamos, mováis, !muevan
 		- moviera, movieras, moviera, moviéramos, movierais, movieran
-		- *, mueve, mueva, movamos, moved, muevan
+		- *, !mueve, !mueva, movamos, moved, !muevan
 		- moviendo, movido
 		- en: to move
 	- jugar (irregular)
-		- juego, juegas, juega, jugamos, jugáis, juegan
+		- !juego, !juegas, !juega, jugamos, jugáis, !juegan
 		- jugaba, jugabas, jugaba, jugábamos, jugabais, jugaban
-		- jugué, jugaste, jugó, jugamos, jugasteis, jugaron
+		- !jugué, jugaste, jugó, jugamos, jugasteis, jugaron
 		- jugaré, jugarás, jugará, jugaremos, jugaréis, jugarán
 		- jugaría, jugarías, jugaría, jugaríamos, jugaríais, jugarían
-		- juegue, juegues, juegue, juguemos, juguéis, jueguen
+		- !juegue, !juegues, !juegue, !juguemos, !juguéis, !jueguen
 		- jugara, jugaras, jugara, jugáramos, jugarais, jugaran
-		- *, juega, juegue, juguemos, jugad, jueguen
+		- *, !juega, !juegue, !juguemos, jugad, !jueguen
 		- jugando, jugado
 		- en: to play
 	- pagar (regular)

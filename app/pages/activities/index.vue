@@ -131,7 +131,7 @@ const visibleActivities = computed(() => {
         v-for="act in visibleActivities"
         :key="act.path"
         :to="act.path"
-        class="p-5 sm:p-6 rounded-2xl bg-white dark:bg-[#182030] border-2 border-gray-200 dark:border-gray-700 shadow-md hover:shadow-lg hover:border-amber-500/70 dark:hover:border-amber-500/70 transition-all duration-200 group flex flex-col justify-start relative"
+        class="p-5 sm:p-6 rounded-2xl bg-white hover:bg-white/75 dark:bg-[#182030] dark:hover:bg-[#182030]/75 border-2 border-gray-200 dark:border-gray-700 shadow-md hover:shadow-lg transition-all duration-200 group flex flex-col justify-start relative"
       >
         <div class="flex items-start gap-3.5 mb-2.5">
           <div
@@ -141,7 +141,7 @@ const visibleActivities = computed(() => {
             <component :is="act.icon" class="w-5 h-5" />
           </div>
           <div>
-            <h2 class="text-xl font-bold text-gray-900 dark:text-white group-hover:text-amber-600 dark:group-hover:text-amber-400 transition-colors leading-tight pt-1">
+            <h2 class="text-xl font-bold text-gray-900 dark:text-white transition-colors leading-tight pt-1">
               {{ act.title }}
             </h2>
           </div>

@@ -8,7 +8,8 @@
       aria-label="Submit feedback or feature request"
     >
       <LightBulbIcon class="w-5 h-5" />
-      <span class="text-xs font-semibold hidden sm:inline text-amber-600 dark:text-amber-400">Have an idea?</span>
+      <span class="text-xs font-semibold hidden sm:inline md:hidden min-[1241px]:inline text-amber-600 dark:text-amber-400 whitespace-nowrap">Have an idea?</span>
+      <span class="text-xs font-semibold hidden md:inline min-[1241px]:hidden text-amber-600 dark:text-amber-400 whitespace-nowrap">Idea?</span>
     </button>
 
     <!-- Top Drawer Overlay Form -->

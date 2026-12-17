@@ -20,6 +20,7 @@ export interface SpanishVerb {
   gerund: string;
   pastParticiple: string;
   translation: string;
+  irregularCells: string[];
 }
 
 export function parseSpanishVerbs(): { verbs: SpanishVerb[]; totalVerbs: number } {
@@ -99,18 +100,30 @@ export function parseSpanishVerbs(): { verbs: SpanishVerb[]; totalVerbs: number 
       continue;
     }
 
-    const splitItems = (lineStr: string) =>
-      lineStr.split(',').map(s => s.trim()).filter(Boolean);
+    const irregularCells: string[] = [];
+    const parseTenseLine = (tenseKey: string, lineStr: string) =>
+      lineStr.split(',').map(s => s.trim()).filter(Boolean).map((item, idx) => {
+        if (item.startsWith('!')) {
+          irregularCells.push(`${tenseKey}:${idx}`);
+          return item.replace(/^!+/, '');
+        }
+        return item;
+      });
 
-    const present = splitItems(raw.lines[0]);
-    const imperfect = splitItems(raw.lines[1]);
-    const preterite = splitItems(raw.lines[2]);
-    const future = splitItems(raw.lines[3]);
-    const conditional = splitItems(raw.lines[4]);
-    const presentSubjunctive = splitItems(raw.lines[5]);
-    const imperfectSubjunctive = splitItems(raw.lines[6]);
-    const imperative = raw.lines.length >= 9 ? splitItems(raw.lines[7]) : [];
-    const nonFinite = splitItems(raw.lines.length >= 9 ? raw.lines[8] : raw.lines[7]);
+    const present = parseTenseLine('present', raw.lines[0]!);
+    const imperfect = parseTenseLine('imperfect', raw.lines[1]!);
+    const preterite = parseTenseLine('preterite', raw.lines[2]!);
+    const future = parseTenseLine('future', raw.lines[3]!);
+    const conditional = parseTenseLine('conditional', raw.lines[4]!);
+    const presentSubjunctive = parseTenseLine('presentSubjunctive', raw.lines[5]!);
+    const imperfectSubjunctive = parseTenseLine('imperfectSubjunctive', raw.lines[6]!);
+    const imperative = raw.lines.length >= 9 ? parseTenseLine('imperative', raw.lines[7]!) : [];
+    const nonFiniteLine = raw.lines.length >= 9 ? raw.lines[8]! : raw.lines[7]!;
+    const nonFiniteRaw = nonFiniteLine ? nonFiniteLine.split(',').map(s => s.trim()).filter(Boolean) : [];
+    const rawGerund = nonFiniteRaw[0] || '';
+    const rawPastParticiple = nonFiniteRaw[1] || '';
+    const gerund = rawGerund.startsWith('!') ? (irregularCells.push('gerund'), rawGerund.replace(/^!+/, '')) : rawGerund;
+    const pastParticiple = rawPastParticiple.startsWith('!') ? (irregularCells.push('pastParticiple'), rawPastParticiple.replace(/^!+/, '')) : rawPastParticiple;
 
     parsedVerbs.push({
       verb: raw.verb,
@@ -123,9 +136,10 @@ export function parseSpanishVerbs(): { verbs: SpanishVerb[]; totalVerbs: number 
       presentSubjunctive,
       imperfectSubjunctive,
       imperative,
-      gerund: nonFinite[0] || '',
-      pastParticiple: nonFinite[1] || '',
-      translation
+      gerund,
+      pastParticiple,
+      translation,
+      irregularCells
     });
   }
 
