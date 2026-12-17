@@ -8,7 +8,8 @@
       aria-label="Submit feedback or feature request"
     >
       <LightBulbIcon class="w-5 h-5" />
-      <span class="text-xs font-semibold hidden sm:inline text-amber-600 dark:text-amber-400">Have an idea?</span>
+      <span class="idea-label-full text-xs font-semibold text-amber-600 dark:text-amber-400 whitespace-nowrap">Have an idea?</span>
+      <span class="idea-label-short text-xs font-semibold text-amber-600 dark:text-amber-400 whitespace-nowrap">Idea?</span>
     </button>
 
     <!-- Top Drawer Overlay Form -->
@@ -242,3 +243,34 @@ const submitIdea = async () => {
   }
 }
 </script>
+
+<style scoped>
+.idea-label-full,
+.idea-label-short {
+  display: none;
+}
+
+@media (min-width: 640px) {
+  .idea-label-full {
+    display: inline;
+  }
+}
+
+@media (min-width: 768px) {
+  .idea-label-full {
+    display: none;
+  }
+  .idea-label-short {
+    display: inline;
+  }
+}
+
+@media (min-width: 1241px) {
+  .idea-label-full {
+    display: inline;
+  }
+  .idea-label-short {
+    display: none;
+  }
+}
+</style>

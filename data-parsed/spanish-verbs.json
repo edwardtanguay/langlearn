@@ -68,7 +68,8 @@
     ],
     "gerund": "hablando",
     "pastParticiple": "hablado",
-    "translation": "to speak"
+    "translation": "to speak",
+    "irregularCells": []
   },
   {
     "verb": "comer",
@@ -139,7 +140,8 @@
     ],
     "gerund": "comiendo",
     "pastParticiple": "comido",
-    "translation": "to eat"
+    "translation": "to eat",
+    "irregularCells": []
   },
   {
     "verb": "creer",
@@ -210,7 +212,8 @@
     ],
     "gerund": "creyendo",
     "pastParticiple": "creído",
-    "translation": "to believe"
+    "translation": "to believe",
+    "irregularCells": []
   },
   {
     "verb": "vivir",
@@ -281,7 +284,8 @@
     ],
     "gerund": "viviendo",
     "pastParticiple": "vivido",
-    "translation": "to live"
+    "translation": "to live",
+    "irregularCells": []
   },
   {
     "verb": "ir",
@@ -352,7 +356,44 @@
     ],
     "gerund": "yendo",
     "pastParticiple": "ido",
-    "translation": "to go"
+    "translation": "to go",
+    "irregularCells": [
+      "present:0",
+      "present:1",
+      "present:2",
+      "present:3",
+      "present:4",
+      "present:5",
+      "imperfect:0",
+      "imperfect:1",
+      "imperfect:2",
+      "imperfect:3",
+      "imperfect:4",
+      "imperfect:5",
+      "preterite:0",
+      "preterite:1",
+      "preterite:2",
+      "preterite:3",
+      "preterite:4",
+      "preterite:5",
+      "presentSubjunctive:0",
+      "presentSubjunctive:1",
+      "presentSubjunctive:2",
+      "presentSubjunctive:3",
+      "presentSubjunctive:4",
+      "presentSubjunctive:5",
+      "imperfectSubjunctive:0",
+      "imperfectSubjunctive:1",
+      "imperfectSubjunctive:2",
+      "imperfectSubjunctive:3",
+      "imperfectSubjunctive:4",
+      "imperfectSubjunctive:5",
+      "imperative:1",
+      "imperative:2",
+      "imperative:3",
+      "imperative:5",
+      "gerund"
+    ]
   },
   {
     "verb": "ser",
@@ -423,7 +464,43 @@
     ],
     "gerund": "siendo",
     "pastParticiple": "sido",
-    "translation": "to be (permanent)"
+    "translation": "to be (permanent)",
+    "irregularCells": [
+      "present:0",
+      "present:1",
+      "present:2",
+      "present:3",
+      "present:4",
+      "present:5",
+      "imperfect:0",
+      "imperfect:1",
+      "imperfect:2",
+      "imperfect:3",
+      "imperfect:4",
+      "imperfect:5",
+      "preterite:0",
+      "preterite:1",
+      "preterite:2",
+      "preterite:3",
+      "preterite:4",
+      "preterite:5",
+      "presentSubjunctive:0",
+      "presentSubjunctive:1",
+      "presentSubjunctive:2",
+      "presentSubjunctive:3",
+      "presentSubjunctive:4",
+      "presentSubjunctive:5",
+      "imperfectSubjunctive:0",
+      "imperfectSubjunctive:1",
+      "imperfectSubjunctive:2",
+      "imperfectSubjunctive:3",
+      "imperfectSubjunctive:4",
+      "imperfectSubjunctive:5",
+      "imperative:1",
+      "imperative:2",
+      "imperative:3",
+      "imperative:5"
+    ]
   },
   {
     "verb": "estar",
@@ -494,7 +571,32 @@
     ],
     "gerund": "estando",
     "pastParticiple": "estado",
-    "translation": "to be (state/location)"
+    "translation": "to be (state/location)",
+    "irregularCells": [
+      "present:0",
+      "present:1",
+      "present:2",
+      "present:5",
+      "preterite:0",
+      "preterite:1",
+      "preterite:2",
+      "preterite:3",
+      "preterite:4",
+      "preterite:5",
+      "presentSubjunctive:0",
+      "presentSubjunctive:1",
+      "presentSubjunctive:2",
+      "presentSubjunctive:5",
+      "imperfectSubjunctive:0",
+      "imperfectSubjunctive:1",
+      "imperfectSubjunctive:2",
+      "imperfectSubjunctive:3",
+      "imperfectSubjunctive:4",
+      "imperfectSubjunctive:5",
+      "imperative:1",
+      "imperative:2",
+      "imperative:5"
+    ]
   },
   {
     "verb": "haber",
@@ -565,7 +667,46 @@
     ],
     "gerund": "habiendo",
     "pastParticiple": "habido",
-    "translation": "to have (auxiliary)"
+    "translation": "to have (auxiliary)",
+    "irregularCells": [
+      "present:0",
+      "present:1",
+      "present:2",
+      "present:3",
+      "present:5",
+      "preterite:0",
+      "preterite:1",
+      "preterite:2",
+      "preterite:3",
+      "preterite:4",
+      "preterite:5",
+      "future:0",
+      "future:1",
+      "future:2",
+      "future:3",
+      "future:4",
+      "future:5",
+      "conditional:0",
+      "conditional:1",
+      "conditional:2",
+      "conditional:3",
+      "conditional:4",
+      "conditional:5",
+      "presentSubjunctive:0",
+      "presentSubjunctive:1",
+      "presentSubjunctive:2",
+      "presentSubjunctive:3",
+      "presentSubjunctive:4",
+      "presentSubjunctive:5",
+      "imperfectSubjunctive:0",
+      "imperfectSubjunctive:1",
+      "imperfectSubjunctive:2",
+      "imperfectSubjunctive:3",
+      "imperfectSubjunctive:4",
+      "imperfectSubjunctive:5",
+      "imperative:2",
+      "imperative:5"
+    ]
   },
   {
     "verb": "tener",
@@ -636,7 +777,47 @@
     ],
     "gerund": "teniendo",
     "pastParticiple": "tenido",
-    "translation": "to have"
+    "translation": "to have",
+    "irregularCells": [
+      "present:0",
+      "present:1",
+      "present:2",
+      "present:5",
+      "preterite:0",
+      "preterite:1",
+      "preterite:2",
+      "preterite:3",
+      "preterite:4",
+      "preterite:5",
+      "future:0",
+      "future:1",
+      "future:2",
+      "future:3",
+      "future:4",
+      "future:5",
+      "conditional:0",
+      "conditional:1",
+      "conditional:2",
+      "conditional:3",
+      "conditional:4",
+      "conditional:5",
+      "presentSubjunctive:0",
+      "presentSubjunctive:1",
+      "presentSubjunctive:2",
+      "presentSubjunctive:3",
+      "presentSubjunctive:4",
+      "presentSubjunctive:5",
+      "imperfectSubjunctive:0",
+      "imperfectSubjunctive:1",
+      "imperfectSubjunctive:2",
+      "imperfectSubjunctive:3",
+      "imperfectSubjunctive:4",
+      "imperfectSubjunctive:5",
+      "imperative:1",
+      "imperative:2",
+      "imperative:3",
+      "imperative:5"
+    ]
   },
   {
     "verb": "hacer",
@@ -707,7 +888,45 @@
     ],
     "gerund": "haciendo",
     "pastParticiple": "hecho",
-    "translation": "to do, to make"
+    "translation": "to do, to make",
+    "irregularCells": [
+      "present:0",
+      "preterite:0",
+      "preterite:1",
+      "preterite:2",
+      "preterite:3",
+      "preterite:4",
+      "preterite:5",
+      "future:0",
+      "future:1",
+      "future:2",
+      "future:3",
+      "future:4",
+      "future:5",
+      "conditional:0",
+      "conditional:1",
+      "conditional:2",
+      "conditional:3",
+      "conditional:4",
+      "conditional:5",
+      "presentSubjunctive:0",
+      "presentSubjunctive:1",
+      "presentSubjunctive:2",
+      "presentSubjunctive:3",
+      "presentSubjunctive:4",
+      "presentSubjunctive:5",
+      "imperfectSubjunctive:0",
+      "imperfectSubjunctive:1",
+      "imperfectSubjunctive:2",
+      "imperfectSubjunctive:3",
+      "imperfectSubjunctive:4",
+      "imperfectSubjunctive:5",
+      "imperative:1",
+      "imperative:2",
+      "imperative:3",
+      "imperative:5",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "dar",
@@ -778,7 +997,27 @@
     ],
     "gerund": "dando",
     "pastParticiple": "dado",
-    "translation": "to give"
+    "translation": "to give",
+    "irregularCells": [
+      "present:0",
+      "present:4",
+      "preterite:0",
+      "preterite:1",
+      "preterite:2",
+      "preterite:3",
+      "preterite:4",
+      "preterite:5",
+      "presentSubjunctive:0",
+      "presentSubjunctive:2",
+      "presentSubjunctive:4",
+      "imperfectSubjunctive:0",
+      "imperfectSubjunctive:1",
+      "imperfectSubjunctive:2",
+      "imperfectSubjunctive:3",
+      "imperfectSubjunctive:4",
+      "imperfectSubjunctive:5",
+      "imperative:2"
+    ]
   },
   {
     "verb": "ver",
@@ -849,7 +1088,29 @@
     ],
     "gerund": "viendo",
     "pastParticiple": "visto",
-    "translation": "to see"
+    "translation": "to see",
+    "irregularCells": [
+      "present:0",
+      "present:4",
+      "imperfect:0",
+      "imperfect:1",
+      "imperfect:2",
+      "imperfect:3",
+      "imperfect:4",
+      "imperfect:5",
+      "preterite:0",
+      "preterite:2",
+      "presentSubjunctive:0",
+      "presentSubjunctive:1",
+      "presentSubjunctive:2",
+      "presentSubjunctive:3",
+      "presentSubjunctive:4",
+      "presentSubjunctive:5",
+      "imperative:2",
+      "imperative:3",
+      "imperative:5",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "quedar",
@@ -920,7 +1181,8 @@
     ],
     "gerund": "quedando",
     "pastParticiple": "quedado",
-    "translation": "to stay, to meet up"
+    "translation": "to stay, to meet up",
+    "irregularCells": []
   },
   {
     "verb": "quedarse",
@@ -991,7 +1253,8 @@
     ],
     "gerund": "quedándose",
     "pastParticiple": "quedado",
-    "translation": "to stay (remain)"
+    "translation": "to stay (remain)",
+    "irregularCells": []
   },
   {
     "verb": "irse",
@@ -1062,7 +1325,57 @@
     ],
     "gerund": "yéndose",
     "pastParticiple": "ido",
-    "translation": "to leave, to go away"
+    "translation": "to leave, to go away",
+    "irregularCells": [
+      "present:0",
+      "present:1",
+      "present:2",
+      "present:3",
+      "present:4",
+      "present:5",
+      "imperfect:0",
+      "imperfect:1",
+      "imperfect:2",
+      "imperfect:3",
+      "imperfect:4",
+      "imperfect:5",
+      "preterite:0",
+      "preterite:1",
+      "preterite:2",
+      "preterite:3",
+      "preterite:4",
+      "preterite:5",
+      "future:0",
+      "future:1",
+      "future:2",
+      "future:3",
+      "future:4",
+      "future:5",
+      "conditional:0",
+      "conditional:1",
+      "conditional:2",
+      "conditional:3",
+      "conditional:4",
+      "conditional:5",
+      "presentSubjunctive:0",
+      "presentSubjunctive:1",
+      "presentSubjunctive:2",
+      "presentSubjunctive:3",
+      "presentSubjunctive:4",
+      "presentSubjunctive:5",
+      "imperfectSubjunctive:0",
+      "imperfectSubjunctive:1",
+      "imperfectSubjunctive:2",
+      "imperfectSubjunctive:3",
+      "imperfectSubjunctive:4",
+      "imperfectSubjunctive:5",
+      "imperative:1",
+      "imperative:2",
+      "imperative:3",
+      "imperative:4",
+      "imperative:5",
+      "gerund"
+    ]
   },
   {
     "verb": "ponerse",
@@ -1133,7 +1446,58 @@
     ],
     "gerund": "poniéndose",
     "pastParticiple": "puesto",
-    "translation": "to put on, to become"
+    "translation": "to put on, to become",
+    "irregularCells": [
+      "present:0",
+      "present:1",
+      "present:2",
+      "present:3",
+      "present:4",
+      "present:5",
+      "imperfect:0",
+      "imperfect:1",
+      "imperfect:2",
+      "imperfect:3",
+      "imperfect:4",
+      "imperfect:5",
+      "preterite:0",
+      "preterite:1",
+      "preterite:2",
+      "preterite:3",
+      "preterite:4",
+      "preterite:5",
+      "future:0",
+      "future:1",
+      "future:2",
+      "future:3",
+      "future:4",
+      "future:5",
+      "conditional:0",
+      "conditional:1",
+      "conditional:2",
+      "conditional:3",
+      "conditional:4",
+      "conditional:5",
+      "presentSubjunctive:0",
+      "presentSubjunctive:1",
+      "presentSubjunctive:2",
+      "presentSubjunctive:3",
+      "presentSubjunctive:4",
+      "presentSubjunctive:5",
+      "imperfectSubjunctive:0",
+      "imperfectSubjunctive:1",
+      "imperfectSubjunctive:2",
+      "imperfectSubjunctive:3",
+      "imperfectSubjunctive:4",
+      "imperfectSubjunctive:5",
+      "imperative:1",
+      "imperative:2",
+      "imperative:3",
+      "imperative:4",
+      "imperative:5",
+      "gerund",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "sentirse",
@@ -1204,7 +1568,57 @@
     ],
     "gerund": "sintiéndose",
     "pastParticiple": "sentido",
-    "translation": "to feel"
+    "translation": "to feel",
+    "irregularCells": [
+      "present:0",
+      "present:1",
+      "present:2",
+      "present:3",
+      "present:4",
+      "present:5",
+      "imperfect:0",
+      "imperfect:1",
+      "imperfect:2",
+      "imperfect:3",
+      "imperfect:4",
+      "imperfect:5",
+      "preterite:0",
+      "preterite:1",
+      "preterite:2",
+      "preterite:3",
+      "preterite:4",
+      "preterite:5",
+      "future:0",
+      "future:1",
+      "future:2",
+      "future:3",
+      "future:4",
+      "future:5",
+      "conditional:0",
+      "conditional:1",
+      "conditional:2",
+      "conditional:3",
+      "conditional:4",
+      "conditional:5",
+      "presentSubjunctive:0",
+      "presentSubjunctive:1",
+      "presentSubjunctive:2",
+      "presentSubjunctive:3",
+      "presentSubjunctive:4",
+      "presentSubjunctive:5",
+      "imperfectSubjunctive:0",
+      "imperfectSubjunctive:1",
+      "imperfectSubjunctive:2",
+      "imperfectSubjunctive:3",
+      "imperfectSubjunctive:4",
+      "imperfectSubjunctive:5",
+      "imperative:1",
+      "imperative:2",
+      "imperative:3",
+      "imperative:4",
+      "imperative:5",
+      "gerund"
+    ]
   },
   {
     "verb": "darse",
@@ -1275,7 +1689,57 @@
     ],
     "gerund": "dándose",
     "pastParticiple": "dado",
-    "translation": "to give oneself, to realize"
+    "translation": "to give oneself, to realize",
+    "irregularCells": [
+      "present:0",
+      "present:1",
+      "present:2",
+      "present:3",
+      "present:4",
+      "present:5",
+      "imperfect:0",
+      "imperfect:1",
+      "imperfect:2",
+      "imperfect:3",
+      "imperfect:4",
+      "imperfect:5",
+      "preterite:0",
+      "preterite:1",
+      "preterite:2",
+      "preterite:3",
+      "preterite:4",
+      "preterite:5",
+      "future:0",
+      "future:1",
+      "future:2",
+      "future:3",
+      "future:4",
+      "future:5",
+      "conditional:0",
+      "conditional:1",
+      "conditional:2",
+      "conditional:3",
+      "conditional:4",
+      "conditional:5",
+      "presentSubjunctive:0",
+      "presentSubjunctive:1",
+      "presentSubjunctive:2",
+      "presentSubjunctive:3",
+      "presentSubjunctive:4",
+      "presentSubjunctive:5",
+      "imperfectSubjunctive:0",
+      "imperfectSubjunctive:1",
+      "imperfectSubjunctive:2",
+      "imperfectSubjunctive:3",
+      "imperfectSubjunctive:4",
+      "imperfectSubjunctive:5",
+      "imperative:1",
+      "imperative:2",
+      "imperative:3",
+      "imperative:4",
+      "imperative:5",
+      "gerund"
+    ]
   },
   {
     "verb": "enterarse",
@@ -1346,7 +1810,8 @@
     ],
     "gerund": "enterándose",
     "pastParticiple": "enterado",
-    "translation": "to find out"
+    "translation": "to find out",
+    "irregularCells": []
   },
   {
     "verb": "sentarse",
@@ -1417,7 +1882,57 @@
     ],
     "gerund": "sentándose",
     "pastParticiple": "sentado",
-    "translation": "to sit down"
+    "translation": "to sit down",
+    "irregularCells": [
+      "present:0",
+      "present:1",
+      "present:2",
+      "present:3",
+      "present:4",
+      "present:5",
+      "imperfect:0",
+      "imperfect:1",
+      "imperfect:2",
+      "imperfect:3",
+      "imperfect:4",
+      "imperfect:5",
+      "preterite:0",
+      "preterite:1",
+      "preterite:2",
+      "preterite:3",
+      "preterite:4",
+      "preterite:5",
+      "future:0",
+      "future:1",
+      "future:2",
+      "future:3",
+      "future:4",
+      "future:5",
+      "conditional:0",
+      "conditional:1",
+      "conditional:2",
+      "conditional:3",
+      "conditional:4",
+      "conditional:5",
+      "presentSubjunctive:0",
+      "presentSubjunctive:1",
+      "presentSubjunctive:2",
+      "presentSubjunctive:3",
+      "presentSubjunctive:4",
+      "presentSubjunctive:5",
+      "imperfectSubjunctive:0",
+      "imperfectSubjunctive:1",
+      "imperfectSubjunctive:2",
+      "imperfectSubjunctive:3",
+      "imperfectSubjunctive:4",
+      "imperfectSubjunctive:5",
+      "imperative:1",
+      "imperative:2",
+      "imperative:3",
+      "imperative:4",
+      "imperative:5",
+      "gerund"
+    ]
   },
   {
     "verb": "acordarse",
@@ -1488,7 +2003,57 @@
     ],
     "gerund": "acordándose",
     "pastParticiple": "acordado",
-    "translation": "to remember"
+    "translation": "to remember",
+    "irregularCells": [
+      "present:0",
+      "present:1",
+      "present:2",
+      "present:3",
+      "present:4",
+      "present:5",
+      "imperfect:0",
+      "imperfect:1",
+      "imperfect:2",
+      "imperfect:3",
+      "imperfect:4",
+      "imperfect:5",
+      "preterite:0",
+      "preterite:1",
+      "preterite:2",
+      "preterite:3",
+      "preterite:4",
+      "preterite:5",
+      "future:0",
+      "future:1",
+      "future:2",
+      "future:3",
+      "future:4",
+      "future:5",
+      "conditional:0",
+      "conditional:1",
+      "conditional:2",
+      "conditional:3",
+      "conditional:4",
+      "conditional:5",
+      "presentSubjunctive:0",
+      "presentSubjunctive:1",
+      "presentSubjunctive:2",
+      "presentSubjunctive:3",
+      "presentSubjunctive:4",
+      "presentSubjunctive:5",
+      "imperfectSubjunctive:0",
+      "imperfectSubjunctive:1",
+      "imperfectSubjunctive:2",
+      "imperfectSubjunctive:3",
+      "imperfectSubjunctive:4",
+      "imperfectSubjunctive:5",
+      "imperative:1",
+      "imperative:2",
+      "imperative:3",
+      "imperative:4",
+      "imperative:5",
+      "gerund"
+    ]
   },
   {
     "verb": "verse",
@@ -1559,7 +2124,58 @@
     ],
     "gerund": "viéndose",
     "pastParticiple": "visto",
-    "translation": "to see oneself, to look"
+    "translation": "to see oneself, to look",
+    "irregularCells": [
+      "present:0",
+      "present:1",
+      "present:2",
+      "present:3",
+      "present:4",
+      "present:5",
+      "imperfect:0",
+      "imperfect:1",
+      "imperfect:2",
+      "imperfect:3",
+      "imperfect:4",
+      "imperfect:5",
+      "preterite:0",
+      "preterite:1",
+      "preterite:2",
+      "preterite:3",
+      "preterite:4",
+      "preterite:5",
+      "future:0",
+      "future:1",
+      "future:2",
+      "future:3",
+      "future:4",
+      "future:5",
+      "conditional:0",
+      "conditional:1",
+      "conditional:2",
+      "conditional:3",
+      "conditional:4",
+      "conditional:5",
+      "presentSubjunctive:0",
+      "presentSubjunctive:1",
+      "presentSubjunctive:2",
+      "presentSubjunctive:3",
+      "presentSubjunctive:4",
+      "presentSubjunctive:5",
+      "imperfectSubjunctive:0",
+      "imperfectSubjunctive:1",
+      "imperfectSubjunctive:2",
+      "imperfectSubjunctive:3",
+      "imperfectSubjunctive:4",
+      "imperfectSubjunctive:5",
+      "imperative:1",
+      "imperative:2",
+      "imperative:3",
+      "imperative:4",
+      "imperative:5",
+      "gerund",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "venir",
@@ -1630,7 +2246,48 @@
     ],
     "gerund": "viniendo",
     "pastParticiple": "venido",
-    "translation": "to come"
+    "translation": "to come",
+    "irregularCells": [
+      "present:0",
+      "present:1",
+      "present:2",
+      "present:5",
+      "preterite:0",
+      "preterite:1",
+      "preterite:2",
+      "preterite:3",
+      "preterite:4",
+      "preterite:5",
+      "future:0",
+      "future:1",
+      "future:2",
+      "future:3",
+      "future:4",
+      "future:5",
+      "conditional:0",
+      "conditional:1",
+      "conditional:2",
+      "conditional:3",
+      "conditional:4",
+      "conditional:5",
+      "presentSubjunctive:0",
+      "presentSubjunctive:1",
+      "presentSubjunctive:2",
+      "presentSubjunctive:3",
+      "presentSubjunctive:4",
+      "presentSubjunctive:5",
+      "imperfectSubjunctive:0",
+      "imperfectSubjunctive:1",
+      "imperfectSubjunctive:2",
+      "imperfectSubjunctive:3",
+      "imperfectSubjunctive:4",
+      "imperfectSubjunctive:5",
+      "imperative:1",
+      "imperative:2",
+      "imperative:3",
+      "imperative:5",
+      "gerund"
+    ]
   },
   {
     "verb": "deber",
@@ -1701,7 +2358,8 @@
     ],
     "gerund": "debiendo",
     "pastParticiple": "debido",
-    "translation": "to must, to owe"
+    "translation": "to must, to owe",
+    "irregularCells": []
   },
   {
     "verb": "poder",
@@ -1772,7 +2430,45 @@
     ],
     "gerund": "pudiendo",
     "pastParticiple": "podido",
-    "translation": "to be able to, can"
+    "translation": "to be able to, can",
+    "irregularCells": [
+      "present:0",
+      "present:1",
+      "present:2",
+      "present:5",
+      "preterite:0",
+      "preterite:1",
+      "preterite:2",
+      "preterite:3",
+      "preterite:4",
+      "preterite:5",
+      "future:0",
+      "future:1",
+      "future:2",
+      "future:3",
+      "future:4",
+      "future:5",
+      "conditional:0",
+      "conditional:1",
+      "conditional:2",
+      "conditional:3",
+      "conditional:4",
+      "conditional:5",
+      "presentSubjunctive:0",
+      "presentSubjunctive:1",
+      "presentSubjunctive:2",
+      "presentSubjunctive:5",
+      "imperfectSubjunctive:0",
+      "imperfectSubjunctive:1",
+      "imperfectSubjunctive:2",
+      "imperfectSubjunctive:3",
+      "imperfectSubjunctive:4",
+      "imperfectSubjunctive:5",
+      "imperative:1",
+      "imperative:2",
+      "imperative:5",
+      "gerund"
+    ]
   },
   {
     "verb": "poner",
@@ -1843,7 +2539,45 @@
     ],
     "gerund": "poniendo",
     "pastParticiple": "puesto",
-    "translation": "to put"
+    "translation": "to put",
+    "irregularCells": [
+      "present:0",
+      "preterite:0",
+      "preterite:1",
+      "preterite:2",
+      "preterite:3",
+      "preterite:4",
+      "preterite:5",
+      "future:0",
+      "future:1",
+      "future:2",
+      "future:3",
+      "future:4",
+      "future:5",
+      "conditional:0",
+      "conditional:1",
+      "conditional:2",
+      "conditional:3",
+      "conditional:4",
+      "conditional:5",
+      "presentSubjunctive:0",
+      "presentSubjunctive:1",
+      "presentSubjunctive:2",
+      "presentSubjunctive:3",
+      "presentSubjunctive:4",
+      "presentSubjunctive:5",
+      "imperfectSubjunctive:0",
+      "imperfectSubjunctive:1",
+      "imperfectSubjunctive:2",
+      "imperfectSubjunctive:3",
+      "imperfectSubjunctive:4",
+      "imperfectSubjunctive:5",
+      "imperative:1",
+      "imperative:2",
+      "imperative:3",
+      "imperative:5",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "salir",
@@ -1914,7 +2648,32 @@
     ],
     "gerund": "saliendo",
     "pastParticiple": "salido",
-    "translation": "to go out, to leave"
+    "translation": "to go out, to leave",
+    "irregularCells": [
+      "present:0",
+      "future:0",
+      "future:1",
+      "future:2",
+      "future:3",
+      "future:4",
+      "future:5",
+      "conditional:0",
+      "conditional:1",
+      "conditional:2",
+      "conditional:3",
+      "conditional:4",
+      "conditional:5",
+      "presentSubjunctive:0",
+      "presentSubjunctive:1",
+      "presentSubjunctive:2",
+      "presentSubjunctive:3",
+      "presentSubjunctive:4",
+      "presentSubjunctive:5",
+      "imperative:1",
+      "imperative:2",
+      "imperative:3",
+      "imperative:5"
+    ]
   },
   {
     "verb": "decir",
@@ -1985,7 +2744,49 @@
     ],
     "gerund": "diciendo",
     "pastParticiple": "dicho",
-    "translation": "to say, to tell"
+    "translation": "to say, to tell",
+    "irregularCells": [
+      "present:0",
+      "present:1",
+      "present:2",
+      "present:5",
+      "preterite:0",
+      "preterite:1",
+      "preterite:2",
+      "preterite:3",
+      "preterite:4",
+      "preterite:5",
+      "future:0",
+      "future:1",
+      "future:2",
+      "future:3",
+      "future:4",
+      "future:5",
+      "conditional:0",
+      "conditional:1",
+      "conditional:2",
+      "conditional:3",
+      "conditional:4",
+      "conditional:5",
+      "presentSubjunctive:0",
+      "presentSubjunctive:1",
+      "presentSubjunctive:2",
+      "presentSubjunctive:3",
+      "presentSubjunctive:4",
+      "presentSubjunctive:5",
+      "imperfectSubjunctive:0",
+      "imperfectSubjunctive:1",
+      "imperfectSubjunctive:2",
+      "imperfectSubjunctive:3",
+      "imperfectSubjunctive:4",
+      "imperfectSubjunctive:5",
+      "imperative:1",
+      "imperative:2",
+      "imperative:3",
+      "imperative:5",
+      "gerund",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "saber",
@@ -2056,7 +2857,43 @@
     ],
     "gerund": "sabiendo",
     "pastParticiple": "sabido",
-    "translation": "to know (facts), to know how"
+    "translation": "to know (facts), to know how",
+    "irregularCells": [
+      "present:0",
+      "preterite:0",
+      "preterite:1",
+      "preterite:2",
+      "preterite:3",
+      "preterite:4",
+      "preterite:5",
+      "future:0",
+      "future:1",
+      "future:2",
+      "future:3",
+      "future:4",
+      "future:5",
+      "conditional:0",
+      "conditional:1",
+      "conditional:2",
+      "conditional:3",
+      "conditional:4",
+      "conditional:5",
+      "presentSubjunctive:0",
+      "presentSubjunctive:1",
+      "presentSubjunctive:2",
+      "presentSubjunctive:3",
+      "presentSubjunctive:4",
+      "presentSubjunctive:5",
+      "imperfectSubjunctive:0",
+      "imperfectSubjunctive:1",
+      "imperfectSubjunctive:2",
+      "imperfectSubjunctive:3",
+      "imperfectSubjunctive:4",
+      "imperfectSubjunctive:5",
+      "imperative:2",
+      "imperative:3",
+      "imperative:5"
+    ]
   },
   {
     "verb": "dormir",
@@ -2127,7 +2964,32 @@
     ],
     "gerund": "durmiendo",
     "pastParticiple": "dormido",
-    "translation": "to sleep"
+    "translation": "to sleep",
+    "irregularCells": [
+      "present:0",
+      "present:1",
+      "present:2",
+      "present:5",
+      "preterite:2",
+      "preterite:5",
+      "presentSubjunctive:0",
+      "presentSubjunctive:1",
+      "presentSubjunctive:2",
+      "presentSubjunctive:3",
+      "presentSubjunctive:4",
+      "presentSubjunctive:5",
+      "imperfectSubjunctive:0",
+      "imperfectSubjunctive:1",
+      "imperfectSubjunctive:2",
+      "imperfectSubjunctive:3",
+      "imperfectSubjunctive:4",
+      "imperfectSubjunctive:5",
+      "imperative:1",
+      "imperative:2",
+      "imperative:3",
+      "imperative:5",
+      "gerund"
+    ]
   },
   {
     "verb": "oír",
@@ -2198,7 +3060,50 @@
     ],
     "gerund": "oyendo",
     "pastParticiple": "oído",
-    "translation": "to hear"
+    "translation": "to hear",
+    "irregularCells": [
+      "present:0",
+      "present:1",
+      "present:2",
+      "present:3",
+      "present:5",
+      "preterite:1",
+      "preterite:2",
+      "preterite:3",
+      "preterite:4",
+      "preterite:5",
+      "future:0",
+      "future:1",
+      "future:2",
+      "future:3",
+      "future:4",
+      "future:5",
+      "conditional:0",
+      "conditional:1",
+      "conditional:2",
+      "conditional:3",
+      "conditional:4",
+      "conditional:5",
+      "presentSubjunctive:0",
+      "presentSubjunctive:1",
+      "presentSubjunctive:2",
+      "presentSubjunctive:3",
+      "presentSubjunctive:4",
+      "presentSubjunctive:5",
+      "imperfectSubjunctive:0",
+      "imperfectSubjunctive:1",
+      "imperfectSubjunctive:2",
+      "imperfectSubjunctive:3",
+      "imperfectSubjunctive:4",
+      "imperfectSubjunctive:5",
+      "imperative:1",
+      "imperative:2",
+      "imperative:3",
+      "imperative:4",
+      "imperative:5",
+      "gerund",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "corregir",
@@ -2269,7 +3174,32 @@
     ],
     "gerund": "corrigiendo",
     "pastParticiple": "corregido",
-    "translation": "to correct"
+    "translation": "to correct",
+    "irregularCells": [
+      "present:0",
+      "present:1",
+      "present:2",
+      "present:5",
+      "preterite:2",
+      "preterite:5",
+      "presentSubjunctive:0",
+      "presentSubjunctive:1",
+      "presentSubjunctive:2",
+      "presentSubjunctive:3",
+      "presentSubjunctive:4",
+      "presentSubjunctive:5",
+      "imperfectSubjunctive:0",
+      "imperfectSubjunctive:1",
+      "imperfectSubjunctive:2",
+      "imperfectSubjunctive:3",
+      "imperfectSubjunctive:4",
+      "imperfectSubjunctive:5",
+      "imperative:1",
+      "imperative:2",
+      "imperative:3",
+      "imperative:5",
+      "gerund"
+    ]
   },
   {
     "verb": "prohibir",
@@ -2340,7 +3270,8 @@
     ],
     "gerund": "prohibiendo",
     "pastParticiple": "prohibido",
-    "translation": "to forbid"
+    "translation": "to forbid",
+    "irregularCells": []
   },
   {
     "verb": "practicar",
@@ -2411,7 +3342,8 @@
     ],
     "gerund": "practicando",
     "pastParticiple": "practicado",
-    "translation": "to practice"
+    "translation": "to practice",
+    "irregularCells": []
   },
   {
     "verb": "caer",
@@ -2482,7 +3414,32 @@
     ],
     "gerund": "cayendo",
     "pastParticiple": "caído",
-    "translation": "to fall"
+    "translation": "to fall",
+    "irregularCells": [
+      "present:0",
+      "preterite:1",
+      "preterite:2",
+      "preterite:3",
+      "preterite:4",
+      "preterite:5",
+      "presentSubjunctive:0",
+      "presentSubjunctive:1",
+      "presentSubjunctive:2",
+      "presentSubjunctive:3",
+      "presentSubjunctive:4",
+      "presentSubjunctive:5",
+      "imperfectSubjunctive:0",
+      "imperfectSubjunctive:1",
+      "imperfectSubjunctive:2",
+      "imperfectSubjunctive:3",
+      "imperfectSubjunctive:4",
+      "imperfectSubjunctive:5",
+      "imperative:2",
+      "imperative:3",
+      "imperative:5",
+      "gerund",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "querer",
@@ -2553,7 +3510,44 @@
     ],
     "gerund": "queriendo",
     "pastParticiple": "querido",
-    "translation": "to want, to love"
+    "translation": "to want, to love",
+    "irregularCells": [
+      "present:0",
+      "present:1",
+      "present:2",
+      "present:5",
+      "preterite:0",
+      "preterite:1",
+      "preterite:2",
+      "preterite:3",
+      "preterite:4",
+      "preterite:5",
+      "future:0",
+      "future:1",
+      "future:2",
+      "future:3",
+      "future:4",
+      "future:5",
+      "conditional:0",
+      "conditional:1",
+      "conditional:2",
+      "conditional:3",
+      "conditional:4",
+      "conditional:5",
+      "presentSubjunctive:0",
+      "presentSubjunctive:1",
+      "presentSubjunctive:2",
+      "presentSubjunctive:5",
+      "imperfectSubjunctive:0",
+      "imperfectSubjunctive:1",
+      "imperfectSubjunctive:2",
+      "imperfectSubjunctive:3",
+      "imperfectSubjunctive:4",
+      "imperfectSubjunctive:5",
+      "imperative:1",
+      "imperative:2",
+      "imperative:5"
+    ]
   },
   {
     "verb": "soler",
@@ -2624,7 +3618,17 @@
     ],
     "gerund": "soliendo",
     "pastParticiple": "solido",
-    "translation": "to usually do"
+    "translation": "to usually do",
+    "irregularCells": [
+      "present:0",
+      "present:1",
+      "present:2",
+      "present:5",
+      "presentSubjunctive:0",
+      "presentSubjunctive:1",
+      "presentSubjunctive:2",
+      "presentSubjunctive:5"
+    ]
   },
   {
     "verb": "necesitar",
@@ -2695,7 +3699,8 @@
     ],
     "gerund": "necesitando",
     "pastParticiple": "necesitado",
-    "translation": "to need"
+    "translation": "to need",
+    "irregularCells": []
   },
   {
     "verb": "gustar",
@@ -2766,7 +3771,8 @@
     ],
     "gerund": "gustando",
     "pastParticiple": "gustado",
-    "translation": "to be pleasing, to like"
+    "translation": "to be pleasing, to like",
+    "irregularCells": []
   },
   {
     "verb": "trabajar",
@@ -2837,7 +3843,8 @@
     ],
     "gerund": "trabajando",
     "pastParticiple": "trabajado",
-    "translation": "to work"
+    "translation": "to work",
+    "irregularCells": []
   },
   {
     "verb": "aprender",
@@ -2908,7 +3915,8 @@
     ],
     "gerund": "aprendiendo",
     "pastParticiple": "aprendido",
-    "translation": "to learn"
+    "translation": "to learn",
+    "irregularCells": []
   },
   {
     "verb": "abrir",
@@ -2979,7 +3987,8 @@
     ],
     "gerund": "abriendo",
     "pastParticiple": "abierto",
-    "translation": "to open"
+    "translation": "to open",
+    "irregularCells": []
   },
   {
     "verb": "tomar",
@@ -3050,7 +4059,8 @@
     ],
     "gerund": "tomando",
     "pastParticiple": "tomado",
-    "translation": "to take, to drink"
+    "translation": "to take, to drink",
+    "irregularCells": []
   },
   {
     "verb": "beber",
@@ -3121,7 +4131,8 @@
     ],
     "gerund": "bebiendo",
     "pastParticiple": "bebido",
-    "translation": "to drink"
+    "translation": "to drink",
+    "irregularCells": []
   },
   {
     "verb": "escribir",
@@ -3192,7 +4203,8 @@
     ],
     "gerund": "escribiendo",
     "pastParticiple": "escrito",
-    "translation": "to write"
+    "translation": "to write",
+    "irregularCells": []
   },
   {
     "verb": "llegar",
@@ -3263,7 +4275,8 @@
     ],
     "gerund": "llegando",
     "pastParticiple": "llegado",
-    "translation": "to arrive"
+    "translation": "to arrive",
+    "irregularCells": []
   },
   {
     "verb": "llevar",
@@ -3334,7 +4347,8 @@
     ],
     "gerund": "llevando",
     "pastParticiple": "llevado",
-    "translation": "to carry, to wear"
+    "translation": "to carry, to wear",
+    "irregularCells": []
   },
   {
     "verb": "llamar",
@@ -3405,7 +4419,8 @@
     ],
     "gerund": "llamando",
     "pastParticiple": "llamado",
-    "translation": "to call"
+    "translation": "to call",
+    "irregularCells": []
   },
   {
     "verb": "llenar",
@@ -3476,7 +4491,8 @@
     ],
     "gerund": "llenando",
     "pastParticiple": "llenado",
-    "translation": "to fill"
+    "translation": "to fill",
+    "irregularCells": []
   },
   {
     "verb": "llorar",
@@ -3547,7 +4563,8 @@
     ],
     "gerund": "llorando",
     "pastParticiple": "llorado",
-    "translation": "to cry"
+    "translation": "to cry",
+    "irregularCells": []
   },
   {
     "verb": "llover",
@@ -3618,7 +4635,13 @@
     ],
     "gerund": "lloviendo",
     "pastParticiple": "llovido",
-    "translation": "to rain"
+    "translation": "to rain",
+    "irregularCells": [
+      "present:2",
+      "presentSubjunctive:2",
+      "imperative:2",
+      "imperative:5"
+    ]
   },
   {
     "verb": "echar",
@@ -3689,7 +4712,8 @@
     ],
     "gerund": "echando",
     "pastParticiple": "echado",
-    "translation": "to throw, to cast"
+    "translation": "to throw, to cast",
+    "irregularCells": []
   },
   {
     "verb": "coger",
@@ -3760,7 +4784,8 @@
     ],
     "gerund": "cogiendo",
     "pastParticiple": "cogido",
-    "translation": "to take, to catch"
+    "translation": "to take, to catch",
+    "irregularCells": []
   },
   {
     "verb": "visitar",
@@ -3831,7 +4856,8 @@
     ],
     "gerund": "visitando",
     "pastParticiple": "visitado",
-    "translation": "to visit"
+    "translation": "to visit",
+    "irregularCells": []
   },
   {
     "verb": "bailar",
@@ -3902,7 +4928,8 @@
     ],
     "gerund": "bailando",
     "pastParticiple": "bailado",
-    "translation": "to dance"
+    "translation": "to dance",
+    "irregularCells": []
   },
   {
     "verb": "cenar",
@@ -3973,7 +5000,8 @@
     ],
     "gerund": "cenando",
     "pastParticiple": "cenado",
-    "translation": "to have dinner"
+    "translation": "to have dinner",
+    "irregularCells": []
   },
   {
     "verb": "cancelar",
@@ -4044,7 +5072,8 @@
     ],
     "gerund": "cancelando",
     "pastParticiple": "cancelado",
-    "translation": "to cancel"
+    "translation": "to cancel",
+    "irregularCells": []
   },
   {
     "verb": "nadar",
@@ -4115,7 +5144,8 @@
     ],
     "gerund": "nadando",
     "pastParticiple": "nadado",
-    "translation": "to swim"
+    "translation": "to swim",
+    "irregularCells": []
   },
   {
     "verb": "entrar",
@@ -4186,7 +5216,8 @@
     ],
     "gerund": "entrando",
     "pastParticiple": "entrado",
-    "translation": "to enter"
+    "translation": "to enter",
+    "irregularCells": []
   },
   {
     "verb": "estudiar",
@@ -4257,7 +5288,8 @@
     ],
     "gerund": "estudiando",
     "pastParticiple": "estudiado",
-    "translation": "to study"
+    "translation": "to study",
+    "irregularCells": []
   },
   {
     "verb": "entender",
@@ -4328,7 +5360,20 @@
     ],
     "gerund": "entendiendo",
     "pastParticiple": "entendido",
-    "translation": "to understand"
+    "translation": "to understand",
+    "irregularCells": [
+      "present:0",
+      "present:1",
+      "present:2",
+      "present:5",
+      "presentSubjunctive:0",
+      "presentSubjunctive:1",
+      "presentSubjunctive:2",
+      "presentSubjunctive:5",
+      "imperative:1",
+      "imperative:2",
+      "imperative:5"
+    ]
   },
   {
     "verb": "comprender",
@@ -4399,7 +5444,8 @@
     ],
     "gerund": "comprendiendo",
     "pastParticiple": "comprendido",
-    "translation": "to comprehend, to understand"
+    "translation": "to comprehend, to understand",
+    "irregularCells": []
   },
   {
     "verb": "escuchar",
@@ -4470,7 +5516,8 @@
     ],
     "gerund": "escuchando",
     "pastParticiple": "escuchado",
-    "translation": "to listen"
+    "translation": "to listen",
+    "irregularCells": []
   },
   {
     "verb": "comenzar",
@@ -4541,7 +5588,24 @@
     ],
     "gerund": "comenzando",
     "pastParticiple": "comenzado",
-    "translation": "to begin"
+    "translation": "to begin",
+    "irregularCells": [
+      "present:0",
+      "present:1",
+      "present:2",
+      "present:5",
+      "preterite:0",
+      "presentSubjunctive:0",
+      "presentSubjunctive:1",
+      "presentSubjunctive:2",
+      "presentSubjunctive:3",
+      "presentSubjunctive:4",
+      "presentSubjunctive:5",
+      "imperative:1",
+      "imperative:2",
+      "imperative:3",
+      "imperative:5"
+    ]
   },
   {
     "verb": "molestar",
@@ -4612,7 +5676,8 @@
     ],
     "gerund": "molestando",
     "pastParticiple": "molestado",
-    "translation": "to bother"
+    "translation": "to bother",
+    "irregularCells": []
   },
   {
     "verb": "saludar",
@@ -4683,7 +5748,8 @@
     ],
     "gerund": "saludando",
     "pastParticiple": "saludado",
-    "translation": "to greet"
+    "translation": "to greet",
+    "irregularCells": []
   },
   {
     "verb": "incomodar",
@@ -4754,7 +5820,8 @@
     ],
     "gerund": "incomodando",
     "pastParticiple": "incomodado",
-    "translation": "to bother, to make uncomfortable"
+    "translation": "to bother, to make uncomfortable",
+    "irregularCells": []
   },
   {
     "verb": "invitar",
@@ -4825,7 +5892,8 @@
     ],
     "gerund": "invitando",
     "pastParticiple": "invitado",
-    "translation": "to invite"
+    "translation": "to invite",
+    "irregularCells": []
   },
   {
     "verb": "sentir",
@@ -4896,7 +5964,32 @@
     ],
     "gerund": "sintiendo",
     "pastParticiple": "sentido",
-    "translation": "to feel, to regret"
+    "translation": "to feel, to regret",
+    "irregularCells": [
+      "present:0",
+      "present:1",
+      "present:2",
+      "present:5",
+      "preterite:2",
+      "preterite:5",
+      "presentSubjunctive:0",
+      "presentSubjunctive:1",
+      "presentSubjunctive:2",
+      "presentSubjunctive:3",
+      "presentSubjunctive:4",
+      "presentSubjunctive:5",
+      "imperfectSubjunctive:0",
+      "imperfectSubjunctive:1",
+      "imperfectSubjunctive:2",
+      "imperfectSubjunctive:3",
+      "imperfectSubjunctive:4",
+      "imperfectSubjunctive:5",
+      "imperative:1",
+      "imperative:2",
+      "imperative:3",
+      "imperative:5",
+      "gerund"
+    ]
   },
   {
     "verb": "lastimar",
@@ -4967,7 +6060,8 @@
     ],
     "gerund": "lastimando",
     "pastParticiple": "lastimado",
-    "translation": "to hurt"
+    "translation": "to hurt",
+    "irregularCells": []
   },
   {
     "verb": "sufrir",
@@ -5038,7 +6132,8 @@
     ],
     "gerund": "sufriendo",
     "pastParticiple": "sufrido",
-    "translation": "to suffer"
+    "translation": "to suffer",
+    "irregularCells": []
   },
   {
     "verb": "enviar",
@@ -5109,7 +6204,8 @@
     ],
     "gerund": "enviando",
     "pastParticiple": "enviado",
-    "translation": "to send"
+    "translation": "to send",
+    "irregularCells": []
   },
   {
     "verb": "preocupar",
@@ -5180,7 +6276,8 @@
     ],
     "gerund": "preocupando",
     "pastParticiple": "preocupado",
-    "translation": "to worry"
+    "translation": "to worry",
+    "irregularCells": []
   },
   {
     "verb": "responder",
@@ -5251,7 +6348,8 @@
     ],
     "gerund": "respondiendo",
     "pastParticiple": "respondido",
-    "translation": "to answer, to respond"
+    "translation": "to answer, to respond",
+    "irregularCells": []
   },
   {
     "verb": "contestar",
@@ -5322,7 +6420,8 @@
     ],
     "gerund": "contestando",
     "pastParticiple": "contestado",
-    "translation": "to answer"
+    "translation": "to answer",
+    "irregularCells": []
   },
   {
     "verb": "pasar",
@@ -5393,7 +6492,8 @@
     ],
     "gerund": "pasando",
     "pastParticiple": "pasado",
-    "translation": "to pass, to happen"
+    "translation": "to pass, to happen",
+    "irregularCells": []
   },
   {
     "verb": "dejar",
@@ -5464,7 +6564,8 @@
     ],
     "gerund": "dejando",
     "pastParticiple": "dejado",
-    "translation": "to leave, to let"
+    "translation": "to leave, to let",
+    "irregularCells": []
   },
   {
     "verb": "seguir",
@@ -5535,7 +6636,32 @@
     ],
     "gerund": "siguiendo",
     "pastParticiple": "seguido",
-    "translation": "to follow, to continue"
+    "translation": "to follow, to continue",
+    "irregularCells": [
+      "present:0",
+      "present:1",
+      "present:2",
+      "present:5",
+      "preterite:2",
+      "preterite:5",
+      "presentSubjunctive:0",
+      "presentSubjunctive:1",
+      "presentSubjunctive:2",
+      "presentSubjunctive:3",
+      "presentSubjunctive:4",
+      "presentSubjunctive:5",
+      "imperfectSubjunctive:0",
+      "imperfectSubjunctive:1",
+      "imperfectSubjunctive:2",
+      "imperfectSubjunctive:3",
+      "imperfectSubjunctive:4",
+      "imperfectSubjunctive:5",
+      "imperative:1",
+      "imperative:2",
+      "imperative:3",
+      "imperative:5",
+      "gerund"
+    ]
   },
   {
     "verb": "encontrar",
@@ -5606,7 +6732,20 @@
     ],
     "gerund": "encontrando",
     "pastParticiple": "encontrado",
-    "translation": "to find"
+    "translation": "to find",
+    "irregularCells": [
+      "present:0",
+      "present:1",
+      "present:2",
+      "present:5",
+      "presentSubjunctive:0",
+      "presentSubjunctive:1",
+      "presentSubjunctive:2",
+      "presentSubjunctive:5",
+      "imperative:1",
+      "imperative:2",
+      "imperative:5"
+    ]
   },
   {
     "verb": "pensar",
@@ -5677,7 +6816,20 @@
     ],
     "gerund": "pensando",
     "pastParticiple": "pensado",
-    "translation": "to think"
+    "translation": "to think",
+    "irregularCells": [
+      "present:0",
+      "present:1",
+      "present:2",
+      "present:5",
+      "presentSubjunctive:0",
+      "presentSubjunctive:1",
+      "presentSubjunctive:2",
+      "presentSubjunctive:5",
+      "imperative:1",
+      "imperative:2",
+      "imperative:5"
+    ]
   },
   {
     "verb": "volver",
@@ -5748,7 +6900,21 @@
     ],
     "gerund": "volviendo",
     "pastParticiple": "vuelto",
-    "translation": "to return"
+    "translation": "to return",
+    "irregularCells": [
+      "present:0",
+      "present:1",
+      "present:2",
+      "present:5",
+      "presentSubjunctive:0",
+      "presentSubjunctive:1",
+      "presentSubjunctive:2",
+      "presentSubjunctive:5",
+      "imperative:1",
+      "imperative:2",
+      "imperative:5",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "conocer",
@@ -5819,7 +6985,19 @@
     ],
     "gerund": "conociendo",
     "pastParticiple": "conocido",
-    "translation": "to know (people/places), to meet"
+    "translation": "to know (people/places), to meet",
+    "irregularCells": [
+      "present:0",
+      "presentSubjunctive:0",
+      "presentSubjunctive:1",
+      "presentSubjunctive:2",
+      "presentSubjunctive:3",
+      "presentSubjunctive:4",
+      "presentSubjunctive:5",
+      "imperative:2",
+      "imperative:3",
+      "imperative:5"
+    ]
   },
   {
     "verb": "parecer",
@@ -5890,7 +7068,19 @@
     ],
     "gerund": "pareciendo",
     "pastParticiple": "parecido",
-    "translation": "to seem"
+    "translation": "to seem",
+    "irregularCells": [
+      "present:0",
+      "presentSubjunctive:0",
+      "presentSubjunctive:1",
+      "presentSubjunctive:2",
+      "presentSubjunctive:3",
+      "presentSubjunctive:4",
+      "presentSubjunctive:5",
+      "imperative:2",
+      "imperative:3",
+      "imperative:5"
+    ]
   },
   {
     "verb": "mirar",
@@ -5961,7 +7151,8 @@
     ],
     "gerund": "mirando",
     "pastParticiple": "mirado",
-    "translation": "to look at"
+    "translation": "to look at",
+    "irregularCells": []
   },
   {
     "verb": "esperar",
@@ -6032,7 +7223,8 @@
     ],
     "gerund": "esperando",
     "pastParticiple": "esperado",
-    "translation": "to wait, to hope"
+    "translation": "to wait, to hope",
+    "irregularCells": []
   },
   {
     "verb": "buscar",
@@ -6103,7 +7295,8 @@
     ],
     "gerund": "buscando",
     "pastParticiple": "buscado",
-    "translation": "to look for"
+    "translation": "to look for",
+    "irregularCells": []
   },
   {
     "verb": "comprar",
@@ -6174,7 +7367,8 @@
     ],
     "gerund": "comprando",
     "pastParticiple": "comprado",
-    "translation": "to buy"
+    "translation": "to buy",
+    "irregularCells": []
   },
   {
     "verb": "contar",
@@ -6245,7 +7439,20 @@
     ],
     "gerund": "contando",
     "pastParticiple": "contado",
-    "translation": "to count, to tell"
+    "translation": "to count, to tell",
+    "irregularCells": [
+      "present:0",
+      "present:1",
+      "present:2",
+      "present:5",
+      "presentSubjunctive:0",
+      "presentSubjunctive:1",
+      "presentSubjunctive:2",
+      "presentSubjunctive:5",
+      "imperative:1",
+      "imperative:2",
+      "imperative:5"
+    ]
   },
   {
     "verb": "empezar",
@@ -6316,7 +7523,24 @@
     ],
     "gerund": "empezando",
     "pastParticiple": "empezado",
-    "translation": "to start"
+    "translation": "to start",
+    "irregularCells": [
+      "present:0",
+      "present:1",
+      "present:2",
+      "present:5",
+      "preterite:0",
+      "presentSubjunctive:0",
+      "presentSubjunctive:1",
+      "presentSubjunctive:2",
+      "presentSubjunctive:3",
+      "presentSubjunctive:4",
+      "presentSubjunctive:5",
+      "imperative:1",
+      "imperative:2",
+      "imperative:3",
+      "imperative:5"
+    ]
   },
   {
     "verb": "recordar",
@@ -6387,7 +7611,20 @@
     ],
     "gerund": "recordando",
     "pastParticiple": "recordado",
-    "translation": "to remember"
+    "translation": "to remember",
+    "irregularCells": [
+      "present:0",
+      "present:1",
+      "present:2",
+      "present:5",
+      "presentSubjunctive:0",
+      "presentSubjunctive:1",
+      "presentSubjunctive:2",
+      "presentSubjunctive:5",
+      "imperative:1",
+      "imperative:2",
+      "imperative:5"
+    ]
   },
   {
     "verb": "terminar",
@@ -6458,7 +7695,8 @@
     ],
     "gerund": "terminando",
     "pastParticiple": "terminado",
-    "translation": "to finish"
+    "translation": "to finish",
+    "irregularCells": []
   },
   {
     "verb": "permitir",
@@ -6529,7 +7767,8 @@
     ],
     "gerund": "permitiendo",
     "pastParticiple": "permitido",
-    "translation": "to allow"
+    "translation": "to allow",
+    "irregularCells": []
   },
   {
     "verb": "aparecer",
@@ -6600,7 +7839,19 @@
     ],
     "gerund": "apareciendo",
     "pastParticiple": "aparecido",
-    "translation": "to appear"
+    "translation": "to appear",
+    "irregularCells": [
+      "present:0",
+      "presentSubjunctive:0",
+      "presentSubjunctive:1",
+      "presentSubjunctive:2",
+      "presentSubjunctive:3",
+      "presentSubjunctive:4",
+      "presentSubjunctive:5",
+      "imperative:2",
+      "imperative:3",
+      "imperative:5"
+    ]
   },
   {
     "verb": "conseguir",
@@ -6671,7 +7922,32 @@
     ],
     "gerund": "consiguiendo",
     "pastParticiple": "conseguido",
-    "translation": "to get, to achieve"
+    "translation": "to get, to achieve",
+    "irregularCells": [
+      "present:0",
+      "present:1",
+      "present:2",
+      "present:5",
+      "preterite:2",
+      "preterite:5",
+      "presentSubjunctive:0",
+      "presentSubjunctive:1",
+      "presentSubjunctive:2",
+      "presentSubjunctive:3",
+      "presentSubjunctive:4",
+      "presentSubjunctive:5",
+      "imperfectSubjunctive:0",
+      "imperfectSubjunctive:1",
+      "imperfectSubjunctive:2",
+      "imperfectSubjunctive:3",
+      "imperfectSubjunctive:4",
+      "imperfectSubjunctive:5",
+      "imperative:1",
+      "imperative:2",
+      "imperative:3",
+      "imperative:5",
+      "gerund"
+    ]
   },
   {
     "verb": "usar",
@@ -6742,7 +8018,8 @@
     ],
     "gerund": "usando",
     "pastParticiple": "usado",
-    "translation": "to use"
+    "translation": "to use",
+    "irregularCells": []
   },
   {
     "verb": "mantener",
@@ -6813,7 +8090,47 @@
     ],
     "gerund": "manteniendo",
     "pastParticiple": "mantenido",
-    "translation": "to maintain, to keep"
+    "translation": "to maintain, to keep",
+    "irregularCells": [
+      "present:0",
+      "present:1",
+      "present:2",
+      "present:5",
+      "preterite:0",
+      "preterite:1",
+      "preterite:2",
+      "preterite:3",
+      "preterite:4",
+      "preterite:5",
+      "future:0",
+      "future:1",
+      "future:2",
+      "future:3",
+      "future:4",
+      "future:5",
+      "conditional:0",
+      "conditional:1",
+      "conditional:2",
+      "conditional:3",
+      "conditional:4",
+      "conditional:5",
+      "presentSubjunctive:0",
+      "presentSubjunctive:1",
+      "presentSubjunctive:2",
+      "presentSubjunctive:3",
+      "presentSubjunctive:4",
+      "presentSubjunctive:5",
+      "imperfectSubjunctive:0",
+      "imperfectSubjunctive:1",
+      "imperfectSubjunctive:2",
+      "imperfectSubjunctive:3",
+      "imperfectSubjunctive:4",
+      "imperfectSubjunctive:5",
+      "imperative:1",
+      "imperative:2",
+      "imperative:3",
+      "imperative:5"
+    ]
   },
   {
     "verb": "resultar",
@@ -6884,7 +8201,8 @@
     ],
     "gerund": "resultando",
     "pastParticiple": "resultado",
-    "translation": "to turn out, to result"
+    "translation": "to turn out, to result",
+    "irregularCells": []
   },
   {
     "verb": "leer",
@@ -6955,7 +8273,22 @@
     ],
     "gerund": "leyendo",
     "pastParticiple": "leído",
-    "translation": "to read"
+    "translation": "to read",
+    "irregularCells": [
+      "preterite:1",
+      "preterite:2",
+      "preterite:3",
+      "preterite:4",
+      "preterite:5",
+      "imperfectSubjunctive:0",
+      "imperfectSubjunctive:1",
+      "imperfectSubjunctive:2",
+      "imperfectSubjunctive:3",
+      "imperfectSubjunctive:4",
+      "imperfectSubjunctive:5",
+      "gerund",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "cambiar",
@@ -7026,7 +8359,8 @@
     ],
     "gerund": "cambiando",
     "pastParticiple": "cambiado",
-    "translation": "to change"
+    "translation": "to change",
+    "irregularCells": []
   },
   {
     "verb": "presentar",
@@ -7097,7 +8431,8 @@
     ],
     "gerund": "presentando",
     "pastParticiple": "presentado",
-    "translation": "to present, to introduce"
+    "translation": "to present, to introduce",
+    "irregularCells": []
   },
   {
     "verb": "crear",
@@ -7168,7 +8503,8 @@
     ],
     "gerund": "creando",
     "pastParticiple": "creado",
-    "translation": "to create"
+    "translation": "to create",
+    "irregularCells": []
   },
   {
     "verb": "considerar",
@@ -7239,7 +8575,8 @@
     ],
     "gerund": "considerando",
     "pastParticiple": "considerado",
-    "translation": "to consider"
+    "translation": "to consider",
+    "irregularCells": []
   },
   {
     "verb": "ganar",
@@ -7310,7 +8647,8 @@
     ],
     "gerund": "ganando",
     "pastParticiple": "ganado",
-    "translation": "to win, to earn"
+    "translation": "to win, to earn",
+    "irregularCells": []
   },
   {
     "verb": "vender",
@@ -7381,7 +8719,8 @@
     ],
     "gerund": "vendiendo",
     "pastParticiple": "vendido",
-    "translation": "to sell"
+    "translation": "to sell",
+    "irregularCells": []
   },
   {
     "verb": "traer",
@@ -7452,7 +8791,33 @@
     ],
     "gerund": "trayendo",
     "pastParticiple": "traído",
-    "translation": "to bring"
+    "translation": "to bring",
+    "irregularCells": [
+      "present:0",
+      "preterite:0",
+      "preterite:1",
+      "preterite:2",
+      "preterite:3",
+      "preterite:4",
+      "preterite:5",
+      "presentSubjunctive:0",
+      "presentSubjunctive:1",
+      "presentSubjunctive:2",
+      "presentSubjunctive:3",
+      "presentSubjunctive:4",
+      "presentSubjunctive:5",
+      "imperfectSubjunctive:0",
+      "imperfectSubjunctive:1",
+      "imperfectSubjunctive:2",
+      "imperfectSubjunctive:3",
+      "imperfectSubjunctive:4",
+      "imperfectSubjunctive:5",
+      "imperative:2",
+      "imperative:3",
+      "imperative:5",
+      "gerund",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "partir",
@@ -7523,7 +8888,8 @@
     ],
     "gerund": "partiendo",
     "pastParticiple": "partido",
-    "translation": "to depart, to split"
+    "translation": "to depart, to split",
+    "irregularCells": []
   },
   {
     "verb": "morir",
@@ -7594,7 +8960,33 @@
     ],
     "gerund": "muriendo",
     "pastParticiple": "muerto",
-    "translation": "to die"
+    "translation": "to die",
+    "irregularCells": [
+      "present:0",
+      "present:1",
+      "present:2",
+      "present:5",
+      "preterite:2",
+      "preterite:5",
+      "presentSubjunctive:0",
+      "presentSubjunctive:1",
+      "presentSubjunctive:2",
+      "presentSubjunctive:3",
+      "presentSubjunctive:4",
+      "presentSubjunctive:5",
+      "imperfectSubjunctive:0",
+      "imperfectSubjunctive:1",
+      "imperfectSubjunctive:2",
+      "imperfectSubjunctive:3",
+      "imperfectSubjunctive:4",
+      "imperfectSubjunctive:5",
+      "imperative:1",
+      "imperative:2",
+      "imperative:3",
+      "imperative:5",
+      "gerund",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "aceptar",
@@ -7665,7 +9057,8 @@
     ],
     "gerund": "aceptando",
     "pastParticiple": "aceptado",
-    "translation": "to accept"
+    "translation": "to accept",
+    "irregularCells": []
   },
   {
     "verb": "realizar",
@@ -7736,7 +9129,8 @@
     ],
     "gerund": "realizando",
     "pastParticiple": "realizado",
-    "translation": "to carry out, to achieve"
+    "translation": "to carry out, to achieve",
+    "irregularCells": []
   },
   {
     "verb": "suponer",
@@ -7807,7 +9201,45 @@
     ],
     "gerund": "suponiendo",
     "pastParticiple": "supuesto",
-    "translation": "to suppose"
+    "translation": "to suppose",
+    "irregularCells": [
+      "present:0",
+      "preterite:0",
+      "preterite:1",
+      "preterite:2",
+      "preterite:3",
+      "preterite:4",
+      "preterite:5",
+      "future:0",
+      "future:1",
+      "future:2",
+      "future:3",
+      "future:4",
+      "future:5",
+      "conditional:0",
+      "conditional:1",
+      "conditional:2",
+      "conditional:3",
+      "conditional:4",
+      "conditional:5",
+      "presentSubjunctive:0",
+      "presentSubjunctive:1",
+      "presentSubjunctive:2",
+      "presentSubjunctive:3",
+      "presentSubjunctive:4",
+      "presentSubjunctive:5",
+      "imperfectSubjunctive:0",
+      "imperfectSubjunctive:1",
+      "imperfectSubjunctive:2",
+      "imperfectSubjunctive:3",
+      "imperfectSubjunctive:4",
+      "imperfectSubjunctive:5",
+      "imperative:1",
+      "imperative:2",
+      "imperative:3",
+      "imperative:5",
+      "pastParticiple"
+    ]
   },
   {
     "verb": "lograr",
@@ -7878,7 +9310,8 @@
     ],
     "gerund": "logrando",
     "pastParticiple": "logrado",
-    "translation": "to achieve"
+    "translation": "to achieve",
+    "irregularCells": []
   },
   {
     "verb": "explicar",
@@ -7949,7 +9382,8 @@
     ],
     "gerund": "explicando",
     "pastParticiple": "explicado",
-    "translation": "to explain"
+    "translation": "to explain",
+    "irregularCells": []
   },
   {
     "verb": "preguntar",
@@ -8020,7 +9454,8 @@
     ],
     "gerund": "preguntando",
     "pastParticiple": "preguntado",
-    "translation": "to ask"
+    "translation": "to ask",
+    "irregularCells": []
   },
   {
     "verb": "tocar",
@@ -8091,7 +9526,8 @@
     ],
     "gerund": "tocando",
     "pastParticiple": "tocado",
-    "translation": "to touch, to play (instrument)"
+    "translation": "to touch, to play (instrument)",
+    "irregularCells": []
   },
   {
     "verb": "reconocer",
@@ -8162,7 +9598,19 @@
     ],
     "gerund": "reconociendo",
     "pastParticiple": "reconocido",
-    "translation": "to recognize"
+    "translation": "to recognize",
+    "irregularCells": [
+      "present:0",
+      "presentSubjunctive:0",
+      "presentSubjunctive:1",
+      "presentSubjunctive:2",
+      "presentSubjunctive:3",
+      "presentSubjunctive:4",
+      "presentSubjunctive:5",
+      "imperative:2",
+      "imperative:3",
+      "imperative:5"
+    ]
   },
   {
     "verb": "pedir",
@@ -8233,7 +9681,32 @@
     ],
     "gerund": "pidiendo",
     "pastParticiple": "pedido",
-    "translation": "to ask for, to order"
+    "translation": "to ask for, to order",
+    "irregularCells": [
+      "present:0",
+      "present:1",
+      "present:2",
+      "present:5",
+      "preterite:2",
+      "preterite:5",
+      "presentSubjunctive:0",
+      "presentSubjunctive:1",
+      "presentSubjunctive:2",
+      "presentSubjunctive:3",
+      "presentSubjunctive:4",
+      "presentSubjunctive:5",
+      "imperfectSubjunctive:0",
+      "imperfectSubjunctive:1",
+      "imperfectSubjunctive:2",
+      "imperfectSubjunctive:3",
+      "imperfectSubjunctive:4",
+      "imperfectSubjunctive:5",
+      "imperative:1",
+      "imperative:2",
+      "imperative:3",
+      "imperative:5",
+      "gerund"
+    ]
   },
   {
     "verb": "recibir",
@@ -8304,7 +9777,8 @@
     ],
     "gerund": "recibiendo",
     "pastParticiple": "recibido",
-    "translation": "to receive"
+    "translation": "to receive",
+    "irregularCells": []
   },
   {
     "verb": "perder",
@@ -8375,7 +9849,20 @@
     ],
     "gerund": "perdiendo",
     "pastParticiple": "perdido",
-    "translation": "to lose, to miss"
+    "translation": "to lose, to miss",
+    "irregularCells": [
+      "present:0",
+      "present:1",
+      "present:2",
+      "present:5",
+      "presentSubjunctive:0",
+      "presentSubjunctive:1",
+      "presentSubjunctive:2",
+      "presentSubjunctive:5",
+      "imperative:1",
+      "imperative:2",
+      "imperative:5"
+    ]
   },
   {
     "verb": "producir",
@@ -8446,7 +9933,31 @@
     ],
     "gerund": "produciendo",
     "pastParticiple": "producido",
-    "translation": "to produce"
+    "translation": "to produce",
+    "irregularCells": [
+      "present:0",
+      "preterite:0",
+      "preterite:1",
+      "preterite:2",
+      "preterite:3",
+      "preterite:4",
+      "preterite:5",
+      "presentSubjunctive:0",
+      "presentSubjunctive:1",
+      "presentSubjunctive:2",
+      "presentSubjunctive:3",
+      "presentSubjunctive:4",
+      "presentSubjunctive:5",
+      "imperfectSubjunctive:0",
+      "imperfectSubjunctive:1",
+      "imperfectSubjunctive:2",
+      "imperfectSubjunctive:3",
+      "imperfectSubjunctive:4",
+      "imperfectSubjunctive:5",
+      "imperative:2",
+      "imperative:3",
+      "imperative:5"
+    ]
   },
   {
     "verb": "ocurrir",
@@ -8517,7 +10028,8 @@
     ],
     "gerund": "ocurriendo",
     "pastParticiple": "ocurrido",
-    "translation": "to occur, to happen"
+    "translation": "to occur, to happen",
+    "irregularCells": []
   },
   {
     "verb": "mostrar",
@@ -8588,7 +10100,20 @@
     ],
     "gerund": "mostrando",
     "pastParticiple": "mostrado",
-    "translation": "to show"
+    "translation": "to show",
+    "irregularCells": [
+      "present:0",
+      "present:1",
+      "present:2",
+      "present:5",
+      "presentSubjunctive:0",
+      "presentSubjunctive:1",
+      "presentSubjunctive:2",
+      "presentSubjunctive:5",
+      "imperative:1",
+      "imperative:2",
+      "imperative:5"
+    ]
   },
   {
     "verb": "mover",
@@ -8659,7 +10184,20 @@
     ],
     "gerund": "moviendo",
     "pastParticiple": "movido",
-    "translation": "to move"
+    "translation": "to move",
+    "irregularCells": [
+      "present:0",
+      "present:1",
+      "present:2",
+      "present:5",
+      "presentSubjunctive:0",
+      "presentSubjunctive:1",
+      "presentSubjunctive:2",
+      "presentSubjunctive:5",
+      "imperative:1",
+      "imperative:2",
+      "imperative:5"
+    ]
   },
   {
     "verb": "jugar",
@@ -8730,7 +10268,24 @@
     ],
     "gerund": "jugando",
     "pastParticiple": "jugado",
-    "translation": "to play"
+    "translation": "to play",
+    "irregularCells": [
+      "present:0",
+      "present:1",
+      "present:2",
+      "present:5",
+      "preterite:0",
+      "presentSubjunctive:0",
+      "presentSubjunctive:1",
+      "presentSubjunctive:2",
+      "presentSubjunctive:3",
+      "presentSubjunctive:4",
+      "presentSubjunctive:5",
+      "imperative:1",
+      "imperative:2",
+      "imperative:3",
+      "imperative:5"
+    ]
   },
   {
     "verb": "pagar",
@@ -8801,7 +10356,8 @@
     ],
     "gerund": "pagando",
     "pastParticiple": "pagado",
-    "translation": "to pay"
+    "translation": "to pay",
+    "irregularCells": []
   },
   {
     "verb": "ayudar",
@@ -8872,6 +10428,7 @@
     ],
     "gerund": "ayudando",
     "pastParticiple": "ayudado",
-    "translation": "to help"
+    "translation": "to help",
+    "irregularCells": []
   }
 ]

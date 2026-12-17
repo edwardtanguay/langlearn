@@ -270,7 +270,7 @@ const navItems = computed(() => {
                 {{ todayCount }}
               </span>
               <span v-else class="w-3.5 h-3.5 border-2 border-current border-t-transparent rounded-full animate-spin"></span>
-              <span class="text-[10px] opacity-75 font-normal">/ {{ dailyTakeGoal }}</span>
+              <span class="hidden min-[1241px]:inline text-[10px] opacity-75 font-normal">/ {{ dailyTakeGoal }}</span>
             </button>
 
             <!-- Nav Links -->

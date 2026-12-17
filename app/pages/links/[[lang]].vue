@@ -1,7 +1,6 @@
 <script setup lang="ts">
 import { ref, computed, watch, onMounted, onUnmounted } from 'vue'
 import {
-  ArrowTopRightOnSquareIcon,
   PlusIcon,
   PencilSquareIcon,
   TrashIcon,
@@ -9,10 +8,11 @@ import {
   DocumentTextIcon,
   ArrowUpIcon,
   ArrowDownIcon,
-  EllipsisHorizontalIcon
+  EllipsisHorizontalIcon,
+  LinkIcon,
+  CheckIcon
 } from '@heroicons/vue/24/outline'
 import { languageColors } from '~/utils/languageColors'
-import { getAllowedLanguages } from '~/utils/allowedLanguages'
 
 useHead({
   title: 'LangLearn - Links',
@@ -21,7 +21,9 @@ useHead({
   ]
 })
 
-const { loggedIn, isAdmin, userRole } = useCurrentUser()
+const route = useRoute()
+const router = useRouter()
+const { isAdmin } = useCurrentUser()
 
 interface LinkItem {
   id: string
@@ -65,10 +67,10 @@ const languageTitles: Record<string, string> = {
 const languageMetadata: Record<string, { title: string; color: string }> = {
   general: { title: 'General', color: '#94a3b8' },
   ...Object.fromEntries(
-  Object.entries(languageColors).map(([code, color]) => [
-    code,
-    { title: languageTitles[code] || code.toUpperCase(), color }
-  ])
+    Object.entries(languageColors).map(([code, color]) => [
+      code,
+      { title: languageTitles[code] || code.toUpperCase(), color }
+    ])
   )
 }
 
@@ -133,29 +135,62 @@ function sortLanguagesByTargetOrder(langs: string[]): string[] {
   })
 }
 
+function getRouteLang(): string | null {
+  const raw = route.params.lang
+  const val = Array.isArray(raw) ? raw[0] : raw
+  const trimmed = typeof val === 'string' ? val.trim().toLowerCase() : ''
+  return trimmed || null
+}
+
 const links = ref<LinkItem[]>([])
 const isLoading = ref(true)
-const memberTargetLanguages = ref<string[]>([])
-const memberSourceLanguage = ref<string | null>(null)
-const memberShowSourceMaterials = ref(false)
-const allowedMemberLanguages = computed(() => getAllowedLanguages({
-  sourceLanguage: memberSourceLanguage.value,
-  showSourceLanguageMaterials: memberShowSourceMaterials.value,
-  targetLanguages: memberTargetLanguages.value
-}))
-const selectedLanguageFilter = ref<string>('fr')
+const selectedLanguageFilter = ref<string>(getRouteLang() || 'fr')
+
+const copiedLang = ref<string | null>(null)
+let copyTimeout: ReturnType<typeof setTimeout> | null = null
+
+async function copyLanguagePermalink(langKey: string) {
+  if (!import.meta.client) return
+  const url = `${window.location.origin}/links/${langKey}`
+  try {
+    await navigator.clipboard.writeText(url)
+    copiedLang.value = langKey
+    if (copyTimeout) clearTimeout(copyTimeout)
+    copyTimeout = setTimeout(() => {
+      if (copiedLang.value === langKey) {
+        copiedLang.value = null
+      }
+    }, 2000)
+  } catch (err) {
+    console.error('Failed to copy permalink:', err)
+  }
+}
+
+function selectLanguage(lang: string) {
+  const normalized = lang.toLowerCase()
+  selectedLanguageFilter.value = normalized
+  if (typeof window !== 'undefined' && window.localStorage) {
+    localStorage.setItem('langlearn_links_language', normalized)
+  }
+  if (getRouteLang() !== normalized) {
+    router.push(`/links/${normalized}`)
+  }
+}
+
+watch(() => route.params.lang, () => {
+  const routeLang = getRouteLang()
+  if (routeLang && routeLang !== selectedLanguageFilter.value) {
+    selectedLanguageFilter.value = routeLang
+    if (typeof window !== 'undefined' && window.localStorage) {
+      localStorage.setItem('langlearn_links_language', routeLang)
+    }
+  }
+})
 
 const availableTargetLanguages = computed(() => {
   const set = new Set<string>()
-  if (loggedIn.value && userRole.value !== 'unknownUser' && allowedMemberLanguages.value.size > 0) {
-    for (const l of allowedMemberLanguages.value) set.add(l)
-  } else {
-    for (const l of links.value) {
-      if (l.language) set.add(l.language.toLowerCase())
-    }
-  }
-  if (links.value.some(l => l.language?.toLowerCase() === 'general')) {
-    set.add('general')
+  for (const l of links.value) {
+    if (l.language) set.add(l.language.toLowerCase())
   }
   const sorted = sortLanguagesByTargetOrder(Array.from(set))
   return ['all', ...sorted]
@@ -164,27 +199,8 @@ const availableTargetLanguages = computed(() => {
 const loadLinks = async () => {
   isLoading.value = true
   try {
-    const [linksData, meData] = await Promise.all([
-      $fetch<LinkItem[]>('/api/links'),
-      loggedIn.value ? $fetch<{ sourceLanguage?: string | null; showSourceLanguageMaterials?: boolean; targetLanguages?: string[] }>('/api/user/me').catch(() => null) : null
-    ])
+    const linksData = await $fetch<LinkItem[]>('/api/links')
     links.value = linksData || []
-    if (meData) {
-      memberShowSourceMaterials.value = Boolean(meData.showSourceLanguageMaterials)
-      if (meData.sourceLanguage) {
-        memberSourceLanguage.value = meData.sourceLanguage.toLowerCase()
-      }
-      if (meData.targetLanguages && meData.targetLanguages.length > 0) {
-        memberTargetLanguages.value = meData.targetLanguages
-      }
-      const allowed = Array.from(getAllowedLanguages(meData))
-      if (allowed.length > 0) {
-        const sorted = sortLanguagesByTargetOrder(allowed)
-        if (selectedLanguageFilter.value !== 'all' && !sorted.includes(selectedLanguageFilter.value)) {
-          selectedLanguageFilter.value = sorted[0] || 'fr'
-        }
-      }
-    }
   } catch (err) {
     console.error('Failed to load links:', err)
   } finally {
@@ -228,7 +244,6 @@ function isHoldOrSelection(event?: MouseEvent): boolean {
 
 function openLink(url: string, event?: MouseEvent) {
   if (typeof window !== 'undefined') {
-    const selection = window.getSelection()?.toString().trim()
     if (isHoldOrSelection(event)) {
       return
     }
@@ -258,14 +273,14 @@ function handleClickOutside(e: MouseEvent) {
   }
 }
 
-watch(selectedLanguageFilter, (val) => {
-  if (typeof window !== 'undefined' && window.localStorage) {
-    localStorage.setItem('langlearn_links_language', val)
-  }
-})
-
 onMounted(() => {
-  if (typeof window !== 'undefined' && window.localStorage) {
+  const routeLang = getRouteLang()
+  if (routeLang) {
+    selectedLanguageFilter.value = routeLang
+    if (typeof window !== 'undefined' && window.localStorage) {
+      localStorage.setItem('langlearn_links_language', routeLang)
+    }
+  } else if (typeof window !== 'undefined' && window.localStorage) {
     const saved = localStorage.getItem('langlearn_links_language')
     if (saved) {
       selectedLanguageFilter.value = saved
@@ -278,18 +293,13 @@ onMounted(() => {
 })
 
 onUnmounted(() => {
+  if (copyTimeout) clearTimeout(copyTimeout)
   if (import.meta.client) {
     window.removeEventListener('click', handleClickOutside)
   }
 })
 
-const visibleLinks = computed(() => {
-  if (loggedIn.value && userRole.value !== 'unknownUser') {
-    const targets = new Set([...allowedMemberLanguages.value, 'general'])
-    return links.value.filter(l => targets.has(l.language.toLowerCase()))
-  }
-  return links.value
-})
+const visibleLinks = computed(() => links.value)
 
 const languageMenuItems = computed(() => {
   return availableTargetLanguages.value.map(code => ({
@@ -300,7 +310,7 @@ const languageMenuItems = computed(() => {
   }))
 })
 
-// Filter links based on user role, target languages, and selected filter:
+// Filter links based on selected language filter:
 const filteredLinks = computed(() => {
   let list = visibleLinks.value
   if (selectedLanguageFilter.value !== 'all') {
@@ -468,7 +478,8 @@ const executeDelete = async () => {
     <!-- Target Language Filter Buttons -->
     <LanguageFilterMenu
       v-if="availableTargetLanguages.length > 1"
-      v-model="selectedLanguageFilter"
+      :model-value="selectedLanguageFilter"
+      @update:model-value="selectLanguage"
       :languages="languageMenuItems"
       :language-titles="languageTitles"
     />
@@ -481,22 +492,32 @@ const executeDelete = async () => {
 
     <!-- Empty State -->
     <div v-else-if="groupedCategories.length === 0" class="py-16 text-center space-y-3 bg-white dark:bg-gray-900 rounded-2xl border border-gray-200 dark:border-gray-800 p-8">
-      <p class="text-gray-700 dark:text-gray-300 font-medium">No links available for your selected target languages.</p>
-      <NuxtLink v-if="loggedIn" to="/profile" class="inline-block text-xs font-bold text-indigo-600 dark:text-indigo-400 underline">
-        Configure Target Languages on your Profile &rarr;
-      </NuxtLink>
+      <p class="text-gray-700 dark:text-gray-300 font-medium">No links available for this language.</p>
     </div>
 
     <!-- Language Link Categories -->
     <div v-else v-for="category in groupedCategories" :key="category.code" class="space-y-2.5">
       <!-- Category Header -->
       <div class="w-full flex items-center justify-between px-1 py-0.5">
-        <h2
-          class="text-xl sm:text-2xl font-black tracking-tight leading-normal my-0"
-          :style="{ color: category.color }"
-        >
-          {{ category.title }}
-        </h2>
+        <div class="flex items-center gap-2">
+          <h2
+            class="text-xl sm:text-2xl font-black tracking-tight leading-normal my-0"
+            :style="{ color: category.color }"
+          >
+            {{ category.title }}
+          </h2>
+          <a
+            :href="`/links/${category.langKey}`"
+            @click.prevent="copyLanguagePermalink(category.langKey)"
+            :title="copiedLang === category.langKey ? 'Permalink copied!' : `Copy permalink for ${category.title}`"
+            :aria-label="`Copy permalink for ${category.title}`"
+            class="inline-flex items-center gap-1 p-1.5 rounded-lg text-gray-500 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white hover:bg-gray-200/70 dark:hover:bg-white/10 transition-colors cursor-pointer"
+          >
+            <CheckIcon v-if="copiedLang === category.langKey" class="w-4 h-4 text-emerald-500 dark:text-emerald-400" />
+            <LinkIcon v-else class="w-4 h-4" />
+            <span v-if="copiedLang === category.langKey" class="text-xs font-medium text-emerald-600 dark:text-emerald-400">Copied</span>
+          </a>
+        </div>
       </div>
 
       <!-- Links List (denser panels for more items to fit on mobile and desktop) -->
@@ -596,7 +617,6 @@ const executeDelete = async () => {
               class="flex items-center justify-between gap-2 w-full"
             >
               <div
-
                 class="font-bold text-base leading-snug flex items-center gap-2 min-w-0"
                 :style="{ color: category.color }"
               >

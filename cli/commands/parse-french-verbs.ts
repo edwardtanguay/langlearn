@@ -17,10 +17,11 @@ export interface FrenchVerb {
   futurSimple: string[];
   conditionnelPresent: string[];
   subjonctifPresent: string[];
-  plusQueParfait: string[];
+  subjonctifImparfait: string[];
   imperatif: string[];
   gerund: string;
   pastParticiple: string;
+  irregularCells: string[];
 }
 
 export function parseFrenchVerbs(): { verbs: FrenchVerb[]; totalVerbs: number } {
@@ -94,19 +95,30 @@ export function parseFrenchVerbs(): { verbs: FrenchVerb[]; totalVerbs: number } 
       continue;
     }
 
-    const splitItems = (lineStr: string) =>
-      lineStr.split(',').map(s => s.trim()).filter(Boolean);
+    const irregularCells: string[] = [];
+    const parseTenseLine = (tenseKey: string, lineStr: string) =>
+      lineStr.split(',').map(s => s.trim()).filter(Boolean).map((item, idx) => {
+        if (item.startsWith('!')) {
+          irregularCells.push(`${tenseKey}:${idx}`);
+          return item.replace(/^!+/, '');
+        }
+        return item;
+      });
 
-    const present = splitItems(raw.lines[0]!);
-    const imparfait = splitItems(raw.lines[1]!);
-    const passeCompose = splitItems(raw.lines[2]!);
-    const passeSimple = splitItems(raw.lines[3]!);
-    const futurSimple = splitItems(raw.lines[4]!);
-    const conditionnelPresent = splitItems(raw.lines[5]!);
-    const subjonctifPresent = splitItems(raw.lines[6]!);
-    const plusQueParfait = splitItems(raw.lines[7]!);
-    const imperatif = splitItems(raw.lines[8]!);
-    const nonFinite = raw.lines[9] ? splitItems(raw.lines[9]) : [];
+    const present = parseTenseLine('present', raw.lines[0]!);
+    const imparfait = parseTenseLine('imparfait', raw.lines[1]!);
+    const passeCompose = parseTenseLine('passeCompose', raw.lines[2]!);
+    const passeSimple = parseTenseLine('passeSimple', raw.lines[3]!);
+    const futurSimple = parseTenseLine('futurSimple', raw.lines[4]!);
+    const conditionnelPresent = parseTenseLine('conditionnelPresent', raw.lines[5]!);
+    const subjonctifPresent = parseTenseLine('subjonctifPresent', raw.lines[6]!);
+    const subjonctifImparfait = parseTenseLine('subjonctifImparfait', raw.lines[7]!);
+    const imperatif = parseTenseLine('imperatif', raw.lines[8]!);
+    const nonFiniteRaw = raw.lines[9] ? raw.lines[9].split(',').map(s => s.trim()).filter(Boolean) : [];
+    const rawGerund = nonFiniteRaw[0] || '';
+    const rawPastParticiple = nonFiniteRaw[1] || '';
+    const gerund = rawGerund.startsWith('!') ? (irregularCells.push('gerund'), rawGerund.replace(/^!+/, '')) : rawGerund;
+    const pastParticiple = rawPastParticiple.startsWith('!') ? (irregularCells.push('pastParticiple'), rawPastParticiple.replace(/^!+/, '')) : rawPastParticiple;
 
     parsedVerbs.push({
       verb: raw.verb,
@@ -119,10 +131,11 @@ export function parseFrenchVerbs(): { verbs: FrenchVerb[]; totalVerbs: number } 
       futurSimple,
       conditionnelPresent,
       subjonctifPresent,
-      plusQueParfait,
+      subjonctifImparfait,
       imperatif,
-      gerund: nonFinite[0] || '',
-      pastParticiple: nonFinite[1] || ''
+      gerund,
+      pastParticiple,
+      irregularCells
     });
   }
 

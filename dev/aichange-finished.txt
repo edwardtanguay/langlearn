@@ -1657,8 +1657,203 @@ viaggioabruzzo-Gran Sasso
 
 
 carnetdebretagne-Dinan
+carnetdebretagne-Viaduc de Morlaix, 1865
+carnetdebretagne-Viaduc de Morlaix
 carnetdebretagne-Paimpol
 carnetdebretagne-Morlaix
 carnetdebretagne-Quimper
 carnetdebretagne-La Pointe du Raz
+carnetdebretagne-Lorient
+carnetdebretagne-Rue du Jerzual, Dinan
 
+
+
+	- x changes001
+		----------------------------------
+		## user page
+		
+		- x if a day is waiting, then indicate it on the button and count down (e.g. the flashcard that has the longest to go)
+			- also for the most recent day
+		- x add a search
+		- x make two buttons: [Clear all] and [Set all to learned]
+			- these have customized (not Browser default) modals that ask explains and asks if user is sure
+		- x and show the "Top 10 Learned Phrases"
+			- only show this if there are 10 or more learned
+			- then click to see "next 10", continue as long as there are learned flashcards
+			- user sees front, clicks to goggle which flips it, that's all that happens: just toggle
+		
+		## day page
+		
+		- x if a day is waiting, then replace on the breadcrumb bar hammer with a yellow clock
+		- x put numbers vertically centered in pill, e.g. 0 of 18
+		- x on the Examples button, ask Google to create sentences in both the source and target language of the user
+		- x make two buttons: [Clear all] and [Set all to learned]
+			- these have customized (not Browser default) modals that ask explains and asks if user is sure
+		- x flashcards
+			- add a "useful rank" slider to each card, which records a decimal rank from 0 (left, not useful) to 5 (right ,very useful)
+				- slider color is from left to right red-->yellow->green
+		----------------------------------
+	- x changes002
+		----------------------------------
+		## day page
+		
+		- x if user leaves page and comes back, all cards should be closed again
+			
+		## user page
+		
+		- x top phrases
+			- change from "Top 10 Learned Phrases" to "Top Learned Phrases"
+			- remove the toggle
+			- show only phrase with outline of language color
+			- text green
+			- but each reload, blank out a random word, clicking toggles it to see/hide word
+			- remove the icon
+		
+		- x search
+			- show results as bullet list
+			- show in neutral color (white)
+			- no toggle, just show the "correct" version, e.g. for corrections, show the back text
+			- lightly highlight with a background opacity on the letters that were searched
+			
+		- x activities menu
+			- hovering over the langauge buttons, the letters should not move at all
+			
+		- x activity
+			- clicking vocabulary doesn't pop up modal, e.g. on bankerinbrazil, but check all
+
+		## activity page
+		
+		- when vocabulary modal is showing, let ESC and "click outside the modal" close it
+		- for the magnifying icon on the vocabulary modals, ask Google to create sentences in both the source and target language of the user
+		----------------------------------
+	- x changes003
+		----------------------------------
+		## top learned phrases
+		
+		- x only show phrases that have three words or more
+		
+		## day page
+		
+		- x it shows no phrases anymore, please fix
+		- x flashcards
+			- make rank stretch across from left to right
+			- remove "useful" and number from sides
+			- keep rank showing even if learned
+		
+		## activity page
+		
+		- x vocabulary modals
+			- make them appear near the word (they currently appear far from the word sometimes)
+		
+		## user page
+		
+		- x search
+			- when showing results, don't show anything else below the results, user has to cancel search to "go back"
+		
+		----------------------------------
+	- x changes004
+		----------------------------------
+		## day page
+		
+		- x make the rank slider easiert to click, vertically ticker
+			
+		## top learned phrases
+		
+		- x remove all frill from the design
+			- no dashed outline
+			- make background color less prominent
+			- make it such that there is no extra space horizontally between the test word so the phrase reads like a normal sentence, just that that word has a very subtle background highlight
+			
+		## top menu
+		
+		- x sometimes clicking on "activities" goes to the "notes" page, and then clicking on it again goes to the "activities" page, make it always go to the "activities" page regardless of where the user is in the app
+		
+		## user page
+		
+		- x search
+			- at the end of every item two subtle icons for "3 examples" (three lines icons) and "google translate" (audio icon)
+		----------------------------------
+	- x changes005
+		----------------------------------
+		## day page
+		
+		- x when user clicks "x Learned", close the card 
+				
+		## top learned phrases
+		
+		- x rename to "Learned Phrases Review"
+		- x instead of always showing highest-rank-first, show them randomly but if there are over 50 phrases, then "favor highly ranked phrases over lower ranked phrases"
+		- x to the far right of "Learned Phrases Review" put a link "randomize" which randomizes the list immediately without reload
+		- x when users clicks card to reveal the word, instead of highlighting the word, highlight the whole background subtely just ot show that "that card is finished" and it looks different than the other cards
+		
+		## user page
+		
+		- x put search under the list of days
+		
+		## x activities
+		
+		- link every activity with a user, and use that users languages for looking up e.g. three examples of the vocabulary words when clicking on the magnifying glass
+		- go through all activities and assign the obvious user, e.g. if it is an activity in Italian, look through the data\notes\_config.txt file and find the only user that has a target language of "it" and assign that user to the activitie, which means clicking on the magnifying glass on the vocabulary modal would look up phrases in English/Italian
+			- for English activities, for now, assign them all to "kathrin" and I will change them later
+		- show on the activity somewhere at the top, subtly "created for _kathrin_" with a link to her notes user page
+		- on the users page, show above the search bar
+			- if user has only one activity: "Activities: _(name of activity)_"
+			- if user has more than one activity: "Latest activity: _(name of activity)_" and then a "show all" which pops in all other activities below it
+		----------------------------------
+	- x changes006
+		----------------------------------
+		## user page
+		
+		- x Latest activity
+			- when user clicks "show all"
+				- on the list, reduce the "heavy hovering" changes
+				- no text color change on hover
+				- on hover, just a very light background opacity change
+				
+		## activity page
+		
+		- x put the "creato per edwardit" link to the far right
+		
+		## top learned phrases
+		
+		- x when "randomize" is clicked, perform a subtle animation of "shuffling"
+		- x remove the "next 10" button since we now have "randomize" 
+		
+		## x activity-user linking
+		
+		- reassign these activities to these users:
+			- "Five Deals..." --> thalles
+			- "The Bug..." --> marco
+			- "From New..." --> anita
+		- update the "npm run pd" script to assign the correct user if it is obvious, e.g. if the language Italian, then edwardit since that user is the only one with Italian as target language, otherwise, ask if the developer does not supply it
+		----------------------------------
+	- x changes007
+		----------------------------------
+		## activity page
+		
+		- on the new activities that I have made, e.g. bankerinbrazil, carnetdebretagne, when I click on an image in mobile view, it zooms in too far and I can't get back out, please fix this and check all activities
+		
+		## learned phrases review
+		
+		- change title to "Reinforce learned phrases"
+		----------------------------------
+
+	- ,, changes001
+		----------------------------------
+		## Tags page
+		
+		- x when "untested first" is selected, then clicking a card flips ALL of them! please change that so it works like the e.g. best first
+		- x don't allow the "back" text of the flashcard to come so close to the "new" button, wrap it sooner
+		
+		## Verb pages
+		
+		- x move text "Random Testing" down 1px in button
+		- x put the "shortcuts" info at the very bottom of the page
+		- x put in very small links, e.g. pills [IT] [ES] to switch between the verb pages easily
+		
+		## Flashcard page
+		
+		- x on history panel, for an edited entry, instead of showing JSON, sum it up as best and succinctly as you can, and wrap it nicely so the user doesn't see "..." and not know the change was
+		- x for the six links at the bottom, don't include "About & Versions" or "Import"
+		- x for the "ask about ci and ne" in a flashcard, change it so that it asks for an answer in both an Italian and English
+		----------------------------------		

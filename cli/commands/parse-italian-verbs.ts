@@ -21,6 +21,7 @@ export interface ItalianVerb {
   imperativo: string[];
   gerund: string;
   pastParticiple: string;
+  irregularCells: string[];
 }
 
 export function parseItalianVerbs(): { verbs: ItalianVerb[]; totalVerbs: number } {
@@ -94,19 +95,30 @@ export function parseItalianVerbs(): { verbs: ItalianVerb[]; totalVerbs: number 
       continue;
     }
 
-    const splitItems = (lineStr: string) =>
-      lineStr.split(',').map(s => s.trim()).filter(Boolean);
+    const irregularCells: string[] = [];
+    const parseTenseLine = (tenseKey: string, lineStr: string) =>
+      lineStr.split(',').map(s => s.trim()).filter(Boolean).map((item, idx) => {
+        if (item.startsWith('!')) {
+          irregularCells.push(`${tenseKey}:${idx}`);
+          return item.replace(/^!+/, '');
+        }
+        return item;
+      });
 
-    const presente = splitItems(raw.lines[0]);
-    const imperfetto = splitItems(raw.lines[1]);
-    const passatoProssimo = splitItems(raw.lines[2]);
-    const passatoRemoto = splitItems(raw.lines[3]);
-    const futuro = splitItems(raw.lines[4]);
-    const condizionale = splitItems(raw.lines[5]);
-    const congiuntivoPresente = splitItems(raw.lines[6]);
-    const congiuntivoImperfetto = splitItems(raw.lines[7]);
-    const imperativo = splitItems(raw.lines[8]);
-    const nonFinite = raw.lines[9] ? splitItems(raw.lines[9]) : [];
+    const presente = parseTenseLine('presente', raw.lines[0]!);
+    const imperfetto = parseTenseLine('imperfetto', raw.lines[1]!);
+    const passatoProssimo = parseTenseLine('passatoProssimo', raw.lines[2]!);
+    const passatoRemoto = parseTenseLine('passatoRemoto', raw.lines[3]!);
+    const futuro = parseTenseLine('futuro', raw.lines[4]!);
+    const condizionale = parseTenseLine('condizionale', raw.lines[5]!);
+    const congiuntivoPresente = parseTenseLine('congiuntivoPresente', raw.lines[6]!);
+    const congiuntivoImperfetto = parseTenseLine('congiuntivoImperfetto', raw.lines[7]!);
+    const imperativo = parseTenseLine('imperativo', raw.lines[8]!);
+    const nonFiniteRaw = raw.lines[9] ? raw.lines[9].split(',').map(s => s.trim()).filter(Boolean) : [];
+    const rawGerund = nonFiniteRaw[0] || '';
+    const rawPastParticiple = nonFiniteRaw[1] || '';
+    const gerund = rawGerund.startsWith('!') ? (irregularCells.push('gerund'), rawGerund.replace(/^!+/, '')) : rawGerund;
+    const pastParticiple = rawPastParticiple.startsWith('!') ? (irregularCells.push('pastParticiple'), rawPastParticiple.replace(/^!+/, '')) : rawPastParticiple;
 
     parsedVerbs.push({
       verb: raw.verb,
@@ -121,8 +133,9 @@ export function parseItalianVerbs(): { verbs: ItalianVerb[]; totalVerbs: number 
       congiuntivoPresente,
       congiuntivoImperfetto,
       imperativo,
-      gerund: nonFinite[0] || '',
-      pastParticiple: nonFinite[1] || ''
+      gerund,
+      pastParticiple,
+      irregularCells
     });
   }
 

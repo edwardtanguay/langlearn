@@ -401,6 +401,26 @@ const revealPronunciation = () => {
   isRevealed.value = true
 }
 
+const togglePronunciationReveal = () => {
+  if (typeof window !== 'undefined') {
+    const selection = window.getSelection()?.toString().trim()
+    if (selection && selection.length > 0) {
+      return
+    }
+  }
+  isRevealed.value = !isRevealed.value
+}
+
+const openThreeExamples = (card: Flashcard, event: MouseEvent) => {
+  event.stopPropagation()
+  const cleanBack = stripAsterisks(card.back).trim()
+  const targetName = getLanguageName(card.backLanguage || 'fr').toLowerCase()
+  const sourceName = getLanguageName(card.frontLanguage || 'en').toLowerCase()
+  const query = `create 3 examples in ${targetName} with "${cleanBack}", give translation in ${sourceName}, but all explanations and meta-language is in ${targetName}`
+  const url = `https://www.google.com/search?q=${encodeURIComponent(query)}`
+  window.open(url, '_blank')
+}
+
 const openTranslateAudio = (card: Flashcard, event: MouseEvent) => {
   event.stopPropagation()
   const cleanBack = stripAsterisks(card.back)
@@ -641,10 +661,12 @@ const handleAction = (action: 'LEARNED' | 'KEEP_TAKING') => {
           <!-- Revealed Pronunciation -->
           <div
             v-else
-            class="w-full max-w-md mx-auto min-h-[56px] py-2 px-5 rounded-2xl bg-black/50 border border-white/20 backdrop-blur-xs flex items-center justify-center shadow-lg"
+            @click="togglePronunciationReveal"
+            title="Click to hide pronunciation"
+            class="w-full max-w-md mx-auto min-h-[56px] py-2 px-5 rounded-2xl bg-black/50 border border-white/20 backdrop-blur-xs flex items-center justify-center shadow-lg cursor-pointer select-text"
           >
             <div 
-              class="tracking-wide"
+              class="tracking-wide select-text"
               :class="(currentCard.pronunciation?.length ?? 0) > 20 ? 'text-base sm:text-xl md:text-2xl' : 'text-xl sm:text-2xl md:text-3xl'"
               style="font-family: 'Courier New', Courier, monospace"
             >
@@ -670,6 +692,17 @@ const handleAction = (action: 'LEARNED' | 'KEEP_TAKING') => {
             <path stroke-linecap="round" stroke-linejoin="round" d="M15.232 5.232l3.536 3.536m-2.036-5.036a2.5 2.5 0 113.536 3.536L6.5 21.036H3v-3.572L16.732 3.732z"/>
           </svg>
           <span>edit flashcard</span>
+        </button>
+
+        <!-- 3 Examples Link (Lower Middle, visible after reveal) -->
+        <button
+          v-if="isRevealed"
+          type="button"
+          @click="openThreeExamples(currentCard, $event)"
+          class="absolute bottom-3 left-1/2 -translate-x-1/2 flex items-center gap-1.5 text-[10px] uppercase font-bold tracking-wider transition-all z-20 cursor-pointer select-none bg-transparent border-0 p-1.5 rounded-lg text-white/70 hover:text-white hover:bg-white/10"
+          title="Look up 3 examples in target language on Google"
+        >
+          <span>3 examples</span>
         </button>
 
         <!-- Audio Button (Lower Right, visible after reveal) -->
