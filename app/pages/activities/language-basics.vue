@@ -646,6 +646,7 @@ watch(selectedLang, async (newLang) => {
     } catch {}
   }
   testPronunciationRevealed.value.clear()
+  loadFlipCounts()
 
   // Retain currently open card IDs across language switch
   const openIds = new Set([...activeLearningWords.value, ...activeUnlearnWords.value])
@@ -745,6 +746,7 @@ function selectLanguage(code: LangCode) {
 }
 
 onMounted(async () => {
+  loadFlipCounts()
   if (loggedIn.value) {
     try {
       const me = await $fetch<{ sourceLanguage?: string | null; showSourceLanguageMaterials?: boolean; targetLanguages?: string[] }>('/api/user/me')
@@ -784,6 +786,50 @@ onUnmounted(() => {
   if (toastTimeout) clearTimeout(toastTimeout)
 })
 
+const flipCounts = ref<Record<string, number>>({})
+
+function getFlipCountsStorageKey(lang: string = selectedLang.value): string {
+  return `langlearn_basics_flip_counts_${lang}`
+}
+
+function loadFlipCounts() {
+  if (!import.meta.client) return
+  try {
+    const raw = localStorage.getItem(getFlipCountsStorageKey())
+    if (raw) {
+      const parsed = JSON.parse(raw)
+      if (parsed && typeof parsed === 'object') {
+        flipCounts.value = parsed
+        return
+      }
+    }
+  } catch {
+    // Ignore malformed storage
+  }
+  flipCounts.value = {}
+}
+
+function saveFlipCounts() {
+  if (!import.meta.client) return
+  try {
+    localStorage.setItem(getFlipCountsStorageKey(), JSON.stringify(flipCounts.value))
+  } catch {
+    // Ignore storage errors
+  }
+}
+
+function incrementFlipCount(itemId: string) {
+  flipCounts.value = {
+    ...flipCounts.value,
+    [itemId]: (flipCounts.value[itemId] || 0) + 1
+  }
+  saveFlipCounts()
+}
+
+function getFlipCount(itemId: string): number {
+  return flipCounts.value[itemId] || 0
+}
+
 function toggleWord(itemId: string) {
   // In search mode, toggles are temporary: flips visual state without affecting progress or percentage
   if (searchQuery.value.trim().length > 0) {
@@ -793,6 +839,9 @@ function toggleWord(itemId: string) {
     const currentlyRevealed = isItemDisplayedRevealed(item)
     searchTemporaryToggles.value.set(itemId, !currentlyRevealed)
     searchTemporaryToggles.value = new Map(searchTemporaryToggles.value)
+    if (!currentlyRevealed) {
+      incrementFlipCount(itemId)
+    }
     return
   }
 
@@ -806,6 +855,7 @@ function toggleWord(itemId: string) {
       // Reveal target translation with '✕' unlearn button (stays open until clicked again or unlearned)
       activeUnlearnWords.value.add(itemId)
       activeUnlearnWords.value = new Set(activeUnlearnWords.value)
+      incrementFlipCount(itemId)
     }
     return
   }
@@ -821,6 +871,7 @@ function toggleWord(itemId: string) {
   // Reveal target translation with '✓' learn button (stays open until clicked again or checked)
   activeLearningWords.value.add(itemId)
   activeLearningWords.value = new Set(activeLearningWords.value)
+  incrementFlipCount(itemId)
 }
 
 function finalizeWordLearned(itemId: string, event?: Event) {
@@ -972,6 +1023,7 @@ function toggleTestPronunciation() {
   resetAllOpenItems()
   isTestPronunciationMode.value = !isTestPronunciationMode.value
   testPronunciationRevealed.value.clear()
+  loadFlipCounts()
   scrollToTop()
 }
 
@@ -1587,7 +1639,7 @@ function isFlashcardOpen(itemId: string): boolean {
                   title="Search for 3 example sentences"
                   @click="handleExampleSearch(item, $event)"
                 >
-                  <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                  <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 6h18M3 12h18M3 18h18"/></svg>
                 </span>
 
                 <!-- Google Translate icon -->
@@ -1664,6 +1716,11 @@ function isFlashcardOpen(itemId: string): boolean {
             <span v-else class="inline-block">
               {{ isPronunciation(item.id) ? getLetterForPronunciation(item.id) : item.en }}
             </span>
+            <span
+              v-if="getFlipCount(item.id) > 0"
+              class="absolute bottom-0.5 right-1 text-[9px] font-mono leading-none opacity-45 pointer-events-none tabular-nums"
+              :title="`Turned over ${getFlipCount(item.id)} ${getFlipCount(item.id) === 1 ? 'time' : 'times'}`"
+            >{{ getFlipCount(item.id) }}</span>
           </button>
         </div>
       </div>
@@ -1896,7 +1953,7 @@ function isFlashcardOpen(itemId: string): boolean {
                             title="Search for 3 example sentences"
                             @click="handleExampleSearch(item, $event)"
                           >
-                            <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 6h18M3 12h18M3 18h18"/></svg>
                           </span>
                           <!-- Google Translate icon -->
                           <span
@@ -1960,6 +2017,11 @@ function isFlashcardOpen(itemId: string): boolean {
                         <span v-else class="inline-block font-medium">
                           {{ item[selectedLang] || item.en }}
                         </span>
+                        <span
+                          v-if="getFlipCount(item.id) > 0"
+                          class="absolute bottom-0.5 right-1 text-[9px] font-mono leading-none opacity-45 pointer-events-none tabular-nums"
+                          :title="`Turned over ${getFlipCount(item.id)} ${getFlipCount(item.id) === 1 ? 'time' : 'times'}`"
+                        >{{ getFlipCount(item.id) }}</span>
                       </button>
                     </div>
                   </div>
@@ -2039,7 +2101,7 @@ function isFlashcardOpen(itemId: string): boolean {
                       title="Search for 3 example sentences"
                       @click="handleExampleSearch(item, $event)"
                     >
-                      <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                      <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 6h18M3 12h18M3 18h18"/></svg>
                     </span>
 
                     <!-- Google Translate icon -->
@@ -2116,6 +2178,11 @@ function isFlashcardOpen(itemId: string): boolean {
                 <span v-else class="inline-block">
                   {{ isPronunciation(item.id) ? getLetterForPronunciation(item.id) : item.en }}
                 </span>
+                <span
+                  v-if="getFlipCount(item.id) > 0"
+                  class="absolute bottom-0.5 right-1 text-[9px] font-mono leading-none opacity-45 pointer-events-none tabular-nums"
+                  :title="`Turned over ${getFlipCount(item.id)} ${getFlipCount(item.id) === 1 ? 'time' : 'times'}`"
+                >{{ getFlipCount(item.id) }}</span>
               </button>
             </div>
 
@@ -2298,7 +2365,7 @@ function isFlashcardOpen(itemId: string): boolean {
                   title="Search for 3 example sentences"
                   @click="handleExampleSearchForLang(activeCrossLanguageItem, l.code, $event)"
                 >
-                  <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                  <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 6h18M3 12h18M3 18h18"/></svg>
                 </button>
 
                 <!-- Google Translate icon -->
