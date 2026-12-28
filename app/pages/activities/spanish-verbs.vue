@@ -4960,7 +4960,7 @@ onUnmounted(() => {
     <!-- Generate Examples Switch -->
     <div class="pt-4 pb-2 flex flex-col items-center gap-1.5 text-xs text-gray-500 dark:text-gray-400">
       <div class="inline-flex items-center gap-2 flex-wrap justify-center">
-        <span class="font-semibold text-gray-700 dark:text-gray-300">Generate examples:</span>
+        <span class="font-semibold text-gray-700 dark:text-gray-300">Example generation mode:</span>
         <div class="inline-flex items-center rounded-xl bg-gray-100 dark:bg-gray-800 border border-gray-300 dark:border-gray-700 p-0.5">
           <button
             type="button"
@@ -4968,7 +4968,7 @@ onUnmounted(() => {
             class="px-2.5 py-1 rounded-lg text-xs font-bold transition-colors cursor-pointer"
             :class="exampleActionMode === 'site' ? 'bg-white dark:bg-[#182030] text-gray-900 dark:text-white shadow-xs' : 'text-gray-500 dark:text-gray-400 hover:text-gray-700 dark:hover:text-gray-200'"
           >
-            go to site
+            search in new tab at Google
           </button>
           <button
             type="button"
@@ -4982,7 +4982,7 @@ onUnmounted(() => {
         <span v-if="exampleCopiedFeedback" class="text-emerald-500 font-bold">Copied!</span>
       </div>
       <p class="text-[11px] text-gray-400 dark:text-gray-500 text-center max-w-md">
-        Note: if Google is temporarily not showing AI generation, switch to clipboard and paste into an AI chatbot.
+        Purpose of this switch: If Google is temporarily not showing AI generation, switch to copy-clipboard mode and paste into an AI chatbot.
       </p>
     </div>
 
