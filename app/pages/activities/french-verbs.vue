@@ -573,7 +573,7 @@ function selectSingleVerbFromSearch(verbName: string) {
 function handleVerbCardClick(verbName: string) {
   activeStudyVerb.value = verbName
   lastFocusedVerb.value = verbName
-  if (isSearching.value && searchMatchingVerbs.value.length > 1) {
+  if (isSearching.value && searchMatchingVerbs.value.length >= 1) {
     selectSingleVerbFromSearch(verbName)
   }
 }
@@ -3508,9 +3508,9 @@ onUnmounted(() => {
       class="space-y-4 transition-all duration-200"
       :class="!hasLoadedState ? 'blur-[3px] opacity-40 pointer-events-none select-none' : ''"
     >
-      <!-- Clickable Matching Verbs List when searching returns 2+ verbs -->
+      <!-- Clickable Matching Verbs List when searching returns 1+ verbs -->
       <div
-        v-if="isSearching && displayedVerbList.length > 1"
+        v-if="isSearching && displayedVerbList.length >= 1"
         class="flex flex-wrap items-center justify-center gap-1.5 px-1"
       >
         <span class="text-[11px] font-semibold text-gray-500 dark:text-gray-400 mr-1">Matches:</span>
@@ -4220,9 +4220,9 @@ onUnmounted(() => {
         </template>
       </div>
 
-      <!-- Clickable Matching Verbs List when searching returns 2+ verbs -->
+      <!-- Clickable Matching Verbs List when searching returns 1+ verbs -->
       <div
-        v-if="isSearching && displayedVerbList.length > 1"
+        v-if="isSearching && displayedVerbList.length >= 1"
         class="flex flex-wrap items-center justify-center gap-1.5 px-1"
       >
         <span class="text-[11px] font-semibold text-gray-500 dark:text-gray-400 mr-1">Matches:</span>
