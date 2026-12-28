@@ -1857,3 +1857,187 @@ carnetdebretagne-Rue du Jerzual, Dinan
 		- x for the six links at the bottom, don't include "About & Versions" or "Import"
 		- x for the "ask about ci and ne" in a flashcard, change it so that it asks for an answer in both an Italian and English
 		----------------------------------		
+		
+		
+	- ,, changes001
+		----------------------------------
+		##  links page
+		
+		- for all users, show all languages 
+		- make each language have a permalink icon and a permalink url
+		
+		## general
+		
+		- when width of browser is greater than 1200px, then instead of "Idea?" on the top header, show "Have an idea?"
+		
+		## activities page
+		
+		- make the hover a little bit more noticeable	
+		----------------------------------
+	- x changes002
+		----------------------------------
+		## links page
+		
+		- make it so when the user clicks on a language, e.g. "Spanish", that it just shows the Spanish links; currently it shows the Spanish links, then the whole screen blinks and it shows it again
+		- on the language buttons, take off the background behind the number, just show, e.g. "Spanish 13"
+		
+		
+		## general
+		
+		- when width of browser is greater than 1200px, then instead of "Idea?" on the top header, show "Have an idea?"
+		## activities page
+		
+		- make the hover a little bit more noticeable	
+		----------------------------------		
+		
+		
+		
+		
+qualitadellavitalecco-Lecco
+qualitadellavitalecco-Milano
+qualitadellavitalecco-Monza
+qualitadellavitalecco-Varenna
+qualitadellavitalecco-Bellagio
+qualitadellavitalecco-Como
+qualitadellavitalecco-Brianza
+qualitadellavitalecco-Monte Resegone
+
+
+
+
+trenostoricovaldorcia-Siena
+trenostoricovaldorcia-Asciano
+trenostoricovaldorcia-Buonconvento
+trenostoricovaldorcia-Montalcino
+trenostoricovaldorcia-Chiusi
+trenostoricovaldorcia-Monte Amiata
+trenostoricovaldorcia-Lago Trasimeno
+trenostoricovaldorcia-Crete Senesi
+trenostoricovaldorcia-Carrozza
+trenostoricovaldorcia-Fondazione FS Italiane
+
+trenostoricovaldorcia-Dove comincia il viaggio
+trenostoricovaldorcia-
+trenostoricovaldorcia-
+
+
+
+
+- .. changes001
+		----------------------------------
+		## reinforce learned phrases
+		
+		- add to shuffle a "best" link which opens all cards with rank greater than 2.5 in descending order
+		
+		
+		## flashcards
+		
+		- instead of the "x" for wrong, a thinking icon (WhatsApp version)
+		- instead of audio icon, the "language" icon
+		- make the left button a "more" button which opens a full row of other buttons
+			- three examples
+			- delete
+			- favorite 
+		- a thinking icon for each of the three groups
+			- and a check if correct
+			
+		## date page
+		
+		- if who page is waiting (in breadcrumbs a clock), then pulsate up arrow below user name pointing upward
+		
+		## activity
+		
+		- give all links in the text (vocabularly and grammar) a very slight green color after they are clicks to give the reader a sense of how far they have read when they come back to the text after looking something up
+		- after clicking on a vocabulary link to open it up, it should then act as a toggle, so clicking it again closes the info modal
+		- comprehension quiz
+			- allow the user to select and copy text from an any without clicking on it
+		----------------------------------
+		
+
+	- ,, changes001
+		----------------------------------
+		## activities
+		
+		- flaschards
+			- change the thinking icon to the WhatsApp version (see screenshot)
+			- when the flashcard is open, it should who the "wrong" version with thinking icon
+		----------------------------------		
+		
+		
+	- x refactor-one-code
+		----------------------------------
+		/brainstorming
+		
+		the following is a refactoring of the entire app, break it up into various tickets that you create in:
+			- dev\tickets\todo
+			- name them 001-{some-appropriate-name}.ticket.txt
+			- count them upward so the next one is 002-...
+			- when creating new ones, look in dev\tickets\done and assign the next ticket with the number that is one above the highest number in this directory		
+			
+		## major refactoring
+		
+		- original idea
+			- was to be able to send these activities separately but that is not needed anymore
+		- now we want to refactor
+			- so we want to refactor this website structural in a way that does not change it from the outside
+				- after the refactor, everything should continue to work as it does now
+				- we are not adding any new features 
+				- we are merely restructuting the structure of the application so that it is
+					- less bug prone
+					- more predictable
+					- activites can be created faster
+		- current problems
+			- the code that enables the interactivity of each activites is duplicated in each activity
+				- under /topics, each activity has its own directory with its own files
+				- so each activity has its own index.html file which is the same functionality that every other index.html file for every other activity has
+					- a major problem is that some of these activities have bugs that others don't have and it's hard to know if the bug is solved in every activity
+		- the way it should be
+			- when I have a bug in some functionality, e.g. change how the vocabulary links send information to Google
+				- I want to fix this in code that is in one place, and not one time per activity 
+			- keep the folders under /topics
+				- but the index.html is removed from each and replaced with a file in the root called /activity.html
+					- this receives a parameter, e.g. activity.html?topic=islasallimite so that it knows which topic (activity) to show
+			- the /index.html file in root remains the menu, but adjusts itself to call activity.html?topic=islasallimite
+			- data for each file is then in each topic directory as e.g. data.js
+			- the main refactor for the activities here is
+				- everything that is general goes into /activity.html
+				- everything that is specific to a activity is in /{topic-name}/data.js
+		- new features that are based on this refactoring (make these follow-up tickets)
+			- refactor "topics" to "activities" since they are the same thing
+			- terms
+				- we parse with "npm run pd" a file /data/terms.dpod.txt that has content like this (actually used this data to create the terms file)
+					-------------------------------------------------------
+					- borrascadiane
+						- DGT;un organismo autónomo[3] del Gobierno de España dependiente del Ministerio del Interior responsable de la ejecución de la política vial en las vías de titularidad estatal de España;https://es.wikipedia.org/wiki/Direcci%C3%B3n_General_de_Tr%C3%A1fico
+						- AEMET;La Agencia Estatal de Meteorología, un organismo público español cuyo objetivo básico es la prestación de servicios meteorológicos que sean competencia del Estado;https://es.wikipedia.org/wiki/Agencia_Estatal_de_Meteorolog%C3%ADa
+						- El Gordo; significa “The Fat One” o “The Big One”, es uno de los sorteos de lotería más importantes y populares que se celebra en España cada 22 de diciembre;https://es.wikipedia.org/wiki/Sorteo_Extraordinario_de_Navidad		
+					-------------------------------------------------------
+				- this will allow us to collect an encyclopedia of terms that we can display, search through, and they are organized by activity
+				- the terms for each activity are listed at the end of each activity (before the further links section)
+			- search 
+				- the menu page /index.html will have a simple search 
+					- it finds everything in the data.js files e.g.
+						- images
+						- terms
+						- vocabulary terms
+		----------------------------------
+	- x changes-after-refactor
+		----------------------------------
+		## activities
+		
+		- vocabulary drag-drop quiz
+			- list correct vocabulary items in a list: left word, right definition, button for 3 examples, button for Google translate
+		- when user clicks on title or on icon, then this means to go back to the menu
+		- put the same "zoom" option in the lower right of the activity icon as is on the menu page
+			- and if they click on the icon itself, that means to go back to the main menu
+		----------------------------------
+	- x changes-after-refactor2
+		----------------------------------
+		## activities
+		
+		- vocabulary drag-drop quiz
+			- change the three-line icon to a "Ex" icon (for "examples"), and replace everywhere
+		----------------------------------
+
+
+REFACTOR: Code is centralized for all activities		

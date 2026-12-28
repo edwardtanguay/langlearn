@@ -7,38 +7,14 @@
 		----------------------------------
 		
 		
-		
+- %%language-learning-activities
+	- B1 Spanish, a story about 5 marathons in Spain, but not Madrid, Balboa, Barcelona or Sevilla; base it on real news and real events; for the grammar topic focus on "qué vs cuál" and other similar words like these that are difficult for learners
+	- B2 English, a story about a German teenager who finds out that his uncle moved to Jamaica, but he has no contact information, so he flies to Jamaica and visits people who might know him; make the story realistic; I'll leave the ending up to you; for grammar, make the story focus on words that help a Jamaican practice his American pronunciation, so include words that might be difficult for him to pronounce so he can practice them
+
+	
+			
 - %%langlearn
-	- ,, changes001
-		----------------------------------
-		##  links page
-		
-		- for all users, show all languages 
-		- make each language have a permalink icon and a permalink url
-		
-		## general
-		
-		- when width of browser is greater than 1200px, then instead of "Idea?" on the top header, show "Have an idea?"
-		
-		## activities page
-		
-		- make the hover a little bit more noticeable	
-		----------------------------------
-	- .. changes002
-		----------------------------------
-		## links page
-		
-		- make it so when the user clicks on a language, e.g. "Spanish", that it just shows the Spanish links; currently it shows the Spanish links, then the whole screen blinks and it shows it again
-		- on the language buttons, take off the background behind the number, just show, e.g. "Spanish 13"
-		
-		
-		## general
-		
-		- when width of browser is greater than 1200px, then instead of "Idea?" on the top header, show "Have an idea?"
-		## activities page
-		
-		- make the hover a little bit more noticeable	
-		----------------------------------
+
 		
 		
 		
@@ -48,7 +24,6 @@
 - %%b03learn
  
 
-- %%language-learning-activities
 
 		
 		
@@ -56,10 +31,6 @@
 
 
 
-		
-		
-		
- 
 
 
 
@@ -68,12 +39,3 @@
 
 
 
-
-
-
-
-
-
-
-TEMPNOTES
-=====
