@@ -934,3 +934,2203 @@
 		- !cocessi, !cocessi, !cocesse, !cocessimo, !coceste, !cocessero
 		- *, cuoci, !cuocia, !cociamo, !cocete, !cuociano
 		- !cocendo, !cotto
+	- scendere (irregular) = to go down, to descend, to get off
+		- scendo, scendi, scende, scendiamo, scendete, scendono
+		- scendevo, scendevi, scendeva, scendevamo, scendevate, scendevano
+		- sono sceso, sei sceso, è sceso, siamo scesi, siete scesi, sono scesi
+		- scesi, scendesti, scese, scendemmo, scendeste, scesero
+		- scenderò, scenderai, scenderà, scenderemo, scenderete, scenderanno
+		- scenderei, scenderesti, scenderebbe, scenderemmo, scendereste, scenderebbero
+		- scenda, scenda, scenda, scendiamo, scendiate, scendano
+		- scendessi, scendessi, scendesse, scendessimo, scendeste, scendessero
+		- *, scendi, scenda, scendiamo, scendete, scendano
+		- scendendo, sceso
+	- abbassare (regular) = to lower
+		- abbasso, abbassi, abbassa, abbassiamo, abbassate, abbassano
+		- abbassavo, abbassavi, abbassava, abbassavamo, abbassavate, abbassavano
+		- ho abbassato, hai abbassato, ha abbassato, abbiamo abbassato, avete abbassato, hanno abbassato
+		- abbassai, abbassasti, abbassò, abbassammo, abbassaste, abbassarono
+		- abbasserò, abbasserai, abbasserà, abbasseremo, abbasserete, abbasseranno
+		- abbasserei, abbasseresti, abbasserebbe, abbasseremmo, abbassereste, abbasserebbero
+		- abbassi, abbassi, abbassi, abbassiamo, abbassiate, abbassino
+		- abbassassi, abbassassi, abbassasse, abbassassimo, abbassaste, abbassassero
+		- *, abbassa, abbassi, abbassiamo, abbassate, abbassino
+		- abbassando, abbassato
+	- abbracciare (regular) = to hug, to embrace
+		- abbraccio, abbracci, abbraccia, abbracciamo, abbracciate, abbracciano
+		- abbracciavo, abbracciavi, abbracciava, abbracciavamo, abbracciavate, abbracciavano
+		- ho abbracciato, hai abbracciato, ha abbracciato, abbiamo abbracciato, avete abbracciato, hanno abbracciato
+		- abbracciai, abbracciasti, abbracciò, abbracciammo, abbracciaste, abbracciarono
+		- abbraccerò, abbraccerai, abbraccerà, abbracceremo, abbraccerete, abbracceranno
+		- abbraccerei, abbracceresti, abbraccerebbe, abbracceremmo, abbraccereste, abbraccerebbero
+		- abbracci, abbracci, abbracci, abbracciamo, abbracciate, abbraccino
+		- abbracciassi, abbracciassi, abbracciasse, abbracciassimo, abbracciaste, abbracciassero
+		- *, abbraccia, abbracci, abbracciamo, abbracciate, abbraccino
+		- abbracciando, abbracciato
+	- abitare (regular) = to live, to reside
+		- abito, abiti, abita, abitiamo, abitate, abitano
+		- abitavo, abitavi, abitava, abitavamo, abitavate, abitavano
+		- ho abitato, hai abitato, ha abitato, abbiamo abitato, avete abitato, hanno abitato
+		- abitai, abitasti, abitò, abitammo, abitaste, abitarono
+		- abiterò, abiterai, abiterà, abiteremo, abiterete, abiteranno
+		- abiterei, abiteresti, abiterebbe, abiteremmo, abitereste, abiterebbero
+		- abiti, abiti, abiti, abitiamo, abitiate, abitino
+		- abitassi, abitassi, abitasse, abitassimo, abitaste, abitassero
+		- *, abita, abiti, abitiamo, abitate, abitino
+		- abitando, abitato
+	- accettare (regular) = to accept
+		- accetto, accetti, accetta, accettiamo, accettate, accettano
+		- accettavo, accettavi, accettava, accettavamo, accettavate, accettavano
+		- ho accettato, hai accettato, ha accettato, abbiamo accettato, avete accettato, hanno accettato
+		- accettai, accettasti, accettò, accettammo, accettaste, accettarono
+		- accetterò, accetterai, accetterà, accetteremo, accetterete, accetteranno
+		- accetterei, accetteresti, accetterebbe, accetteremmo, accettereste, accetterebbero
+		- accetti, accetti, accetti, accettiamo, accettiate, accettino
+		- accettassi, accettassi, accettasse, accettassimo, accettaste, accettassero
+		- *, accetta, accetti, accettiamo, accettate, accettino
+		- accettando, accettato
+	- accompagnare (regular) = to accompany
+		- accompagno, accompagni, accompagna, accompagniamo, accompagnate, accompagnano
+		- accompagnavo, accompagnavi, accompagnava, accompagnavamo, accompagnavate, accompagnavano
+		- ho accompagnato, hai accompagnato, ha accompagnato, abbiamo accompagnato, avete accompagnato, hanno accompagnato
+		- accompagnai, accompagnasti, accompagnò, accompagnammo, accompagnaste, accompagnarono
+		- accompagnerò, accompagnerai, accompagnerà, accompagneremo, accompagnerete, accompagneranno
+		- accompagnerei, accompagneresti, accompagnerebbe, accompagneremmo, accompagnereste, accompagnerebbero
+		- accompagni, accompagni, accompagni, accompagniamo, accompagniate, accompagnino
+		- accompagnassi, accompagnassi, accompagnasse, accompagnassimo, accompagnaste, accompagnassero
+		- *, accompagna, accompagni, accompagniamo, accompagnate, accompagnino
+		- accompagnando, accompagnato
+	- accordare (regular) = to grant, to tune
+		- accordo, accordi, accorda, accordiamo, accordate, accordano
+		- accordavo, accordavi, accordava, accordavamo, accordavate, accordavano
+		- ho accordato, hai accordato, ha accordato, abbiamo accordato, avete accordato, hanno accordato
+		- accordai, accordasti, accordò, accordammo, accordaste, accordarono
+		- accorderò, accorderai, accorderà, accorderemo, accorderete, accorderanno
+		- accorderei, accorderesti, accorderebbe, accorderemmo, accordereste, accorderebbero
+		- accordi, accordi, accordi, accordiamo, accordiate, accordino
+		- accordassi, accordassi, accordasse, accordassimo, accordaste, accordassero
+		- *, accorda, accordi, accordiamo, accordate, accordino
+		- accordando, accordato
+	- accusare (regular) = to accuse
+		- accuso, accusi, accusa, accusiamo, accusate, accusano
+		- accusavo, accusavi, accusava, accusavamo, accusavate, accusavano
+		- ho accusato, hai accusato, ha accusato, abbiamo accusato, avete accusato, hanno accusato
+		- accusai, accusasti, accusò, accusammo, accusaste, accusarono
+		- accuserò, accuserai, accuserà, accuseremo, accuserete, accuseranno
+		- accuserei, accuseresti, accuserebbe, accuseremmo, accusereste, accuserebbero
+		- accusi, accusi, accusi, accusiamo, accusiate, accusino
+		- accusassi, accusassi, accusasse, accusassimo, accusaste, accusassero
+		- *, accusa, accusi, accusiamo, accusate, accusino
+		- accusando, accusato
+	- adattare (regular) = to adapt
+		- adatto, adatti, adatta, adattiamo, adattate, adattano
+		- adattavo, adattavi, adattava, adattavamo, adattavate, adattavano
+		- ho adattato, hai adattato, ha adattato, abbiamo adattato, avete adattato, hanno adattato
+		- adattai, adattasti, adattò, adattammo, adattaste, adattarono
+		- adatterò, adatterai, adatterà, adatteremo, adatterete, adatteranno
+		- adatterei, adatteresti, adatterebbe, adatteremmo, adattereste, adatterebbero
+		- adatti, adatti, adatti, adattiamo, adattiate, adattino
+		- adattassi, adattassi, adattasse, adattassimo, adattaste, adattassero
+		- *, adatta, adatti, adattiamo, adattate, adattino
+		- adattando, adattato
+	- adorare (regular) = to adore
+		- adoro, adori, adora, adoriamo, adorate, adorano
+		- adoravo, adoravi, adorava, adoravamo, adoravate, adoravano
+		- ho adorato, hai adorato, ha adorato, abbiamo adorato, avete adorato, hanno adorato
+		- adorai, adorasti, adorò, adorammo, adoraste, adorarono
+		- adorerò, adorerai, adorerà, adoreremo, adorerete, adoreranno
+		- adorerei, adoreresti, adorerebbe, adoreremmo, adorereste, adorerebbero
+		- adori, adori, adori, adoriamo, adoriate, adorino
+		- adorassi, adorassi, adorasse, adorassimo, adoraste, adorassero
+		- *, adora, adori, adoriamo, adorate, adorino
+		- adorando, adorato
+	- affermare (regular) = to affirm, to state
+		- affermo, affermi, afferma, affermiamo, affermate, affermano
+		- affermavo, affermavi, affermava, affermavamo, affermavate, affermavano
+		- ho affermato, hai affermato, ha affermato, abbiamo affermato, avete affermato, hanno affermato
+		- affermai, affermasti, affermò, affermammo, affermaste, affermarono
+		- affermerò, affermerai, affermerà, affermeremo, affermerete, affermeranno
+		- affermerei, affermeresti, affermerebbe, affermeremmo, affermereste, affermerebbero
+		- affermi, affermi, affermi, affermiamo, affermiate, affermino
+		- affermassi, affermassi, affermasse, affermassimo, affermaste, affermassero
+		- *, afferma, affermi, affermiamo, affermate, affermino
+		- affermando, affermato
+	- affittare (regular) = to rent
+		- affitto, affitti, affitta, affittiamo, affittate, affittano
+		- affittavo, affittavi, affittava, affittavamo, affittavate, affittavano
+		- ho affittato, hai affittato, ha affittato, abbiamo affittato, avete affittato, hanno affittato
+		- affittai, affittasti, affittò, affittammo, affittaste, affittarono
+		- affitterò, affitterai, affitterà, affitteremo, affitterete, affitteranno
+		- affitterei, affitteresti, affitterebbe, affitteremmo, affittereste, affitterebbero
+		- affitti, affitti, affitti, affittiamo, affittiate, affittino
+		- affittassi, affittassi, affittasse, affittassimo, affittaste, affittassero
+		- *, affitta, affitti, affittiamo, affittate, affittino
+		- affittando, affittato
+	- affrontare (regular) = to face, to confront
+		- affronto, affronti, affronta, affrontiamo, affrontate, affrontano
+		- affrontavo, affrontavi, affrontava, affrontavamo, affrontavate, affrontavano
+		- ho affrontato, hai affrontato, ha affrontato, abbiamo affrontato, avete affrontato, hanno affrontato
+		- affrontai, affrontasti, affrontò, affrontammo, affrontaste, affrontarono
+		- affronterò, affronterai, affronterà, affronteremo, affronterete, affronteranno
+		- affronterei, affronteresti, affronterebbe, affronteremmo, affrontereste, affronterebbero
+		- affronti, affronti, affronti, affrontiamo, affrontiate, affrontino
+		- affrontassi, affrontassi, affrontasse, affrontassimo, affrontaste, affrontassero
+		- *, affronta, affronti, affrontiamo, affrontate, affrontino
+		- affrontando, affrontato
+	- agire (regular) = to act
+		- agisco, agisci, agisce, agiamo, agite, agiscono
+		- agivo, agivi, agiva, agivamo, agivate, agivano
+		- ho agito, hai agito, ha agito, abbiamo agito, avete agito, hanno agito
+		- agii, agisti, agì, agimmo, agiste, agirono
+		- agirò, agirai, agirà, agiremo, agirete, agiranno
+		- agirei, agiresti, agirebbe, agiremmo, agireste, agirebbero
+		- agisca, agisca, agisca, agiamo, agiate, agiscano
+		- agissi, agissi, agisse, agissimo, agiste, agissero
+		- *, agisci, agisca, agiamo, agite, agiscano
+		- agendo, agito
+	- aggiustare (regular) = to fix, to repair
+		- aggiusto, aggiusti, aggiusta, aggiustiamo, aggiustate, aggiustano
+		- aggiustavo, aggiustavi, aggiustava, aggiustavamo, aggiustavate, aggiustavano
+		- ho aggiustato, hai aggiustato, ha aggiustato, abbiamo aggiustato, avete aggiustato, hanno aggiustato
+		- aggiustai, aggiustasti, aggiustò, aggiustammo, aggiustaste, aggiustarono
+		- aggiusterò, aggiusterai, aggiusterà, aggiusteremo, aggiusterete, aggiusteranno
+		- aggiusterei, aggiusteresti, aggiusterebbe, aggiusteremmo, aggiustereste, aggiusterebbero
+		- aggiusti, aggiusti, aggiusti, aggiustiamo, aggiustiate, aggiustino
+		- aggiustassi, aggiustassi, aggiustasse, aggiustassimo, aggiustaste, aggiustassero
+		- *, aggiusta, aggiusti, aggiustiamo, aggiustate, aggiustino
+		- aggiustando, aggiustato
+	- allenare (regular) = to train, to coach
+		- alleno, alleni, allena, alleniamo, allenate, allenano
+		- allenavo, allenavi, allenava, allenavamo, allenavate, allenavano
+		- ho allenato, hai allenato, ha allenato, abbiamo allenato, avete allenato, hanno allenato
+		- allenai, allenasti, allenò, allenammo, allenaste, allenarono
+		- allenerò, allenerai, allenerà, alleneremo, allenerete, alleneranno
+		- allenerei, alleneresti, allenerebbe, alleneremmo, allenereste, allenerebbero
+		- alleni, alleni, alleni, alleniamo, alleniate, allenino
+		- allenassi, allenassi, allenasse, allenassimo, allenaste, allenassero
+		- *, allena, alleni, alleniamo, allenate, allenino
+		- allenando, allenato
+	- allontanare (regular) = to move away
+		- allontano, allontani, allontana, allontaniamo, allontanate, allontanano
+		- allontanavo, allontanavi, allontanava, allontanavamo, allontanavate, allontanavano
+		- ho allontanato, hai allontanato, ha allontanato, abbiamo allontanato, avete allontanato, hanno allontanato
+		- allontanai, allontanasti, allontanò, allontanammo, allontanaste, allontanarono
+		- allontanerò, allontanerai, allontanerà, allontaneremo, allontanerete, allontaneranno
+		- allontanerei, allontaneresti, allontanerebbe, allontaneremmo, allontanereste, allontanerebbero
+		- allontani, allontani, allontani, allontaniamo, allontaniate, allontanino
+		- allontanassi, allontanassi, allontanasse, allontanassimo, allontanaste, allontanassero
+		- *, allontana, allontani, allontaniamo, allontanate, allontanino
+		- allontanando, allontanato
+	- alzare (regular) = to lift, to raise
+		- alzo, alzi, alza, alziamo, alzate, alzano
+		- alzavo, alzavi, alzava, alzavamo, alzavate, alzavano
+		- ho alzato, hai alzato, ha alzato, abbiamo alzato, avete alzato, hanno alzato
+		- alzai, alzasti, alzò, alzammo, alzaste, alzarono
+		- alzerò, alzerai, alzerà, alzeremo, alzerete, alzeranno
+		- alzerei, alzeresti, alzerebbe, alzeremmo, alzereste, alzerebbero
+		- alzi, alzi, alzi, alziamo, alziate, alzino
+		- alzassi, alzassi, alzasse, alzassimo, alzaste, alzassero
+		- *, alza, alzi, alziamo, alzate, alzino
+		- alzando, alzato
+	- amare (regular) = to love
+		- amo, ami, ama, amiamo, amate, amano
+		- amavo, amavi, amava, amavamo, amavate, amavano
+		- ho amato, hai amato, ha amato, abbiamo amato, avete amato, hanno amato
+		- amai, amasti, amò, amammo, amaste, amarono
+		- amerò, amerai, amerà, ameremo, amerete, ameranno
+		- amerei, ameresti, amerebbe, ameremmo, amereste, amerebbero
+		- ami, ami, ami, amiamo, amiate, amino
+		- amassi, amassi, amasse, amassimo, amaste, amassero
+		- *, ama, ami, amiamo, amate, amino
+		- amando, amato
+	- ammirare (regular) = to admire
+		- ammiro, ammiri, ammira, ammiriamo, ammirate, ammirano
+		- ammiravo, ammiravi, ammirava, ammiravamo, ammiravate, ammiravano
+		- ho ammirato, hai ammirato, ha ammirato, abbiamo ammirato, avete ammirato, hanno ammirato
+		- ammirai, ammirasti, ammirò, ammirammo, ammiraste, ammirarono
+		- ammirerò, ammirerai, ammirerà, ammireremo, ammirerete, ammireranno
+		- ammirerei, ammireresti, ammirerebbe, ammireremmo, ammirereste, ammirerebbero
+		- ammiri, ammiri, ammiri, ammiriamo, ammiriate, ammirino
+		- ammirassi, ammirassi, ammirasse, ammirassimo, ammiraste, ammirassero
+		- *, ammira, ammiri, ammiriamo, ammirate, ammirino
+		- ammirando, ammirato
+	- analizzare (regular) = to analyze
+		- analizzo, analizzi, analizza, analizziamo, analizzate, analizzano
+		- analizzavo, analizzavi, analizzava, analizzavamo, analizzavate, analizzavano
+		- ho analizzato, hai analizzato, ha analizzato, abbiamo analizzato, avete analizzato, hanno analizzato
+		- analizzai, analizzasti, analizzò, analizzammo, analizzaste, analizzarono
+		- analizzerò, analizzerai, analizzerà, analizzeremo, analizzerete, analizzeranno
+		- analizzerei, analizzeresti, analizzerebbe, analizzeremmo, analizzereste, analizzerebbero
+		- analizzi, analizzi, analizzi, analizziamo, analizziate, analizzino
+		- analizzassi, analizzassi, analizzasse, analizzassimo, analizzaste, analizzassero
+		- *, analizza, analizzi, analizziamo, analizzate, analizzino
+		- analizzando, analizzato
+	- annunciare (regular) = to announce
+		- annuncio, annunci, annuncia, annunciamo, annunciate, annunciano
+		- annunciavo, annunciavi, annunciava, annunciavamo, annunciavate, annunciavano
+		- ho annunciato, hai annunciato, ha annunciato, abbiamo annunciato, avete annunciato, hanno annunciato
+		- annunciai, annunciasti, annunciò, annunciammo, annunciaste, annunciarono
+		- annuncerò, annuncerai, annuncerà, annunceremo, annuncerete, annunceranno
+		- annuncerei, annunceresti, annuncerebbe, annunceremmo, annuncereste, annuncerebbero
+		- annunci, annunci, annunci, annunciamo, annunciate, annuncino
+		- annunciassi, annunciassi, annunciasse, annunciassimo, annunciaste, annunciassero
+		- *, annuncia, annunci, annunciamo, annunciate, annuncino
+		- annunciando, annunciato
+	- annullare (regular) = to cancel
+		- annullo, annulli, annulla, annulliamo, annullate, annullano
+		- annullavo, annullavi, annullava, annullavamo, annullavate, annullavano
+		- ho annullato, hai annullato, ha annullato, abbiamo annullato, avete annullato, hanno annullato
+		- annullai, annullasti, annullò, annullammo, annullaste, annullarono
+		- annullerò, annullerai, annullerà, annulleremo, annullerete, annulleranno
+		- annullerei, annulleresti, annullerebbe, annulleremmo, annullereste, annullerebbero
+		- annulli, annulli, annulli, annulliamo, annulliate, annullino
+		- annullassi, annullassi, annullasse, annullassimo, annullaste, annullassero
+		- *, annulla, annulli, annulliamo, annullate, annullino
+		- annullando, annullato
+	- apprezzare (regular) = to appreciate
+		- apprezzo, apprezzi, apprezza, apprezziamo, apprezzate, apprezzano
+		- apprezzavo, apprezzavi, apprezzava, apprezzavamo, apprezzavate, apprezzavano
+		- ho apprezzato, hai apprezzato, ha apprezzato, abbiamo apprezzato, avete apprezzato, hanno apprezzato
+		- apprezzai, apprezzasti, apprezzò, apprezzammo, apprezzaste, apprezzarono
+		- apprezzerò, apprezzerai, apprezzerà, apprezzeremo, apprezzerete, apprezzeranno
+		- apprezzerei, apprezzeresti, apprezzerebbe, apprezzeremmo, apprezzereste, apprezzerebbero
+		- apprezzi, apprezzi, apprezzi, apprezziamo, apprezziate, apprezzino
+		- apprezzassi, apprezzassi, apprezzasse, apprezzassimo, apprezzaste, apprezzassero
+		- *, apprezza, apprezzi, apprezziamo, apprezzate, apprezzino
+		- apprezzando, apprezzato
+	- approvare (regular) = to approve
+		- approvo, approvi, approva, approviamo, approvate, approvano
+		- approvavo, approvavi, approvava, approvavamo, approvavate, approvavano
+		- ho approvato, hai approvato, ha approvato, abbiamo approvato, avete approvato, hanno approvato
+		- approvai, approvasti, approvò, approvammo, approvaste, approvarono
+		- approverò, approverai, approverà, approveremo, approverete, approveranno
+		- approverei, approveresti, approverebbe, approveremmo, approvereste, approverebbero
+		- approvi, approvi, approvi, approviamo, approviate, approvino
+		- approvassi, approvassi, approvasse, approvassimo, approvaste, approvassero
+		- *, approva, approvi, approviamo, approvate, approvino
+		- approvando, approvato
+	- arredare (regular) = to furnish
+		- arredo, arredi, arreda, arrediamo, arredate, arredano
+		- arredavo, arredavi, arredava, arredavamo, arredavate, arredavano
+		- ho arredato, hai arredato, ha arredato, abbiamo arredato, avete arredato, hanno arredato
+		- arredai, arredasti, arredò, arredammo, arredaste, arredarono
+		- arrederò, arrederai, arrederà, arrederemo, arrederete, arrederanno
+		- arrederei, arrederesti, arrederebbe, arrederemmo, arredereste, arrederebbero
+		- arredi, arredi, arredi, arrediamo, arrediate, arredino
+		- arredassi, arredassi, arredasse, arredassimo, arredaste, arredassero
+		- *, arreda, arredi, arrediamo, arredate, arredino
+		- arredando, arredato
+	- arrestare (regular) = to arrest, to stop
+		- arresto, arresti, arresta, arrestiamo, arrestate, arrestano
+		- arrestavo, arrestavi, arrestava, arrestavamo, arrestavate, arrestavano
+		- ho arrestato, hai arrestato, ha arrestato, abbiamo arrestato, avete arrestato, hanno arrestato
+		- arrestai, arrestasti, arrestò, arrestammo, arrestaste, arrestarono
+		- arresterò, arresterai, arresterà, arresteremo, arresterete, arresteranno
+		- arresterei, arresteresti, arresterebbe, arresteremmo, arrestereste, arresterebbero
+		- arresti, arresti, arresti, arrestiamo, arrestiate, arrestino
+		- arrestassi, arrestassi, arrestasse, arrestassimo, arrestaste, arrestassero
+		- *, arresta, arresti, arrestiamo, arrestate, arrestino
+		- arrestando, arrestato
+	- ascoltare (regular) = to listen
+		- ascolto, ascolti, ascolta, ascoltiamo, ascoltate, ascoltano
+		- ascoltavo, ascoltavi, ascoltava, ascoltavamo, ascoltavate, ascoltavano
+		- ho ascoltato, hai ascoltato, ha ascoltato, abbiamo ascoltato, avete ascoltato, hanno ascoltato
+		- ascoltai, ascoltasti, ascoltò, ascoltammo, ascoltaste, ascoltarono
+		- ascolterò, ascolterai, ascolterà, ascolteremo, ascolterete, ascolteranno
+		- ascolterei, ascolteresti, ascolterebbe, ascolteremmo, ascoltereste, ascolterebbero
+		- ascolti, ascolti, ascolti, ascoltiamo, ascoltiate, ascoltino
+		- ascoltassi, ascoltassi, ascoltasse, ascoltassimo, ascoltaste, ascoltassero
+		- *, ascolta, ascolti, ascoltiamo, ascoltate, ascoltino
+		- ascoltando, ascoltato
+	- assicurare (regular) = to assure, to insure
+		- assicuro, assicuri, assicura, assicuriamo, assicurate, assicurano
+		- assicuravo, assicuravi, assicurava, assicuravamo, assicuravate, assicuravano
+		- ho assicurato, hai assicurato, ha assicurato, abbiamo assicurato, avete assicurato, hanno assicurato
+		- assicurai, assicurasti, assicurò, assicurammo, assicuraste, assicurarono
+		- assicurerò, assicurerai, assicurerà, assicureremo, assicurerete, assicureranno
+		- assicurerei, assicureresti, assicurerebbe, assicureremmo, assicurereste, assicurerebbero
+		- assicuri, assicuri, assicuri, assicuriamo, assicuriate, assicurino
+		- assicurassi, assicurassi, assicurasse, assicurassimo, assicuraste, assicurassero
+		- *, assicura, assicuri, assicuriamo, assicurate, assicurino
+		- assicurando, assicurato
+	- attaccare (regular) = to attack, to attach
+		- attacco, attacchi, attacca, attacchiamo, attaccate, attaccano
+		- attaccavo, attaccavi, attaccava, attaccavamo, attaccavate, attaccavano
+		- ho attaccato, hai attaccato, ha attaccato, abbiamo attaccato, avete attaccato, hanno attaccato
+		- attaccai, attaccasti, attaccò, attaccammo, attaccaste, attaccarono
+		- attaccherò, attaccherai, attaccherà, attaccheremo, attaccherete, attaccheranno
+		- attaccherei, attaccheresti, attaccherebbe, attaccheremmo, attacchereste, attaccherebbero
+		- attacchi, attacchi, attacchi, attacchiamo, attacchiate, attacchino
+		- attaccassi, attaccassi, attaccasse, attaccassimo, attaccaste, attaccassero
+		- *, attacca, attacchi, attacchiamo, attaccate, attacchino
+		- attaccando, attaccato
+	- attendere (regular) = to wait for
+		- attendo, attendi, attende, attendiamo, attendete, attendono
+		- attendevo, attendevi, attendeva, attendevamo, attendevate, attendevano
+		- ho attenduto, hai attenduto, ha attenduto, abbiamo attenduto, avete attenduto, hanno attenduto
+		- attendei, attendesti, attendé, attendemmo, attendeste, attenderono
+		- attenderò, attenderai, attenderà, attenderemo, attenderete, attenderanno
+		- attenderei, attenderesti, attenderebbe, attenderemmo, attendereste, attenderebbero
+		- attenda, attenda, attenda, attendiamo, attendiate, attendano
+		- attendessi, attendessi, attendesse, attendessimo, attendeste, attendessero
+		- *, attendi, attenda, attendiamo, attendete, attendano
+		- attendendo, attenduto
+	- attirare (regular) = to attract
+		- attiro, attiri, attira, attiriamo, attirate, attirano
+		- attiravo, attiravi, attirava, attiravamo, attiravate, attiravano
+		- ho attirato, hai attirato, ha attirato, abbiamo attirato, avete attirato, hanno attirato
+		- attirai, attirasti, attirò, attirammo, attiraste, attirarono
+		- attirerò, attirerai, attirerà, attireremo, attirerete, attireranno
+		- attirerei, attireresti, attirerebbe, attireremmo, attirereste, attirerebbero
+		- attiri, attiri, attiri, attiriamo, attiriate, attirino
+		- attirassi, attirassi, attirasse, attirassimo, attiraste, attirassero
+		- *, attira, attiri, attiriamo, attirate, attirino
+		- attirando, attirato
+	- aumentare (regular) = to increase
+		- aumento, aumenti, aumenta, aumentiamo, aumentate, aumentano
+		- aumentavo, aumentavi, aumentava, aumentavamo, aumentavate, aumentavano
+		- ho aumentato, hai aumentato, ha aumentato, abbiamo aumentato, avete aumentato, hanno aumentato
+		- aumentai, aumentasti, aumentò, aumentammo, aumentaste, aumentarono
+		- aumenterò, aumenterai, aumenterà, aumenteremo, aumenterete, aumenteranno
+		- aumenterei, aumenteresti, aumenterebbe, aumenteremmo, aumentereste, aumenterebbero
+		- aumenti, aumenti, aumenti, aumentiamo, aumentiate, aumentino
+		- aumentassi, aumentassi, aumentasse, aumentassimo, aumentaste, aumentassero
+		- *, aumenta, aumenti, aumentiamo, aumentate, aumentino
+		- aumentando, aumentato
+	- avanzare (regular) = to advance
+		- avanzo, avanzi, avanza, avanziamo, avanzate, avanzano
+		- avanzavo, avanzavi, avanzava, avanzavamo, avanzavate, avanzavano
+		- ho avanzato, hai avanzato, ha avanzato, abbiamo avanzato, avete avanzato, hanno avanzato
+		- avanzai, avanzasti, avanzò, avanzammo, avanzaste, avanzarono
+		- avanzerò, avanzerai, avanzerà, avanzeremo, avanzerete, avanzeranno
+		- avanzerei, avanzeresti, avanzerebbe, avanzeremmo, avanzereste, avanzerebbero
+		- avanzi, avanzi, avanzi, avanziamo, avanziate, avanzino
+		- avanzassi, avanzassi, avanzasse, avanzassimo, avanzaste, avanzassero
+		- *, avanza, avanzi, avanziamo, avanzate, avanzino
+		- avanzando, avanzato
+	- avvicinare (regular) = to bring closer
+		- avvicino, avvicini, avvicina, avviciniamo, avvicinate, avvicinano
+		- avvicinavo, avvicinavi, avvicinava, avvicinavamo, avvicinavate, avvicinavano
+		- ho avvicinato, hai avvicinato, ha avvicinato, abbiamo avvicinato, avete avvicinato, hanno avvicinato
+		- avvicinai, avvicinasti, avvicinò, avvicinammo, avvicinaste, avvicinarono
+		- avvicinerò, avvicinerai, avvicinerà, avvicineremo, avvicinerete, avvicineranno
+		- avvicinerei, avvicineresti, avvicinerebbe, avvicineremmo, avvicinereste, avvicinerebbero
+		- avvicini, avvicini, avvicini, avviciniamo, avviciniate, avvicinino
+		- avvicinassi, avvicinassi, avvicinasse, avvicinassimo, avvicinaste, avvicinassero
+		- *, avvicina, avvicini, avviciniamo, avvicinate, avvicinino
+		- avvicinando, avvicinato
+	- avvisare (regular) = to warn, to inform
+		- avviso, avvisi, avvisa, avvisiamo, avvisate, avvisano
+		- avvisavo, avvisavi, avvisava, avvisavamo, avvisavate, avvisavano
+		- ho avvisato, hai avvisato, ha avvisato, abbiamo avvisato, avete avvisato, hanno avvisato
+		- avvisai, avvisasti, avvisò, avvisammo, avvisaste, avvisarono
+		- avviserò, avviserai, avviserà, avviseremo, avviserete, avviseranno
+		- avviserei, avviseresti, avviserebbe, avviseremmo, avvisereste, avviserebbero
+		- avvisi, avvisi, avvisi, avvisiamo, avvisiate, avvisino
+		- avvisassi, avvisassi, avvisasse, avvisassimo, avvisaste, avvisassero
+		- *, avvisa, avvisi, avvisiamo, avvisate, avvisino
+		- avvisando, avvisato
+	- baciare (regular) = to kiss
+		- bacio, baci, bacia, baciamo, baciate, baciano
+		- baciavo, baciavi, baciava, baciavamo, baciavate, baciavano
+		- ho baciato, hai baciato, ha baciato, abbiamo baciato, avete baciato, hanno baciato
+		- baciai, baciasti, baciò, baciammo, baciaste, baciarono
+		- bacerò, bacerai, bacerà, baceremo, bacerete, baceranno
+		- bacerei, baceresti, bacerebbe, baceremmo, bacereste, bacerebbero
+		- baci, baci, baci, baciamo, baciate, bacino
+		- baciassi, baciassi, baciasse, baciassimo, baciaste, baciassero
+		- *, bacia, baci, baciamo, baciate, bacino
+		- baciando, baciato
+	- ballare (regular) = to dance
+		- ballo, balli, balla, balliamo, ballate, ballano
+		- ballavo, ballavi, ballava, ballavamo, ballavate, ballavano
+		- ho ballato, hai ballato, ha ballato, abbiamo ballato, avete ballato, hanno ballato
+		- ballai, ballasti, ballò, ballammo, ballaste, ballarono
+		- ballerò, ballerai, ballerà, balleremo, ballerete, balleranno
+		- ballerei, balleresti, ballerebbe, balleremmo, ballereste, ballerebbero
+		- balli, balli, balli, balliamo, balliate, ballino
+		- ballassi, ballassi, ballasse, ballassimo, ballaste, ballassero
+		- *, balla, balli, balliamo, ballate, ballino
+		- ballando, ballato
+	- bastare (regular) = to be enough
+		- basto, basti, basta, bastiamo, bastate, bastano
+		- bastavo, bastavi, bastava, bastavamo, bastavate, bastavano
+		- sono bastato, sei bastato, è bastato, siamo bastati, siete bastati, sono bastati
+		- bastai, bastasti, bastò, bastammo, bastaste, bastarono
+		- basterò, basterai, basterà, basteremo, basterete, basteranno
+		- basterei, basteresti, basterebbe, basteremmo, bastereste, basterebbero
+		- basti, basti, basti, bastiamo, bastiate, bastino
+		- bastassi, bastassi, bastasse, bastassimo, bastaste, bastassero
+		- *, basta, basti, bastiamo, bastate, bastino
+		- bastando, bastato
+	- bloccare (regular) = to block
+		- blocco, blocchi, blocca, blocchiamo, bloccate, bloccano
+		- bloccavo, bloccavi, bloccava, bloccavamo, bloccavate, bloccavano
+		- ho bloccato, hai bloccato, ha bloccato, abbiamo bloccato, avete bloccato, hanno bloccato
+		- bloccai, bloccasti, bloccò, bloccammo, bloccaste, bloccarono
+		- bloccherò, bloccherai, bloccherà, bloccheremo, bloccherete, bloccheranno
+		- bloccherei, bloccheresti, bloccherebbe, bloccheremmo, blocchereste, bloccherebbero
+		- blocchi, blocchi, blocchi, blocchiamo, blocchiate, blocchino
+		- bloccassi, bloccassi, bloccasse, bloccassimo, bloccaste, bloccassero
+		- *, blocca, blocchi, blocchiamo, bloccate, blocchino
+		- bloccando, bloccato
+	- bruciare (regular) = to burn
+		- brucio, bruci, brucia, bruciamo, bruciate, bruciano
+		- bruciavo, bruciavi, bruciava, bruciavamo, bruciavate, bruciavano
+		- ho bruciato, hai bruciato, ha bruciato, abbiamo bruciato, avete bruciato, hanno bruciato
+		- bruciai, bruciasti, bruciò, bruciammo, bruciaste, bruciarono
+		- brucerò, brucerai, brucerà, bruceremo, brucerete, bruceranno
+		- brucerei, bruceresti, brucerebbe, bruceremmo, brucereste, brucerebbero
+		- bruci, bruci, bruci, bruciamo, bruciate, brucino
+		- bruciassi, bruciassi, bruciasse, bruciassimo, bruciaste, bruciassero
+		- *, brucia, bruci, bruciamo, bruciate, brucino
+		- bruciando, bruciato
+	- buttare (regular) = to throw away
+		- butto, butti, butta, buttiamo, buttate, buttano
+		- buttavo, buttavi, buttava, buttavamo, buttavate, buttavano
+		- ho buttato, hai buttato, ha buttato, abbiamo buttato, avete buttato, hanno buttato
+		- buttai, buttasti, buttò, buttammo, buttaste, buttarono
+		- butterò, butterai, butterà, butteremo, butterete, butteranno
+		- butterei, butteresti, butterebbe, butteremmo, buttereste, butterebbero
+		- butti, butti, butti, buttiamo, buttiate, buttino
+		- buttassi, buttassi, buttasse, buttassimo, buttaste, buttassero
+		- *, butta, butti, buttiamo, buttate, buttino
+		- buttando, buttato
+	- calcolare (regular) = to calculate
+		- calcolo, calcoli, calcola, calcoliamo, calcolate, calcolano
+		- calcolavo, calcolavi, calcolava, calcolavamo, calcolavate, calcolavano
+		- ho calcolato, hai calcolato, ha calcolato, abbiamo calcolato, avete calcolato, hanno calcolato
+		- calcolai, calcolasti, calcolò, calcolammo, calcolaste, calcolarono
+		- calcolerò, calcolerai, calcolerà, calcoleremo, calcolerete, calcoleranno
+		- calcolerei, calcoleresti, calcolerebbe, calcoleremmo, calcolereste, calcolerebbero
+		- calcoli, calcoli, calcoli, calcoliamo, calcoliate, calcolino
+		- calcolassi, calcolassi, calcolasse, calcolassimo, calcolaste, calcolassero
+		- *, calcola, calcoli, calcoliamo, calcolate, calcolino
+		- calcolando, calcolato
+	- calmare (regular) = to calm
+		- calmo, calmi, calma, calmiamo, calmate, calmano
+		- calmavo, calmavi, calmava, calmavamo, calmavate, calmavano
+		- ho calmato, hai calmato, ha calmato, abbiamo calmato, avete calmato, hanno calmato
+		- calmai, calmasti, calmò, calmammo, calmaste, calmarono
+		- calmerò, calmerai, calmerà, calmeremo, calmerete, calmeranno
+		- calmerei, calmeresti, calmerebbe, calmeremmo, calmereste, calmerebbero
+		- calmi, calmi, calmi, calmiamo, calmiate, calmino
+		- calmassi, calmassi, calmasse, calmassimo, calmaste, calmassero
+		- *, calma, calmi, calmiamo, calmate, calmino
+		- calmando, calmato
+	- cancellare (regular) = to erase, to cancel
+		- cancello, cancelli, cancella, cancelliamo, cancellate, cancellano
+		- cancellavo, cancellavi, cancellava, cancellavamo, cancellavate, cancellavano
+		- ho cancellato, hai cancellato, ha cancellato, abbiamo cancellato, avete cancellato, hanno cancellato
+		- cancellai, cancellasti, cancellò, cancellammo, cancellaste, cancellarono
+		- cancellerò, cancellerai, cancellerà, cancelleremo, cancellerete, cancelleranno
+		- cancellerei, cancelleresti, cancellerebbe, cancelleremmo, cancellereste, cancellerebbero
+		- cancelli, cancelli, cancelli, cancelliamo, cancelliate, cancellino
+		- cancellassi, cancellassi, cancellasse, cancellassimo, cancellaste, cancellassero
+		- *, cancella, cancelli, cancelliamo, cancellate, cancellino
+		- cancellando, cancellato
+	- cantare (regular) = to sing
+		- canto, canti, canta, cantiamo, cantate, cantano
+		- cantavo, cantavi, cantava, cantavamo, cantavate, cantavano
+		- ho cantato, hai cantato, ha cantato, abbiamo cantato, avete cantato, hanno cantato
+		- cantai, cantasti, cantò, cantammo, cantaste, cantarono
+		- canterò, canterai, canterà, canteremo, canterete, canteranno
+		- canterei, canteresti, canterebbe, canteremmo, cantereste, canterebbero
+		- canti, canti, canti, cantiamo, cantiate, cantino
+		- cantassi, cantassi, cantasse, cantassimo, cantaste, cantassero
+		- *, canta, canti, cantiamo, cantate, cantino
+		- cantando, cantato
+	- caricare (regular) = to load, to charge
+		- carico, carichi, carica, carichiamo, caricate, caricano
+		- caricavo, caricavi, caricava, caricavamo, caricavate, caricavano
+		- ho caricato, hai caricato, ha caricato, abbiamo caricato, avete caricato, hanno caricato
+		- caricai, caricasti, caricò, caricammo, caricaste, caricarono
+		- caricherò, caricherai, caricherà, caricheremo, caricherete, caricheranno
+		- caricherei, caricheresti, caricherebbe, caricheremmo, carichereste, caricherebbero
+		- carichi, carichi, carichi, carichiamo, carichiate, carichino
+		- caricassi, caricassi, caricasse, caricassimo, caricaste, caricassero
+		- *, carica, carichi, carichiamo, caricate, carichino
+		- caricando, caricato
+	- causare (regular) = to cause
+		- causo, causi, causa, causiamo, causate, causano
+		- causavo, causavi, causava, causavamo, causavate, causavano
+		- ho causato, hai causato, ha causato, abbiamo causato, avete causato, hanno causato
+		- causai, causasti, causò, causammo, causaste, causarono
+		- causerò, causerai, causerà, causeremo, causerete, causeranno
+		- causerei, causeresti, causerebbe, causeremmo, causereste, causerebbero
+		- causi, causi, causi, causiamo, causiate, causino
+		- causassi, causassi, causasse, causassimo, causaste, causassero
+		- *, causa, causi, causiamo, causate, causino
+		- causando, causato
+	- cenare (regular) = to have dinner
+		- ceno, ceni, cena, ceniamo, cenate, cenano
+		- cenavo, cenavi, cenava, cenavamo, cenavate, cenavano
+		- ho cenato, hai cenato, ha cenato, abbiamo cenato, avete cenato, hanno cenato
+		- cenai, cenasti, cenò, cenammo, cenaste, cenarono
+		- cenerò, cenerai, cenerà, ceneremo, cenerete, ceneranno
+		- cenerei, ceneresti, cenerebbe, ceneremmo, cenereste, cenerebbero
+		- ceni, ceni, ceni, ceniamo, ceniate, cenino
+		- cenassi, cenassi, cenasse, cenassimo, cenaste, cenassero
+		- *, cena, ceni, ceniamo, cenate, cenino
+		- cenando, cenato
+	- chattare (regular) = to chat
+		- chatto, chatti, chatta, chattiamo, chattate, chattano
+		- chattavo, chattavi, chattava, chattavamo, chattavate, chattavano
+		- ho chattato, hai chattato, ha chattato, abbiamo chattato, avete chattato, hanno chattato
+		- chattai, chattasti, chattò, chattammo, chattaste, chattarono
+		- chatterò, chatterai, chatterà, chatteremo, chatterete, chatteranno
+		- chatterei, chatteresti, chatterebbe, chatteremmo, chattereste, chatterebbero
+		- chatti, chatti, chatti, chattiamo, chattiate, chattino
+		- chattassi, chattassi, chattasse, chattassimo, chattaste, chattassero
+		- *, chatta, chatti, chattiamo, chattate, chattino
+		- chattando, chattato
+	- chiarire (regular) = to clarify
+		- chiarisco, chiarisci, chiarisce, chiariamo, chiarite, chiariscono
+		- chiarivo, chiarivi, chiariva, chiarivamo, chiarivate, chiarivano
+		- ho chiarito, hai chiarito, ha chiarito, abbiamo chiarito, avete chiarito, hanno chiarito
+		- chiarii, chiaristi, chiarì, chiarimmo, chiariste, chiarirono
+		- chiarirò, chiarirai, chiarirà, chiariremo, chiarirete, chiariranno
+		- chiarirei, chiariresti, chiarirebbe, chiariremmo, chiarireste, chiarirebbero
+		- chiarisca, chiarisca, chiarisca, chiariamo, chiariate, chiariscano
+		- chiarissi, chiarissi, chiarisse, chiarissimo, chiariste, chiarissero
+		- *, chiarisci, chiarisca, chiariamo, chiarite, chiariscano
+		- chiarendo, chiarito
+	- circolare (regular) = to circulate
+		- circolo, circoli, circola, circoliamo, circolate, circolano
+		- circolavo, circolavi, circolava, circolavamo, circolavate, circolavano
+		- ho circolato, hai circolato, ha circolato, abbiamo circolato, avete circolato, hanno circolato
+		- circolai, circolasti, circolò, circolammo, circolaste, circolarono
+		- circolerò, circolerai, circolerà, circoleremo, circolerete, circoleranno
+		- circolerei, circoleresti, circolerebbe, circoleremmo, circolereste, circolerebbero
+		- circoli, circoli, circoli, circoliamo, circoliate, circolino
+		- circolassi, circolassi, circolasse, circolassimo, circolaste, circolassero
+		- *, circola, circoli, circoliamo, circolate, circolino
+		- circolando, circolato
+	- citare (regular) = to cite, to quote
+		- cito, citi, cita, citiamo, citate, citano
+		- citavo, citavi, citava, citavamo, citavate, citavano
+		- ho citato, hai citato, ha citato, abbiamo citato, avete citato, hanno citato
+		- citai, citasti, citò, citammo, citaste, citarono
+		- citerò, citerai, citerà, citeremo, citerete, citeranno
+		- citerei, citeresti, citerebbe, citeremmo, citereste, citerebbero
+		- citi, citi, citi, citiamo, citiate, citino
+		- citassi, citassi, citasse, citassimo, citaste, citassero
+		- *, cita, citi, citiamo, citate, citino
+		- citando, citato
+	- colpire (regular) = to hit, to strike
+		- colpisco, colpisci, colpisce, colpiamo, colpite, colpiscono
+		- colpivo, colpivi, colpiva, colpivamo, colpivate, colpivano
+		- ho colpito, hai colpito, ha colpito, abbiamo colpito, avete colpito, hanno colpito
+		- colpii, colpisti, colpì, colpimmo, colpiste, colpirono
+		- colpirò, colpirai, colpirà, colpiremo, colpirete, colpiranno
+		- colpirei, colpiresti, colpirebbe, colpiremmo, colpireste, colpirebbero
+		- colpisca, colpisca, colpisca, colpiamo, colpiate, colpiscano
+		- colpissi, colpissi, colpisse, colpissimo, colpiste, colpissero
+		- *, colpisci, colpisca, colpiamo, colpite, colpiscano
+		- colpendo, colpito
+	- combinare (regular) = to combine, to arrange
+		- combino, combini, combina, combiniamo, combinate, combinano
+		- combinavo, combinavi, combinava, combinavamo, combinavate, combinavano
+		- ho combinato, hai combinato, ha combinato, abbiamo combinato, avete combinato, hanno combinato
+		- combinai, combinasti, combinò, combinammo, combinaste, combinarono
+		- combinerò, combinerai, combinerà, combineremo, combinerete, combineranno
+		- combinerei, combineresti, combinerebbe, combineremmo, combinereste, combinerebbero
+		- combini, combini, combini, combiniamo, combiniate, combinino
+		- combinassi, combinassi, combinasse, combinassimo, combinaste, combinassero
+		- *, combina, combini, combiniamo, combinate, combinino
+		- combinando, combinato
+	- commentare (regular) = to comment
+		- commento, commenti, commenta, commentiamo, commentate, commentano
+		- commentavo, commentavi, commentava, commentavamo, commentavate, commentavano
+		- ho commentato, hai commentato, ha commentato, abbiamo commentato, avete commentato, hanno commentato
+		- commentai, commentasti, commentò, commentammo, commentaste, commentarono
+		- commenterò, commenterai, commenterà, commenteremo, commenterete, commenteranno
+		- commenterei, commenteresti, commenterebbe, commenteremmo, commentereste, commenterebbero
+		- commenti, commenti, commenti, commentiamo, commentiate, commentino
+		- commentassi, commentassi, commentasse, commentassimo, commentaste, commentassero
+		- *, commenta, commenti, commentiamo, commentate, commentino
+		- commentando, commentato
+	- comunicare (regular) = to communicate
+		- comunico, comunichi, comunica, comunichiamo, comunicate, comunicano
+		- comunicavo, comunicavi, comunicava, comunicavamo, comunicavate, comunicavano
+		- ho comunicato, hai comunicato, ha comunicato, abbiamo comunicato, avete comunicato, hanno comunicato
+		- comunicai, comunicasti, comunicò, comunicammo, comunicaste, comunicarono
+		- comunicherò, comunicherai, comunicherà, comunicheremo, comunicherete, comunicheranno
+		- comunicherei, comunicheresti, comunicherebbe, comunicheremmo, comunichereste, comunicherebbero
+		- comunichi, comunichi, comunichi, comunichiamo, comunichiate, comunichino
+		- comunicassi, comunicassi, comunicasse, comunicassimo, comunicaste, comunicassero
+		- *, comunica, comunichi, comunichiamo, comunicate, comunichino
+		- comunicando, comunicato
+	- concentrare (regular) = to concentrate
+		- concentro, concentri, concentra, concentriamo, concentrate, concentrano
+		- concentravo, concentravi, concentrava, concentravamo, concentravate, concentravano
+		- ho concentrato, hai concentrato, ha concentrato, abbiamo concentrato, avete concentrato, hanno concentrato
+		- concentrai, concentrasti, concentrò, concentrammo, concentraste, concentrarono
+		- concentrerò, concentrerai, concentrerà, concentreremo, concentrerete, concentreranno
+		- concentrerei, concentreresti, concentrerebbe, concentreremmo, concentrereste, concentrerebbero
+		- concentri, concentri, concentri, concentriamo, concentriate, concentrino
+		- concentrassi, concentrassi, concentrasse, concentrassimo, concentraste, concentrassero
+		- *, concentra, concentri, concentriamo, concentrate, concentrino
+		- concentrando, concentrato
+	- confermare (regular) = to confirm
+		- confermo, confermi, conferma, confermiamo, confermate, confermano
+		- confermavo, confermavi, confermava, confermavamo, confermavate, confermavano
+		- ho confermato, hai confermato, ha confermato, abbiamo confermato, avete confermato, hanno confermato
+		- confermai, confermasti, confermò, confermammo, confermaste, confermarono
+		- confermerò, confermerai, confermerà, confermeremo, confermerete, confermeranno
+		- confermerei, confermeresti, confermerebbe, confermeremmo, confermereste, confermerebbero
+		- confermi, confermi, confermi, confermiamo, confermiate, confermino
+		- confermassi, confermassi, confermasse, confermassimo, confermaste, confermassero
+		- *, conferma, confermi, confermiamo, confermate, confermino
+		- confermando, confermato
+	- confessare (regular) = to confess
+		- confesso, confessi, confessa, confessiamo, confessate, confessano
+		- confessavo, confessavi, confessava, confessavamo, confessavate, confessavano
+		- ho confessato, hai confessato, ha confessato, abbiamo confessato, avete confessato, hanno confessato
+		- confessai, confessasti, confessò, confessammo, confessaste, confessarono
+		- confesserò, confesserai, confesserà, confesseremo, confesserete, confesseranno
+		- confesserei, confesseresti, confesserebbe, confesseremmo, confessereste, confesserebbero
+		- confessi, confessi, confessi, confessiamo, confessiate, confessino
+		- confessassi, confessassi, confessasse, confessassimo, confessaste, confessassero
+		- *, confessa, confessi, confessiamo, confessate, confessino
+		- confessando, confessato
+	- confrontare (regular) = to compare
+		- confronto, confronti, confronta, confrontiamo, confrontate, confrontano
+		- confrontavo, confrontavi, confrontava, confrontavamo, confrontavate, confrontavano
+		- ho confrontato, hai confrontato, ha confrontato, abbiamo confrontato, avete confrontato, hanno confrontato
+		- confrontai, confrontasti, confrontò, confrontammo, confrontaste, confrontarono
+		- confronterò, confronterai, confronterà, confronteremo, confronterete, confronteranno
+		- confronterei, confronteresti, confronterebbe, confronteremmo, confrontereste, confronterebbero
+		- confronti, confronti, confronti, confrontiamo, confrontiate, confrontino
+		- confrontassi, confrontassi, confrontasse, confrontassimo, confrontaste, confrontassero
+		- *, confronta, confronti, confrontiamo, confrontate, confrontino
+		- confrontando, confrontato
+	- congelare (regular) = to freeze
+		- congelo, congeli, congela, congeliamo, congelate, congelano
+		- congelavo, congelavi, congelava, congelavamo, congelavate, congelavano
+		- ho congelato, hai congelato, ha congelato, abbiamo congelato, avete congelato, hanno congelato
+		- congelai, congelasti, congelò, congelammo, congelaste, congelarono
+		- congelerò, congelerai, congelerà, congeleremo, congelerete, congeleranno
+		- congelerei, congeleresti, congelerebbe, congeleremmo, congelereste, congelerebbero
+		- congeli, congeli, congeli, congeliamo, congeliate, congelino
+		- congelassi, congelassi, congelasse, congelassimo, congelaste, congelassero
+		- *, congela, congeli, congeliamo, congelate, congelino
+		- congelando, congelato
+	- conquistare (regular) = to conquer
+		- conquisto, conquisti, conquista, conquistiamo, conquistate, conquistano
+		- conquistavo, conquistavi, conquistava, conquistavamo, conquistavate, conquistavano
+		- ho conquistato, hai conquistato, ha conquistato, abbiamo conquistato, avete conquistato, hanno conquistato
+		- conquistai, conquistasti, conquistò, conquistammo, conquistaste, conquistarono
+		- conquisterò, conquisterai, conquisterà, conquisteremo, conquisterete, conquisteranno
+		- conquisterei, conquisteresti, conquisterebbe, conquisteremmo, conquistereste, conquisterebbero
+		- conquisti, conquisti, conquisti, conquistiamo, conquistiate, conquistino
+		- conquistassi, conquistassi, conquistasse, conquistassimo, conquistaste, conquistassero
+		- *, conquista, conquisti, conquistiamo, conquistate, conquistino
+		- conquistando, conquistato
+	- consegnare (regular) = to deliver, to hand in
+		- consegno, consegni, consegna, consegniamo, consegnate, consegnano
+		- consegnavo, consegnavi, consegnava, consegnavamo, consegnavate, consegnavano
+		- ho consegnato, hai consegnato, ha consegnato, abbiamo consegnato, avete consegnato, hanno consegnato
+		- consegnai, consegnasti, consegnò, consegnammo, consegnaste, consegnarono
+		- consegnerò, consegnerai, consegnerà, consegneremo, consegnerete, consegneranno
+		- consegnerei, consegneresti, consegnerebbe, consegneremmo, consegnereste, consegnerebbero
+		- consegni, consegni, consegni, consegniamo, consegniate, consegnino
+		- consegnassi, consegnassi, consegnasse, consegnassimo, consegnaste, consegnassero
+		- *, consegna, consegni, consegniamo, consegnate, consegnino
+		- consegnando, consegnato
+	- conservare (regular) = to keep, to preserve
+		- conservo, conservi, conserva, conserviamo, conservate, conservano
+		- conservavo, conservavi, conservava, conservavamo, conservavate, conservavano
+		- ho conservato, hai conservato, ha conservato, abbiamo conservato, avete conservato, hanno conservato
+		- conservai, conservasti, conservò, conservammo, conservaste, conservarono
+		- conserverò, conserverai, conserverà, conserveremo, conserverete, conserveranno
+		- conserverei, conserveresti, conserverebbe, conserveremmo, conservereste, conserverebbero
+		- conservi, conservi, conservi, conserviamo, conserviate, conservino
+		- conservassi, conservassi, conservasse, conservassimo, conservaste, conservassero
+		- *, conserva, conservi, conserviamo, conservate, conservino
+		- conservando, conservato
+	- considerare (regular) = to consider
+		- considero, consideri, considera, consideriamo, considerate, considerano
+		- consideravo, consideravi, considerava, consideravamo, consideravate, consideravano
+		- ho considerato, hai considerato, ha considerato, abbiamo considerato, avete considerato, hanno considerato
+		- considerai, considerasti, considerò, considerammo, consideraste, considerarono
+		- considererò, considererai, considererà, considereremo, considererete, considereranno
+		- considererei, considereresti, considererebbe, considereremmo, considerereste, considererebbero
+		- consideri, consideri, consideri, consideriamo, consideriate, considerino
+		- considerassi, considerassi, considerasse, considerassimo, consideraste, considerassero
+		- *, considera, consideri, consideriamo, considerate, considerino
+		- considerando, considerato
+	- consigliare (regular) = to advise
+		- consiglio, consigli, consiglia, consigliamo, consigliate, consigliano
+		- consigliavo, consigliavi, consigliava, consigliavamo, consigliavate, consigliavano
+		- ho consigliato, hai consigliato, ha consigliato, abbiamo consigliato, avete consigliato, hanno consigliato
+		- consigliai, consigliasti, consigliò, consigliammo, consigliaste, consigliarono
+		- consiglerò, consiglerai, consiglerà, consigleremo, consiglerete, consigleranno
+		- consiglerei, consigleresti, consiglerebbe, consigleremmo, consiglereste, consiglerebbero
+		- consigli, consigli, consigli, consigliamo, consigliate, consiglino
+		- consigliassi, consigliassi, consigliasse, consigliassimo, consigliaste, consigliassero
+		- *, consiglia, consigli, consigliamo, consigliate, consiglino
+		- consigliando, consigliato
+	- consolare (regular) = to console
+		- consolo, consoli, consola, consoliamo, consolate, consolano
+		- consolavo, consolavi, consolava, consolavamo, consolavate, consolavano
+		- ho consolato, hai consolato, ha consolato, abbiamo consolato, avete consolato, hanno consolato
+		- consolai, consolasti, consolò, consolammo, consolaste, consolarono
+		- consolerò, consolerai, consolerà, consoleremo, consolerete, consoleranno
+		- consolerei, consoleresti, consolerebbe, consoleremmo, consolereste, consolerebbero
+		- consoli, consoli, consoli, consoliamo, consoliate, consolino
+		- consolassi, consolassi, consolasse, consolassimo, consolaste, consolassero
+		- *, consola, consoli, consoliamo, consolate, consolino
+		- consolando, consolato
+	- consultare (regular) = to consult
+		- consulto, consulti, consulta, consultiamo, consultate, consultano
+		- consultavo, consultavi, consultava, consultavamo, consultavate, consultavano
+		- ho consultato, hai consultato, ha consultato, abbiamo consultato, avete consultato, hanno consultato
+		- consultai, consultasti, consultò, consultammo, consultaste, consultarono
+		- consulterò, consulterai, consulterà, consulteremo, consulterete, consulteranno
+		- consulterei, consulteresti, consulterebbe, consulteremmo, consultereste, consulterebbero
+		- consulti, consulti, consulti, consultiamo, consultiate, consultino
+		- consultassi, consultassi, consultasse, consultassimo, consultaste, consultassero
+		- *, consulta, consulti, consultiamo, consultate, consultino
+		- consultando, consultato
+	- consumare (regular) = to consume
+		- consumo, consumi, consuma, consumiamo, consumate, consumano
+		- consumavo, consumavi, consumava, consumavamo, consumavate, consumavano
+		- ho consumato, hai consumato, ha consumato, abbiamo consumato, avete consumato, hanno consumato
+		- consumai, consumasti, consumò, consumammo, consumaste, consumarono
+		- consumerò, consumerai, consumerà, consumeremo, consumerete, consumeranno
+		- consumerei, consumeresti, consumerebbe, consumeremmo, consumereste, consumerebbero
+		- consumi, consumi, consumi, consumiamo, consumiate, consumino
+		- consumassi, consumassi, consumasse, consumassimo, consumaste, consumassero
+		- *, consuma, consumi, consumiamo, consumate, consumino
+		- consumando, consumato
+	- contare (regular) = to count
+		- conto, conti, conta, contiamo, contate, contano
+		- contavo, contavi, contava, contavamo, contavate, contavano
+		- ho contato, hai contato, ha contato, abbiamo contato, avete contato, hanno contato
+		- contai, contasti, contò, contammo, contaste, contarono
+		- conterò, conterai, conterà, conteremo, conterete, conteranno
+		- conterei, conteresti, conterebbe, conteremmo, contereste, conterebbero
+		- conti, conti, conti, contiamo, contiate, contino
+		- contassi, contassi, contasse, contassimo, contaste, contassero
+		- *, conta, conti, contiamo, contate, contino
+		- contando, contato
+	- contattare (regular) = to contact
+		- contatto, contatti, contatta, contattiamo, contattate, contattano
+		- contattavo, contattavi, contattava, contattavamo, contattavate, contattavano
+		- ho contattato, hai contattato, ha contattato, abbiamo contattato, avete contattato, hanno contattato
+		- contattai, contattasti, contattò, contattammo, contattaste, contattarono
+		- contatterò, contatterai, contatterà, contatteremo, contatterete, contatteranno
+		- contatterei, contatteresti, contatterebbe, contatteremmo, contattereste, contatterebbero
+		- contatti, contatti, contatti, contattiamo, contattiate, contattino
+		- contattassi, contattassi, contattasse, contattassimo, contattaste, contattassero
+		- *, contatta, contatti, contattiamo, contattate, contattino
+		- contattando, contattato
+	- continuare (regular) = to continue
+		- continuo, continui, continua, continuiamo, continuate, continuano
+		- continuavo, continuavi, continuava, continuavamo, continuavate, continuavano
+		- ho continuato, hai continuato, ha continuato, abbiamo continuato, avete continuato, hanno continuato
+		- continuai, continuasti, continuò, continuammo, continuaste, continuarono
+		- continuerò, continuerai, continuerà, continueremo, continuerete, continueranno
+		- continuerei, continueresti, continuerebbe, continueremmo, continuereste, continuerebbero
+		- continui, continui, continui, continuiamo, continuiate, continuino
+		- continuassi, continuassi, continuasse, continuassimo, continuaste, continuassero
+		- *, continua, continui, continuiamo, continuate, continuino
+		- continuando, continuato
+	- controllare (regular) = to check, to control
+		- controllo, controlli, controlla, controlliamo, controllate, controllano
+		- controllavo, controllavi, controllava, controllavamo, controllavate, controllavano
+		- ho controllato, hai controllato, ha controllato, abbiamo controllato, avete controllato, hanno controllato
+		- controllai, controllasti, controllò, controllammo, controllaste, controllarono
+		- controllerò, controllerai, controllerà, controlleremo, controllerete, controlleranno
+		- controllerei, controlleresti, controllerebbe, controlleremmo, controllereste, controllerebbero
+		- controlli, controlli, controlli, controlliamo, controlliate, controllino
+		- controllassi, controllassi, controllasse, controllassimo, controllaste, controllassero
+		- *, controlla, controlli, controlliamo, controllate, controllino
+		- controllando, controllato
+	- copiare (regular) = to copy
+		- copio, copi, copia, copiamo, copiate, copiano
+		- copiavo, copiavi, copiava, copiavamo, copiavate, copiavano
+		- ho copiato, hai copiato, ha copiato, abbiamo copiato, avete copiato, hanno copiato
+		- copiai, copiasti, copiò, copiammo, copiaste, copiarono
+		- coperò, coperai, coperà, coperemo, coperete, coperanno
+		- coperei, coperesti, coperebbe, coperemmo, copereste, coperebbero
+		- copi, copi, copi, copiamo, copiate, copino
+		- copiassi, copiassi, copiasse, copiassimo, copiaste, copiassero
+		- *, copia, copi, copiamo, copiate, copino
+		- copiando, copiato
+	- costare (regular) = to cost
+		- costo, costi, costa, costiamo, costate, costano
+		- costavo, costavi, costava, costavamo, costavate, costavano
+		- sono costato, sei costato, è costato, siamo costati, siete costati, sono costati
+		- costai, costasti, costò, costammo, costaste, costarono
+		- costerò, costerai, costerà, costeremo, costerete, costeranno
+		- costerei, costeresti, costerebbe, costeremmo, costereste, costerebbero
+		- costi, costi, costi, costiamo, costiate, costino
+		- costassi, costassi, costasse, costassimo, costaste, costassero
+		- *, costa, costi, costiamo, costate, costino
+		- costando, costato
+	- costruire (regular) = to build
+		- costruisco, costruisci, costruisce, costruiamo, costruite, costruiscono
+		- costruivo, costruivi, costruiva, costruivamo, costruivate, costruivano
+		- ho costruito, hai costruito, ha costruito, abbiamo costruito, avete costruito, hanno costruito
+		- costruii, costruisti, costruì, costruimmo, costruiste, costruirono
+		- costruirò, costruirai, costruirà, costruiremo, costruirete, costruiranno
+		- costruirei, costruiresti, costruirebbe, costruiremmo, costruireste, costruirebbero
+		- costruisca, costruisca, costruisca, costruiamo, costruiate, costruiscano
+		- costruissi, costruissi, costruisse, costruissimo, costruiste, costruissero
+		- *, costruisci, costruisca, costruiamo, costruite, costruiscano
+		- costruendo, costruito
+	- criticare (regular) = to criticize
+		- critico, critichi, critica, critichiamo, criticate, criticano
+		- criticavo, criticavi, criticava, criticavamo, criticavate, criticavano
+		- ho criticato, hai criticato, ha criticato, abbiamo criticato, avete criticato, hanno criticato
+		- criticai, criticasti, criticò, criticammo, criticaste, criticarono
+		- criticherò, criticherai, criticherà, criticheremo, criticherete, criticheranno
+		- criticherei, criticheresti, criticherebbe, criticheremmo, critichereste, criticherebbero
+		- critichi, critichi, critichi, critichiamo, critichiate, critichino
+		- criticassi, criticassi, criticasse, criticassimo, criticaste, criticassero
+		- *, critica, critichi, critichiamo, criticate, critichino
+		- criticando, criticato
+	- cucinare (regular) = to cook
+		- cucino, cucini, cucina, cuciniamo, cucinate, cucinano
+		- cucinavo, cucinavi, cucinava, cucinavamo, cucinavate, cucinavano
+		- ho cucinato, hai cucinato, ha cucinato, abbiamo cucinato, avete cucinato, hanno cucinato
+		- cucinai, cucinasti, cucinò, cucinammo, cucinaste, cucinarono
+		- cucinerò, cucinerai, cucinerà, cucineremo, cucinerete, cucineranno
+		- cucinerei, cucineresti, cucinerebbe, cucineremmo, cucinereste, cucinerebbero
+		- cucini, cucini, cucini, cuciniamo, cuciniate, cucinino
+		- cucinassi, cucinassi, cucinasse, cucinassimo, cucinaste, cucinassero
+		- *, cucina, cucini, cuciniamo, cucinate, cucinino
+		- cucinando, cucinato
+	- curare (regular) = to treat, to care for
+		- curo, curi, cura, curiamo, curate, curano
+		- curavo, curavi, curava, curavamo, curavate, curavano
+		- ho curato, hai curato, ha curato, abbiamo curato, avete curato, hanno curato
+		- curai, curasti, curò, curammo, curaste, curarono
+		- curerò, curerai, curerà, cureremo, curerete, cureranno
+		- curerei, cureresti, curerebbe, cureremmo, curereste, curerebbero
+		- curi, curi, curi, curiamo, curiate, curino
+		- curassi, curassi, curasse, curassimo, curaste, curassero
+		- *, cura, curi, curiamo, curate, curino
+		- curando, curato
+	- danneggiare (regular) = to damage
+		- danneggio, danneggi, danneggia, danneggiamo, danneggiate, danneggiano
+		- danneggiavo, danneggiavi, danneggiava, danneggiavamo, danneggiavate, danneggiavano
+		- ho danneggiato, hai danneggiato, ha danneggiato, abbiamo danneggiato, avete danneggiato, hanno danneggiato
+		- danneggiai, danneggiasti, danneggiò, danneggiammo, danneggiaste, danneggiarono
+		- danneggerò, danneggerai, danneggerà, danneggeremo, danneggerete, danneggeranno
+		- danneggerei, danneggeresti, danneggerebbe, danneggeremmo, danneggereste, danneggerebbero
+		- danneggi, danneggi, danneggi, danneggiamo, danneggiate, danneggino
+		- danneggiassi, danneggiassi, danneggiasse, danneggiassimo, danneggiaste, danneggiassero
+		- *, danneggia, danneggi, danneggiamo, danneggiate, danneggino
+		- danneggiando, danneggiato
+	- dedicare (regular) = to dedicate
+		- dedico, dedichi, dedica, dedichiamo, dedicate, dedicano
+		- dedicavo, dedicavi, dedicava, dedicavamo, dedicavate, dedicavano
+		- ho dedicato, hai dedicato, ha dedicato, abbiamo dedicato, avete dedicato, hanno dedicato
+		- dedicai, dedicasti, dedicò, dedicammo, dedicaste, dedicarono
+		- dedicherò, dedicherai, dedicherà, dedicheremo, dedicherete, dedicheranno
+		- dedicherei, dedicheresti, dedicherebbe, dedicheremmo, dedichereste, dedicherebbero
+		- dedichi, dedichi, dedichi, dedichiamo, dedichiate, dedichino
+		- dedicassi, dedicassi, dedicasse, dedicassimo, dedicaste, dedicassero
+		- *, dedica, dedichi, dedichiamo, dedicate, dedichino
+		- dedicando, dedicato
+	- desiderare (regular) = to desire, to wish
+		- desidero, desideri, desidera, desideriamo, desiderate, desiderano
+		- desideravo, desideravi, desiderava, desideravamo, desideravate, desideravano
+		- ho desiderato, hai desiderato, ha desiderato, abbiamo desiderato, avete desiderato, hanno desiderato
+		- desiderai, desiderasti, desiderò, desiderammo, desideraste, desiderarono
+		- desidererò, desidererai, desidererà, desidereremo, desidererete, desidereranno
+		- desidererei, desidereresti, desidererebbe, desidereremmo, desiderereste, desidererebbero
+		- desideri, desideri, desideri, desideriamo, desideriate, desiderino
+		- desiderassi, desiderassi, desiderasse, desiderassimo, desideraste, desiderassero
+		- *, desidera, desideri, desideriamo, desiderate, desiderino
+		- desiderando, desiderato
+	- dichiarare (regular) = to declare
+		- dichiaro, dichiari, dichiara, dichiariamo, dichiarate, dichiarano
+		- dichiaravo, dichiaravi, dichiarava, dichiaravamo, dichiaravate, dichiaravano
+		- ho dichiarato, hai dichiarato, ha dichiarato, abbiamo dichiarato, avete dichiarato, hanno dichiarato
+		- dichiarai, dichiarasti, dichiarò, dichiarammo, dichiaraste, dichiararono
+		- dichiarerò, dichiarerai, dichiarerà, dichiareremo, dichiarerete, dichiareranno
+		- dichiarerei, dichiareresti, dichiarerebbe, dichiareremmo, dichiarereste, dichiarerebbero
+		- dichiari, dichiari, dichiari, dichiariamo, dichiariate, dichiarino
+		- dichiarassi, dichiarassi, dichiarasse, dichiarassimo, dichiaraste, dichiarassero
+		- *, dichiara, dichiari, dichiariamo, dichiarate, dichiarino
+		- dichiarando, dichiarato
+	- diminuire (regular) = to decrease
+		- diminuisco, diminuisci, diminuisce, diminuiamo, diminuite, diminuiscono
+		- diminuivo, diminuivi, diminuiva, diminuivamo, diminuivate, diminuivano
+		- ho diminuito, hai diminuito, ha diminuito, abbiamo diminuito, avete diminuito, hanno diminuito
+		- diminuii, diminuisti, diminuì, diminuimmo, diminuiste, diminuirono
+		- diminuirò, diminuirai, diminuirà, diminuiremo, diminuirete, diminuiranno
+		- diminuirei, diminuiresti, diminuirebbe, diminuiremmo, diminuireste, diminuirebbero
+		- diminuisca, diminuisca, diminuisca, diminuiamo, diminuiate, diminuiscano
+		- diminuissi, diminuissi, diminuisse, diminuissimo, diminuiste, diminuissero
+		- *, diminuisci, diminuisca, diminuiamo, diminuite, diminuiscano
+		- diminuendo, diminuito
+	- dimostrare (regular) = to demonstrate, to prove
+		- dimostro, dimostri, dimostra, dimostriamo, dimostrate, dimostrano
+		- dimostravo, dimostravi, dimostrava, dimostravamo, dimostravate, dimostravano
+		- ho dimostrato, hai dimostrato, ha dimostrato, abbiamo dimostrato, avete dimostrato, hanno dimostrato
+		- dimostrai, dimostrasti, dimostrò, dimostrammo, dimostraste, dimostrarono
+		- dimostrerò, dimostrerai, dimostrerà, dimostreremo, dimostrerete, dimostreranno
+		- dimostrerei, dimostreresti, dimostrerebbe, dimostreremmo, dimostrereste, dimostrerebbero
+		- dimostri, dimostri, dimostri, dimostriamo, dimostriate, dimostrino
+		- dimostrassi, dimostrassi, dimostrasse, dimostrassimo, dimostraste, dimostrassero
+		- *, dimostra, dimostri, dimostriamo, dimostrate, dimostrino
+		- dimostrando, dimostrato
+	- disegnare (regular) = to draw
+		- disegno, disegni, disegna, disegniamo, disegnate, disegnano
+		- disegnavo, disegnavi, disegnava, disegnavamo, disegnavate, disegnavano
+		- ho disegnato, hai disegnato, ha disegnato, abbiamo disegnato, avete disegnato, hanno disegnato
+		- disegnai, disegnasti, disegnò, disegnammo, disegnaste, disegnarono
+		- disegnerò, disegnerai, disegnerà, disegneremo, disegnerete, disegneranno
+		- disegnerei, disegneresti, disegnerebbe, disegneremmo, disegnereste, disegnerebbero
+		- disegni, disegni, disegni, disegniamo, disegniate, disegnino
+		- disegnassi, disegnassi, disegnasse, disegnassimo, disegnaste, disegnassero
+		- *, disegna, disegni, disegniamo, disegnate, disegnino
+		- disegnando, disegnato
+	- disturbare (regular) = to disturb, to bother
+		- disturbo, disturbi, disturba, disturbiamo, disturbate, disturbano
+		- disturbavo, disturbavi, disturbava, disturbavamo, disturbavate, disturbavano
+		- ho disturbato, hai disturbato, ha disturbato, abbiamo disturbato, avete disturbato, hanno disturbato
+		- disturbai, disturbasti, disturbò, disturbammo, disturbaste, disturbarono
+		- disturberò, disturberai, disturberà, disturberemo, disturberete, disturberanno
+		- disturberei, disturberesti, disturberebbe, disturberemmo, disturbereste, disturberebbero
+		- disturbi, disturbi, disturbi, disturbiamo, disturbiate, disturbino
+		- disturbassi, disturbassi, disturbasse, disturbassimo, disturbaste, disturbassero
+		- *, disturba, disturbi, disturbiamo, disturbate, disturbino
+		- disturbando, disturbato
+	- diventare (regular) = to become
+		- divento, diventi, diventa, diventiamo, diventate, diventano
+		- diventavo, diventavi, diventava, diventavamo, diventavate, diventavano
+		- sono diventato, sei diventato, è diventato, siamo diventati, siete diventati, sono diventati
+		- diventai, diventasti, diventò, diventammo, diventaste, diventarono
+		- diventerò, diventerai, diventerà, diventeremo, diventerete, diventeranno
+		- diventerei, diventeresti, diventerebbe, diventeremmo, diventereste, diventerebbero
+		- diventi, diventi, diventi, diventiamo, diventiate, diventino
+		- diventassi, diventassi, diventasse, diventassimo, diventaste, diventassero
+		- *, diventa, diventi, diventiamo, diventate, diventino
+		- diventando, diventato
+	- domandare (regular) = to ask
+		- domando, domandi, domanda, domandiamo, domandate, domandano
+		- domandavo, domandavi, domandava, domandavamo, domandavate, domandavano
+		- ho domandato, hai domandato, ha domandato, abbiamo domandato, avete domandato, hanno domandato
+		- domandai, domandasti, domandò, domandammo, domandaste, domandarono
+		- domanderò, domanderai, domanderà, domanderemo, domanderete, domanderanno
+		- domanderei, domanderesti, domanderebbe, domanderemmo, domandereste, domanderebbero
+		- domandi, domandi, domandi, domandiamo, domandiate, domandino
+		- domandassi, domandassi, domandasse, domandassimo, domandaste, domandassero
+		- *, domanda, domandi, domandiamo, domandate, domandino
+		- domandando, domandato
+	- donare (regular) = to donate, to give
+		- dono, doni, dona, doniamo, donate, donano
+		- donavo, donavi, donava, donavamo, donavate, donavano
+		- ho donato, hai donato, ha donato, abbiamo donato, avete donato, hanno donato
+		- donai, donasti, donò, donammo, donaste, donarono
+		- donerò, donerai, donerà, doneremo, donerete, doneranno
+		- donerei, doneresti, donerebbe, doneremmo, donereste, donerebbero
+		- doni, doni, doni, doniamo, doniate, donino
+		- donassi, donassi, donasse, donassimo, donaste, donassero
+		- *, dona, doni, doniamo, donate, donino
+		- donando, donato
+	- dubitare (regular) = to doubt
+		- dubito, dubiti, dubita, dubitiamo, dubitate, dubitano
+		- dubitavo, dubitavi, dubitava, dubitavamo, dubitavate, dubitavano
+		- ho dubitato, hai dubitato, ha dubitato, abbiamo dubitato, avete dubitato, hanno dubitato
+		- dubitai, dubitasti, dubitò, dubitammo, dubitaste, dubitarono
+		- dubiterò, dubiterai, dubiterà, dubiteremo, dubiterete, dubiteranno
+		- dubiterei, dubiteresti, dubiterebbe, dubiteremmo, dubitereste, dubiterebbero
+		- dubiti, dubiti, dubiti, dubitiamo, dubitiate, dubitino
+		- dubitassi, dubitassi, dubitasse, dubitassimo, dubitaste, dubitassero
+		- *, dubita, dubiti, dubitiamo, dubitate, dubitino
+		- dubitando, dubitato
+	- durare (regular) = to last
+		- duro, duri, dura, duriamo, durate, durano
+		- duravo, duravi, durava, duravamo, duravate, duravano
+		- sono durato, sei durato, è durato, siamo durati, siete durati, sono durati
+		- durai, durasti, durò, durammo, duraste, durarono
+		- durerò, durerai, durerà, dureremo, durerete, dureranno
+		- durerei, dureresti, durerebbe, dureremmo, durereste, durerebbero
+		- duri, duri, duri, duriamo, duriate, durino
+		- durassi, durassi, durasse, durassimo, duraste, durassero
+		- *, dura, duri, duriamo, durate, durino
+		- durando, durato
+	- eliminare (regular) = to eliminate, to delete
+		- elimino, elimini, elimina, eliminiamo, eliminate, eliminano
+		- eliminavo, eliminavi, eliminava, eliminavamo, eliminavate, eliminavano
+		- ho eliminato, hai eliminato, ha eliminato, abbiamo eliminato, avete eliminato, hanno eliminato
+		- eliminai, eliminasti, eliminò, eliminammo, eliminaste, eliminarono
+		- eliminerò, eliminerai, eliminerà, elimineremo, eliminerete, elimineranno
+		- eliminerei, elimineresti, eliminerebbe, elimineremmo, eliminereste, eliminerebbero
+		- elimini, elimini, elimini, eliminiamo, eliminiate, eliminino
+		- eliminassi, eliminassi, eliminasse, eliminassimo, eliminaste, eliminassero
+		- *, elimina, elimini, eliminiamo, eliminate, eliminino
+		- eliminando, eliminato
+	- esagerare (regular) = to exaggerate
+		- esagero, esageri, esagera, esageriamo, esagerate, esagerano
+		- esageravo, esageravi, esagerava, esageravamo, esageravate, esageravano
+		- ho esagerato, hai esagerato, ha esagerato, abbiamo esagerato, avete esagerato, hanno esagerato
+		- esagerai, esagerasti, esagerò, esagerammo, esageraste, esagerarono
+		- esagererò, esagererai, esagererà, esagereremo, esagererete, esagereranno
+		- esagererei, esagereresti, esagererebbe, esagereremmo, esagerereste, esagererebbero
+		- esageri, esageri, esageri, esageriamo, esageriate, esagerino
+		- esagerassi, esagerassi, esagerasse, esagerassimo, esageraste, esagerassero
+		- *, esagera, esageri, esageriamo, esagerate, esagerino
+		- esagerando, esagerato
+	- esaminare (regular) = to examine
+		- esamino, esamini, esamina, esaminiamo, esaminate, esaminano
+		- esaminavo, esaminavi, esaminava, esaminavamo, esaminavate, esaminavano
+		- ho esaminato, hai esaminato, ha esaminato, abbiamo esaminato, avete esaminato, hanno esaminato
+		- esaminai, esaminasti, esaminò, esaminammo, esaminaste, esaminarono
+		- esaminerò, esaminerai, esaminerà, esamineremo, esaminerete, esamineranno
+		- esaminerei, esamineresti, esaminerebbe, esamineremmo, esaminereste, esaminerebbero
+		- esamini, esamini, esamini, esaminiamo, esaminiate, esaminino
+		- esaminassi, esaminassi, esaminasse, esaminassimo, esaminaste, esaminassero
+		- *, esamina, esamini, esaminiamo, esaminate, esaminino
+		- esaminando, esaminato
+	- evitare (regular) = to avoid
+		- evito, eviti, evita, evitiamo, evitate, evitano
+		- evitavo, evitavi, evitava, evitavamo, evitavate, evitavano
+		- ho evitato, hai evitato, ha evitato, abbiamo evitato, avete evitato, hanno evitato
+		- evitai, evitasti, evitò, evitammo, evitaste, evitarono
+		- eviterò, eviterai, eviterà, eviteremo, eviterete, eviteranno
+		- eviterei, eviteresti, eviterebbe, eviteremmo, evitereste, eviterebbero
+		- eviti, eviti, eviti, evitiamo, evitiate, evitino
+		- evitassi, evitassi, evitasse, evitassimo, evitaste, evitassero
+		- *, evita, eviti, evitiamo, evitate, evitino
+		- evitando, evitato
+	- festeggiare (regular) = to celebrate
+		- festeggio, festeggi, festeggia, festeggiamo, festeggiate, festeggiano
+		- festeggiavo, festeggiavi, festeggiava, festeggiavamo, festeggiavate, festeggiavano
+		- ho festeggiato, hai festeggiato, ha festeggiato, abbiamo festeggiato, avete festeggiato, hanno festeggiato
+		- festeggiai, festeggiasti, festeggiò, festeggiammo, festeggiaste, festeggiarono
+		- festeggerò, festeggerai, festeggerà, festeggeremo, festeggerete, festeggeranno
+		- festeggerei, festeggeresti, festeggerebbe, festeggeremmo, festeggereste, festeggerebbero
+		- festeggi, festeggi, festeggi, festeggiamo, festeggiate, festeggino
+		- festeggiassi, festeggiassi, festeggiasse, festeggiassimo, festeggiaste, festeggiassero
+		- *, festeggia, festeggi, festeggiamo, festeggiate, festeggino
+		- festeggiando, festeggiato
+	- fidare (regular) = to trust
+		- fido, fidi, fida, fidiamo, fidate, fidano
+		- fidavo, fidavi, fidava, fidavamo, fidavate, fidavano
+		- ho fidato, hai fidato, ha fidato, abbiamo fidato, avete fidato, hanno fidato
+		- fidai, fidasti, fidò, fidammo, fidaste, fidarono
+		- fiderò, fiderai, fiderà, fideremo, fiderete, fideranno
+		- fiderei, fideresti, fiderebbe, fideremmo, fidereste, fiderebbero
+		- fidi, fidi, fidi, fidiamo, fidiate, fidino
+		- fidassi, fidassi, fidasse, fidassimo, fidaste, fidassero
+		- *, fida, fidi, fidiamo, fidate, fidino
+		- fidando, fidato
+	- firmare (regular) = to sign
+		- firmo, firmi, firma, firmiamo, firmate, firmano
+		- firmavo, firmavi, firmava, firmavamo, firmavate, firmavano
+		- ho firmato, hai firmato, ha firmato, abbiamo firmato, avete firmato, hanno firmato
+		- firmai, firmasti, firmò, firmammo, firmaste, firmarono
+		- firmerò, firmerai, firmerà, firmeremo, firmerete, firmeranno
+		- firmerei, firmeresti, firmerebbe, firmeremmo, firmereste, firmerebbero
+		- firmi, firmi, firmi, firmiamo, firmiate, firmino
+		- firmassi, firmassi, firmasse, firmassimo, firmaste, firmassero
+		- *, firma, firmi, firmiamo, firmate, firmino
+		- firmando, firmato
+	- fissare (regular) = to fix, to stare at
+		- fisso, fissi, fissa, fissiamo, fissate, fissano
+		- fissavo, fissavi, fissava, fissavamo, fissavate, fissavano
+		- ho fissato, hai fissato, ha fissato, abbiamo fissato, avete fissato, hanno fissato
+		- fissai, fissasti, fissò, fissammo, fissaste, fissarono
+		- fisserò, fisserai, fisserà, fisseremo, fisserete, fisseranno
+		- fisserei, fisseresti, fisserebbe, fisseremmo, fissereste, fisserebbero
+		- fissi, fissi, fissi, fissiamo, fissiate, fissino
+		- fissassi, fissassi, fissasse, fissassimo, fissaste, fissassero
+		- *, fissa, fissi, fissiamo, fissate, fissino
+		- fissando, fissato
+	- formare (regular) = to form
+		- formo, formi, forma, formiamo, formate, formano
+		- formavo, formavi, formava, formavamo, formavate, formavano
+		- ho formato, hai formato, ha formato, abbiamo formato, avete formato, hanno formato
+		- formai, formasti, formò, formammo, formaste, formarono
+		- formerò, formerai, formerà, formeremo, formerete, formeranno
+		- formerei, formeresti, formerebbe, formeremmo, formereste, formerebbero
+		- formi, formi, formi, formiamo, formiate, formino
+		- formassi, formassi, formasse, formassimo, formaste, formassero
+		- *, forma, formi, formiamo, formate, formino
+		- formando, formato
+	- frenare (regular) = to brake
+		- freno, freni, frena, freniamo, frenate, frenano
+		- frenavo, frenavi, frenava, frenavamo, frenavate, frenavano
+		- ho frenato, hai frenato, ha frenato, abbiamo frenato, avete frenato, hanno frenato
+		- frenai, frenasti, frenò, frenammo, frenaste, frenarono
+		- frenerò, frenerai, frenerà, freneremo, frenerete, freneranno
+		- frenerei, freneresti, frenerebbe, freneremmo, frenereste, frenerebbero
+		- freni, freni, freni, freniamo, freniate, frenino
+		- frenassi, frenassi, frenasse, frenassimo, frenaste, frenassero
+		- *, frena, freni, freniamo, frenate, frenino
+		- frenando, frenato
+	- frequentare (regular) = to attend, to frequent
+		- frequento, frequenti, frequenta, frequentiamo, frequentate, frequentano
+		- frequentavo, frequentavi, frequentava, frequentavamo, frequentavate, frequentavano
+		- ho frequentato, hai frequentato, ha frequentato, abbiamo frequentato, avete frequentato, hanno frequentato
+		- frequentai, frequentasti, frequentò, frequentammo, frequentaste, frequentarono
+		- frequenterò, frequenterai, frequenterà, frequenteremo, frequenterete, frequenteranno
+		- frequenterei, frequenteresti, frequenterebbe, frequenteremmo, frequentereste, frequenterebbero
+		- frequenti, frequenti, frequenti, frequentiamo, frequentiate, frequentino
+		- frequentassi, frequentassi, frequentasse, frequentassimo, frequentaste, frequentassero
+		- *, frequenta, frequenti, frequentiamo, frequentate, frequentino
+		- frequentando, frequentato
+	- fumare (regular) = to smoke
+		- fumo, fumi, fuma, fumiamo, fumate, fumano
+		- fumavo, fumavi, fumava, fumavamo, fumavate, fumavano
+		- ho fumato, hai fumato, ha fumato, abbiamo fumato, avete fumato, hanno fumato
+		- fumai, fumasti, fumò, fumammo, fumaste, fumarono
+		- fumerò, fumerai, fumerà, fumeremo, fumerete, fumeranno
+		- fumerei, fumeresti, fumerebbe, fumeremmo, fumereste, fumerebbero
+		- fumi, fumi, fumi, fumiamo, fumiate, fumino
+		- fumassi, fumassi, fumasse, fumassimo, fumaste, fumassero
+		- *, fuma, fumi, fumiamo, fumate, fumino
+		- fumando, fumato
+	- funzionare (regular) = to work, to function
+		- funziono, funzioni, funziona, funzioniamo, funzionate, funzionano
+		- funzionavo, funzionavi, funzionava, funzionavamo, funzionavate, funzionavano
+		- ho funzionato, hai funzionato, ha funzionato, abbiamo funzionato, avete funzionato, hanno funzionato
+		- funzionai, funzionasti, funzionò, funzionammo, funzionaste, funzionarono
+		- funzionerò, funzionerai, funzionerà, funzioneremo, funzionerete, funzioneranno
+		- funzionerei, funzioneresti, funzionerebbe, funzioneremmo, funzionereste, funzionerebbero
+		- funzioni, funzioni, funzioni, funzioniamo, funzioniate, funzionino
+		- funzionassi, funzionassi, funzionasse, funzionassimo, funzionaste, funzionassero
+		- *, funziona, funzioni, funzioniamo, funzionate, funzionino
+		- funzionando, funzionato
+	- garantire (regular) = to guarantee
+		- garantisco, garantisci, garantisce, garantiamo, garantite, garantiscono
+		- garantivo, garantivi, garantiva, garantivamo, garantivate, garantivano
+		- ho garantito, hai garantito, ha garantito, abbiamo garantito, avete garantito, hanno garantito
+		- garantii, garantisti, garantì, garantimmo, garantiste, garantirono
+		- garantirò, garantirai, garantirà, garantiremo, garantirete, garantiranno
+		- garantirei, garantiresti, garantirebbe, garantiremmo, garantireste, garantirebbero
+		- garantisca, garantisca, garantisca, garantiamo, garantiate, garantiscano
+		- garantissi, garantissi, garantisse, garantissimo, garantiste, garantissero
+		- *, garantisci, garantisca, garantiamo, garantite, garantiscano
+		- garantendo, garantito
+	- generare (regular) = to generate
+		- genero, generi, genera, generiamo, generate, generano
+		- generavo, generavi, generava, generavamo, generavate, generavano
+		- ho generato, hai generato, ha generato, abbiamo generato, avete generato, hanno generato
+		- generai, generasti, generò, generammo, generaste, generarono
+		- genererò, genererai, genererà, genereremo, genererete, genereranno
+		- genererei, genereresti, genererebbe, genereremmo, generereste, genererebbero
+		- generi, generi, generi, generiamo, generiate, generino
+		- generassi, generassi, generasse, generassimo, generaste, generassero
+		- *, genera, generi, generiamo, generate, generino
+		- generando, generato
+	- gestire (regular) = to manage
+		- gestisco, gestisci, gestisce, gestiamo, gestite, gestiscono
+		- gestivo, gestivi, gestiva, gestivamo, gestivate, gestivano
+		- ho gestito, hai gestito, ha gestito, abbiamo gestito, avete gestito, hanno gestito
+		- gestii, gestisti, gestì, gestimmo, gestiste, gestirono
+		- gestirò, gestirai, gestirà, gestiremo, gestirete, gestiranno
+		- gestirei, gestiresti, gestirebbe, gestiremmo, gestireste, gestirebbero
+		- gestisca, gestisca, gestisca, gestiamo, gestiate, gestiscano
+		- gestissi, gestissi, gestisse, gestissimo, gestiste, gestissero
+		- *, gestisci, gestisca, gestiamo, gestite, gestiscano
+		- gestendo, gestito
+	- gettare (regular) = to throw
+		- getto, getti, getta, gettiamo, gettate, gettano
+		- gettavo, gettavi, gettava, gettavamo, gettavate, gettavano
+		- ho gettato, hai gettato, ha gettato, abbiamo gettato, avete gettato, hanno gettato
+		- gettai, gettasti, gettò, gettammo, gettaste, gettarono
+		- getterò, getterai, getterà, getteremo, getterete, getteranno
+		- getterei, getteresti, getterebbe, getteremmo, gettereste, getterebbero
+		- getti, getti, getti, gettiamo, gettiate, gettino
+		- gettassi, gettassi, gettasse, gettassimo, gettaste, gettassero
+		- *, getta, getti, gettiamo, gettate, gettino
+		- gettando, gettato
+	- girare (regular) = to turn, to shoot (film)
+		- giro, giri, gira, giriamo, girate, girano
+		- giravo, giravi, girava, giravamo, giravate, giravano
+		- ho girato, hai girato, ha girato, abbiamo girato, avete girato, hanno girato
+		- girai, girasti, girò, girammo, giraste, girarono
+		- girerò, girerai, girerà, gireremo, girerete, gireranno
+		- girerei, gireresti, girerebbe, gireremmo, girereste, girerebbero
+		- giri, giri, giri, giriamo, giriate, girino
+		- girassi, girassi, girasse, girassimo, giraste, girassero
+		- *, gira, giri, giriamo, girate, girino
+		- girando, girato
+	- giudicare (regular) = to judge
+		- giudico, giudichi, giudica, giudichiamo, giudicate, giudicano
+		- giudicavo, giudicavi, giudicava, giudicavamo, giudicavate, giudicavano
+		- ho giudicato, hai giudicato, ha giudicato, abbiamo giudicato, avete giudicato, hanno giudicato
+		- giudicai, giudicasti, giudicò, giudicammo, giudicaste, giudicarono
+		- giudicherò, giudicherai, giudicherà, giudicheremo, giudicherete, giudicheranno
+		- giudicherei, giudicheresti, giudicherebbe, giudicheremmo, giudichereste, giudicherebbero
+		- giudichi, giudichi, giudichi, giudichiamo, giudichiate, giudichino
+		- giudicassi, giudicassi, giudicasse, giudicassimo, giudicaste, giudicassero
+		- *, giudica, giudichi, giudichiamo, giudicate, giudichino
+		- giudicando, giudicato
+	- giurare (regular) = to swear
+		- giuro, giuri, giura, giuriamo, giurate, giurano
+		- giuravo, giuravi, giurava, giuravamo, giuravate, giuravano
+		- ho giurato, hai giurato, ha giurato, abbiamo giurato, avete giurato, hanno giurato
+		- giurai, giurasti, giurò, giurammo, giuraste, giurarono
+		- giurerò, giurerai, giurerà, giureremo, giurerete, giureranno
+		- giurerei, giureresti, giurerebbe, giureremmo, giurereste, giurerebbero
+		- giuri, giuri, giuri, giuriamo, giuriate, giurino
+		- giurassi, giurassi, giurasse, giurassimo, giuraste, giurassero
+		- *, giura, giuri, giuriamo, giurate, giurino
+		- giurando, giurato
+	- governare (regular) = to govern
+		- governo, governi, governa, governiamo, governate, governano
+		- governavo, governavi, governava, governavamo, governavate, governavano
+		- ho governato, hai governato, ha governato, abbiamo governato, avete governato, hanno governato
+		- governai, governasti, governò, governammo, governaste, governarono
+		- governerò, governerai, governerà, governeremo, governerete, governeranno
+		- governerei, governeresti, governerebbe, governeremmo, governereste, governerebbero
+		- governi, governi, governi, governiamo, governiate, governino
+		- governassi, governassi, governasse, governassimo, governaste, governassero
+		- *, governa, governi, governiamo, governate, governino
+		- governando, governato
+	- gridare (regular) = to shout
+		- grido, gridi, grida, gridiamo, gridate, gridano
+		- gridavo, gridavi, gridava, gridavamo, gridavate, gridavano
+		- ho gridato, hai gridato, ha gridato, abbiamo gridato, avete gridato, hanno gridato
+		- gridai, gridasti, gridò, gridammo, gridaste, gridarono
+		- griderò, griderai, griderà, grideremo, griderete, grideranno
+		- griderei, grideresti, griderebbe, grideremmo, gridereste, griderebbero
+		- gridi, gridi, gridi, gridiamo, gridiate, gridino
+		- gridassi, gridassi, gridasse, gridassimo, gridaste, gridassero
+		- *, grida, gridi, gridiamo, gridate, gridino
+		- gridando, gridato
+	- guadagnare (regular) = to earn, to gain
+		- guadagno, guadagni, guadagna, guadagniamo, guadagnate, guadagnano
+		- guadagnavo, guadagnavi, guadagnava, guadagnavamo, guadagnavate, guadagnavano
+		- ho guadagnato, hai guadagnato, ha guadagnato, abbiamo guadagnato, avete guadagnato, hanno guadagnato
+		- guadagnai, guadagnasti, guadagnò, guadagnammo, guadagnaste, guadagnarono
+		- guadagnerò, guadagnerai, guadagnerà, guadagneremo, guadagnerete, guadagneranno
+		- guadagnerei, guadagneresti, guadagnerebbe, guadagneremmo, guadagnereste, guadagnerebbero
+		- guadagni, guadagni, guadagni, guadagniamo, guadagniate, guadagnino
+		- guadagnassi, guadagnassi, guadagnasse, guadagnassimo, guadagnaste, guadagnassero
+		- *, guadagna, guadagni, guadagniamo, guadagnate, guadagnino
+		- guadagnando, guadagnato
+	- guarire (regular) = to heal, to recover
+		- guarisco, guarisci, guarisce, guariamo, guarite, guariscono
+		- guarivo, guarivi, guariva, guarivamo, guarivate, guarivano
+		- ho guarito, hai guarito, ha guarito, abbiamo guarito, avete guarito, hanno guarito
+		- guarii, guaristi, guarì, guarimmo, guariste, guarirono
+		- guarirò, guarirai, guarirà, guariremo, guarirete, guariranno
+		- guarirei, guariresti, guarirebbe, guariremmo, guarireste, guarirebbero
+		- guarisca, guarisca, guarisca, guariamo, guariate, guariscano
+		- guarissi, guarissi, guarisse, guarissimo, guariste, guarissero
+		- *, guarisci, guarisca, guariamo, guarite, guariscano
+		- guarendo, guarito
+	- guidare (regular) = to drive, to guide
+		- guido, guidi, guida, guidiamo, guidate, guidano
+		- guidavo, guidavi, guidava, guidavamo, guidavate, guidavano
+		- ho guidato, hai guidato, ha guidato, abbiamo guidato, avete guidato, hanno guidato
+		- guidai, guidasti, guidò, guidammo, guidaste, guidarono
+		- guiderò, guiderai, guiderà, guideremo, guiderete, guideranno
+		- guiderei, guideresti, guiderebbe, guideremmo, guidereste, guiderebbero
+		- guidi, guidi, guidi, guidiamo, guidiate, guidino
+		- guidassi, guidassi, guidasse, guidassimo, guidaste, guidassero
+		- *, guida, guidi, guidiamo, guidate, guidino
+		- guidando, guidato
+	- identificare (regular) = to identify
+		- identifico, identifichi, identifica, identifichiamo, identificate, identificano
+		- identificavo, identificavi, identificava, identificavamo, identificavate, identificavano
+		- ho identificato, hai identificato, ha identificato, abbiamo identificato, avete identificato, hanno identificato
+		- identificai, identificasti, identificò, identificammo, identificaste, identificarono
+		- identificherò, identificherai, identificherà, identificheremo, identificherete, identificheranno
+		- identificherei, identificheresti, identificherebbe, identificheremmo, identifichereste, identificherebbero
+		- identifichi, identifichi, identifichi, identifichiamo, identifichiate, identifichino
+		- identificassi, identificassi, identificasse, identificassimo, identificaste, identificassero
+		- *, identifica, identifichi, identifichiamo, identificate, identifichino
+		- identificando, identificato
+	- ignorare (regular) = to ignore
+		- ignoro, ignori, ignora, ignoriamo, ignorate, ignorano
+		- ignoravo, ignoravi, ignorava, ignoravamo, ignoravate, ignoravano
+		- ho ignorato, hai ignorato, ha ignorato, abbiamo ignorato, avete ignorato, hanno ignorato
+		- ignorai, ignorasti, ignorò, ignorammo, ignoraste, ignorarono
+		- ignorerò, ignorerai, ignorerà, ignoreremo, ignorerete, ignoreranno
+		- ignorerei, ignoreresti, ignorerebbe, ignoreremmo, ignorereste, ignorerebbero
+		- ignori, ignori, ignori, ignoriamo, ignoriate, ignorino
+		- ignorassi, ignorassi, ignorasse, ignorassimo, ignoraste, ignorassero
+		- *, ignora, ignori, ignoriamo, ignorate, ignorino
+		- ignorando, ignorato
+	- illuminare (regular) = to illuminate
+		- illumino, illumini, illumina, illuminiamo, illuminate, illuminano
+		- illuminavo, illuminavi, illuminava, illuminavamo, illuminavate, illuminavano
+		- ho illuminato, hai illuminato, ha illuminato, abbiamo illuminato, avete illuminato, hanno illuminato
+		- illuminai, illuminasti, illuminò, illuminammo, illuminaste, illuminarono
+		- illuminerò, illuminerai, illuminerà, illumineremo, illuminerete, illumineranno
+		- illuminerei, illumineresti, illuminerebbe, illumineremmo, illuminereste, illuminerebbero
+		- illumini, illumini, illumini, illuminiamo, illuminiate, illuminino
+		- illuminassi, illuminassi, illuminasse, illuminassimo, illuminaste, illuminassero
+		- *, illumina, illumini, illuminiamo, illuminate, illuminino
+		- illuminando, illuminato
+	- immaginare (regular) = to imagine
+		- immagino, immagini, immagina, immaginiamo, immaginate, immaginano
+		- immaginavo, immaginavi, immaginava, immaginavamo, immaginavate, immaginavano
+		- ho immaginato, hai immaginato, ha immaginato, abbiamo immaginato, avete immaginato, hanno immaginato
+		- immaginai, immaginasti, immaginò, immaginammo, immaginaste, immaginarono
+		- immaginerò, immaginerai, immaginerà, immagineremo, immaginerete, immagineranno
+		- immaginerei, immagineresti, immaginerebbe, immagineremmo, immaginereste, immaginerebbero
+		- immagini, immagini, immagini, immaginiamo, immaginiate, immaginino
+		- immaginassi, immaginassi, immaginasse, immaginassimo, immaginaste, immaginassero
+		- *, immagina, immagini, immaginiamo, immaginate, immaginino
+		- immaginando, immaginato
+	- imitare (regular) = to imitate
+		- imito, imiti, imita, imitiamo, imitate, imitano
+		- imitavo, imitavi, imitava, imitavamo, imitavate, imitavano
+		- ho imitato, hai imitato, ha imitato, abbiamo imitato, avete imitato, hanno imitato
+		- imitai, imitasti, imitò, imitammo, imitaste, imitarono
+		- imiterò, imiterai, imiterà, imiteremo, imiterete, imiteranno
+		- imiterei, imiteresti, imiterebbe, imiteremmo, imitereste, imiterebbero
+		- imiti, imiti, imiti, imitiamo, imitiate, imitino
+		- imitassi, imitassi, imitasse, imitassimo, imitaste, imitassero
+		- *, imita, imiti, imitiamo, imitate, imitino
+		- imitando, imitato
+	- impedire (regular) = to prevent
+		- impedisco, impedisci, impedisce, impediamo, impedite, impediscono
+		- impedivo, impedivi, impediva, impedivamo, impedivate, impedivano
+		- ho impedito, hai impedito, ha impedito, abbiamo impedito, avete impedito, hanno impedito
+		- impedii, impedisti, impedì, impedimmo, impediste, impedirono
+		- impedirò, impedirai, impedirà, impediremo, impedirete, impediranno
+		- impedirei, impediresti, impedirebbe, impediremmo, impedireste, impedirebbero
+		- impedisca, impedisca, impedisca, impediamo, impediate, impediscano
+		- impedissi, impedissi, impedisse, impedissimo, impediste, impedissero
+		- *, impedisci, impedisca, impediamo, impedite, impediscano
+		- impedendo, impedito
+	- importare (regular) = to matter, to import
+		- importo, importi, importa, importiamo, importate, importano
+		- importavo, importavi, importava, importavamo, importavate, importavano
+		- ho importato, hai importato, ha importato, abbiamo importato, avete importato, hanno importato
+		- importai, importasti, importò, importammo, importaste, importarono
+		- importerò, importerai, importerà, importeremo, importerete, importeranno
+		- importerei, importeresti, importerebbe, importeremmo, importereste, importerebbero
+		- importi, importi, importi, importiamo, importiate, importino
+		- importassi, importassi, importasse, importassimo, importaste, importassero
+		- *, importa, importi, importiamo, importate, importino
+		- importando, importato
+	- incontrare (regular) = to meet
+		- incontro, incontri, incontra, incontriamo, incontrate, incontrano
+		- incontravo, incontravi, incontrava, incontravamo, incontravate, incontravano
+		- ho incontrato, hai incontrato, ha incontrato, abbiamo incontrato, avete incontrato, hanno incontrato
+		- incontrai, incontrasti, incontrò, incontrammo, incontraste, incontrarono
+		- incontrerò, incontrerai, incontrerà, incontreremo, incontrerete, incontreranno
+		- incontrerei, incontreresti, incontrerebbe, incontreremmo, incontrereste, incontrerebbero
+		- incontri, incontri, incontri, incontriamo, incontriate, incontrino
+		- incontrassi, incontrassi, incontrasse, incontrassimo, incontraste, incontrassero
+		- *, incontra, incontri, incontriamo, incontrate, incontrino
+		- incontrando, incontrato
+	- indicare (regular) = to indicate
+		- indico, indichi, indica, indichiamo, indicate, indicano
+		- indicavo, indicavi, indicava, indicavamo, indicavate, indicavano
+		- ho indicato, hai indicato, ha indicato, abbiamo indicato, avete indicato, hanno indicato
+		- indicai, indicasti, indicò, indicammo, indicaste, indicarono
+		- indicherò, indicherai, indicherà, indicheremo, indicherete, indicheranno
+		- indicherei, indicheresti, indicherebbe, indicheremmo, indichereste, indicherebbero
+		- indichi, indichi, indichi, indichiamo, indichiate, indichino
+		- indicassi, indicassi, indicasse, indicassimo, indicaste, indicassero
+		- *, indica, indichi, indichiamo, indicate, indichino
+		- indicando, indicato
+	- indossare (regular) = to wear
+		- indosso, indossi, indossa, indossiamo, indossate, indossano
+		- indossavo, indossavi, indossava, indossavamo, indossavate, indossavano
+		- ho indossato, hai indossato, ha indossato, abbiamo indossato, avete indossato, hanno indossato
+		- indossai, indossasti, indossò, indossammo, indossaste, indossarono
+		- indosserò, indosserai, indosserà, indosseremo, indosserete, indosseranno
+		- indosserei, indosseresti, indosserebbe, indosseremmo, indossereste, indosserebbero
+		- indossi, indossi, indossi, indossiamo, indossiate, indossino
+		- indossassi, indossassi, indossasse, indossassimo, indossaste, indossassero
+		- *, indossa, indossi, indossiamo, indossate, indossino
+		- indossando, indossato
+	- indovinare (regular) = to guess
+		- indovino, indovini, indovina, indoviniamo, indovinate, indovinano
+		- indovinavo, indovinavi, indovinava, indovinavamo, indovinavate, indovinavano
+		- ho indovinato, hai indovinato, ha indovinato, abbiamo indovinato, avete indovinato, hanno indovinato
+		- indovinai, indovinasti, indovinò, indovinammo, indovinaste, indovinarono
+		- indovinerò, indovinerai, indovinerà, indovineremo, indovinerete, indovineranno
+		- indovinerei, indovineresti, indovinerebbe, indovineremmo, indovinereste, indovinerebbero
+		- indovini, indovini, indovini, indoviniamo, indoviniate, indovinino
+		- indovinassi, indovinassi, indovinasse, indovinassimo, indovinaste, indovinassero
+		- *, indovina, indovini, indoviniamo, indovinate, indovinino
+		- indovinando, indovinato
+	- informare (regular) = to inform
+		- informo, informi, informa, informiamo, informate, informano
+		- informavo, informavi, informava, informavamo, informavate, informavano
+		- ho informato, hai informato, ha informato, abbiamo informato, avete informato, hanno informato
+		- informai, informasti, informò, informammo, informaste, informarono
+		- informerò, informerai, informerà, informeremo, informerete, informeranno
+		- informerei, informeresti, informerebbe, informeremmo, informereste, informerebbero
+		- informi, informi, informi, informiamo, informiate, informino
+		- informassi, informassi, informasse, informassimo, informaste, informassero
+		- *, informa, informi, informiamo, informate, informino
+		- informando, informato
+	- ingrassare (regular) = to gain weight
+		- ingrasso, ingrassi, ingrassa, ingrassiamo, ingrassate, ingrassano
+		- ingrassavo, ingrassavi, ingrassava, ingrassavamo, ingrassavate, ingrassavano
+		- ho ingrassato, hai ingrassato, ha ingrassato, abbiamo ingrassato, avete ingrassato, hanno ingrassato
+		- ingrassai, ingrassasti, ingrassò, ingrassammo, ingrassaste, ingrassarono
+		- ingrasserò, ingrasserai, ingrasserà, ingrasseremo, ingrasserete, ingrasseranno
+		- ingrasserei, ingrasseresti, ingrasserebbe, ingrasseremmo, ingrassereste, ingrasserebbero
+		- ingrassi, ingrassi, ingrassi, ingrassiamo, ingrassiate, ingrassino
+		- ingrassassi, ingrassassi, ingrassasse, ingrassassimo, ingrassaste, ingrassassero
+		- *, ingrassa, ingrassi, ingrassiamo, ingrassate, ingrassino
+		- ingrassando, ingrassato
+	- iniziare (regular) = to start, to begin
+		- inizio, inizi, inizia, iniziamo, iniziate, iniziano
+		- iniziavo, iniziavi, iniziava, iniziavamo, iniziavate, iniziavano
+		- ho iniziato, hai iniziato, ha iniziato, abbiamo iniziato, avete iniziato, hanno iniziato
+		- iniziai, iniziasti, iniziò, iniziammo, iniziaste, iniziarono
+		- inizerò, inizerai, inizerà, inizeremo, inizerete, inizeranno
+		- inizerei, inizeresti, inizerebbe, inizeremmo, inizereste, inizerebbero
+		- inizi, inizi, inizi, iniziamo, iniziate, inizino
+		- iniziassi, iniziassi, iniziasse, iniziassimo, iniziaste, iniziassero
+		- *, inizia, inizi, iniziamo, iniziate, inizino
+		- iniziando, iniziato
+	- inviare (regular) = to send
+		- invio, invi, invia, inviamo, inviate, inviano
+		- inviavo, inviavi, inviava, inviavamo, inviavate, inviavano
+		- ho inviato, hai inviato, ha inviato, abbiamo inviato, avete inviato, hanno inviato
+		- inviai, inviasti, inviò, inviammo, inviaste, inviarono
+		- inverò, inverai, inverà, inveremo, inverete, inveranno
+		- inverei, inveresti, inverebbe, inveremmo, invereste, inverebbero
+		- invi, invi, invi, inviamo, inviate, invino
+		- inviassi, inviassi, inviasse, inviassimo, inviaste, inviassero
+		- *, invia, invi, inviamo, inviate, invino
+		- inviando, inviato
+	- invitare (regular) = to invite
+		- invito, inviti, invita, invitiamo, invitate, invitano
+		- invitavo, invitavi, invitava, invitavamo, invitavate, invitavano
+		- ho invitato, hai invitato, ha invitato, abbiamo invitato, avete invitato, hanno invitato
+		- invitai, invitasti, invitò, invitammo, invitaste, invitarono
+		- inviterò, inviterai, inviterà, inviteremo, inviterete, inviteranno
+		- inviterei, inviteresti, inviterebbe, inviteremmo, invitereste, inviterebbero
+		- inviti, inviti, inviti, invitiamo, invitiate, invitino
+		- invitassi, invitassi, invitasse, invitassimo, invitaste, invitassero
+		- *, invita, inviti, invitiamo, invitate, invitino
+		- invitando, invitato
+	- lanciare (regular) = to throw, to launch
+		- lancio, lanci, lancia, lanciamo, lanciate, lanciano
+		- lanciavo, lanciavi, lanciava, lanciavamo, lanciavate, lanciavano
+		- ho lanciato, hai lanciato, ha lanciato, abbiamo lanciato, avete lanciato, hanno lanciato
+		- lanciai, lanciasti, lanciò, lanciammo, lanciaste, lanciarono
+		- lancerò, lancerai, lancerà, lanceremo, lancerete, lanceranno
+		- lancerei, lanceresti, lancerebbe, lanceremmo, lancereste, lancerebbero
+		- lanci, lanci, lanci, lanciamo, lanciate, lancino
+		- lanciassi, lanciassi, lanciasse, lanciassimo, lanciaste, lanciassero
+		- *, lancia, lanci, lanciamo, lanciate, lancino
+		- lanciando, lanciato
+	- lavare (regular) = to wash
+		- lavo, lavi, lava, laviamo, lavate, lavano
+		- lavavo, lavavi, lavava, lavavamo, lavavate, lavavano
+		- ho lavato, hai lavato, ha lavato, abbiamo lavato, avete lavato, hanno lavato
+		- lavai, lavasti, lavò, lavammo, lavaste, lavarono
+		- laverò, laverai, laverà, laveremo, laverete, laveranno
+		- laverei, laveresti, laverebbe, laveremmo, lavereste, laverebbero
+		- lavi, lavi, lavi, laviamo, laviate, lavino
+		- lavassi, lavassi, lavasse, lavassimo, lavaste, lavassero
+		- *, lava, lavi, laviamo, lavate, lavino
+		- lavando, lavato
+	- legare (regular) = to tie
+		- lego, leghi, lega, leghiamo, legate, legano
+		- legavo, legavi, legava, legavamo, legavate, legavano
+		- ho legato, hai legato, ha legato, abbiamo legato, avete legato, hanno legato
+		- legai, legasti, legò, legammo, legaste, legarono
+		- legherò, legherai, legherà, legheremo, legherete, legheranno
+		- legherei, legheresti, legherebbe, legheremmo, leghereste, legherebbero
+		- leghi, leghi, leghi, leghiamo, leghiate, leghino
+		- legassi, legassi, legasse, legassimo, legaste, legassero
+		- *, lega, leghi, leghiamo, legate, leghino
+		- legando, legato
+	- liberare (regular) = to free
+		- libero, liberi, libera, liberiamo, liberate, liberano
+		- liberavo, liberavi, liberava, liberavamo, liberavate, liberavano
+		- ho liberato, hai liberato, ha liberato, abbiamo liberato, avete liberato, hanno liberato
+		- liberai, liberasti, liberò, liberammo, liberaste, liberarono
+		- libererò, libererai, libererà, libereremo, libererete, libereranno
+		- libererei, libereresti, libererebbe, libereremmo, liberereste, libererebbero
+		- liberi, liberi, liberi, liberiamo, liberiate, liberino
+		- liberassi, liberassi, liberasse, liberassimo, liberaste, liberassero
+		- *, libera, liberi, liberiamo, liberate, liberino
+		- liberando, liberato
+	- limitare (regular) = to limit
+		- limito, limiti, limita, limitiamo, limitate, limitano
+		- limitavo, limitavi, limitava, limitavamo, limitavate, limitavano
+		- ho limitato, hai limitato, ha limitato, abbiamo limitato, avete limitato, hanno limitato
+		- limitai, limitasti, limitò, limitammo, limitaste, limitarono
+		- limiterò, limiterai, limiterà, limiteremo, limiterete, limiteranno
+		- limiterei, limiteresti, limiterebbe, limiteremmo, limitereste, limiterebbero
+		- limiti, limiti, limiti, limitiamo, limitiate, limitino
+		- limitassi, limitassi, limitasse, limitassimo, limitaste, limitassero
+		- *, limita, limiti, limitiamo, limitate, limitino
+		- limitando, limitato
+	- litigare (regular) = to argue
+		- litigo, litighi, litiga, litighiamo, litigate, litigano
+		- litigavo, litigavi, litigava, litigavamo, litigavate, litigavano
+		- ho litigato, hai litigato, ha litigato, abbiamo litigato, avete litigato, hanno litigato
+		- litigai, litigasti, litigò, litigammo, litigaste, litigarono
+		- litigherò, litigherai, litigherà, litigheremo, litigherete, litigheranno
+		- litigherei, litigheresti, litigherebbe, litigheremmo, litighereste, litigherebbero
+		- litighi, litighi, litighi, litighiamo, litighiate, litighino
+		- litigassi, litigassi, litigasse, litigassimo, litigaste, litigassero
+		- *, litiga, litighi, litighiamo, litigate, litighino
+		- litigando, litigato
+	- lottare (regular) = to fight, to struggle
+		- lotto, lotti, lotta, lottiamo, lottate, lottano
+		- lottavo, lottavi, lottava, lottavamo, lottavate, lottavano
+		- ho lottato, hai lottato, ha lottato, abbiamo lottato, avete lottato, hanno lottato
+		- lottai, lottasti, lottò, lottammo, lottaste, lottarono
+		- lotterò, lotterai, lotterà, lotteremo, lotterete, lotteranno
+		- lotterei, lotteresti, lotterebbe, lotteremmo, lottereste, lotterebbero
+		- lotti, lotti, lotti, lottiamo, lottiate, lottino
+		- lottassi, lottassi, lottasse, lottassimo, lottaste, lottassero
+		- *, lotta, lotti, lottiamo, lottate, lottino
+		- lottando, lottato
+	- mandare (regular) = to send
+		- mando, mandi, manda, mandiamo, mandate, mandano
+		- mandavo, mandavi, mandava, mandavamo, mandavate, mandavano
+		- ho mandato, hai mandato, ha mandato, abbiamo mandato, avete mandato, hanno mandato
+		- mandai, mandasti, mandò, mandammo, mandaste, mandarono
+		- manderò, manderai, manderà, manderemo, manderete, manderanno
+		- manderei, manderesti, manderebbe, manderemmo, mandereste, manderebbero
+		- mandi, mandi, mandi, mandiamo, mandiate, mandino
+		- mandassi, mandassi, mandasse, mandassimo, mandaste, mandassero
+		- *, manda, mandi, mandiamo, mandate, mandino
+		- mandando, mandato
+	- mancare (regular) = to miss, to lack
+		- manco, manchi, manca, manchiamo, mancate, mancano
+		- mancavo, mancavi, mancava, mancavamo, mancavate, mancavano
+		- sono mancato, sei mancato, è mancato, siamo mancati, siete mancati, sono mancati
+		- mancai, mancasti, mancò, mancammo, mancaste, mancarono
+		- mancherò, mancherai, mancherà, mancheremo, mancherete, mancheranno
+		- mancherei, mancheresti, mancherebbe, mancheremmo, manchereste, mancherebbero
+		- manchi, manchi, manchi, manchiamo, manchiate, manchino
+		- mancassi, mancassi, mancasse, mancassimo, mancaste, mancassero
+		- *, manca, manchi, manchiamo, mancate, manchino
+		- mancando, mancato
+	- marcare (regular) = to mark
+		- marco, marchi, marca, marchiamo, marcate, marcano
+		- marcavo, marcavi, marcava, marcavamo, marcavate, marcavano
+		- ho marcato, hai marcato, ha marcato, abbiamo marcato, avete marcato, hanno marcato
+		- marcai, marcasti, marcò, marcammo, marcaste, marcarono
+		- marcherò, marcherai, marcherà, marcheremo, marcherete, marcheranno
+		- marcherei, marcheresti, marcherebbe, marcheremmo, marchereste, marcherebbero
+		- marchi, marchi, marchi, marchiamo, marchiate, marchino
+		- marcassi, marcassi, marcasse, marcassimo, marcaste, marcassero
+		- *, marca, marchi, marchiamo, marcate, marchino
+		- marcando, marcato
+	- menzionare (regular) = to mention
+		- menziono, menzioni, menziona, menzioniamo, menzionate, menzionano
+		- menzionavo, menzionavi, menzionava, menzionavamo, menzionavate, menzionavano
+		- ho menzionato, hai menzionato, ha menzionato, abbiamo menzionato, avete menzionato, hanno menzionato
+		- menzionai, menzionasti, menzionò, menzionammo, menzionaste, menzionarono
+		- menzionerò, menzionerai, menzionerà, menzioneremo, menzionerete, menzioneranno
+		- menzionerei, menzioneresti, menzionerebbe, menzioneremmo, menzionereste, menzionerebbero
+		- menzioni, menzioni, menzioni, menzioniamo, menzioniate, menzionino
+		- menzionassi, menzionassi, menzionasse, menzionassimo, menzionaste, menzionassero
+		- *, menziona, menzioni, menzioniamo, menzionate, menzionino
+		- menzionando, menzionato
+	- meritare (regular) = to deserve
+		- merito, meriti, merita, meritiamo, meritate, meritano
+		- meritavo, meritavi, meritava, meritavamo, meritavate, meritavano
+		- ho meritato, hai meritato, ha meritato, abbiamo meritato, avete meritato, hanno meritato
+		- meritai, meritasti, meritò, meritammo, meritaste, meritarono
+		- meriterò, meriterai, meriterà, meriteremo, meriterete, meriteranno
+		- meriterei, meriteresti, meriterebbe, meriteremmo, meritereste, meriterebbero
+		- meriti, meriti, meriti, meritiamo, meritiate, meritino
+		- meritassi, meritassi, meritasse, meritassimo, meritaste, meritassero
+		- *, merita, meriti, meritiamo, meritate, meritino
+		- meritando, meritato
+	- mescolare (regular) = to mix
+		- mescolo, mescoli, mescola, mescoliamo, mescolate, mescolano
+		- mescolavo, mescolavi, mescolava, mescolavamo, mescolavate, mescolavano
+		- ho mescolato, hai mescolato, ha mescolato, abbiamo mescolato, avete mescolato, hanno mescolato
+		- mescolai, mescolasti, mescolò, mescolammo, mescolaste, mescolarono
+		- mescolerò, mescolerai, mescolerà, mescoleremo, mescolerete, mescoleranno
+		- mescolerei, mescoleresti, mescolerebbe, mescoleremmo, mescolereste, mescolerebbero
+		- mescoli, mescoli, mescoli, mescoliamo, mescoliate, mescolino
+		- mescolassi, mescolassi, mescolasse, mescolassimo, mescolaste, mescolassero
+		- *, mescola, mescoli, mescoliamo, mescolate, mescolino
+		- mescolando, mescolato
+	- migliorare (regular) = to improve
+		- miglioro, migliori, migliora, miglioriamo, migliorate, migliorano
+		- miglioravo, miglioravi, migliorava, miglioravamo, miglioravate, miglioravano
+		- ho migliorato, hai migliorato, ha migliorato, abbiamo migliorato, avete migliorato, hanno migliorato
+		- migliorai, migliorasti, migliorò, migliorammo, miglioraste, migliorarono
+		- migliorerò, migliorerai, migliorerà, miglioreremo, migliorerete, miglioreranno
+		- migliorerei, miglioreresti, migliorerebbe, miglioreremmo, migliorereste, migliorerebbero
+		- migliori, migliori, migliori, miglioriamo, miglioriate, migliorino
+		- migliorassi, migliorassi, migliorasse, migliorassimo, miglioraste, migliorassero
+		- *, migliora, migliori, miglioriamo, migliorate, migliorino
+		- migliorando, migliorato
+	- minacciare (regular) = to threaten
+		- minaccio, minacci, minaccia, minacciamo, minacciate, minacciano
+		- minacciavo, minacciavi, minacciava, minacciavamo, minacciavate, minacciavano
+		- ho minacciato, hai minacciato, ha minacciato, abbiamo minacciato, avete minacciato, hanno minacciato
+		- minacciai, minacciasti, minacciò, minacciammo, minacciaste, minacciarono
+		- minaccerò, minaccerai, minaccerà, minacceremo, minaccerete, minacceranno
+		- minaccerei, minacceresti, minaccerebbe, minacceremmo, minaccereste, minaccerebbero
+		- minacci, minacci, minacci, minacciamo, minacciate, minaccino
+		- minacciassi, minacciassi, minacciasse, minacciassimo, minacciaste, minacciassero
+		- *, minaccia, minacci, minacciamo, minacciate, minaccino
+		- minacciando, minacciato
+	- misurare (regular) = to measure
+		- misuro, misuri, misura, misuriamo, misurate, misurano
+		- misuravo, misuravi, misurava, misuravamo, misuravate, misuravano
+		- ho misurato, hai misurato, ha misurato, abbiamo misurato, avete misurato, hanno misurato
+		- misurai, misurasti, misurò, misurammo, misuraste, misurarono
+		- misurerò, misurerai, misurerà, misureremo, misurerete, misureranno
+		- misurerei, misureresti, misurerebbe, misureremmo, misurereste, misurerebbero
+		- misuri, misuri, misuri, misuriamo, misuriate, misurino
+		- misurassi, misurassi, misurasse, misurassimo, misuraste, misurassero
+		- *, misura, misuri, misuriamo, misurate, misurino
+		- misurando, misurato
+	- modificare (regular) = to modify
+		- modifico, modifichi, modifica, modifichiamo, modificate, modificano
+		- modificavo, modificavi, modificava, modificavamo, modificavate, modificavano
+		- ho modificato, hai modificato, ha modificato, abbiamo modificato, avete modificato, hanno modificato
+		- modificai, modificasti, modificò, modificammo, modificaste, modificarono
+		- modificherò, modificherai, modificherà, modificheremo, modificherete, modificheranno
+		- modificherei, modificheresti, modificherebbe, modificheremmo, modifichereste, modificherebbero
+		- modifichi, modifichi, modifichi, modifichiamo, modifichiate, modifichino
+		- modificassi, modificassi, modificasse, modificassimo, modificaste, modificassero
+		- *, modifica, modifichi, modifichiamo, modificate, modifichino
+		- modificando, modificato
+	- mostrare (regular) = to show
+		- mostro, mostri, mostra, mostriamo, mostrate, mostrano
+		- mostravo, mostravi, mostrava, mostravamo, mostravate, mostravano
+		- ho mostrato, hai mostrato, ha mostrato, abbiamo mostrato, avete mostrato, hanno mostrato
+		- mostrai, mostrasti, mostrò, mostrammo, mostraste, mostrarono
+		- mostrerò, mostrerai, mostrerà, mostreremo, mostrerete, mostreranno
+		- mostrerei, mostreresti, mostrerebbe, mostreremmo, mostrereste, mostrerebbero
+		- mostri, mostri, mostri, mostriamo, mostriate, mostrino
+		- mostrassi, mostrassi, mostrasse, mostrassimo, mostraste, mostrassero
+		- *, mostra, mostri, mostriamo, mostrate, mostrino
+		- mostrando, mostrato
+	- narrare (regular) = to narrate
+		- narro, narri, narra, narriamo, narrate, narrano
+		- narravo, narravi, narrava, narravamo, narravate, narravano
+		- ho narrato, hai narrato, ha narrato, abbiamo narrato, avete narrato, hanno narrato
+		- narrai, narrasti, narrò, narrammo, narraste, narrarono
+		- narrerò, narrerai, narrerà, narreremo, narrerete, narreranno
+		- narrerei, narreresti, narrerebbe, narreremmo, narrereste, narrerebbero
+		- narri, narri, narri, narriamo, narriate, narrino
+		- narrassi, narrassi, narrasse, narrassimo, narraste, narrassero
+		- *, narra, narri, narriamo, narrate, narrino
+		- narrando, narrato
+	- navigare (regular) = to sail, to browse
+		- navigo, navighi, naviga, navighiamo, navigate, navigano
+		- navigavo, navigavi, navigava, navigavamo, navigavate, navigavano
+		- ho navigato, hai navigato, ha navigato, abbiamo navigato, avete navigato, hanno navigato
+		- navigai, navigasti, navigò, navigammo, navigaste, navigarono
+		- navigherò, navigherai, navigherà, navigheremo, navigherete, navigheranno
+		- navigherei, navigheresti, navigherebbe, navigheremmo, navighereste, navigherebbero
+		- navighi, navighi, navighi, navighiamo, navighiate, navighino
+		- navigassi, navigassi, navigasse, navigassimo, navigaste, navigassero
+		- *, naviga, navighi, navighiamo, navigate, navighino
+		- navigando, navigato
+	- negare (regular) = to deny
+		- nego, neghi, nega, neghiamo, negate, negano
+		- negavo, negavi, negava, negavamo, negavate, negavano
+		- ho negato, hai negato, ha negato, abbiamo negato, avete negato, hanno negato
+		- negai, negasti, negò, negammo, negaste, negarono
+		- negherò, negherai, negherà, negheremo, negherete, negheranno
+		- negherei, negheresti, negherebbe, negheremmo, neghereste, negherebbero
+		- neghi, neghi, neghi, neghiamo, neghiate, neghino
+		- negassi, negassi, negasse, negassimo, negaste, negassero
+		- *, nega, neghi, neghiamo, negate, neghino
+		- negando, negato
+	- notare (regular) = to notice
+		- noto, noti, nota, notiamo, notate, notano
+		- notavo, notavi, notava, notavamo, notavate, notavano
+		- ho notato, hai notato, ha notato, abbiamo notato, avete notato, hanno notato
+		- notai, notasti, notò, notammo, notaste, notarono
+		- noterò, noterai, noterà, noteremo, noterete, noteranno
+		- noterei, noteresti, noterebbe, noteremmo, notereste, noterebbero
+		- noti, noti, noti, notiamo, notiate, notino
+		- notassi, notassi, notasse, notassimo, notaste, notassero
+		- *, nota, noti, notiamo, notate, notino
+		- notando, notato
+	- nuotare (regular) = to swim
+		- nuoto, nuoti, nuota, nuotiamo, nuotate, nuotano
+		- nuotavo, nuotavi, nuotava, nuotavamo, nuotavate, nuotavano
+		- ho nuotato, hai nuotato, ha nuotato, abbiamo nuotato, avete nuotato, hanno nuotato
+		- nuotai, nuotasti, nuotò, nuotammo, nuotaste, nuotarono
+		- nuoterò, nuoterai, nuoterà, nuoteremo, nuoterete, nuoteranno
+		- nuoterei, nuoteresti, nuoterebbe, nuoteremmo, nuotereste, nuoterebbero
+		- nuoti, nuoti, nuoti, nuotiamo, nuotiate, nuotino
+		- nuotassi, nuotassi, nuotasse, nuotassimo, nuotaste, nuotassero
+		- *, nuota, nuoti, nuotiamo, nuotate, nuotino
+		- nuotando, nuotato
+	- obbedire (regular) = to obey
+		- obbedisco, obbedisci, obbedisce, obbediamo, obbedite, obbediscono
+		- obbedivo, obbedivi, obbediva, obbedivamo, obbedivate, obbedivano
+		- ho obbedito, hai obbedito, ha obbedito, abbiamo obbedito, avete obbedito, hanno obbedito
+		- obbedii, obbedisti, obbedì, obbedimmo, obbediste, obbedirono
+		- obbedirò, obbedirai, obbedirà, obbediremo, obbedirete, obbediranno
+		- obbedirei, obbediresti, obbedirebbe, obbediremmo, obbedireste, obbedirebbero
+		- obbedisca, obbedisca, obbedisca, obbediamo, obbediate, obbediscano
+		- obbedissi, obbedissi, obbedisse, obbedissimo, obbediste, obbedissero
+		- *, obbedisci, obbedisca, obbediamo, obbedite, obbediscano
+		- obbedendo, obbedito
+	- occupare (regular) = to occupy
+		- occupo, occupi, occupa, occupiamo, occupate, occupano
+		- occupavo, occupavi, occupava, occupavamo, occupavate, occupavano
+		- ho occupato, hai occupato, ha occupato, abbiamo occupato, avete occupato, hanno occupato
+		- occupai, occupasti, occupò, occupammo, occupaste, occuparono
+		- occuperò, occuperai, occuperà, occuperemo, occuperete, occuperanno
+		- occuperei, occuperesti, occuperebbe, occuperemmo, occupereste, occuperebbero
+		- occupi, occupi, occupi, occupiamo, occupiate, occupino
+		- occupassi, occupassi, occupasse, occupassimo, occupaste, occupassero
+		- *, occupa, occupi, occupiamo, occupate, occupino
+		- occupando, occupato
+	- odiare (regular) = to hate
+		- odio, odi, odia, odiamo, odiate, odiano
+		- odiavo, odiavi, odiava, odiavamo, odiavate, odiavano
+		- ho odiato, hai odiato, ha odiato, abbiamo odiato, avete odiato, hanno odiato
+		- odiai, odiasti, odiò, odiammo, odiaste, odiarono
+		- oderò, oderai, oderà, oderemo, oderete, oderanno
+		- oderei, oderesti, oderebbe, oderemmo, odereste, oderebbero
+		- odi, odi, odi, odiamo, odiate, odino
+		- odiassi, odiassi, odiasse, odiassimo, odiaste, odiassero
+		- *, odia, odi, odiamo, odiate, odino
+		- odiando, odiato
+	- ordinare (regular) = to order
+		- ordino, ordini, ordina, ordiniamo, ordinate, ordinano
+		- ordinavo, ordinavi, ordinava, ordinavamo, ordinavate, ordinavano
+		- ho ordinato, hai ordinato, ha ordinato, abbiamo ordinato, avete ordinato, hanno ordinato
+		- ordinai, ordinasti, ordinò, ordinammo, ordinaste, ordinarono
+		- ordinerò, ordinerai, ordinerà, ordineremo, ordinerete, ordineranno
+		- ordinerei, ordineresti, ordinerebbe, ordineremmo, ordinereste, ordinerebbero
+		- ordini, ordini, ordini, ordiniamo, ordiniate, ordinino
+		- ordinassi, ordinassi, ordinasse, ordinassimo, ordinaste, ordinassero
+		- *, ordina, ordini, ordiniamo, ordinate, ordinino
+		- ordinando, ordinato
+	- organizzare (regular) = to organize
+		- organizzo, organizzi, organizza, organizziamo, organizzate, organizzano
+		- organizzavo, organizzavi, organizzava, organizzavamo, organizzavate, organizzavano
+		- ho organizzato, hai organizzato, ha organizzato, abbiamo organizzato, avete organizzato, hanno organizzato
+		- organizzai, organizzasti, organizzò, organizzammo, organizzaste, organizzarono
+		- organizzerò, organizzerai, organizzerà, organizzeremo, organizzerete, organizzeranno
+		- organizzerei, organizzeresti, organizzerebbe, organizzeremmo, organizzereste, organizzerebbero
+		- organizzi, organizzi, organizzi, organizziamo, organizziate, organizzino
+		- organizzassi, organizzassi, organizzasse, organizzassimo, organizzaste, organizzassero
+		- *, organizza, organizzi, organizziamo, organizzate, organizzino
+		- organizzando, organizzato
+	- osservare (regular) = to observe
+		- osservo, osservi, osserva, osserviamo, osservate, osservano
+		- osservavo, osservavi, osservava, osservavamo, osservavate, osservavano
+		- ho osservato, hai osservato, ha osservato, abbiamo osservato, avete osservato, hanno osservato
+		- osservai, osservasti, osservò, osservammo, osservaste, osservarono
+		- osserverò, osserverai, osserverà, osserveremo, osserverete, osserveranno
+		- osserverei, osserveresti, osserverebbe, osserveremmo, osservereste, osserverebbero
+		- osservi, osservi, osservi, osserviamo, osserviate, osservino
+		- osservassi, osservassi, osservasse, osservassimo, osservaste, osservassero
+		- *, osserva, osservi, osserviamo, osservate, osservino
+		- osservando, osservato
+	- parcheggiare (regular) = to park
+		- parcheggio, parcheggi, parcheggia, parcheggiamo, parcheggiate, parcheggiano
+		- parcheggiavo, parcheggiavi, parcheggiava, parcheggiavamo, parcheggiavate, parcheggiavano
+		- ho parcheggiato, hai parcheggiato, ha parcheggiato, abbiamo parcheggiato, avete parcheggiato, hanno parcheggiato
+		- parcheggiai, parcheggiasti, parcheggiò, parcheggiammo, parcheggiaste, parcheggiarono
+		- parcheggerò, parcheggerai, parcheggerà, parcheggeremo, parcheggerete, parcheggeranno
+		- parcheggerei, parcheggeresti, parcheggerebbe, parcheggeremmo, parcheggereste, parcheggerebbero
+		- parcheggi, parcheggi, parcheggi, parcheggiamo, parcheggiate, parcheggino
+		- parcheggiassi, parcheggiassi, parcheggiasse, parcheggiassimo, parcheggiaste, parcheggiassero
+		- *, parcheggia, parcheggi, parcheggiamo, parcheggiate, parcheggino
+		- parcheggiando, parcheggiato
+	- partecipare (regular) = to participate
+		- partecipo, partecipi, partecipa, partecipiamo, partecipate, partecipano
+		- partecipavo, partecipavi, partecipava, partecipavamo, partecipavate, partecipavano
+		- ho partecipato, hai partecipato, ha partecipato, abbiamo partecipato, avete partecipato, hanno partecipato
+		- partecipai, partecipasti, partecipò, partecipammo, partecipaste, parteciparono
+		- parteciperò, parteciperai, parteciperà, parteciperemo, parteciperete, parteciperanno
+		- parteciperei, parteciperesti, parteciperebbe, parteciperemmo, partecipereste, parteciperebbero
+		- partecipi, partecipi, partecipi, partecipiamo, partecipiate, partecipino
+		- partecipassi, partecipassi, partecipasse, partecipassimo, partecipaste, partecipassero
+		- *, partecipa, partecipi, partecipiamo, partecipate, partecipino
+		- partecipando, partecipato
+	- passeggiare (regular) = to take a walk
+		- passeggio, passeggi, passeggia, passeggiamo, passeggiate, passeggiano
+		- passeggiavo, passeggiavi, passeggiava, passeggiavamo, passeggiavate, passeggiavano
+		- ho passeggiato, hai passeggiato, ha passeggiato, abbiamo passeggiato, avete passeggiato, hanno passeggiato
+		- passeggiai, passeggiasti, passeggiò, passeggiammo, passeggiaste, passeggiarono
+		- passeggerò, passeggerai, passeggerà, passeggeremo, passeggerete, passeggeranno
+		- passeggerei, passeggeresti, passeggerebbe, passeggeremmo, passeggereste, passeggerebbero
+		- passeggi, passeggi, passeggi, passeggiamo, passeggiate, passeggino
+		- passeggiassi, passeggiassi, passeggiasse, passeggiassimo, passeggiaste, passeggiassero
+		- *, passeggia, passeggi, passeggiamo, passeggiate, passeggino
+		- passeggiando, passeggiato
+	- peggiorare (regular) = to worsen
+		- peggioro, peggiori, peggiora, peggioriamo, peggiorate, peggiorano
+		- peggioravo, peggioravi, peggiorava, peggioravamo, peggioravate, peggioravano
+		- ho peggiorato, hai peggiorato, ha peggiorato, abbiamo peggiorato, avete peggiorato, hanno peggiorato
+		- peggiorai, peggiorasti, peggiorò, peggiorammo, peggioraste, peggiorarono
+		- peggiorerò, peggiorerai, peggiorerà, peggioreremo, peggiorerete, peggioreranno
+		- peggiorerei, peggioreresti, peggiorerebbe, peggioreremmo, peggiorereste, peggiorerebbero
+		- peggiori, peggiori, peggiori, peggioriamo, peggioriate, peggiorino
+		- peggiorassi, peggiorassi, peggiorasse, peggiorassimo, peggioraste, peggiorassero
+		- *, peggiora, peggiori, peggioriamo, peggiorate, peggiorino
+		- peggiorando, peggiorato
+	- perdonare (regular) = to forgive
+		- perdono, perdoni, perdona, perdoniamo, perdonate, perdonano
+		- perdonavo, perdonavi, perdonava, perdonavamo, perdonavate, perdonavano
+		- ho perdonato, hai perdonato, ha perdonato, abbiamo perdonato, avete perdonato, hanno perdonato
+		- perdonai, perdonasti, perdonò, perdonammo, perdonaste, perdonarono
+		- perdonerò, perdonerai, perdonerà, perdoneremo, perdonerete, perdoneranno
+		- perdonerei, perdoneresti, perdonerebbe, perdoneremmo, perdonereste, perdonerebbero
+		- perdoni, perdoni, perdoni, perdoniamo, perdoniate, perdonino
+		- perdonassi, perdonassi, perdonasse, perdonassimo, perdonaste, perdonassero
+		- *, perdona, perdoni, perdoniamo, perdonate, perdonino
+		- perdonando, perdonato
+	- pescare (regular) = to fish
+		- pesco, peschi, pesca, peschiamo, pescate, pescano
+		- pescavo, pescavi, pescava, pescavamo, pescavate, pescavano
+		- ho pescato, hai pescato, ha pescato, abbiamo pescato, avete pescato, hanno pescato
+		- pescai, pescasti, pescò, pescammo, pescaste, pescarono
+		- pescherò, pescherai, pescherà, pescheremo, pescherete, pescheranno
+		- pescherei, pescheresti, pescherebbe, pescheremmo, peschereste, pescherebbero
+		- peschi, peschi, peschi, peschiamo, peschiate, peschino
+		- pescassi, pescassi, pescasse, pescassimo, pescaste, pescassero
+		- *, pesca, peschi, peschiamo, pescate, peschino
+		- pescando, pescato
+	- piantare (regular) = to plant
+		- pianto, pianti, pianta, piantiamo, piantate, piantano
+		- piantavo, piantavi, piantava, piantavamo, piantavate, piantavano
+		- ho piantato, hai piantato, ha piantato, abbiamo piantato, avete piantato, hanno piantato
+		- piantai, piantasti, piantò, piantammo, piantaste, piantarono
+		- pianterò, pianterai, pianterà, pianteremo, pianterete, pianteranno
+		- pianterei, pianteresti, pianterebbe, pianteremmo, piantereste, pianterebbero
+		- pianti, pianti, pianti, piantiamo, piantiate, piantino
+		- piantassi, piantassi, piantasse, piantassimo, piantaste, piantassero
+		- *, pianta, pianti, piantiamo, piantate, piantino
+		- piantando, piantato
+	- piegare (regular) = to fold
+		- piego, pieghi, piega, pieghiamo, piegate, piegano
+		- piegavo, piegavi, piegava, piegavamo, piegavate, piegavano
+		- ho piegato, hai piegato, ha piegato, abbiamo piegato, avete piegato, hanno piegato
+		- piegai, piegasti, piegò, piegammo, piegaste, piegarono
+		- piegherò, piegherai, piegherà, piegheremo, piegherete, piegheranno
+		- piegherei, piegheresti, piegherebbe, piegheremmo, pieghereste, piegherebbero
+		- pieghi, pieghi, pieghi, pieghiamo, pieghiate, pieghino
+		- piegassi, piegassi, piegasse, piegassimo, piegaste, piegassero
+		- *, piega, pieghi, pieghiamo, piegate, pieghino
+		- piegando, piegato
+	- pranzare (regular) = to have lunch
+		- pranzo, pranzi, pranza, pranziamo, pranzate, pranzano
+		- pranzavo, pranzavi, pranzava, pranzavamo, pranzavate, pranzavano
+		- ho pranzato, hai pranzato, ha pranzato, abbiamo pranzato, avete pranzato, hanno pranzato
+		- pranzai, pranzasti, pranzò, pranzammo, pranzaste, pranzarono
+		- pranzerò, pranzerai, pranzerà, pranzeremo, pranzerete, pranzeranno
+		- pranzerei, pranzeresti, pranzerebbe, pranzeremmo, pranzereste, pranzerebbero
+		- pranzi, pranzi, pranzi, pranziamo, pranziate, pranzino
+		- pranzassi, pranzassi, pranzasse, pranzassimo, pranzaste, pranzassero
+		- *, pranza, pranzi, pranziamo, pranzate, pranzino
+		- pranzando, pranzato
+	- preferire (regular) = to prefer
+		- preferisco, preferisci, preferisce, preferiamo, preferite, preferiscono
+		- preferivo, preferivi, preferiva, preferivamo, preferivate, preferivano
+		- ho preferito, hai preferito, ha preferito, abbiamo preferito, avete preferito, hanno preferito
+		- preferii, preferisti, preferì, preferimmo, preferiste, preferirono
+		- preferirò, preferirai, preferirà, preferiremo, preferirete, preferiranno
+		- preferirei, preferiresti, preferirebbe, preferiremmo, preferireste, preferirebbero
+		- preferisca, preferisca, preferisca, preferiamo, preferiate, preferiscano
+		- preferissi, preferissi, preferisse, preferissimo, preferiste, preferissero
+		- *, preferisci, preferisca, preferiamo, preferite, preferiscano
+		- preferendo, preferito
+	- pregare (regular) = to pray, to beg
+		- prego, preghi, prega, preghiamo, pregate, pregano
+		- pregavo, pregavi, pregava, pregavamo, pregavate, pregavano
+		- ho pregato, hai pregato, ha pregato, abbiamo pregato, avete pregato, hanno pregato
+		- pregai, pregasti, pregò, pregammo, pregaste, pregarono
+		- pregherò, pregherai, pregherà, pregheremo, pregherete, pregheranno
+		- pregherei, pregheresti, pregherebbe, pregheremmo, preghereste, pregherebbero
+		- preghi, preghi, preghi, preghiamo, preghiate, preghino
+		- pregassi, pregassi, pregasse, pregassimo, pregaste, pregassero
+		- *, prega, preghi, preghiamo, pregate, preghino
+		- pregando, pregato
+	- prenotare (regular) = to book, to reserve
+		- prenoto, prenoti, prenota, prenotiamo, prenotate, prenotano
+		- prenotavo, prenotavi, prenotava, prenotavamo, prenotavate, prenotavano
+		- ho prenotato, hai prenotato, ha prenotato, abbiamo prenotato, avete prenotato, hanno prenotato
+		- prenotai, prenotasti, prenotò, prenotammo, prenotaste, prenotarono
+		- prenoterò, prenoterai, prenoterà, prenoteremo, prenoterete, prenoteranno
+		- prenoterei, prenoteresti, prenoterebbe, prenoteremmo, prenotereste, prenoterebbero
+		- prenoti, prenoti, prenoti, prenotiamo, prenotiate, prenotino
+		- prenotassi, prenotassi, prenotasse, prenotassimo, prenotaste, prenotassero
+		- *, prenota, prenoti, prenotiamo, prenotate, prenotino
+		- prenotando, prenotato
+	- preoccupare (regular) = to worry
+		- preoccupo, preoccupi, preoccupa, preoccupiamo, preoccupate, preoccupano
+		- preoccupavo, preoccupavi, preoccupava, preoccupavamo, preoccupavate, preoccupavano
+		- ho preoccupato, hai preoccupato, ha preoccupato, abbiamo preoccupato, avete preoccupato, hanno preoccupato
+		- preoccupai, preoccupasti, preoccupò, preoccupammo, preoccupaste, preoccuparono
+		- preoccuperò, preoccuperai, preoccuperà, preoccuperemo, preoccuperete, preoccuperanno
+		- preoccuperei, preoccuperesti, preoccuperebbe, preoccuperemmo, preoccupereste, preoccuperebbero
+		- preoccupi, preoccupi, preoccupi, preoccupiamo, preoccupiate, preoccupino
+		- preoccupassi, preoccupassi, preoccupasse, preoccupassimo, preoccupaste, preoccupassero
+		- *, preoccupa, preoccupi, preoccupiamo, preoccupate, preoccupino
+		- preoccupando, preoccupato
+	- preparare (regular) = to prepare
+		- preparo, prepari, prepara, prepariamo, preparate, preparano
+		- preparavo, preparavi, preparava, preparavamo, preparavate, preparavano
+		- ho preparato, hai preparato, ha preparato, abbiamo preparato, avete preparato, hanno preparato
+		- preparai, preparasti, preparò, preparammo, preparaste, prepararono
+		- preparerò, preparerai, preparerà, prepareremo, preparerete, prepareranno
+		- preparerei, prepareresti, preparerebbe, prepareremmo, preparereste, preparerebbero
+		- prepari, prepari, prepari, prepariamo, prepariate, preparino
+		- preparassi, preparassi, preparasse, preparassimo, preparaste, preparassero
+		- *, prepara, prepari, prepariamo, preparate, preparino
+		- preparando, preparato
+	- presentare (regular) = to present, to introduce
+		- presento, presenti, presenta, presentiamo, presentate, presentano
+		- presentavo, presentavi, presentava, presentavamo, presentavate, presentavano
+		- ho presentato, hai presentato, ha presentato, abbiamo presentato, avete presentato, hanno presentato
+		- presentai, presentasti, presentò, presentammo, presentaste, presentarono
+		- presenterò, presenterai, presenterà, presenteremo, presenterete, presenteranno
+		- presenterei, presenteresti, presenterebbe, presenteremmo, presentereste, presenterebbero
+		- presenti, presenti, presenti, presentiamo, presentiate, presentino
+		- presentassi, presentassi, presentasse, presentassimo, presentaste, presentassero
+		- *, presenta, presenti, presentiamo, presentate, presentino
+		- presentando, presentato
+	- prestare (regular) = to lend
+		- presto, presti, presta, prestiamo, prestate, prestano
+		- prestavo, prestavi, prestava, prestavamo, prestavate, prestavano
+		- ho prestato, hai prestato, ha prestato, abbiamo prestato, avete prestato, hanno prestato
+		- prestai, prestasti, prestò, prestammo, prestaste, prestarono
+		- presterò, presterai, presterà, presteremo, presterete, presteranno
+		- presterei, presteresti, presterebbe, presteremmo, prestereste, presterebbero
+		- presti, presti, presti, prestiamo, prestiate, prestino
+		- prestassi, prestassi, prestasse, prestassimo, prestaste, prestassero
+		- *, presta, presti, prestiamo, prestate, prestino
+		- prestando, prestato
+	- progettare (regular) = to plan, to design
+		- progetto, progetti, progetta, progettiamo, progettate, progettano
+		- progettavo, progettavi, progettava, progettavamo, progettavate, progettavano
+		- ho progettato, hai progettato, ha progettato, abbiamo progettato, avete progettato, hanno progettato
+		- progettai, progettasti, progettò, progettammo, progettaste, progettarono
+		- progetterò, progetterai, progetterà, progetteremo, progetterete, progetteranno
+		- progetterei, progetteresti, progetterebbe, progetteremmo, progettereste, progetterebbero
+		- progetti, progetti, progetti, progettiamo, progettiate, progettino
+		- progettassi, progettassi, progettasse, progettassimo, progettaste, progettassero
+		- *, progetta, progetti, progettiamo, progettate, progettino
+		- progettando, progettato
+	- pronunciare (regular) = to pronounce
+		- pronuncio, pronunci, pronuncia, pronunciamo, pronunciate, pronunciano
+		- pronunciavo, pronunciavi, pronunciava, pronunciavamo, pronunciavate, pronunciavano
+		- ho pronunciato, hai pronunciato, ha pronunciato, abbiamo pronunciato, avete pronunciato, hanno pronunciato
+		- pronunciai, pronunciasti, pronunciò, pronunciammo, pronunciaste, pronunciarono
+		- pronuncerò, pronuncerai, pronuncerà, pronunceremo, pronuncerete, pronunceranno
+		- pronuncerei, pronunceresti, pronuncerebbe, pronunceremmo, pronuncereste, pronuncerebbero
+		- pronunci, pronunci, pronunci, pronunciamo, pronunciate, pronuncino
+		- pronunciassi, pronunciassi, pronunciasse, pronunciassimo, pronunciaste, pronunciassero
+		- *, pronuncia, pronunci, pronunciamo, pronunciate, pronuncino
+		- pronunciando, pronunciato
+	- pubblicare (regular) = to publish
+		- pubblico, pubblichi, pubblica, pubblichiamo, pubblicate, pubblicano
+		- pubblicavo, pubblicavi, pubblicava, pubblicavamo, pubblicavate, pubblicavano
+		- ho pubblicato, hai pubblicato, ha pubblicato, abbiamo pubblicato, avete pubblicato, hanno pubblicato
+		- pubblicai, pubblicasti, pubblicò, pubblicammo, pubblicaste, pubblicarono
+		- pubblicherò, pubblicherai, pubblicherà, pubblicheremo, pubblicherete, pubblicheranno
+		- pubblicherei, pubblicheresti, pubblicherebbe, pubblicheremmo, pubblichereste, pubblicherebbero
+		- pubblichi, pubblichi, pubblichi, pubblichiamo, pubblichiate, pubblichino
+		- pubblicassi, pubblicassi, pubblicasse, pubblicassimo, pubblicaste, pubblicassero
+		- *, pubblica, pubblichi, pubblichiamo, pubblicate, pubblichino
+		- pubblicando, pubblicato
+	- pulire (regular) = to clean
+		- pulisco, pulisci, pulisce, puliamo, pulite, puliscono
+		- pulivo, pulivi, puliva, pulivamo, pulivate, pulivano
+		- ho pulito, hai pulito, ha pulito, abbiamo pulito, avete pulito, hanno pulito
+		- pulii, pulisti, pulì, pulimmo, puliste, pulirono
+		- pulirò, pulirai, pulirà, puliremo, pulirete, puliranno
+		- pulirei, puliresti, pulirebbe, puliremmo, pulireste, pulirebbero
+		- pulisca, pulisca, pulisca, puliamo, puliate, puliscano
+		- pulissi, pulissi, pulisse, pulissimo, puliste, pulissero
+		- *, pulisci, pulisca, puliamo, pulite, puliscano
+		- pulendo, pulito
+	- punire (regular) = to punish
+		- punisco, punisci, punisce, puniamo, punite, puniscono
+		- punivo, punivi, puniva, punivamo, punivate, punivano
+		- ho punito, hai punito, ha punito, abbiamo punito, avete punito, hanno punito
+		- punii, punisti, punì, punimmo, puniste, punirono
+		- punirò, punirai, punirà, puniremo, punirete, puniranno
+		- punirei, puniresti, punirebbe, puniremmo, punireste, punirebbero
+		- punisca, punisca, punisca, puniamo, puniate, puniscano
+		- punissi, punissi, punisse, punissimo, puniste, punissero
+		- *, punisci, punisca, puniamo, punite, puniscano
+		- punendo, punito
+	- raccontare (regular) = to tell (a story)
+		- racconto, racconti, racconta, raccontiamo, raccontate, raccontano
+		- raccontavo, raccontavi, raccontava, raccontavamo, raccontavate, raccontavano
+		- ho raccontato, hai raccontato, ha raccontato, abbiamo raccontato, avete raccontato, hanno raccontato
+		- raccontai, raccontasti, raccontò, raccontammo, raccontaste, raccontarono
+		- racconterò, racconterai, racconterà, racconteremo, racconterete, racconteranno
+		- racconterei, racconteresti, racconterebbe, racconteremmo, raccontereste, racconterebbero
+		- racconti, racconti, racconti, raccontiamo, raccontiate, raccontino
+		- raccontassi, raccontassi, raccontasse, raccontassimo, raccontaste, raccontassero
+		- *, racconta, racconti, raccontiamo, raccontate, raccontino
+		- raccontando, raccontato
+	- realizzare (regular) = to realize, to achieve
+		- realizzo, realizzi, realizza, realizziamo, realizzate, realizzano
+		- realizzavo, realizzavi, realizzava, realizzavamo, realizzavate, realizzavano
+		- ho realizzato, hai realizzato, ha realizzato, abbiamo realizzato, avete realizzato, hanno realizzato
+		- realizzai, realizzasti, realizzò, realizzammo, realizzaste, realizzarono
+		- realizzerò, realizzerai, realizzerà, realizzeremo, realizzerete, realizzeranno
+		- realizzerei, realizzeresti, realizzerebbe, realizzeremmo, realizzereste, realizzerebbero
+		- realizzi, realizzi, realizzi, realizziamo, realizziate, realizzino
+		- realizzassi, realizzassi, realizzasse, realizzassimo, realizzaste, realizzassero
+		- *, realizza, realizzi, realizziamo, realizzate, realizzino
+		- realizzando, realizzato
+	- recitare (regular) = to act, to recite
+		- recito, reciti, recita, recitiamo, recitate, recitano
+		- recitavo, recitavi, recitava, recitavamo, recitavate, recitavano
+		- ho recitato, hai recitato, ha recitato, abbiamo recitato, avete recitato, hanno recitato
+		- recitai, recitasti, recitò, recitammo, recitaste, recitarono
+		- reciterò, reciterai, reciterà, reciteremo, reciterete, reciteranno
+		- reciterei, reciteresti, reciterebbe, reciteremmo, recitereste, reciterebbero
+		- reciti, reciti, reciti, recitiamo, recitiate, recitino
+		- recitassi, recitassi, recitasse, recitassimo, recitaste, recitassero
+		- *, recita, reciti, recitiamo, recitate, recitino
+		- recitando, recitato
+	- regalare (regular) = to give as a gift
+		- regalo, regali, regala, regaliamo, regalate, regalano
+		- regalavo, regalavi, regalava, regalavamo, regalavate, regalavano
+		- ho regalato, hai regalato, ha regalato, abbiamo regalato, avete regalato, hanno regalato
+		- regalai, regalasti, regalò, regalammo, regalaste, regalarono
+		- regalerò, regalerai, regalerà, regaleremo, regalerete, regaleranno
+		- regalerei, regaleresti, regalerebbe, regaleremmo, regalereste, regalerebbero
+		- regali, regali, regali, regaliamo, regaliate, regalino
+		- regalassi, regalassi, regalasse, regalassimo, regalaste, regalassero
+		- *, regala, regali, regaliamo, regalate, regalino
+		- regalando, regalato
+	- registrare (regular) = to record, to register
+		- registro, registri, registra, registriamo, registrate, registrano
+		- registravo, registravi, registrava, registravamo, registravate, registravano
+		- ho registrato, hai registrato, ha registrato, abbiamo registrato, avete registrato, hanno registrato
+		- registrai, registrasti, registrò, registrammo, registraste, registrarono
+		- registrerò, registrerai, registrerà, registreremo, registrerete, registreranno
+		- registrerei, registreresti, registrerebbe, registreremmo, registrereste, registrerebbero
+		- registri, registri, registri, registriamo, registriate, registrino
+		- registrassi, registrassi, registrasse, registrassimo, registraste, registrassero
+		- *, registra, registri, registriamo, registrate, registrino
+		- registrando, registrato
+	- respirare (regular) = to breathe
+		- respiro, respiri, respira, respiriamo, respirate, respirano
+		- respiravo, respiravi, respirava, respiravamo, respiravate, respiravano
+		- ho respirato, hai respirato, ha respirato, abbiamo respirato, avete respirato, hanno respirato
+		- respirai, respirasti, respirò, respirammo, respiraste, respirarono
+		- respirerò, respirerai, respirerà, respireremo, respirerete, respireranno
+		- respirerei, respireresti, respirerebbe, respireremmo, respirereste, respirerebbero
+		- respiri, respiri, respiri, respiriamo, respiriate, respirino
+		- respirassi, respirassi, respirasse, respirassimo, respiraste, respirassero
+		- *, respira, respiri, respiriamo, respirate, respirino
+		- respirando, respirato
+	- restare (regular) = to stay, to remain
+		- resto, resti, resta, restiamo, restate, restano
+		- restavo, restavi, restava, restavamo, restavate, restavano
+		- sono restato, sei restato, è restato, siamo restati, siete restati, sono restati
+		- restai, restasti, restò, restammo, restaste, restarono
+		- resterò, resterai, resterà, resteremo, resterete, resteranno
+		- resterei, resteresti, resterebbe, resteremmo, restereste, resterebbero
+		- resti, resti, resti, restiamo, restiate, restino
+		- restassi, restassi, restasse, restassimo, restaste, restassero
+		- *, resta, resti, restiamo, restate, restino
+		- restando, restato
+	- restituire (regular) = to return, to give back
+		- restituisco, restituisci, restituisce, restituiamo, restituite, restituiscono
+		- restituivo, restituivi, restituiva, restituivamo, restituivate, restituivano
+		- ho restituito, hai restituito, ha restituito, abbiamo restituito, avete restituito, hanno restituito
+		- restituii, restituisti, restituì, restituimmo, restituiste, restituirono
+		- restituirò, restituirai, restituirà, restituiremo, restituirete, restituiranno
+		- restituirei, restituiresti, restituirebbe, restituiremmo, restituireste, restituirebbero
+		- restituisca, restituisca, restituisca, restituiamo, restituiate, restituiscano
+		- restituissi, restituissi, restituisse, restituissimo, restituiste, restituissero
+		- *, restituisci, restituisca, restituiamo, restituite, restituiscano
+		- restituendo, restituito
+	- rifiutare (regular) = to refuse
+		- rifiuto, rifiuti, rifiuta, rifiutiamo, rifiutate, rifiutano
+		- rifiutavo, rifiutavi, rifiutava, rifiutavamo, rifiutavate, rifiutavano
+		- ho rifiutato, hai rifiutato, ha rifiutato, abbiamo rifiutato, avete rifiutato, hanno rifiutato
+		- rifiutai, rifiutasti, rifiutò, rifiutammo, rifiutaste, rifiutarono
+		- rifiuterò, rifiuterai, rifiuterà, rifiuteremo, rifiuterete, rifiuteranno
+		- rifiuterei, rifiuteresti, rifiuterebbe, rifiuteremmo, rifiutereste, rifiuterebbero
+		- rifiuti, rifiuti, rifiuti, rifiutiamo, rifiutiate, rifiutino
+		- rifiutassi, rifiutassi, rifiutasse, rifiutassimo, rifiutaste, rifiutassero
+		- *, rifiuta, rifiuti, rifiutiamo, rifiutate, rifiutino
+		- rifiutando, rifiutato
+	- ringraziare (regular) = to thank
+		- ringrazio, ringrazi, ringrazia, ringraziamo, ringraziate, ringraziano
+		- ringraziavo, ringraziavi, ringraziava, ringraziavamo, ringraziavate, ringraziavano
+		- ho ringraziato, hai ringraziato, ha ringraziato, abbiamo ringraziato, avete ringraziato, hanno ringraziato
+		- ringraziai, ringraziasti, ringraziò, ringraziammo, ringraziaste, ringraziarono
+		- ringrazerò, ringrazerai, ringrazerà, ringrazeremo, ringrazerete, ringrazeranno
+		- ringrazerei, ringrazeresti, ringrazerebbe, ringrazeremmo, ringrazereste, ringrazerebbero
+		- ringrazi, ringrazi, ringrazi, ringraziamo, ringraziate, ringrazino
+		- ringraziassi, ringraziassi, ringraziasse, ringraziassimo, ringraziaste, ringraziassero
+		- *, ringrazia, ringrazi, ringraziamo, ringraziate, ringrazino
+		- ringraziando, ringraziato
+	- riparare (regular) = to repair
+		- riparo, ripari, ripara, ripariamo, riparate, riparano
+		- riparavo, riparavi, riparava, riparavamo, riparavate, riparavano
+		- ho riparato, hai riparato, ha riparato, abbiamo riparato, avete riparato, hanno riparato
+		- riparai, riparasti, riparò, riparammo, riparaste, ripararono
+		- riparerò, riparerai, riparerà, ripareremo, riparerete, ripareranno
+		- riparerei, ripareresti, riparerebbe, ripareremmo, riparereste, riparerebbero
+		- ripari, ripari, ripari, ripariamo, ripariate, riparino
+		- riparassi, riparassi, riparasse, riparassimo, riparaste, riparassero
+		- *, ripara, ripari, ripariamo, riparate, riparino
+		- riparando, riparato
+	- ripassare (regular) = to review
+		- ripasso, ripassi, ripassa, ripassiamo, ripassate, ripassano
+		- ripassavo, ripassavi, ripassava, ripassavamo, ripassavate, ripassavano
+		- ho ripassato, hai ripassato, ha ripassato, abbiamo ripassato, avete ripassato, hanno ripassato
+		- ripassai, ripassasti, ripassò, ripassammo, ripassaste, ripassarono
+		- ripasserò, ripasserai, ripasserà, ripasseremo, ripasserete, ripasseranno
+		- ripasserei, ripasseresti, ripasserebbe, ripasseremmo, ripassereste, ripasserebbero
+		- ripassi, ripassi, ripassi, ripassiamo, ripassiate, ripassino
+		- ripassassi, ripassassi, ripassasse, ripassassimo, ripassaste, ripassassero
+		- *, ripassa, ripassi, ripassiamo, ripassate, ripassino
+		- ripassando, ripassato
+	- ripetere (regular) = to repeat
+		- ripeto, ripeti, ripete, ripetiamo, ripetete, ripetono
+		- ripetevo, ripetevi, ripeteva, ripetevamo, ripetevate, ripetevano
+		- ho ripetuto, hai ripetuto, ha ripetuto, abbiamo ripetuto, avete ripetuto, hanno ripetuto
+		- ripetei, ripetesti, ripeté, ripetemmo, ripeteste, ripeterono
+		- ripeterò, ripeterai, ripeterà, ripeteremo, ripeterete, ripeteranno
+		- ripeterei, ripeteresti, ripeterebbe, ripeteremmo, ripetereste, ripeterebbero
+		- ripeta, ripeta, ripeta, ripetiamo, ripetiate, ripetano
+		- ripetessi, ripetessi, ripetesse, ripetessimo, ripeteste, ripetessero
+		- *, ripeti, ripeta, ripetiamo, ripetete, ripetano
+		- ripetendo, ripetuto
+	- riposare (regular) = to rest
+		- riposo, riposi, riposa, riposiamo, riposate, riposano
+		- riposavo, riposavi, riposava, riposavamo, riposavate, riposavano
+		- ho riposato, hai riposato, ha riposato, abbiamo riposato, avete riposato, hanno riposato
+		- riposai, riposasti, riposò, riposammo, riposaste, riposarono
+		- riposerò, riposerai, riposerà, riposeremo, riposerete, riposeranno
+		- riposerei, riposeresti, riposerebbe, riposeremmo, riposereste, riposerebbero
+		- riposi, riposi, riposi, riposiamo, riposiate, riposino
+		- riposassi, riposassi, riposasse, riposassimo, riposaste, riposassero
+		- *, riposa, riposi, riposiamo, riposate, riposino
+		- riposando, riposato
+	- rischiare (regular) = to risk
+		- rischio, rischi, rischia, rischiamo, rischiate, rischiano
+		- rischiavo, rischiavi, rischiava, rischiavamo, rischiavate, rischiavano
+		- ho rischiato, hai rischiato, ha rischiato, abbiamo rischiato, avete rischiato, hanno rischiato
+		- rischiai, rischiasti, rischiò, rischiammo, rischiaste, rischiarono
+		- rischerò, rischerai, rischerà, rischeremo, rischerete, rischeranno
+		- rischerei, rischeresti, rischerebbe, rischeremmo, rischereste, rischerebbero
+		- rischi, rischi, rischi, rischiamo, rischiate, rischino
+		- rischiassi, rischiassi, rischiasse, rischiassimo, rischiaste, rischiassero
+		- *, rischia, rischi, rischiamo, rischiate, rischino
+		- rischiando, rischiato
+	- rispettare (regular) = to respect
+		- rispetto, rispetti, rispetta, rispettiamo, rispettate, rispettano
+		- rispettavo, rispettavi, rispettava, rispettavamo, rispettavate, rispettavano
+		- ho rispettato, hai rispettato, ha rispettato, abbiamo rispettato, avete rispettato, hanno rispettato
+		- rispettai, rispettasti, rispettò, rispettammo, rispettaste, rispettarono
+		- rispetterò, rispetterai, rispetterà, rispetteremo, rispetterete, rispetteranno
+		- rispetterei, rispetteresti, rispetterebbe, rispetteremmo, rispettereste, rispetterebbero
+		- rispetti, rispetti, rispetti, rispettiamo, rispettiate, rispettino
+		- rispettassi, rispettassi, rispettasse, rispettassimo, rispettaste, rispettassero
+		- *, rispetta, rispetti, rispettiamo, rispettate, rispettino
+		- rispettando, rispettato

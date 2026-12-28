@@ -4,7 +4,7 @@
 		- hablaba, hablabas, hablaba, hablábamos, hablabais, hablaban
 		- hablé, hablaste, habló, hablamos, hablasteis, hablaron
 		- hablaré, hablarás, hablará, hablaremos, hablaréis, hablarán
-		- hablaría, hablarías, hablaría, hablaríamos, hablarías, hablarían
+		- hablaría, hablarías, hablaría, hablaríamos, hablaríais, hablarían
 		- hable, hables, hable, hablemos, habléis, hablen
 		- hablara, hablaras, hablara, habláramos, hablarais, hablaran
 		- *, habla, hable, hablemos, hablad, hablen
@@ -1374,3 +1374,2203 @@
 		- *, ayuda, ayude, ayudemos, ayudad, ayuden
 		- ayudando, ayudado
 		- en: to help
+	- golpear (regular)
+		- golpeo, golpeas, golpea, golpeamos, golpeáis, golpean
+		- golpeaba, golpeabas, golpeaba, golpeábamos, golpeabais, golpeaban
+		- golpeé, golpeaste, golpeó, golpeamos, golpeasteis, golpearon
+		- golpearé, golpearás, golpeará, golpearemos, golpearéis, golpearán
+		- golpearía, golpearías, golpearía, golpearíamos, golpearíais, golpearían
+		- golpee, golpees, golpee, golpeemos, golpeéis, golpeen
+		- golpeara, golpearas, golpeara, golpeáramos, golpearais, golpearan
+		- *, golpea, golpee, golpeemos, golpead, golpeen
+		- golpeando, golpeado
+		- en: to hit, to strike
+	- encender (irregular)
+		- enciendo, enciendes, enciende, encendemos, encendéis, encienden
+		- encendía, encendías, encendía, encendíamos, encendíais, encendían
+		- encendí, encendiste, encendió, encendimos, encendisteis, encendieron
+		- encenderé, encenderás, encenderá, encenderemos, encenderéis, encenderán
+		- encendería, encenderías, encendería, encenderíamos, encenderíais, encenderían
+		- encienda, enciendas, encienda, encendamos, encendáis, enciendan
+		- encendiera, encendieras, encendiera, encendiéramos, encendierais, encendieran
+		- *, enciende, encienda, encendamos, encended, enciendan
+		- encendiendo, encendido
+		- en: to turn on, to light
+	- acabar (regular)
+		- acabo, acabas, acaba, acabamos, acabáis, acaban
+		- acababa, acababas, acababa, acabábamos, acababais, acababan
+		- acabé, acabaste, acabó, acabamos, acabasteis, acabaron
+		- acabaré, acabarás, acabará, acabaremos, acabaréis, acabarán
+		- acabaría, acabarías, acabaría, acabaríamos, acabaríais, acabarían
+		- acabe, acabes, acabe, acabemos, acabéis, acaben
+		- acabara, acabaras, acabara, acabáramos, acabarais, acabaran
+		- *, acaba, acabe, acabemos, acabad, acaben
+		- acabando, acabado
+		- en: to finish, to end
+	- acompañar (regular)
+		- acompaño, acompañas, acompaña, acompañamos, acompañáis, acompañan
+		- acompañaba, acompañabas, acompañaba, acompañábamos, acompañabais, acompañaban
+		- acompañé, acompañaste, acompañó, acompañamos, acompañasteis, acompañaron
+		- acompañaré, acompañarás, acompañará, acompañaremos, acompañaréis, acompañarán
+		- acompañaría, acompañarías, acompañaría, acompañaríamos, acompañaríais, acompañarían
+		- acompañe, acompañes, acompañe, acompañemos, acompañéis, acompañen
+		- acompañara, acompañaras, acompañara, acompañáramos, acompañarais, acompañaran
+		- *, acompaña, acompañe, acompañemos, acompañad, acompañen
+		- acompañando, acompañado
+		- en: to accompany
+	- aconsejar (regular)
+		- aconsejo, aconsejas, aconseja, aconsejamos, aconsejáis, aconsejan
+		- aconsejaba, aconsejabas, aconsejaba, aconsejábamos, aconsejabais, aconsejaban
+		- aconsejé, aconsejaste, aconsejó, aconsejamos, aconsejasteis, aconsejaron
+		- aconsejaré, aconsejarás, aconsejará, aconsejaremos, aconsejaréis, aconsejarán
+		- aconsejaría, aconsejarías, aconsejaría, aconsejaríamos, aconsejaríais, aconsejarían
+		- aconseje, aconsejes, aconseje, aconsejemos, aconsejéis, aconsejen
+		- aconsejara, aconsejaras, aconsejara, aconsejáramos, aconsejarais, aconsejaran
+		- *, aconseja, aconseje, aconsejemos, aconsejad, aconsejen
+		- aconsejando, aconsejado
+		- en: to advise
+	- adelantar (regular)
+		- adelanto, adelantas, adelanta, adelantamos, adelantáis, adelantan
+		- adelantaba, adelantabas, adelantaba, adelantábamos, adelantabais, adelantaban
+		- adelanté, adelantaste, adelantó, adelantamos, adelantasteis, adelantaron
+		- adelantaré, adelantarás, adelantará, adelantaremos, adelantaréis, adelantarán
+		- adelantaría, adelantarías, adelantaría, adelantaríamos, adelantaríais, adelantarían
+		- adelante, adelantes, adelante, adelantemos, adelantéis, adelanten
+		- adelantara, adelantaras, adelantara, adelantáramos, adelantarais, adelantaran
+		- *, adelanta, adelante, adelantemos, adelantad, adelanten
+		- adelantando, adelantado
+		- en: to advance, to overtake
+	- adivinar (regular)
+		- adivino, adivinas, adivina, adivinamos, adivináis, adivinan
+		- adivinaba, adivinabas, adivinaba, adivinábamos, adivinabais, adivinaban
+		- adiviné, adivinaste, adivinó, adivinamos, adivinasteis, adivinaron
+		- adivinaré, adivinarás, adivinará, adivinaremos, adivinaréis, adivinarán
+		- adivinaría, adivinarías, adivinaría, adivinaríamos, adivinaríais, adivinarían
+		- adivine, adivines, adivine, adivinemos, adivinéis, adivinen
+		- adivinara, adivinaras, adivinara, adivináramos, adivinarais, adivinaran
+		- *, adivina, adivine, adivinemos, adivinad, adivinen
+		- adivinando, adivinado
+		- en: to guess
+	- admirar (regular)
+		- admiro, admiras, admira, admiramos, admiráis, admiran
+		- admiraba, admirabas, admiraba, admirábamos, admirabais, admiraban
+		- admiré, admiraste, admiró, admiramos, admirasteis, admiraron
+		- admiraré, admirarás, admirará, admiraremos, admiraréis, admirarán
+		- admiraría, admirarías, admiraría, admiraríamos, admiraríais, admirarían
+		- admire, admires, admire, admiremos, admiréis, admiren
+		- admirara, admiraras, admirara, admiráramos, admirarais, admiraran
+		- *, admira, admire, admiremos, admirad, admiren
+		- admirando, admirado
+		- en: to admire
+	- admitir (regular)
+		- admito, admites, admite, admitimos, admitís, admiten
+		- admitía, admitías, admitía, admitíamos, admitíais, admitían
+		- admití, admitiste, admitió, admitimos, admitisteis, admitieron
+		- admitiré, admitirás, admitirá, admitiremos, admitiréis, admitirán
+		- admitiría, admitirías, admitiría, admitiríamos, admitiríais, admitirían
+		- admita, admitas, admita, admitamos, admitáis, admitan
+		- admitiera, admitieras, admitiera, admitiéramos, admitierais, admitieran
+		- *, admite, admita, admitamos, admitid, admitan
+		- admitiendo, admitido
+		- en: to admit
+	- adoptar (regular)
+		- adopto, adoptas, adopta, adoptamos, adoptáis, adoptan
+		- adoptaba, adoptabas, adoptaba, adoptábamos, adoptabais, adoptaban
+		- adopté, adoptaste, adoptó, adoptamos, adoptasteis, adoptaron
+		- adoptaré, adoptarás, adoptará, adoptaremos, adoptaréis, adoptarán
+		- adoptaría, adoptarías, adoptaría, adoptaríamos, adoptaríais, adoptarían
+		- adopte, adoptes, adopte, adoptemos, adoptéis, adopten
+		- adoptara, adoptaras, adoptara, adoptáramos, adoptarais, adoptaran
+		- *, adopta, adopte, adoptemos, adoptad, adopten
+		- adoptando, adoptado
+		- en: to adopt
+	- adorar (regular)
+		- adoro, adoras, adora, adoramos, adoráis, adoran
+		- adoraba, adorabas, adoraba, adorábamos, adorabais, adoraban
+		- adoré, adoraste, adoró, adoramos, adorasteis, adoraron
+		- adoraré, adorarás, adorará, adoraremos, adoraréis, adorarán
+		- adoraría, adorarías, adoraría, adoraríamos, adoraríais, adorarían
+		- adore, adores, adore, adoremos, adoréis, adoren
+		- adorara, adoraras, adorara, adoráramos, adorarais, adoraran
+		- *, adora, adore, adoremos, adorad, adoren
+		- adorando, adorado
+		- en: to adore
+	- advertir (irregular)
+		- advierto, adviertes, advierte, advertimos, advertís, advierten
+		- advertía, advertías, advertía, advertíamos, advertíais, advertían
+		- advertí, advertiste, advirtió, advertimos, advertisteis, advirtieron
+		- advertiré, advertirás, advertirá, advertiremos, advertiréis, advertirán
+		- advertiría, advertirías, advertiría, advertiríamos, advertiríais, advertirían
+		- advierta, adviertas, advierta, advirtamos, advirtáis, adviertan
+		- advirtiera, advirtieras, advirtiera, advirtiéramos, advirtierais, advirtieran
+		- *, advierte, advierta, advirtamos, advertid, adviertan
+		- advirtiendo, advertido
+		- en: to warn
+	- afectar (regular)
+		- afecto, afectas, afecta, afectamos, afectáis, afectan
+		- afectaba, afectabas, afectaba, afectábamos, afectabais, afectaban
+		- afecté, afectaste, afectó, afectamos, afectasteis, afectaron
+		- afectaré, afectarás, afectará, afectaremos, afectaréis, afectarán
+		- afectaría, afectarías, afectaría, afectaríamos, afectaríais, afectarían
+		- afecte, afectes, afecte, afectemos, afectéis, afecten
+		- afectara, afectaras, afectara, afectáramos, afectarais, afectaran
+		- *, afecta, afecte, afectemos, afectad, afecten
+		- afectando, afectado
+		- en: to affect
+	- afirmar (regular)
+		- afirmo, afirmas, afirma, afirmamos, afirmáis, afirman
+		- afirmaba, afirmabas, afirmaba, afirmábamos, afirmabais, afirmaban
+		- afirmé, afirmaste, afirmó, afirmamos, afirmasteis, afirmaron
+		- afirmaré, afirmarás, afirmará, afirmaremos, afirmaréis, afirmarán
+		- afirmaría, afirmarías, afirmaría, afirmaríamos, afirmaríais, afirmarían
+		- afirme, afirmes, afirme, afirmemos, afirméis, afirmen
+		- afirmara, afirmaras, afirmara, afirmáramos, afirmarais, afirmaran
+		- *, afirma, afirme, afirmemos, afirmad, afirmen
+		- afirmando, afirmado
+		- en: to state, to affirm
+	- agarrar (regular)
+		- agarro, agarras, agarra, agarramos, agarráis, agarran
+		- agarraba, agarrabas, agarraba, agarrábamos, agarrabais, agarraban
+		- agarré, agarraste, agarró, agarramos, agarrasteis, agarraron
+		- agarraré, agarrarás, agarrará, agarraremos, agarraréis, agarrarán
+		- agarraría, agarrarías, agarraría, agarraríamos, agarraríais, agarrarían
+		- agarre, agarres, agarre, agarremos, agarréis, agarren
+		- agarrara, agarraras, agarrara, agarráramos, agarrarais, agarraran
+		- *, agarra, agarre, agarremos, agarrad, agarren
+		- agarrando, agarrado
+		- en: to grab, to seize
+	- agradecer (irregular)
+		- agradezco, agradeces, agradece, agradecemos, agradecéis, agradecen
+		- agradecía, agradecías, agradecía, agradecíamos, agradecíais, agradecían
+		- agradecí, agradeciste, agradeció, agradecimos, agradecisteis, agradecieron
+		- agradeceré, agradecerás, agradecerá, agradeceremos, agradeceréis, agradecerán
+		- agradecería, agradecerías, agradecería, agradeceríamos, agradeceríais, agradecerían
+		- agradezca, agradezcas, agradezca, agradezcamos, agradezcáis, agradezcan
+		- agradeciera, agradecieras, agradeciera, agradeciéramos, agradecierais, agradecieran
+		- *, agradece, agradezca, agradezcamos, agradeced, agradezcan
+		- agradeciendo, agradecido
+		- en: to thank
+	- agregar (regular)
+		- agrego, agregas, agrega, agregamos, agregáis, agregan
+		- agregaba, agregabas, agregaba, agregábamos, agregabais, agregaban
+		- agregué, agregaste, agregó, agregamos, agregasteis, agregaron
+		- agregaré, agregarás, agregará, agregaremos, agregaréis, agregarán
+		- agregaría, agregarías, agregaría, agregaríamos, agregaríais, agregarían
+		- agregue, agregues, agregue, agreguemos, agreguéis, agreguen
+		- agregara, agregaras, agregara, agregáramos, agregarais, agregaran
+		- *, agrega, agregue, agreguemos, agregad, agreguen
+		- agregando, agregado
+		- en: to add
+	- aguantar (regular)
+		- aguanto, aguantas, aguanta, aguantamos, aguantáis, aguantan
+		- aguantaba, aguantabas, aguantaba, aguantábamos, aguantabais, aguantaban
+		- aguanté, aguantaste, aguantó, aguantamos, aguantasteis, aguantaron
+		- aguantaré, aguantarás, aguantará, aguantaremos, aguantaréis, aguantarán
+		- aguantaría, aguantarías, aguantaría, aguantaríamos, aguantaríais, aguantarían
+		- aguante, aguantes, aguante, aguantemos, aguantéis, aguanten
+		- aguantara, aguantaras, aguantara, aguantáramos, aguantarais, aguantaran
+		- *, aguanta, aguante, aguantemos, aguantad, aguanten
+		- aguantando, aguantado
+		- en: to endure, to put up with
+	- ahorrar (regular)
+		- ahorro, ahorras, ahorra, ahorramos, ahorráis, ahorran
+		- ahorraba, ahorrabas, ahorraba, ahorrábamos, ahorrabais, ahorraban
+		- ahorré, ahorraste, ahorró, ahorramos, ahorrasteis, ahorraron
+		- ahorraré, ahorrarás, ahorrará, ahorraremos, ahorraréis, ahorrarán
+		- ahorraría, ahorrarías, ahorraría, ahorraríamos, ahorraríais, ahorrarían
+		- ahorre, ahorres, ahorre, ahorremos, ahorréis, ahorren
+		- ahorrara, ahorraras, ahorrara, ahorráramos, ahorrarais, ahorraran
+		- *, ahorra, ahorre, ahorremos, ahorrad, ahorren
+		- ahorrando, ahorrado
+		- en: to save (money)
+	- alcanzar (regular)
+		- alcanzo, alcanzas, alcanza, alcanzamos, alcanzáis, alcanzan
+		- alcanzaba, alcanzabas, alcanzaba, alcanzábamos, alcanzabais, alcanzaban
+		- alcancé, alcanzaste, alcanzó, alcanzamos, alcanzasteis, alcanzaron
+		- alcanzaré, alcanzarás, alcanzará, alcanzaremos, alcanzaréis, alcanzarán
+		- alcanzaría, alcanzarías, alcanzaría, alcanzaríamos, alcanzaríais, alcanzarían
+		- alcance, alcances, alcance, alcancemos, alcancéis, alcancen
+		- alcanzara, alcanzaras, alcanzara, alcanzáramos, alcanzarais, alcanzaran
+		- *, alcanza, alcance, alcancemos, alcanzad, alcancen
+		- alcanzando, alcanzado
+		- en: to reach, to achieve
+	- alegrar (regular)
+		- alegro, alegras, alegra, alegramos, alegráis, alegran
+		- alegraba, alegrabas, alegraba, alegrábamos, alegrabais, alegraban
+		- alegré, alegraste, alegró, alegramos, alegrasteis, alegraron
+		- alegraré, alegrarás, alegrará, alegraremos, alegraréis, alegrarán
+		- alegraría, alegrarías, alegraría, alegraríamos, alegraríais, alegrarían
+		- alegre, alegres, alegre, alegremos, alegréis, alegren
+		- alegrara, alegraras, alegrara, alegráramos, alegrarais, alegraran
+		- *, alegra, alegre, alegremos, alegrad, alegren
+		- alegrando, alegrado
+		- en: to make happy
+	- alejar (regular)
+		- alejo, alejas, aleja, alejamos, alejáis, alejan
+		- alejaba, alejabas, alejaba, alejábamos, alejabais, alejaban
+		- alejé, alejaste, alejó, alejamos, alejasteis, alejaron
+		- alejaré, alejarás, alejará, alejaremos, alejaréis, alejarán
+		- alejaría, alejarías, alejaría, alejaríamos, alejaríais, alejarían
+		- aleje, alejes, aleje, alejemos, alejéis, alejen
+		- alejara, alejaras, alejara, alejáramos, alejarais, alejaran
+		- *, aleja, aleje, alejemos, alejad, alejen
+		- alejando, alejado
+		- en: to move away
+	- alimentar (regular)
+		- alimento, alimentas, alimenta, alimentamos, alimentáis, alimentan
+		- alimentaba, alimentabas, alimentaba, alimentábamos, alimentabais, alimentaban
+		- alimenté, alimentaste, alimentó, alimentamos, alimentasteis, alimentaron
+		- alimentaré, alimentarás, alimentará, alimentaremos, alimentaréis, alimentarán
+		- alimentaría, alimentarías, alimentaría, alimentaríamos, alimentaríais, alimentarían
+		- alimente, alimentes, alimente, alimentemos, alimentéis, alimenten
+		- alimentara, alimentaras, alimentara, alimentáramos, alimentarais, alimentaran
+		- *, alimenta, alimente, alimentemos, alimentad, alimenten
+		- alimentando, alimentado
+		- en: to feed
+	- alquilar (regular)
+		- alquilo, alquilas, alquila, alquilamos, alquiláis, alquilan
+		- alquilaba, alquilabas, alquilaba, alquilábamos, alquilabais, alquilaban
+		- alquilé, alquilaste, alquiló, alquilamos, alquilasteis, alquilaron
+		- alquilaré, alquilarás, alquilará, alquilaremos, alquilaréis, alquilarán
+		- alquilaría, alquilarías, alquilaría, alquilaríamos, alquilaríais, alquilarían
+		- alquile, alquiles, alquile, alquilemos, alquiléis, alquilen
+		- alquilara, alquilaras, alquilara, alquiláramos, alquilarais, alquilaran
+		- *, alquila, alquile, alquilemos, alquilad, alquilen
+		- alquilando, alquilado
+		- en: to rent
+	- amar (regular)
+		- amo, amas, ama, amamos, amáis, aman
+		- amaba, amabas, amaba, amábamos, amabais, amaban
+		- amé, amaste, amó, amamos, amasteis, amaron
+		- amaré, amarás, amará, amaremos, amaréis, amarán
+		- amaría, amarías, amaría, amaríamos, amaríais, amarían
+		- ame, ames, ame, amemos, améis, amen
+		- amara, amaras, amara, amáramos, amarais, amaran
+		- *, ama, ame, amemos, amad, amen
+		- amando, amado
+		- en: to love
+	- amenazar (regular)
+		- amenazo, amenazas, amenaza, amenazamos, amenazáis, amenazan
+		- amenazaba, amenazabas, amenazaba, amenazábamos, amenazabais, amenazaban
+		- amenacé, amenazaste, amenazó, amenazamos, amenazasteis, amenazaron
+		- amenazaré, amenazarás, amenazará, amenazaremos, amenazaréis, amenazarán
+		- amenazaría, amenazarías, amenazaría, amenazaríamos, amenazaríais, amenazarían
+		- amenace, amenaces, amenace, amenacemos, amenacéis, amenacen
+		- amenazara, amenazaras, amenazara, amenazáramos, amenazarais, amenazaran
+		- *, amenaza, amenace, amenacemos, amenazad, amenacen
+		- amenazando, amenazado
+		- en: to threaten
+	- analizar (regular)
+		- analizo, analizas, analiza, analizamos, analizáis, analizan
+		- analizaba, analizabas, analizaba, analizábamos, analizabais, analizaban
+		- analicé, analizaste, analizó, analizamos, analizasteis, analizaron
+		- analizaré, analizarás, analizará, analizaremos, analizaréis, analizarán
+		- analizaría, analizarías, analizaría, analizaríamos, analizaríais, analizarían
+		- analice, analices, analice, analicemos, analicéis, analicen
+		- analizara, analizaras, analizara, analizáramos, analizarais, analizaran
+		- *, analiza, analice, analicemos, analizad, analicen
+		- analizando, analizado
+		- en: to analyze
+	- animar (regular)
+		- animo, animas, anima, animamos, animáis, animan
+		- animaba, animabas, animaba, animábamos, animabais, animaban
+		- animé, animaste, animó, animamos, animasteis, animaron
+		- animaré, animarás, animará, animaremos, animaréis, animarán
+		- animaría, animarías, animaría, animaríamos, animaríais, animarían
+		- anime, animes, anime, animemos, animéis, animen
+		- animara, animaras, animara, animáramos, animarais, animaran
+		- *, anima, anime, animemos, animad, animen
+		- animando, animado
+		- en: to encourage, to cheer up
+	- anunciar (regular)
+		- anuncio, anuncias, anuncia, anunciamos, anunciáis, anuncian
+		- anunciaba, anunciabas, anunciaba, anunciábamos, anunciabais, anunciaban
+		- anuncié, anunciaste, anunció, anunciamos, anunciasteis, anunciaron
+		- anunciaré, anunciarás, anunciará, anunciaremos, anunciaréis, anunciarán
+		- anunciaría, anunciarías, anunciaría, anunciaríamos, anunciaríais, anunciarían
+		- anuncie, anuncies, anuncie, anunciemos, anunciéis, anuncien
+		- anunciara, anunciaras, anunciara, anunciáramos, anunciarais, anunciaran
+		- *, anuncia, anuncie, anunciemos, anunciad, anuncien
+		- anunciando, anunciado
+		- en: to announce
+	- apagar (regular)
+		- apago, apagas, apaga, apagamos, apagáis, apagan
+		- apagaba, apagabas, apagaba, apagábamos, apagabais, apagaban
+		- apagué, apagaste, apagó, apagamos, apagasteis, apagaron
+		- apagaré, apagarás, apagará, apagaremos, apagaréis, apagarán
+		- apagaría, apagarías, apagaría, apagaríamos, apagaríais, apagarían
+		- apague, apagues, apague, apaguemos, apaguéis, apaguen
+		- apagara, apagaras, apagara, apagáramos, apagarais, apagaran
+		- *, apaga, apague, apaguemos, apagad, apaguen
+		- apagando, apagado
+		- en: to turn off, to extinguish
+	- aplaudir (regular)
+		- aplaudo, aplaudes, aplaude, aplaudimos, aplaudís, aplauden
+		- aplaudía, aplaudías, aplaudía, aplaudíamos, aplaudíais, aplaudían
+		- aplaudí, aplaudiste, aplaudió, aplaudimos, aplaudisteis, aplaudieron
+		- aplaudiré, aplaudirás, aplaudirá, aplaudiremos, aplaudiréis, aplaudirán
+		- aplaudiría, aplaudirías, aplaudiría, aplaudiríamos, aplaudiríais, aplaudirían
+		- aplauda, aplaudas, aplauda, aplaudamos, aplaudáis, aplaudan
+		- aplaudiera, aplaudieras, aplaudiera, aplaudiéramos, aplaudierais, aplaudieran
+		- *, aplaude, aplauda, aplaudamos, aplaudid, aplaudan
+		- aplaudiendo, aplaudido
+		- en: to applaud
+	- aplicar (regular)
+		- aplico, aplicas, aplica, aplicamos, aplicáis, aplican
+		- aplicaba, aplicabas, aplicaba, aplicábamos, aplicabais, aplicaban
+		- apliqué, aplicaste, aplicó, aplicamos, aplicasteis, aplicaron
+		- aplicaré, aplicarás, aplicará, aplicaremos, aplicaréis, aplicarán
+		- aplicaría, aplicarías, aplicaría, aplicaríamos, aplicaríais, aplicarían
+		- aplique, apliques, aplique, apliquemos, apliquéis, apliquen
+		- aplicara, aplicaras, aplicara, aplicáramos, aplicarais, aplicaran
+		- *, aplica, aplique, apliquemos, aplicad, apliquen
+		- aplicando, aplicado
+		- en: to apply
+	- apoyar (regular)
+		- apoyo, apoyas, apoya, apoyamos, apoyáis, apoyan
+		- apoyaba, apoyabas, apoyaba, apoyábamos, apoyabais, apoyaban
+		- apoyé, apoyaste, apoyó, apoyamos, apoyasteis, apoyaron
+		- apoyaré, apoyarás, apoyará, apoyaremos, apoyaréis, apoyarán
+		- apoyaría, apoyarías, apoyaría, apoyaríamos, apoyaríais, apoyarían
+		- apoye, apoyes, apoye, apoyemos, apoyéis, apoyen
+		- apoyara, apoyaras, apoyara, apoyáramos, apoyarais, apoyaran
+		- *, apoya, apoye, apoyemos, apoyad, apoyen
+		- apoyando, apoyado
+		- en: to support
+	- apreciar (regular)
+		- aprecio, aprecias, aprecia, apreciamos, apreciáis, aprecian
+		- apreciaba, apreciabas, apreciaba, apreciábamos, apreciabais, apreciaban
+		- aprecié, apreciaste, apreció, apreciamos, apreciasteis, apreciaron
+		- apreciaré, apreciarás, apreciará, apreciaremos, apreciaréis, apreciarán
+		- apreciaría, apreciarías, apreciaría, apreciaríamos, apreciaríais, apreciarían
+		- aprecie, aprecies, aprecie, apreciemos, apreciéis, aprecien
+		- apreciara, apreciaras, apreciara, apreciáramos, apreciarais, apreciaran
+		- *, aprecia, aprecie, apreciemos, apreciad, aprecien
+		- apreciando, apreciado
+		- en: to appreciate
+	- aprovechar (regular)
+		- aprovecho, aprovechas, aprovecha, aprovechamos, aprovecháis, aprovechan
+		- aprovechaba, aprovechabas, aprovechaba, aprovechábamos, aprovechabais, aprovechaban
+		- aproveché, aprovechaste, aprovechó, aprovechamos, aprovechasteis, aprovecharon
+		- aprovecharé, aprovecharás, aprovechará, aprovecharemos, aprovecharéis, aprovecharán
+		- aprovecharía, aprovecharías, aprovecharía, aprovecharíamos, aprovecharíais, aprovecharían
+		- aproveche, aproveches, aproveche, aprovechemos, aprovechéis, aprovechen
+		- aprovechara, aprovecharas, aprovechara, aprovecháramos, aprovecharais, aprovecharan
+		- *, aprovecha, aproveche, aprovechemos, aprovechad, aprovechen
+		- aprovechando, aprovechado
+		- en: to take advantage of
+	- apuntar (regular)
+		- apunto, apuntas, apunta, apuntamos, apuntáis, apuntan
+		- apuntaba, apuntabas, apuntaba, apuntábamos, apuntabais, apuntaban
+		- apunté, apuntaste, apuntó, apuntamos, apuntasteis, apuntaron
+		- apuntaré, apuntarás, apuntará, apuntaremos, apuntaréis, apuntarán
+		- apuntaría, apuntarías, apuntaría, apuntaríamos, apuntaríais, apuntarían
+		- apunte, apuntes, apunte, apuntemos, apuntéis, apunten
+		- apuntara, apuntaras, apuntara, apuntáramos, apuntarais, apuntaran
+		- *, apunta, apunte, apuntemos, apuntad, apunten
+		- apuntando, apuntado
+		- en: to note down, to aim
+	- arrancar (regular)
+		- arranco, arrancas, arranca, arrancamos, arrancáis, arrancan
+		- arrancaba, arrancabas, arrancaba, arrancábamos, arrancabais, arrancaban
+		- arranqué, arrancaste, arrancó, arrancamos, arrancasteis, arrancaron
+		- arrancaré, arrancarás, arrancará, arrancaremos, arrancaréis, arrancarán
+		- arrancaría, arrancarías, arrancaría, arrancaríamos, arrancaríais, arrancarían
+		- arranque, arranques, arranque, arranquemos, arranquéis, arranquen
+		- arrancara, arrancaras, arrancara, arrancáramos, arrancarais, arrancaran
+		- *, arranca, arranque, arranquemos, arrancad, arranquen
+		- arrancando, arrancado
+		- en: to start (engine), to pull out
+	- arreglar (regular)
+		- arreglo, arreglas, arregla, arreglamos, arregláis, arreglan
+		- arreglaba, arreglabas, arreglaba, arreglábamos, arreglabais, arreglaban
+		- arreglé, arreglaste, arregló, arreglamos, arreglasteis, arreglaron
+		- arreglaré, arreglarás, arreglará, arreglaremos, arreglaréis, arreglarán
+		- arreglaría, arreglarías, arreglaría, arreglaríamos, arreglaríais, arreglarían
+		- arregle, arregles, arregle, arreglemos, arregléis, arreglen
+		- arreglara, arreglaras, arreglara, arregláramos, arreglarais, arreglaran
+		- *, arregla, arregle, arreglemos, arreglad, arreglen
+		- arreglando, arreglado
+		- en: to fix, to arrange
+	- arriesgar (regular)
+		- arriesgo, arriesgas, arriesga, arriesgamos, arriesgáis, arriesgan
+		- arriesgaba, arriesgabas, arriesgaba, arriesgábamos, arriesgabais, arriesgaban
+		- arriesgué, arriesgaste, arriesgó, arriesgamos, arriesgasteis, arriesgaron
+		- arriesgaré, arriesgarás, arriesgará, arriesgaremos, arriesgaréis, arriesgarán
+		- arriesgaría, arriesgarías, arriesgaría, arriesgaríamos, arriesgaríais, arriesgarían
+		- arriesgue, arriesgues, arriesgue, arriesguemos, arriesguéis, arriesguen
+		- arriesgara, arriesgaras, arriesgara, arriesgáramos, arriesgarais, arriesgaran
+		- *, arriesga, arriesgue, arriesguemos, arriesgad, arriesguen
+		- arriesgando, arriesgado
+		- en: to risk
+	- asegurar (regular)
+		- aseguro, aseguras, asegura, aseguramos, aseguráis, aseguran
+		- aseguraba, asegurabas, aseguraba, asegurábamos, asegurabais, aseguraban
+		- aseguré, aseguraste, aseguró, aseguramos, asegurasteis, aseguraron
+		- aseguraré, asegurarás, asegurará, aseguraremos, aseguraréis, asegurarán
+		- aseguraría, asegurarías, aseguraría, aseguraríamos, aseguraríais, asegurarían
+		- asegure, asegures, asegure, aseguremos, aseguréis, aseguren
+		- asegurara, aseguraras, asegurara, aseguráramos, asegurarais, aseguraran
+		- *, asegura, asegure, aseguremos, asegurad, aseguren
+		- asegurando, asegurado
+		- en: to assure, to ensure
+	- asistir (regular)
+		- asisto, asistes, asiste, asistimos, asistís, asisten
+		- asistía, asistías, asistía, asistíamos, asistíais, asistían
+		- asistí, asististe, asistió, asistimos, asististeis, asistieron
+		- asistiré, asistirás, asistirá, asistiremos, asistiréis, asistirán
+		- asistiría, asistirías, asistiría, asistiríamos, asistiríais, asistirían
+		- asista, asistas, asista, asistamos, asistáis, asistan
+		- asistiera, asistieras, asistiera, asistiéramos, asistierais, asistieran
+		- *, asiste, asista, asistamos, asistid, asistan
+		- asistiendo, asistido
+		- en: to attend, to assist
+	- asustar (regular)
+		- asusto, asustas, asusta, asustamos, asustáis, asustan
+		- asustaba, asustabas, asustaba, asustábamos, asustabais, asustaban
+		- asusté, asustaste, asustó, asustamos, asustasteis, asustaron
+		- asustaré, asustarás, asustará, asustaremos, asustaréis, asustarán
+		- asustaría, asustarías, asustaría, asustaríamos, asustaríais, asustarían
+		- asuste, asustes, asuste, asustemos, asustéis, asusten
+		- asustara, asustaras, asustara, asustáramos, asustarais, asustaran
+		- *, asusta, asuste, asustemos, asustad, asusten
+		- asustando, asustado
+		- en: to scare
+	- atacar (regular)
+		- ataco, atacas, ataca, atacamos, atacáis, atacan
+		- atacaba, atacabas, atacaba, atacábamos, atacabais, atacaban
+		- ataqué, atacaste, atacó, atacamos, atacasteis, atacaron
+		- atacaré, atacarás, atacará, atacaremos, atacaréis, atacarán
+		- atacaría, atacarías, atacaría, atacaríamos, atacaríais, atacarían
+		- ataque, ataques, ataque, ataquemos, ataquéis, ataquen
+		- atacara, atacaras, atacara, atacáramos, atacarais, atacaran
+		- *, ataca, ataque, ataquemos, atacad, ataquen
+		- atacando, atacado
+		- en: to attack
+	- atender (irregular)
+		- atiendo, atiendes, atiende, atendemos, atendéis, atienden
+		- atendía, atendías, atendía, atendíamos, atendíais, atendían
+		- atendí, atendiste, atendió, atendimos, atendisteis, atendieron
+		- atenderé, atenderás, atenderá, atenderemos, atenderéis, atenderán
+		- atendería, atenderías, atendería, atenderíamos, atenderíais, atenderían
+		- atienda, atiendas, atienda, atendamos, atendáis, atiendan
+		- atendiera, atendieras, atendiera, atendiéramos, atendierais, atendieran
+		- *, atiende, atienda, atendamos, atended, atiendan
+		- atendiendo, atendido
+		- en: to attend to, to serve
+	- atrapar (regular)
+		- atrapo, atrapas, atrapa, atrapamos, atrapáis, atrapan
+		- atrapaba, atrapabas, atrapaba, atrapábamos, atrapabais, atrapaban
+		- atrapé, atrapaste, atrapó, atrapamos, atrapasteis, atraparon
+		- atraparé, atraparás, atrapará, atraparemos, atraparéis, atraparán
+		- atraparía, atraparías, atraparía, atraparíamos, atraparíais, atraparían
+		- atrape, atrapes, atrape, atrapemos, atrapéis, atrapen
+		- atrapara, atraparas, atrapara, atrapáramos, atraparais, atraparan
+		- *, atrapa, atrape, atrapemos, atrapad, atrapen
+		- atrapando, atrapado
+		- en: to catch, to trap
+	- atravesar (irregular)
+		- atravieso, atraviesas, atraviesa, atravesamos, atravesáis, atraviesan
+		- atravesaba, atravesabas, atravesaba, atravesábamos, atravesabais, atravesaban
+		- atravesé, atravesaste, atravesó, atravesamos, atravesasteis, atravesaron
+		- atravesaré, atravesarás, atravesará, atravesaremos, atravesaréis, atravesarán
+		- atravesaría, atravesarías, atravesaría, atravesaríamos, atravesaríais, atravesarían
+		- atraviese, atravieses, atraviese, atravesemos, atraveséis, atraviesen
+		- atravesara, atravesaras, atravesara, atravesáramos, atravesarais, atravesaran
+		- *, atraviesa, atraviese, atravesemos, atravesad, atraviesen
+		- atravesando, atravesado
+		- en: to cross
+	- aumentar (regular)
+		- aumento, aumentas, aumenta, aumentamos, aumentáis, aumentan
+		- aumentaba, aumentabas, aumentaba, aumentábamos, aumentabais, aumentaban
+		- aumenté, aumentaste, aumentó, aumentamos, aumentasteis, aumentaron
+		- aumentaré, aumentarás, aumentará, aumentaremos, aumentaréis, aumentarán
+		- aumentaría, aumentarías, aumentaría, aumentaríamos, aumentaríais, aumentarían
+		- aumente, aumentes, aumente, aumentemos, aumentéis, aumenten
+		- aumentara, aumentaras, aumentara, aumentáramos, aumentarais, aumentaran
+		- *, aumenta, aumente, aumentemos, aumentad, aumenten
+		- aumentando, aumentado
+		- en: to increase
+	- avanzar (regular)
+		- avanzo, avanzas, avanza, avanzamos, avanzáis, avanzan
+		- avanzaba, avanzabas, avanzaba, avanzábamos, avanzabais, avanzaban
+		- avancé, avanzaste, avanzó, avanzamos, avanzasteis, avanzaron
+		- avanzaré, avanzarás, avanzará, avanzaremos, avanzaréis, avanzarán
+		- avanzaría, avanzarías, avanzaría, avanzaríamos, avanzaríais, avanzarían
+		- avance, avances, avance, avancemos, avancéis, avancen
+		- avanzara, avanzaras, avanzara, avanzáramos, avanzarais, avanzaran
+		- *, avanza, avance, avancemos, avanzad, avancen
+		- avanzando, avanzado
+		- en: to advance
+	- averiguar (regular)
+		- averiguo, averiguas, averigua, averiguamos, averiguáis, averiguan
+		- averiguaba, averiguabas, averiguaba, averiguábamos, averiguabais, averiguaban
+		- averigué, averiguaste, averiguó, averiguamos, averiguasteis, averiguaron
+		- averiguaré, averiguarás, averiguará, averiguaremos, averiguaréis, averiguarán
+		- averiguaría, averiguarías, averiguaría, averiguaríamos, averiguaríais, averiguarían
+		- averigue, averigues, averigue, averiguemos, averiguéis, averiguen
+		- averiguara, averiguaras, averiguara, averiguáramos, averiguarais, averiguaran
+		- *, averigua, averigue, averiguemos, averiguad, averiguen
+		- averiguando, averiguado
+		- en: to find out
+	- avisar (regular)
+		- aviso, avisas, avisa, avisamos, avisáis, avisan
+		- avisaba, avisabas, avisaba, avisábamos, avisabais, avisaban
+		- avisé, avisaste, avisó, avisamos, avisasteis, avisaron
+		- avisaré, avisarás, avisará, avisaremos, avisaréis, avisarán
+		- avisaría, avisarías, avisaría, avisaríamos, avisaríais, avisarían
+		- avise, avises, avise, avisemos, aviséis, avisen
+		- avisara, avisaras, avisara, avisáramos, avisarais, avisaran
+		- *, avisa, avise, avisemos, avisad, avisen
+		- avisando, avisado
+		- en: to warn, to let know
+	- bajar (regular)
+		- bajo, bajas, baja, bajamos, bajáis, bajan
+		- bajaba, bajabas, bajaba, bajábamos, bajabais, bajaban
+		- bajé, bajaste, bajó, bajamos, bajasteis, bajaron
+		- bajaré, bajarás, bajará, bajaremos, bajaréis, bajarán
+		- bajaría, bajarías, bajaría, bajaríamos, bajaríais, bajarían
+		- baje, bajes, baje, bajemos, bajéis, bajen
+		- bajara, bajaras, bajara, bajáramos, bajarais, bajaran
+		- *, baja, baje, bajemos, bajad, bajen
+		- bajando, bajado
+		- en: to go down, to lower
+	- bastar (regular)
+		- basto, bastas, basta, bastamos, bastáis, bastan
+		- bastaba, bastabas, bastaba, bastábamos, bastabais, bastaban
+		- basté, bastaste, bastó, bastamos, bastasteis, bastaron
+		- bastaré, bastarás, bastará, bastaremos, bastaréis, bastarán
+		- bastaría, bastarías, bastaría, bastaríamos, bastaríais, bastarían
+		- baste, bastes, baste, bastemos, bastéis, basten
+		- bastara, bastaras, bastara, bastáramos, bastarais, bastaran
+		- *, basta, baste, bastemos, bastad, basten
+		- bastando, bastado
+		- en: to be enough
+	- besar (regular)
+		- beso, besas, besa, besamos, besáis, besan
+		- besaba, besabas, besaba, besábamos, besabais, besaban
+		- besé, besaste, besó, besamos, besasteis, besaron
+		- besaré, besarás, besará, besaremos, besaréis, besarán
+		- besaría, besarías, besaría, besaríamos, besaríais, besarían
+		- bese, beses, bese, besemos, beséis, besen
+		- besara, besaras, besara, besáramos, besarais, besaran
+		- *, besa, bese, besemos, besad, besen
+		- besando, besado
+		- en: to kiss
+	- bloquear (regular)
+		- bloqueo, bloqueas, bloquea, bloqueamos, bloqueáis, bloquean
+		- bloqueaba, bloqueabas, bloqueaba, bloqueábamos, bloqueabais, bloqueaban
+		- bloqueé, bloqueaste, bloqueó, bloqueamos, bloqueasteis, bloquearon
+		- bloquearé, bloquearás, bloqueará, bloquearemos, bloquearéis, bloquearán
+		- bloquearía, bloquearías, bloquearía, bloquearíamos, bloquearíais, bloquearían
+		- bloquee, bloquees, bloquee, bloqueemos, bloqueéis, bloqueen
+		- bloqueara, bloquearas, bloqueara, bloqueáramos, bloquearais, bloquearan
+		- *, bloquea, bloquee, bloqueemos, bloquead, bloqueen
+		- bloqueando, bloqueado
+		- en: to block
+	- borrar (regular)
+		- borro, borras, borra, borramos, borráis, borran
+		- borraba, borrabas, borraba, borrábamos, borrabais, borraban
+		- borré, borraste, borró, borramos, borrasteis, borraron
+		- borraré, borrarás, borrará, borraremos, borraréis, borrarán
+		- borraría, borrarías, borraría, borraríamos, borraríais, borrarían
+		- borre, borres, borre, borremos, borréis, borren
+		- borrara, borraras, borrara, borráramos, borrarais, borraran
+		- *, borra, borre, borremos, borrad, borren
+		- borrando, borrado
+		- en: to erase, to delete
+	- brillar (regular)
+		- brillo, brillas, brilla, brillamos, brilláis, brillan
+		- brillaba, brillabas, brillaba, brillábamos, brillabais, brillaban
+		- brillé, brillaste, brilló, brillamos, brillasteis, brillaron
+		- brillaré, brillarás, brillará, brillaremos, brillaréis, brillarán
+		- brillaría, brillarías, brillaría, brillaríamos, brillaríais, brillarían
+		- brille, brilles, brille, brillemos, brilléis, brillen
+		- brillara, brillaras, brillara, brilláramos, brillarais, brillaran
+		- *, brilla, brille, brillemos, brillad, brillen
+		- brillando, brillado
+		- en: to shine
+	- bromear (regular)
+		- bromeo, bromeas, bromea, bromeamos, bromeáis, bromean
+		- bromeaba, bromeabas, bromeaba, bromeábamos, bromeabais, bromeaban
+		- bromeé, bromeaste, bromeó, bromeamos, bromeasteis, bromearon
+		- bromearé, bromearás, bromeará, bromearemos, bromearéis, bromearán
+		- bromearía, bromearías, bromearía, bromearíamos, bromearíais, bromearían
+		- bromee, bromees, bromee, bromeemos, bromeéis, bromeen
+		- bromeara, bromearas, bromeara, bromeáramos, bromearais, bromearan
+		- *, bromea, bromee, bromeemos, bromead, bromeen
+		- bromeando, bromeado
+		- en: to joke
+	- caminar (regular)
+		- camino, caminas, camina, caminamos, camináis, caminan
+		- caminaba, caminabas, caminaba, caminábamos, caminabais, caminaban
+		- caminé, caminaste, caminó, caminamos, caminasteis, caminaron
+		- caminaré, caminarás, caminará, caminaremos, caminaréis, caminarán
+		- caminaría, caminarías, caminaría, caminaríamos, caminaríais, caminarían
+		- camine, camines, camine, caminemos, caminéis, caminen
+		- caminara, caminaras, caminara, camináramos, caminarais, caminaran
+		- *, camina, camine, caminemos, caminad, caminen
+		- caminando, caminado
+		- en: to walk
+	- cantar (regular)
+		- canto, cantas, canta, cantamos, cantáis, cantan
+		- cantaba, cantabas, cantaba, cantábamos, cantabais, cantaban
+		- canté, cantaste, cantó, cantamos, cantasteis, cantaron
+		- cantaré, cantarás, cantará, cantaremos, cantaréis, cantarán
+		- cantaría, cantarías, cantaría, cantaríamos, cantaríais, cantarían
+		- cante, cantes, cante, cantemos, cantéis, canten
+		- cantara, cantaras, cantara, cantáramos, cantarais, cantaran
+		- *, canta, cante, cantemos, cantad, canten
+		- cantando, cantado
+		- en: to sing
+	- cargar (regular)
+		- cargo, cargas, carga, cargamos, cargáis, cargan
+		- cargaba, cargabas, cargaba, cargábamos, cargabais, cargaban
+		- cargué, cargaste, cargó, cargamos, cargasteis, cargaron
+		- cargaré, cargarás, cargará, cargaremos, cargaréis, cargarán
+		- cargaría, cargarías, cargaría, cargaríamos, cargaríais, cargarían
+		- cargue, cargues, cargue, carguemos, carguéis, carguen
+		- cargara, cargaras, cargara, cargáramos, cargarais, cargaran
+		- *, carga, cargue, carguemos, cargad, carguen
+		- cargando, cargado
+		- en: to load, to charge
+	- casar (regular)
+		- caso, casas, casa, casamos, casáis, casan
+		- casaba, casabas, casaba, casábamos, casabais, casaban
+		- casé, casaste, casó, casamos, casasteis, casaron
+		- casaré, casarás, casará, casaremos, casaréis, casarán
+		- casaría, casarías, casaría, casaríamos, casaríais, casarían
+		- case, cases, case, casemos, caséis, casen
+		- casara, casaras, casara, casáramos, casarais, casaran
+		- *, casa, case, casemos, casad, casen
+		- casando, casado
+		- en: to marry
+	- castigar (regular)
+		- castigo, castigas, castiga, castigamos, castigáis, castigan
+		- castigaba, castigabas, castigaba, castigábamos, castigabais, castigaban
+		- castigué, castigaste, castigó, castigamos, castigasteis, castigaron
+		- castigaré, castigarás, castigará, castigaremos, castigaréis, castigarán
+		- castigaría, castigarías, castigaría, castigaríamos, castigaríais, castigarían
+		- castigue, castigues, castigue, castiguemos, castiguéis, castiguen
+		- castigara, castigaras, castigara, castigáramos, castigarais, castigaran
+		- *, castiga, castigue, castiguemos, castigad, castiguen
+		- castigando, castigado
+		- en: to punish
+	- causar (regular)
+		- causo, causas, causa, causamos, causáis, causan
+		- causaba, causabas, causaba, causábamos, causabais, causaban
+		- causé, causaste, causó, causamos, causasteis, causaron
+		- causaré, causarás, causará, causaremos, causaréis, causarán
+		- causaría, causarías, causaría, causaríamos, causaríais, causarían
+		- cause, causes, cause, causemos, causéis, causen
+		- causara, causaras, causara, causáramos, causarais, causaran
+		- *, causa, cause, causemos, causad, causen
+		- causando, causado
+		- en: to cause
+	- celebrar (regular)
+		- celebro, celebras, celebra, celebramos, celebráis, celebran
+		- celebraba, celebrabas, celebraba, celebrábamos, celebrabais, celebraban
+		- celebré, celebraste, celebró, celebramos, celebrasteis, celebraron
+		- celebraré, celebrarás, celebrará, celebraremos, celebraréis, celebrarán
+		- celebraría, celebrarías, celebraría, celebraríamos, celebraríais, celebrarían
+		- celebre, celebres, celebre, celebremos, celebréis, celebren
+		- celebrara, celebraras, celebrara, celebráramos, celebrarais, celebraran
+		- *, celebra, celebre, celebremos, celebrad, celebren
+		- celebrando, celebrado
+		- en: to celebrate
+	- cerrar (irregular)
+		- cierro, cierras, cierra, cerramos, cerráis, cierran
+		- cerraba, cerrabas, cerraba, cerrábamos, cerrabais, cerraban
+		- cerré, cerraste, cerró, cerramos, cerrasteis, cerraron
+		- cerraré, cerrarás, cerrará, cerraremos, cerraréis, cerrarán
+		- cerraría, cerrarías, cerraría, cerraríamos, cerraríais, cerrarían
+		- cierre, cierres, cierre, cerremos, cerréis, cierren
+		- cerrara, cerraras, cerrara, cerráramos, cerrarais, cerraran
+		- *, cierra, cierre, cerremos, cerrad, cierren
+		- cerrando, cerrado
+		- en: to close
+	- charlar (regular)
+		- charlo, charlas, charla, charlamos, charláis, charlan
+		- charlaba, charlabas, charlaba, charlábamos, charlabais, charlaban
+		- charlé, charlaste, charló, charlamos, charlasteis, charlaron
+		- charlaré, charlarás, charlará, charlaremos, charlaréis, charlarán
+		- charlaría, charlarías, charlaría, charlaríamos, charlaríais, charlarían
+		- charle, charles, charle, charlemos, charléis, charlen
+		- charlara, charlaras, charlara, charláramos, charlarais, charlaran
+		- *, charla, charle, charlemos, charlad, charlen
+		- charlando, charlado
+		- en: to chat
+	- chocar (regular)
+		- choco, chocas, choca, chocamos, chocáis, chocan
+		- chocaba, chocabas, chocaba, chocábamos, chocabais, chocaban
+		- choqué, chocaste, chocó, chocamos, chocasteis, chocaron
+		- chocaré, chocarás, chocará, chocaremos, chocaréis, chocarán
+		- chocaría, chocarías, chocaría, chocaríamos, chocaríais, chocarían
+		- choque, choques, choque, choquemos, choquéis, choquen
+		- chocara, chocaras, chocara, chocáramos, chocarais, chocaran
+		- *, choca, choque, choquemos, chocad, choquen
+		- chocando, chocado
+		- en: to crash, to bump
+	- cocinar (regular)
+		- cocino, cocinas, cocina, cocinamos, cocináis, cocinan
+		- cocinaba, cocinabas, cocinaba, cocinábamos, cocinabais, cocinaban
+		- cociné, cocinaste, cocinó, cocinamos, cocinasteis, cocinaron
+		- cocinaré, cocinarás, cocinará, cocinaremos, cocinaréis, cocinarán
+		- cocinaría, cocinarías, cocinaría, cocinaríamos, cocinaríais, cocinarían
+		- cocine, cocines, cocine, cocinemos, cocinéis, cocinen
+		- cocinara, cocinaras, cocinara, cocináramos, cocinarais, cocinaran
+		- *, cocina, cocine, cocinemos, cocinad, cocinen
+		- cocinando, cocinado
+		- en: to cook
+	- colaborar (regular)
+		- colaboro, colaboras, colabora, colaboramos, colaboráis, colaboran
+		- colaboraba, colaborabas, colaboraba, colaborábamos, colaborabais, colaboraban
+		- colaboré, colaboraste, colaboró, colaboramos, colaborasteis, colaboraron
+		- colaboraré, colaborarás, colaborará, colaboraremos, colaboraréis, colaborarán
+		- colaboraría, colaborarías, colaboraría, colaboraríamos, colaboraríais, colaborarían
+		- colabore, colabores, colabore, colaboremos, colaboréis, colaboren
+		- colaborara, colaboraras, colaborara, colaboráramos, colaborarais, colaboraran
+		- *, colabora, colabore, colaboremos, colaborad, colaboren
+		- colaborando, colaborado
+		- en: to collaborate
+	- colgar (irregular)
+		- cuelgo, cuelgas, cuelga, colgamos, colgáis, cuelgan
+		- colgaba, colgabas, colgaba, colgábamos, colgabais, colgaban
+		- colgué, colgaste, colgó, colgamos, colgasteis, colgaron
+		- colgaré, colgarás, colgará, colgaremos, colgaréis, colgarán
+		- colgaría, colgarías, colgaría, colgaríamos, colgaríais, colgarían
+		- cuelgue, cuelgues, cuelgue, colguemos, colguéis, cuelguen
+		- colgara, colgaras, colgara, colgáramos, colgarais, colgaran
+		- *, cuelga, cuelgue, colguemos, colgad, cuelguen
+		- colgando, colgado
+		- en: to hang
+	- colocar (regular)
+		- coloco, colocas, coloca, colocamos, colocáis, colocan
+		- colocaba, colocabas, colocaba, colocábamos, colocabais, colocaban
+		- coloqué, colocaste, colocó, colocamos, colocasteis, colocaron
+		- colocaré, colocarás, colocará, colocaremos, colocaréis, colocarán
+		- colocaría, colocarías, colocaría, colocaríamos, colocaríais, colocarían
+		- coloque, coloques, coloque, coloquemos, coloquéis, coloquen
+		- colocara, colocaras, colocara, colocáramos, colocarais, colocaran
+		- *, coloca, coloque, coloquemos, colocad, coloquen
+		- colocando, colocado
+		- en: to place, to put
+	- combinar (regular)
+		- combino, combinas, combina, combinamos, combináis, combinan
+		- combinaba, combinabas, combinaba, combinábamos, combinabais, combinaban
+		- combiné, combinaste, combinó, combinamos, combinasteis, combinaron
+		- combinaré, combinarás, combinará, combinaremos, combinaréis, combinarán
+		- combinaría, combinarías, combinaría, combinaríamos, combinaríais, combinarían
+		- combine, combines, combine, combinemos, combinéis, combinen
+		- combinara, combinaras, combinara, combináramos, combinarais, combinaran
+		- *, combina, combine, combinemos, combinad, combinen
+		- combinando, combinado
+		- en: to combine
+	- comentar (regular)
+		- comento, comentas, comenta, comentamos, comentáis, comentan
+		- comentaba, comentabas, comentaba, comentábamos, comentabais, comentaban
+		- comenté, comentaste, comentó, comentamos, comentasteis, comentaron
+		- comentaré, comentarás, comentará, comentaremos, comentaréis, comentarán
+		- comentaría, comentarías, comentaría, comentaríamos, comentaríais, comentarían
+		- comente, comentes, comente, comentemos, comentéis, comenten
+		- comentara, comentaras, comentara, comentáramos, comentarais, comentaran
+		- *, comenta, comente, comentemos, comentad, comenten
+		- comentando, comentado
+		- en: to comment
+	- comparar (regular)
+		- comparo, comparas, compara, comparamos, comparáis, comparan
+		- comparaba, comparabas, comparaba, comparábamos, comparabais, comparaban
+		- comparé, comparaste, comparó, comparamos, comparasteis, compararon
+		- compararé, compararás, comparará, compararemos, compararéis, compararán
+		- compararía, compararías, compararía, compararíamos, compararíais, compararían
+		- compare, compares, compare, comparemos, comparéis, comparen
+		- comparara, compararas, comparara, comparáramos, compararais, compararan
+		- *, compara, compare, comparemos, comparad, comparen
+		- comparando, comparado
+		- en: to compare
+	- compartir (regular)
+		- comparto, compartes, comparte, compartimos, compartís, comparten
+		- compartía, compartías, compartía, compartíamos, compartíais, compartían
+		- compartí, compartiste, compartió, compartimos, compartisteis, compartieron
+		- compartiré, compartirás, compartirá, compartiremos, compartiréis, compartirán
+		- compartiría, compartirías, compartiría, compartiríamos, compartiríais, compartirían
+		- comparta, compartas, comparta, compartamos, compartáis, compartan
+		- compartiera, compartieras, compartiera, compartiéramos, compartierais, compartieran
+		- *, comparte, comparta, compartamos, compartid, compartan
+		- compartiendo, compartido
+		- en: to share
+	- competir (irregular)
+		- compito, compites, compite, competimos, competís, compiten
+		- competía, competías, competía, competíamos, competíais, competían
+		- competí, competiste, compitió, competimos, competisteis, compitieron
+		- competiré, competirás, competirá, competiremos, competiréis, competirán
+		- competiría, competirías, competiría, competiríamos, competiríais, competirían
+		- compita, compitas, compita, compitamos, compitáis, compitan
+		- compitiera, compitieras, compitiera, compitiéramos, compitierais, compitieran
+		- *, compite, compita, compitamos, competid, compitan
+		- compitiendo, competido
+		- en: to compete
+	- completar (regular)
+		- completo, completas, completa, completamos, completáis, completan
+		- completaba, completabas, completaba, completábamos, completabais, completaban
+		- completé, completaste, completó, completamos, completasteis, completaron
+		- completaré, completarás, completará, completaremos, completaréis, completarán
+		- completaría, completarías, completaría, completaríamos, completaríais, completarían
+		- complete, completes, complete, completemos, completéis, completen
+		- completara, completaras, completara, completáramos, completarais, completaran
+		- *, completa, complete, completemos, completad, completen
+		- completando, completado
+		- en: to complete
+	- complicar (regular)
+		- complico, complicas, complica, complicamos, complicáis, complican
+		- complicaba, complicabas, complicaba, complicábamos, complicabais, complicaban
+		- compliqué, complicaste, complicó, complicamos, complicasteis, complicaron
+		- complicaré, complicarás, complicará, complicaremos, complicaréis, complicarán
+		- complicaría, complicarías, complicaría, complicaríamos, complicaríais, complicarían
+		- complique, compliques, complique, compliquemos, compliquéis, compliquen
+		- complicara, complicaras, complicara, complicáramos, complicarais, complicaran
+		- *, complica, complique, compliquemos, complicad, compliquen
+		- complicando, complicado
+		- en: to complicate
+	- comportar (regular)
+		- comporto, comportas, comporta, comportamos, comportáis, comportan
+		- comportaba, comportabas, comportaba, comportábamos, comportabais, comportaban
+		- comporté, comportaste, comportó, comportamos, comportasteis, comportaron
+		- comportaré, comportarás, comportará, comportaremos, comportaréis, comportarán
+		- comportaría, comportarías, comportaría, comportaríamos, comportaríais, comportarían
+		- comporte, comportes, comporte, comportemos, comportéis, comporten
+		- comportara, comportaras, comportara, comportáramos, comportarais, comportaran
+		- *, comporta, comporte, comportemos, comportad, comporten
+		- comportando, comportado
+		- en: to behave, to entail
+	- comprobar (irregular)
+		- compruebo, compruebas, comprueba, comprobamos, comprobáis, comprueban
+		- comprobaba, comprobabas, comprobaba, comprobábamos, comprobabais, comprobaban
+		- comprobé, comprobaste, comprobó, comprobamos, comprobasteis, comprobaron
+		- comprobaré, comprobarás, comprobará, comprobaremos, comprobaréis, comprobarán
+		- comprobaría, comprobarías, comprobaría, comprobaríamos, comprobaríais, comprobarían
+		- compruebe, compruebes, compruebe, comprobemos, comprobéis, comprueben
+		- comprobara, comprobaras, comprobara, comprobáramos, comprobarais, comprobaran
+		- *, comprueba, compruebe, comprobemos, comprobad, comprueben
+		- comprobando, comprobado
+		- en: to check, to verify
+	- comunicar (regular)
+		- comunico, comunicas, comunica, comunicamos, comunicáis, comunican
+		- comunicaba, comunicabas, comunicaba, comunicábamos, comunicabais, comunicaban
+		- comuniqué, comunicaste, comunicó, comunicamos, comunicasteis, comunicaron
+		- comunicaré, comunicarás, comunicará, comunicaremos, comunicaréis, comunicarán
+		- comunicaría, comunicarías, comunicaría, comunicaríamos, comunicaríais, comunicarían
+		- comunique, comuniques, comunique, comuniquemos, comuniquéis, comuniquen
+		- comunicara, comunicaras, comunicara, comunicáramos, comunicarais, comunicaran
+		- *, comunica, comunique, comuniquemos, comunicad, comuniquen
+		- comunicando, comunicado
+		- en: to communicate
+	- concentrar (regular)
+		- concentro, concentras, concentra, concentramos, concentráis, concentran
+		- concentraba, concentrabas, concentraba, concentrábamos, concentrabais, concentraban
+		- concentré, concentraste, concentró, concentramos, concentrasteis, concentraron
+		- concentraré, concentrarás, concentrará, concentraremos, concentraréis, concentrarán
+		- concentraría, concentrarías, concentraría, concentraríamos, concentraríais, concentrarían
+		- concentre, concentres, concentre, concentremos, concentréis, concentren
+		- concentrara, concentraras, concentrara, concentráramos, concentrarais, concentraran
+		- *, concentra, concentre, concentremos, concentrad, concentren
+		- concentrando, concentrado
+		- en: to concentrate
+	- conectar (regular)
+		- conecto, conectas, conecta, conectamos, conectáis, conectan
+		- conectaba, conectabas, conectaba, conectábamos, conectabais, conectaban
+		- conecté, conectaste, conectó, conectamos, conectasteis, conectaron
+		- conectaré, conectarás, conectará, conectaremos, conectaréis, conectarán
+		- conectaría, conectarías, conectaría, conectaríamos, conectaríais, conectarían
+		- conecte, conectes, conecte, conectemos, conectéis, conecten
+		- conectara, conectaras, conectara, conectáramos, conectarais, conectaran
+		- *, conecta, conecte, conectemos, conectad, conecten
+		- conectando, conectado
+		- en: to connect
+	- confesar (irregular)
+		- confieso, confiesas, confiesa, confesamos, confesáis, confiesan
+		- confesaba, confesabas, confesaba, confesábamos, confesabais, confesaban
+		- confesé, confesaste, confesó, confesamos, confesasteis, confesaron
+		- confesaré, confesarás, confesará, confesaremos, confesaréis, confesarán
+		- confesaría, confesarías, confesaría, confesaríamos, confesaríais, confesarían
+		- confiese, confieses, confiese, confesemos, confeséis, confiesen
+		- confesara, confesaras, confesara, confesáramos, confesarais, confesaran
+		- *, confiesa, confiese, confesemos, confesad, confiesen
+		- confesando, confesado
+		- en: to confess
+	- confirmar (regular)
+		- confirmo, confirmas, confirma, confirmamos, confirmáis, confirman
+		- confirmaba, confirmabas, confirmaba, confirmábamos, confirmabais, confirmaban
+		- confirmé, confirmaste, confirmó, confirmamos, confirmasteis, confirmaron
+		- confirmaré, confirmarás, confirmará, confirmaremos, confirmaréis, confirmarán
+		- confirmaría, confirmarías, confirmaría, confirmaríamos, confirmaríais, confirmarían
+		- confirme, confirmes, confirme, confirmemos, confirméis, confirmen
+		- confirmara, confirmaras, confirmara, confirmáramos, confirmarais, confirmaran
+		- *, confirma, confirme, confirmemos, confirmad, confirmen
+		- confirmando, confirmado
+		- en: to confirm
+	- confundir (regular)
+		- confundo, confundes, confunde, confundimos, confundís, confunden
+		- confundía, confundías, confundía, confundíamos, confundíais, confundían
+		- confundí, confundiste, confundió, confundimos, confundisteis, confundieron
+		- confundiré, confundirás, confundirá, confundiremos, confundiréis, confundirán
+		- confundiría, confundirías, confundiría, confundiríamos, confundiríais, confundirían
+		- confunda, confundas, confunda, confundamos, confundáis, confundan
+		- confundiera, confundieras, confundiera, confundiéramos, confundierais, confundieran
+		- *, confunde, confunda, confundamos, confundid, confundan
+		- confundiendo, confundido
+		- en: to confuse
+	- conquistar (regular)
+		- conquisto, conquistas, conquista, conquistamos, conquistáis, conquistan
+		- conquistaba, conquistabas, conquistaba, conquistábamos, conquistabais, conquistaban
+		- conquisté, conquistaste, conquistó, conquistamos, conquistasteis, conquistaron
+		- conquistaré, conquistarás, conquistará, conquistaremos, conquistaréis, conquistarán
+		- conquistaría, conquistarías, conquistaría, conquistaríamos, conquistaríais, conquistarían
+		- conquiste, conquistes, conquiste, conquistemos, conquistéis, conquisten
+		- conquistara, conquistaras, conquistara, conquistáramos, conquistarais, conquistaran
+		- *, conquista, conquiste, conquistemos, conquistad, conquisten
+		- conquistando, conquistado
+		- en: to conquer
+	- conservar (regular)
+		- conservo, conservas, conserva, conservamos, conserváis, conservan
+		- conservaba, conservabas, conservaba, conservábamos, conservabais, conservaban
+		- conservé, conservaste, conservó, conservamos, conservasteis, conservaron
+		- conservaré, conservarás, conservará, conservaremos, conservaréis, conservarán
+		- conservaría, conservarías, conservaría, conservaríamos, conservaríais, conservarían
+		- conserve, conserves, conserve, conservemos, conservéis, conserven
+		- conservara, conservaras, conservara, conserváramos, conservarais, conservaran
+		- *, conserva, conserve, conservemos, conservad, conserven
+		- conservando, conservado
+		- en: to keep, to preserve
+	- consistir (regular)
+		- consisto, consistes, consiste, consistimos, consistís, consisten
+		- consistía, consistías, consistía, consistíamos, consistíais, consistían
+		- consistí, consististe, consistió, consistimos, consististeis, consistieron
+		- consistiré, consistirás, consistirá, consistiremos, consistiréis, consistirán
+		- consistiría, consistirías, consistiría, consistiríamos, consistiríais, consistirían
+		- consista, consistas, consista, consistamos, consistáis, consistan
+		- consistiera, consistieras, consistiera, consistiéramos, consistierais, consistieran
+		- *, consiste, consista, consistamos, consistid, consistan
+		- consistiendo, consistido
+		- en: to consist
+	- consultar (regular)
+		- consulto, consultas, consulta, consultamos, consultáis, consultan
+		- consultaba, consultabas, consultaba, consultábamos, consultabais, consultaban
+		- consulté, consultaste, consultó, consultamos, consultasteis, consultaron
+		- consultaré, consultarás, consultará, consultaremos, consultaréis, consultarán
+		- consultaría, consultarías, consultaría, consultaríamos, consultaríais, consultarían
+		- consulte, consultes, consulte, consultemos, consultéis, consulten
+		- consultara, consultaras, consultara, consultáramos, consultarais, consultaran
+		- *, consulta, consulte, consultemos, consultad, consulten
+		- consultando, consultado
+		- en: to consult
+	- consumir (regular)
+		- consumo, consumes, consume, consumimos, consumís, consumen
+		- consumía, consumías, consumía, consumíamos, consumíais, consumían
+		- consumí, consumiste, consumió, consumimos, consumisteis, consumieron
+		- consumiré, consumirás, consumirá, consumiremos, consumiréis, consumirán
+		- consumiría, consumirías, consumiría, consumiríamos, consumiríais, consumirían
+		- consuma, consumas, consuma, consumamos, consumáis, consuman
+		- consumiera, consumieras, consumiera, consumiéramos, consumierais, consumieran
+		- *, consume, consuma, consumamos, consumid, consuman
+		- consumiendo, consumido
+		- en: to consume
+	- controlar (regular)
+		- controlo, controlas, controla, controlamos, controláis, controlan
+		- controlaba, controlabas, controlaba, controlábamos, controlabais, controlaban
+		- controlé, controlaste, controló, controlamos, controlasteis, controlaron
+		- controlaré, controlarás, controlará, controlaremos, controlaréis, controlarán
+		- controlaría, controlarías, controlaría, controlaríamos, controlaríais, controlarían
+		- controle, controles, controle, controlemos, controléis, controlen
+		- controlara, controlaras, controlara, controláramos, controlarais, controlaran
+		- *, controla, controle, controlemos, controlad, controlen
+		- controlando, controlado
+		- en: to control
+	- convencer (regular)
+		- convenco, convences, convence, convencemos, convencéis, convencen
+		- convencía, convencías, convencía, convencíamos, convencíais, convencían
+		- convencí, convenciste, convenció, convencimos, convencisteis, convencieron
+		- convenceré, convencerás, convencerá, convenceremos, convenceréis, convencerán
+		- convencería, convencerías, convencería, convenceríamos, convenceríais, convencerían
+		- convenca, convencas, convenca, convencamos, convencáis, convencan
+		- convenciera, convencieras, convenciera, convenciéramos, convencierais, convencieran
+		- *, convence, convenca, convencamos, convenced, convencan
+		- convenciendo, convencido
+		- en: to convince
+	- convertir (irregular)
+		- convierto, conviertes, convierte, convertimos, convertís, convierten
+		- convertía, convertías, convertía, convertíamos, convertíais, convertían
+		- convertí, convertiste, convirtió, convertimos, convertisteis, convirtieron
+		- convertiré, convertirás, convertirá, convertiremos, convertiréis, convertirán
+		- convertiría, convertirías, convertiría, convertiríamos, convertiríais, convertirían
+		- convierta, conviertas, convierta, convirtamos, convirtáis, conviertan
+		- convirtiera, convirtieras, convirtiera, convirtiéramos, convirtierais, convirtieran
+		- *, convierte, convierta, convirtamos, convertid, conviertan
+		- convirtiendo, convertido
+		- en: to convert, to turn into
+	- copiar (regular)
+		- copio, copias, copia, copiamos, copiáis, copian
+		- copiaba, copiabas, copiaba, copiábamos, copiabais, copiaban
+		- copié, copiaste, copió, copiamos, copiasteis, copiaron
+		- copiaré, copiarás, copiará, copiaremos, copiaréis, copiarán
+		- copiaría, copiarías, copiaría, copiaríamos, copiaríais, copiarían
+		- copie, copies, copie, copiemos, copiéis, copien
+		- copiara, copiaras, copiara, copiáramos, copiarais, copiaran
+		- *, copia, copie, copiemos, copiad, copien
+		- copiando, copiado
+		- en: to copy
+	- correr (regular)
+		- corro, corres, corre, corremos, corréis, corren
+		- corría, corrías, corría, corríamos, corríais, corrían
+		- corrí, corriste, corrió, corrimos, corristeis, corrieron
+		- correré, correrás, correrá, correremos, correréis, correrán
+		- correría, correrías, correría, correríamos, correríais, correrían
+		- corra, corras, corra, corramos, corráis, corran
+		- corriera, corrieras, corriera, corriéramos, corrierais, corrieran
+		- *, corre, corra, corramos, corred, corran
+		- corriendo, corrido
+		- en: to run
+	- cortar (regular)
+		- corto, cortas, corta, cortamos, cortáis, cortan
+		- cortaba, cortabas, cortaba, cortábamos, cortabais, cortaban
+		- corté, cortaste, cortó, cortamos, cortasteis, cortaron
+		- cortaré, cortarás, cortará, cortaremos, cortaréis, cortarán
+		- cortaría, cortarías, cortaría, cortaríamos, cortaríais, cortarían
+		- corte, cortes, corte, cortemos, cortéis, corten
+		- cortara, cortaras, cortara, cortáramos, cortarais, cortaran
+		- *, corta, corte, cortemos, cortad, corten
+		- cortando, cortado
+		- en: to cut
+	- costar (irregular)
+		- cuesto, cuestas, cuesta, costamos, costáis, cuestan
+		- costaba, costabas, costaba, costábamos, costabais, costaban
+		- costé, costaste, costó, costamos, costasteis, costaron
+		- costaré, costarás, costará, costaremos, costaréis, costarán
+		- costaría, costarías, costaría, costaríamos, costaríais, costarían
+		- cueste, cuestes, cueste, costemos, costéis, cuesten
+		- costara, costaras, costara, costáramos, costarais, costaran
+		- *, cuesta, cueste, costemos, costad, cuesten
+		- costando, costado
+		- en: to cost
+	- crecer (irregular)
+		- crezco, creces, crece, crecemos, crecéis, crecen
+		- crecía, crecías, crecía, crecíamos, crecíais, crecían
+		- crecí, creciste, creció, crecimos, crecisteis, crecieron
+		- creceré, crecerás, crecerá, creceremos, creceréis, crecerán
+		- crecería, crecerías, crecería, creceríamos, creceríais, crecerían
+		- crezca, crezcas, crezca, crezcamos, crezcáis, crezcan
+		- creciera, crecieras, creciera, creciéramos, crecierais, crecieran
+		- *, crece, crezca, crezcamos, creced, crezcan
+		- creciendo, crecido
+		- en: to grow
+	- criticar (regular)
+		- critico, criticas, critica, criticamos, criticáis, critican
+		- criticaba, criticabas, criticaba, criticábamos, criticabais, criticaban
+		- critiqué, criticaste, criticó, criticamos, criticasteis, criticaron
+		- criticaré, criticarás, criticará, criticaremos, criticaréis, criticarán
+		- criticaría, criticarías, criticaría, criticaríamos, criticaríais, criticarían
+		- critique, critiques, critique, critiquemos, critiquéis, critiquen
+		- criticara, criticaras, criticara, criticáramos, criticarais, criticaran
+		- *, critica, critique, critiquemos, criticad, critiquen
+		- criticando, criticado
+		- en: to criticize
+	- cruzar (regular)
+		- cruzo, cruzas, cruza, cruzamos, cruzáis, cruzan
+		- cruzaba, cruzabas, cruzaba, cruzábamos, cruzabais, cruzaban
+		- crucé, cruzaste, cruzó, cruzamos, cruzasteis, cruzaron
+		- cruzaré, cruzarás, cruzará, cruzaremos, cruzaréis, cruzarán
+		- cruzaría, cruzarías, cruzaría, cruzaríamos, cruzaríais, cruzarían
+		- cruce, cruces, cruce, crucemos, crucéis, crucen
+		- cruzara, cruzaras, cruzara, cruzáramos, cruzarais, cruzaran
+		- *, cruza, cruce, crucemos, cruzad, crucen
+		- cruzando, cruzado
+		- en: to cross
+	- cuidar (regular)
+		- cuido, cuidas, cuida, cuidamos, cuidáis, cuidan
+		- cuidaba, cuidabas, cuidaba, cuidábamos, cuidabais, cuidaban
+		- cuidé, cuidaste, cuidó, cuidamos, cuidasteis, cuidaron
+		- cuidaré, cuidarás, cuidará, cuidaremos, cuidaréis, cuidarán
+		- cuidaría, cuidarías, cuidaría, cuidaríamos, cuidaríais, cuidarían
+		- cuide, cuides, cuide, cuidemos, cuidéis, cuiden
+		- cuidara, cuidaras, cuidara, cuidáramos, cuidarais, cuidaran
+		- *, cuida, cuide, cuidemos, cuidad, cuiden
+		- cuidando, cuidado
+		- en: to take care of
+	- culpar (regular)
+		- culpo, culpas, culpa, culpamos, culpáis, culpan
+		- culpaba, culpabas, culpaba, culpábamos, culpabais, culpaban
+		- culpé, culpaste, culpó, culpamos, culpasteis, culparon
+		- culparé, culparás, culpará, culparemos, culparéis, culparán
+		- culparía, culparías, culparía, culparíamos, culparíais, culparían
+		- culpe, culpes, culpe, culpemos, culpéis, culpen
+		- culpara, culparas, culpara, culpáramos, culparais, culparan
+		- *, culpa, culpe, culpemos, culpad, culpen
+		- culpando, culpado
+		- en: to blame
+	- cumplir (regular)
+		- cumplo, cumples, cumple, cumplimos, cumplís, cumplen
+		- cumplía, cumplías, cumplía, cumplíamos, cumplíais, cumplían
+		- cumplí, cumpliste, cumplió, cumplimos, cumplisteis, cumplieron
+		- cumpliré, cumplirás, cumplirá, cumpliremos, cumpliréis, cumplirán
+		- cumpliría, cumplirías, cumpliría, cumpliríamos, cumpliríais, cumplirían
+		- cumpla, cumplas, cumpla, cumplamos, cumpláis, cumplan
+		- cumpliera, cumplieras, cumpliera, cumpliéramos, cumplierais, cumplieran
+		- *, cumple, cumpla, cumplamos, cumplid, cumplan
+		- cumpliendo, cumplido
+		- en: to fulfill, to turn (age)
+	- curar (regular)
+		- curo, curas, cura, curamos, curáis, curan
+		- curaba, curabas, curaba, curábamos, curabais, curaban
+		- curé, curaste, curó, curamos, curasteis, curaron
+		- curaré, curarás, curará, curaremos, curaréis, curarán
+		- curaría, curarías, curaría, curaríamos, curaríais, curarían
+		- cure, cures, cure, curemos, curéis, curen
+		- curara, curaras, curara, curáramos, curarais, curaran
+		- *, cura, cure, curemos, curad, curen
+		- curando, curado
+		- en: to cure, to heal
+	- dañar (regular)
+		- daño, dañas, daña, dañamos, dañáis, dañan
+		- dañaba, dañabas, dañaba, dañábamos, dañabais, dañaban
+		- dañé, dañaste, dañó, dañamos, dañasteis, dañaron
+		- dañaré, dañarás, dañará, dañaremos, dañaréis, dañarán
+		- dañaría, dañarías, dañaría, dañaríamos, dañaríais, dañarían
+		- dañe, dañes, dañe, dañemos, dañéis, dañen
+		- dañara, dañaras, dañara, dañáramos, dañarais, dañaran
+		- *, daña, dañe, dañemos, dañad, dañen
+		- dañando, dañado
+		- en: to damage
+	- decidir (regular)
+		- decido, decides, decide, decidimos, decidís, deciden
+		- decidía, decidías, decidía, decidíamos, decidíais, decidían
+		- decidí, decidiste, decidió, decidimos, decidisteis, decidieron
+		- decidiré, decidirás, decidirá, decidiremos, decidiréis, decidirán
+		- decidiría, decidirías, decidiría, decidiríamos, decidiríais, decidirían
+		- decida, decidas, decida, decidamos, decidáis, decidan
+		- decidiera, decidieras, decidiera, decidiéramos, decidierais, decidieran
+		- *, decide, decida, decidamos, decidid, decidan
+		- decidiendo, decidido
+		- en: to decide
+	- declarar (regular)
+		- declaro, declaras, declara, declaramos, declaráis, declaran
+		- declaraba, declarabas, declaraba, declarábamos, declarabais, declaraban
+		- declaré, declaraste, declaró, declaramos, declarasteis, declararon
+		- declararé, declararás, declarará, declararemos, declararéis, declararán
+		- declararía, declararías, declararía, declararíamos, declararíais, declararían
+		- declare, declares, declare, declaremos, declaréis, declaren
+		- declarara, declararas, declarara, declaráramos, declararais, declararan
+		- *, declara, declare, declaremos, declarad, declaren
+		- declarando, declarado
+		- en: to declare
+	- dedicar (regular)
+		- dedico, dedicas, dedica, dedicamos, dedicáis, dedican
+		- dedicaba, dedicabas, dedicaba, dedicábamos, dedicabais, dedicaban
+		- dediqué, dedicaste, dedicó, dedicamos, dedicasteis, dedicaron
+		- dedicaré, dedicarás, dedicará, dedicaremos, dedicaréis, dedicarán
+		- dedicaría, dedicarías, dedicaría, dedicaríamos, dedicaríais, dedicarían
+		- dedique, dediques, dedique, dediquemos, dediquéis, dediquen
+		- dedicara, dedicaras, dedicara, dedicáramos, dedicarais, dedicaran
+		- *, dedica, dedique, dediquemos, dedicad, dediquen
+		- dedicando, dedicado
+		- en: to dedicate
+	- defender (irregular)
+		- defiendo, defiendes, defiende, defendemos, defendéis, defienden
+		- defendía, defendías, defendía, defendíamos, defendíais, defendían
+		- defendí, defendiste, defendió, defendimos, defendisteis, defendieron
+		- defenderé, defenderás, defenderá, defenderemos, defenderéis, defenderán
+		- defendería, defenderías, defendería, defenderíamos, defenderíais, defenderían
+		- defienda, defiendas, defienda, defendamos, defendáis, defiendan
+		- defendiera, defendieras, defendiera, defendiéramos, defendierais, defendieran
+		- *, defiende, defienda, defendamos, defended, defiendan
+		- defendiendo, defendido
+		- en: to defend
+	- demostrar (irregular)
+		- demuestro, demuestras, demuestra, demostramos, demostráis, demuestran
+		- demostraba, demostrabas, demostraba, demostrábamos, demostrabais, demostraban
+		- demostré, demostraste, demostró, demostramos, demostrasteis, demostraron
+		- demostraré, demostrarás, demostrará, demostraremos, demostraréis, demostrarán
+		- demostraría, demostrarías, demostraría, demostraríamos, demostraríais, demostrarían
+		- demuestre, demuestres, demuestre, demostremos, demostréis, demuestren
+		- demostrara, demostraras, demostrara, demostráramos, demostrarais, demostraran
+		- *, demuestra, demuestre, demostremos, demostrad, demuestren
+		- demostrando, demostrado
+		- en: to show, to prove
+	- depender (regular)
+		- dependo, dependes, depende, dependemos, dependéis, dependen
+		- dependía, dependías, dependía, dependíamos, dependíais, dependían
+		- dependí, dependiste, dependió, dependimos, dependisteis, dependieron
+		- dependeré, dependerás, dependerá, dependeremos, dependeréis, dependerán
+		- dependería, dependerías, dependería, dependeríamos, dependeríais, dependerían
+		- dependa, dependas, dependa, dependamos, dependáis, dependan
+		- dependiera, dependieras, dependiera, dependiéramos, dependierais, dependieran
+		- *, depende, dependa, dependamos, depended, dependan
+		- dependiendo, dependido
+		- en: to depend
+	- desaparecer (irregular)
+		- desaparezco, desapareces, desaparece, desaparecemos, desaparecéis, desaparecen
+		- desaparecía, desaparecías, desaparecía, desaparecíamos, desaparecíais, desaparecían
+		- desaparecí, desapareciste, desapareció, desaparecimos, desaparecisteis, desaparecieron
+		- desapareceré, desaparecerás, desaparecerá, desapareceremos, desapareceréis, desaparecerán
+		- desaparecería, desaparecerías, desaparecería, desapareceríamos, desapareceríais, desaparecerían
+		- desaparezca, desaparezcas, desaparezca, desaparezcamos, desaparezcáis, desaparezcan
+		- desapareciera, desaparecieras, desapareciera, desapareciéramos, desaparecierais, desaparecieran
+		- *, desaparece, desaparezca, desaparezcamos, desapareced, desaparezcan
+		- desapareciendo, desaparecido
+		- en: to disappear
+	- desarrollar (regular)
+		- desarrollo, desarrollas, desarrolla, desarrollamos, desarrolláis, desarrollan
+		- desarrollaba, desarrollabas, desarrollaba, desarrollábamos, desarrollabais, desarrollaban
+		- desarrollé, desarrollaste, desarrolló, desarrollamos, desarrollasteis, desarrollaron
+		- desarrollaré, desarrollarás, desarrollará, desarrollaremos, desarrollaréis, desarrollarán
+		- desarrollaría, desarrollarías, desarrollaría, desarrollaríamos, desarrollaríais, desarrollarían
+		- desarrolle, desarrolles, desarrolle, desarrollemos, desarrolléis, desarrollen
+		- desarrollara, desarrollaras, desarrollara, desarrolláramos, desarrollarais, desarrollaran
+		- *, desarrolla, desarrolle, desarrollemos, desarrollad, desarrollen
+		- desarrollando, desarrollado
+		- en: to develop
+	- desayunar (regular)
+		- desayuno, desayunas, desayuna, desayunamos, desayunáis, desayunan
+		- desayunaba, desayunabas, desayunaba, desayunábamos, desayunabais, desayunaban
+		- desayuné, desayunaste, desayunó, desayunamos, desayunasteis, desayunaron
+		- desayunaré, desayunarás, desayunará, desayunaremos, desayunaréis, desayunarán
+		- desayunaría, desayunarías, desayunaría, desayunaríamos, desayunaríais, desayunarían
+		- desayune, desayunes, desayune, desayunemos, desayunéis, desayunen
+		- desayunara, desayunaras, desayunara, desayunáramos, desayunarais, desayunaran
+		- *, desayuna, desayune, desayunemos, desayunad, desayunen
+		- desayunando, desayunado
+		- en: to eat breakfast
+	- descansar (regular)
+		- descanso, descansas, descansa, descansamos, descansáis, descansan
+		- descansaba, descansabas, descansaba, descansábamos, descansabais, descansaban
+		- descansé, descansaste, descansó, descansamos, descansasteis, descansaron
+		- descansaré, descansarás, descansará, descansaremos, descansaréis, descansarán
+		- descansaría, descansarías, descansaría, descansaríamos, descansaríais, descansarían
+		- descanse, descanses, descanse, descansemos, descanséis, descansen
+		- descansara, descansaras, descansara, descansáramos, descansarais, descansaran
+		- *, descansa, descanse, descansemos, descansad, descansen
+		- descansando, descansado
+		- en: to rest
+	- desear (regular)
+		- deseo, deseas, desea, deseamos, deseáis, desean
+		- deseaba, deseabas, deseaba, deseábamos, deseabais, deseaban
+		- deseé, deseaste, deseó, deseamos, deseasteis, desearon
+		- desearé, desearás, deseará, desearemos, desearéis, desearán
+		- desearía, desearías, desearía, desearíamos, desearíais, desearían
+		- desee, desees, desee, deseemos, deseéis, deseen
+		- deseara, desearas, deseara, deseáramos, desearais, desearan
+		- *, desea, desee, deseemos, desead, deseen
+		- deseando, deseado
+		- en: to wish, to desire
+	- despedir (irregular)
+		- despido, despides, despide, despedimos, despedís, despiden
+		- despedía, despedías, despedía, despedíamos, despedíais, despedían
+		- despedí, despediste, despidió, despedimos, despedisteis, despidieron
+		- despediré, despedirás, despedirá, despediremos, despediréis, despedirán
+		- despediría, despedirías, despediría, despediríamos, despediríais, despedirían
+		- despida, despidas, despida, despidamos, despidáis, despidan
+		- despidiera, despidieras, despidiera, despidiéramos, despidierais, despidieran
+		- *, despide, despida, despidamos, despedid, despidan
+		- despidiendo, despedido
+		- en: to say goodbye, to fire
+	- despertar (irregular)
+		- despierto, despiertas, despierta, despertamos, despertáis, despiertan
+		- despertaba, despertabas, despertaba, despertábamos, despertabais, despertaban
+		- desperté, despertaste, despertó, despertamos, despertasteis, despertaron
+		- despertaré, despertarás, despertará, despertaremos, despertaréis, despertarán
+		- despertaría, despertarías, despertaría, despertaríamos, despertaríais, despertarían
+		- despierte, despiertes, despierte, despertemos, despertéis, despierten
+		- despertara, despertaras, despertara, despertáramos, despertarais, despertaran
+		- *, despierta, despierte, despertemos, despertad, despierten
+		- despertando, despertado
+		- en: to wake up
+	- destacar (regular)
+		- destaco, destacas, destaca, destacamos, destacáis, destacan
+		- destacaba, destacabas, destacaba, destacábamos, destacabais, destacaban
+		- destaqué, destacaste, destacó, destacamos, destacasteis, destacaron
+		- destacaré, destacarás, destacará, destacaremos, destacaréis, destacarán
+		- destacaría, destacarías, destacaría, destacaríamos, destacaríais, destacarían
+		- destaque, destaques, destaque, destaquemos, destaquéis, destaquen
+		- destacara, destacaras, destacara, destacáramos, destacarais, destacaran
+		- *, destaca, destaque, destaquemos, destacad, destaquen
+		- destacando, destacado
+		- en: to stand out, to highlight
+	- determinar (regular)
+		- determino, determinas, determina, determinamos, determináis, determinan
+		- determinaba, determinabas, determinaba, determinábamos, determinabais, determinaban
+		- determiné, determinaste, determinó, determinamos, determinasteis, determinaron
+		- determinaré, determinarás, determinará, determinaremos, determinaréis, determinarán
+		- determinaría, determinarías, determinaría, determinaríamos, determinaríais, determinarían
+		- determine, determines, determine, determinemos, determinéis, determinen
+		- determinara, determinaras, determinara, determináramos, determinarais, determinaran
+		- *, determina, determine, determinemos, determinad, determinen
+		- determinando, determinado
+		- en: to determine
+	- dibujar (regular)
+		- dibujo, dibujas, dibuja, dibujamos, dibujáis, dibujan
+		- dibujaba, dibujabas, dibujaba, dibujábamos, dibujabais, dibujaban
+		- dibujé, dibujaste, dibujó, dibujamos, dibujasteis, dibujaron
+		- dibujaré, dibujarás, dibujará, dibujaremos, dibujaréis, dibujarán
+		- dibujaría, dibujarías, dibujaría, dibujaríamos, dibujaríais, dibujarían
+		- dibuje, dibujes, dibuje, dibujemos, dibujéis, dibujen
+		- dibujara, dibujaras, dibujara, dibujáramos, dibujarais, dibujaran
+		- *, dibuja, dibuje, dibujemos, dibujad, dibujen
+		- dibujando, dibujado
+		- en: to draw
+	- dirigir (regular)
+		- dirijo, diriges, dirige, dirigimos, dirigís, dirigen
+		- dirigía, dirigías, dirigía, dirigíamos, dirigíais, dirigían
+		- dirigí, dirigiste, dirigió, dirigimos, dirigisteis, dirigieron
+		- dirigiré, dirigirás, dirigirá, dirigiremos, dirigiréis, dirigirán
+		- dirigiría, dirigirías, dirigiría, dirigiríamos, dirigiríais, dirigirían
+		- dirija, dirijas, dirija, dirijamos, dirijáis, dirijan
+		- dirigiera, dirigieras, dirigiera, dirigiéramos, dirigierais, dirigieran
+		- *, dirige, dirija, dirijamos, dirigid, dirijan
+		- dirigiendo, dirigido
+		- en: to direct, to lead
+	- disculpar (regular)
+		- disculpo, disculpas, disculpa, disculpamos, disculpáis, disculpan
+		- disculpaba, disculpabas, disculpaba, disculpábamos, disculpabais, disculpaban
+		- disculpé, disculpaste, disculpó, disculpamos, disculpasteis, disculparon
+		- disculparé, disculparás, disculpará, disculparemos, disculparéis, disculparán
+		- disculparía, disculparías, disculparía, disculparíamos, disculparíais, disculparían
+		- disculpe, disculpes, disculpe, disculpemos, disculpéis, disculpen
+		- disculpara, disculparas, disculpara, disculpáramos, disculparais, disculparan
+		- *, disculpa, disculpe, disculpemos, disculpad, disculpen
+		- disculpando, disculpado
+		- en: to excuse, to apologize
+	- discutir (regular)
+		- discuto, discutes, discute, discutimos, discutís, discuten
+		- discutía, discutías, discutía, discutíamos, discutíais, discutían
+		- discutí, discutiste, discutió, discutimos, discutisteis, discutieron
+		- discutiré, discutirás, discutirá, discutiremos, discutiréis, discutirán
+		- discutiría, discutirías, discutiría, discutiríamos, discutiríais, discutirían
+		- discuta, discutas, discuta, discutamos, discutáis, discutan
+		- discutiera, discutieras, discutiera, discutiéramos, discutierais, discutieran
+		- *, discute, discuta, discutamos, discutid, discutan
+		- discutiendo, discutido
+		- en: to argue, to discuss
+	- disfrutar (regular)
+		- disfruto, disfrutas, disfruta, disfrutamos, disfrutáis, disfrutan
+		- disfrutaba, disfrutabas, disfrutaba, disfrutábamos, disfrutabais, disfrutaban
+		- disfruté, disfrutaste, disfrutó, disfrutamos, disfrutasteis, disfrutaron
+		- disfrutaré, disfrutarás, disfrutará, disfrutaremos, disfrutaréis, disfrutarán
+		- disfrutaría, disfrutarías, disfrutaría, disfrutaríamos, disfrutaríais, disfrutarían
+		- disfrute, disfrutes, disfrute, disfrutemos, disfrutéis, disfruten
+		- disfrutara, disfrutaras, disfrutara, disfrutáramos, disfrutarais, disfrutaran
+		- *, disfruta, disfrute, disfrutemos, disfrutad, disfruten
+		- disfrutando, disfrutado
+		- en: to enjoy
+	- dividir (regular)
+		- divido, divides, divide, dividimos, dividís, dividen
+		- dividía, dividías, dividía, dividíamos, dividíais, dividían
+		- dividí, dividiste, dividió, dividimos, dividisteis, dividieron
+		- dividiré, dividirás, dividirá, dividiremos, dividiréis, dividirán
+		- dividiría, dividirías, dividiría, dividiríamos, dividiríais, dividirían
+		- divida, dividas, divida, dividamos, dividáis, dividan
+		- dividiera, dividieras, dividiera, dividiéramos, dividierais, dividieran
+		- *, divide, divida, dividamos, dividid, dividan
+		- dividiendo, dividido
+		- en: to divide
+	- doblar (regular)
+		- doblo, doblas, dobla, doblamos, dobláis, doblan
+		- doblaba, doblabas, doblaba, doblábamos, doblabais, doblaban
+		- doblé, doblaste, dobló, doblamos, doblasteis, doblaron
+		- doblaré, doblarás, doblará, doblaremos, doblaréis, doblarán
+		- doblaría, doblarías, doblaría, doblaríamos, doblaríais, doblarían
+		- doble, dobles, doble, doblemos, dobléis, doblen
+		- doblara, doblaras, doblara, dobláramos, doblarais, doblaran
+		- *, dobla, doble, doblemos, doblad, doblen
+		- doblando, doblado
+		- en: to fold, to turn
+	- dudar (regular)
+		- dudo, dudas, duda, dudamos, dudáis, dudan
+		- dudaba, dudabas, dudaba, dudábamos, dudabais, dudaban
+		- dudé, dudaste, dudó, dudamos, dudasteis, dudaron
+		- dudaré, dudarás, dudará, dudaremos, dudaréis, dudarán
+		- dudaría, dudarías, dudaría, dudaríamos, dudaríais, dudarían
+		- dude, dudes, dude, dudemos, dudéis, duden
+		- dudara, dudaras, dudara, dudáramos, dudarais, dudaran
+		- *, duda, dude, dudemos, dudad, duden
+		- dudando, dudado
+		- en: to doubt
+	- durar (regular)
+		- duro, duras, dura, duramos, duráis, duran
+		- duraba, durabas, duraba, durábamos, durabais, duraban
+		- duré, duraste, duró, duramos, durasteis, duraron
+		- duraré, durarás, durará, duraremos, duraréis, durarán
+		- duraría, durarías, duraría, duraríamos, duraríais, durarían
+		- dure, dures, dure, duremos, duréis, duren
+		- durara, duraras, durara, duráramos, durarais, duraran
+		- *, dura, dure, duremos, durad, duren
+		- durando, durado
+		- en: to last
+	- editar (regular)
+		- edito, editas, edita, editamos, editáis, editan
+		- editaba, editabas, editaba, editábamos, editabais, editaban
+		- edité, editaste, editó, editamos, editasteis, editaron
+		- editaré, editarás, editará, editaremos, editaréis, editarán
+		- editaría, editarías, editaría, editaríamos, editaríais, editarían
+		- edite, edites, edite, editemos, editéis, editen
+		- editara, editaras, editara, editáramos, editarais, editaran
+		- *, edita, edite, editemos, editad, editen
+		- editando, editado
+		- en: to edit
+	- educar (regular)
+		- educo, educas, educa, educamos, educáis, educan
+		- educaba, educabas, educaba, educábamos, educabais, educaban
+		- eduqué, educaste, educó, educamos, educasteis, educaron
+		- educaré, educarás, educará, educaremos, educaréis, educarán
+		- educaría, educarías, educaría, educaríamos, educaríais, educarían
+		- eduque, eduques, eduque, eduquemos, eduquéis, eduquen
+		- educara, educaras, educara, educáramos, educarais, educaran
+		- *, educa, eduque, eduquemos, educad, eduquen
+		- educando, educado
+		- en: to educate
+	- ejecutar (regular)
+		- ejecuto, ejecutas, ejecuta, ejecutamos, ejecutáis, ejecutan
+		- ejecutaba, ejecutabas, ejecutaba, ejecutábamos, ejecutabais, ejecutaban
+		- ejecuté, ejecutaste, ejecutó, ejecutamos, ejecutasteis, ejecutaron
+		- ejecutaré, ejecutarás, ejecutará, ejecutaremos, ejecutaréis, ejecutarán
+		- ejecutaría, ejecutarías, ejecutaría, ejecutaríamos, ejecutaríais, ejecutarían
+		- ejecute, ejecutes, ejecute, ejecutemos, ejecutéis, ejecuten
+		- ejecutara, ejecutaras, ejecutara, ejecutáramos, ejecutarais, ejecutaran
+		- *, ejecuta, ejecute, ejecutemos, ejecutad, ejecuten
+		- ejecutando, ejecutado
+		- en: to execute, to run
+	- elevar (regular)
+		- elevo, elevas, eleva, elevamos, eleváis, elevan
+		- elevaba, elevabas, elevaba, elevábamos, elevabais, elevaban
+		- elevé, elevaste, elevó, elevamos, elevasteis, elevaron
+		- elevaré, elevarás, elevará, elevaremos, elevaréis, elevarán
+		- elevaría, elevarías, elevaría, elevaríamos, elevaríais, elevarían
+		- eleve, eleves, eleve, elevemos, elevéis, eleven
+		- elevara, elevaras, elevara, eleváramos, elevarais, elevaran
+		- *, eleva, eleve, elevemos, elevad, eleven
+		- elevando, elevado
+		- en: to raise, to lift
+	- eliminar (regular)
+		- elimino, eliminas, elimina, eliminamos, elimináis, eliminan
+		- eliminaba, eliminabas, eliminaba, eliminábamos, eliminabais, eliminaban
+		- eliminé, eliminaste, eliminó, eliminamos, eliminasteis, eliminaron
+		- eliminaré, eliminarás, eliminará, eliminaremos, eliminaréis, eliminarán
+		- eliminaría, eliminarías, eliminaría, eliminaríamos, eliminaríais, eliminarían
+		- elimine, elimines, elimine, eliminemos, eliminéis, eliminen
+		- eliminara, eliminaras, eliminara, elimináramos, eliminarais, eliminaran
+		- *, elimina, elimine, eliminemos, eliminad, eliminen
+		- eliminando, eliminado
+		- en: to remove, to eliminate
+	- empujar (regular)
+		- empujo, empujas, empuja, empujamos, empujáis, empujan
+		- empujaba, empujabas, empujaba, empujábamos, empujabais, empujaban
+		- empujé, empujaste, empujó, empujamos, empujasteis, empujaron
+		- empujaré, empujarás, empujará, empujaremos, empujaréis, empujarán
+		- empujaría, empujarías, empujaría, empujaríamos, empujaríais, empujarían
+		- empuje, empujes, empuje, empujemos, empujéis, empujen
+		- empujara, empujaras, empujara, empujáramos, empujarais, empujaran
+		- *, empuja, empuje, empujemos, empujad, empujen
+		- empujando, empujado
+		- en: to push
+	- enamorar (regular)
+		- enamoro, enamoras, enamora, enamoramos, enamoráis, enamoran
+		- enamoraba, enamorabas, enamoraba, enamorábamos, enamorabais, enamoraban
+		- enamoré, enamoraste, enamoró, enamoramos, enamorasteis, enamoraron
+		- enamoraré, enamorarás, enamorará, enamoraremos, enamoraréis, enamorarán
+		- enamoraría, enamorarías, enamoraría, enamoraríamos, enamoraríais, enamorarían
+		- enamore, enamores, enamore, enamoremos, enamoréis, enamoren
+		- enamorara, enamoraras, enamorara, enamoráramos, enamorarais, enamoraran
+		- *, enamora, enamore, enamoremos, enamorad, enamoren
+		- enamorando, enamorado
+		- en: to fall in love
+	- encantar (regular)
+		- encanto, encantas, encanta, encantamos, encantáis, encantan
+		- encantaba, encantabas, encantaba, encantábamos, encantabais, encantaban
+		- encanté, encantaste, encantó, encantamos, encantasteis, encantaron
+		- encantaré, encantarás, encantará, encantaremos, encantaréis, encantarán
+		- encantaría, encantarías, encantaría, encantaríamos, encantaríais, encantarían
+		- encante, encantes, encante, encantemos, encantéis, encanten
+		- encantara, encantaras, encantara, encantáramos, encantarais, encantaran
+		- *, encanta, encante, encantemos, encantad, encanten
+		- encantando, encantado
+		- en: to love, to delight
+	- encargar (regular)
+		- encargo, encargas, encarga, encargamos, encargáis, encargan
+		- encargaba, encargabas, encargaba, encargábamos, encargabais, encargaban
+		- encargué, encargaste, encargó, encargamos, encargasteis, encargaron
+		- encargaré, encargarás, encargará, encargaremos, encargaréis, encargarán
+		- encargaría, encargarías, encargaría, encargaríamos, encargaríais, encargarían
+		- encargue, encargues, encargue, encarguemos, encarguéis, encarguen
+		- encargara, encargaras, encargara, encargáramos, encargarais, encargaran
+		- *, encarga, encargue, encarguemos, encargad, encarguen
+		- encargando, encargado
+		- en: to order, to put in charge
+	- enfocar (regular)
+		- enfoco, enfocas, enfoca, enfocamos, enfocáis, enfocan
+		- enfocaba, enfocabas, enfocaba, enfocábamos, enfocabais, enfocaban
+		- enfoqué, enfocaste, enfocó, enfocamos, enfocasteis, enfocaron
+		- enfocaré, enfocarás, enfocará, enfocaremos, enfocaréis, enfocarán
+		- enfocaría, enfocarías, enfocaría, enfocaríamos, enfocaríais, enfocarían
+		- enfoque, enfoques, enfoque, enfoquemos, enfoquéis, enfoquen
+		- enfocara, enfocaras, enfocara, enfocáramos, enfocarais, enfocaran
+		- *, enfoca, enfoque, enfoquemos, enfocad, enfoquen
+		- enfocando, enfocado
+		- en: to focus
+	- enfrentar (regular)
+		- enfrento, enfrentas, enfrenta, enfrentamos, enfrentáis, enfrentan
+		- enfrentaba, enfrentabas, enfrentaba, enfrentábamos, enfrentabais, enfrentaban
+		- enfrenté, enfrentaste, enfrentó, enfrentamos, enfrentasteis, enfrentaron
+		- enfrentaré, enfrentarás, enfrentará, enfrentaremos, enfrentaréis, enfrentarán
+		- enfrentaría, enfrentarías, enfrentaría, enfrentaríamos, enfrentaríais, enfrentarían
+		- enfrente, enfrentes, enfrente, enfrentemos, enfrentéis, enfrenten
+		- enfrentara, enfrentaras, enfrentara, enfrentáramos, enfrentarais, enfrentaran
+		- *, enfrenta, enfrente, enfrentemos, enfrentad, enfrenten
+		- enfrentando, enfrentado
+		- en: to confront, to face
+	- engañar (regular)
+		- engaño, engañas, engaña, engañamos, engañáis, engañan
+		- engañaba, engañabas, engañaba, engañábamos, engañabais, engañaban
+		- engañé, engañaste, engañó, engañamos, engañasteis, engañaron
+		- engañaré, engañarás, engañará, engañaremos, engañaréis, engañarán
+		- engañaría, engañarías, engañaría, engañaríamos, engañaríais, engañarían
+		- engañe, engañes, engañe, engañemos, engañéis, engañen
+		- engañara, engañaras, engañara, engañáramos, engañarais, engañaran
+		- *, engaña, engañe, engañemos, engañad, engañen
+		- engañando, engañado
+		- en: to deceive, to cheat
+	- enojar (regular)
+		- enojo, enojas, enoja, enojamos, enojáis, enojan
+		- enojaba, enojabas, enojaba, enojábamos, enojabais, enojaban
+		- enojé, enojaste, enojó, enojamos, enojasteis, enojaron
+		- enojaré, enojarás, enojará, enojaremos, enojaréis, enojarán
+		- enojaría, enojarías, enojaría, enojaríamos, enojaríais, enojarían
+		- enoje, enojes, enoje, enojemos, enojéis, enojen
+		- enojara, enojaras, enojara, enojáramos, enojarais, enojaran
+		- *, enoja, enoje, enojemos, enojad, enojen
+		- enojando, enojado
+		- en: to anger
+	- enseñar (regular)
+		- enseño, enseñas, enseña, enseñamos, enseñáis, enseñan
+		- enseñaba, enseñabas, enseñaba, enseñábamos, enseñabais, enseñaban
+		- enseñé, enseñaste, enseñó, enseñamos, enseñasteis, enseñaron
+		- enseñaré, enseñarás, enseñará, enseñaremos, enseñaréis, enseñarán
+		- enseñaría, enseñarías, enseñaría, enseñaríamos, enseñaríais, enseñarían
+		- enseñe, enseñes, enseñe, enseñemos, enseñéis, enseñen
+		- enseñara, enseñaras, enseñara, enseñáramos, enseñarais, enseñaran
+		- *, enseña, enseñe, enseñemos, enseñad, enseñen
+		- enseñando, enseñado
+		- en: to teach, to show
+	- ensayar (regular)
+		- ensayo, ensayas, ensaya, ensayamos, ensayáis, ensayan
+		- ensayaba, ensayabas, ensayaba, ensayábamos, ensayabais, ensayaban
+		- ensayé, ensayaste, ensayó, ensayamos, ensayasteis, ensayaron
+		- ensayaré, ensayarás, ensayará, ensayaremos, ensayaréis, ensayarán
+		- ensayaría, ensayarías, ensayaría, ensayaríamos, ensayaríais, ensayarían
+		- ensaye, ensayes, ensaye, ensayemos, ensayéis, ensayen
+		- ensayara, ensayaras, ensayara, ensayáramos, ensayarais, ensayaran
+		- *, ensaya, ensaye, ensayemos, ensayad, ensayen
+		- ensayando, ensayado
+		- en: to rehearse, to try
+	- entregar (regular)
+		- entrego, entregas, entrega, entregamos, entregáis, entregan
+		- entregaba, entregabas, entregaba, entregábamos, entregabais, entregaban
+		- entregué, entregaste, entregó, entregamos, entregasteis, entregaron
+		- entregaré, entregarás, entregará, entregaremos, entregaréis, entregarán
+		- entregaría, entregarías, entregaría, entregaríamos, entregaríais, entregarían
+		- entregue, entregues, entregue, entreguemos, entreguéis, entreguen
+		- entregara, entregaras, entregara, entregáramos, entregarais, entregaran
+		- *, entrega, entregue, entreguemos, entregad, entreguen
+		- entregando, entregado
+		- en: to deliver, to hand in
+	- entrenar (regular)
+		- entreno, entrenas, entrena, entrenamos, entrenáis, entrenan
+		- entrenaba, entrenabas, entrenaba, entrenábamos, entrenabais, entrenaban
+		- entrené, entrenaste, entrenó, entrenamos, entrenasteis, entrenaron
+		- entrenaré, entrenarás, entrenará, entrenaremos, entrenaréis, entrenarán
+		- entrenaría, entrenarías, entrenaría, entrenaríamos, entrenaríais, entrenarían
+		- entrene, entrenes, entrene, entrenemos, entrenéis, entrenen
+		- entrenara, entrenaras, entrenara, entrenáramos, entrenarais, entrenaran
+		- *, entrena, entrene, entrenemos, entrenad, entrenen
+		- entrenando, entrenado
+		- en: to train
+	- escapar (regular)
+		- escapo, escapas, escapa, escapamos, escapáis, escapan
+		- escapaba, escapabas, escapaba, escapábamos, escapabais, escapaban
+		- escapé, escapaste, escapó, escapamos, escapasteis, escaparon
+		- escaparé, escaparás, escapará, escaparemos, escaparéis, escaparán
+		- escaparía, escaparías, escaparía, escaparíamos, escaparíais, escaparían
+		- escape, escapes, escape, escapemos, escapéis, escapen
+		- escapara, escaparas, escapara, escapáramos, escaparais, escaparan
+		- *, escapa, escape, escapemos, escapad, escapen
+		- escapando, escapado
+		- en: to escape
+	- esconder (regular)
+		- escondo, escondes, esconde, escondemos, escondéis, esconden
+		- escondía, escondías, escondía, escondíamos, escondíais, escondían
+		- escondí, escondiste, escondió, escondimos, escondisteis, escondieron
+		- esconderé, esconderás, esconderá, esconderemos, esconderéis, esconderán
+		- escondería, esconderías, escondería, esconderíamos, esconderíais, esconderían
+		- esconda, escondas, esconda, escondamos, escondáis, escondan
+		- escondiera, escondieras, escondiera, escondiéramos, escondierais, escondieran
+		- *, esconde, esconda, escondamos, esconded, escondan
+		- escondiendo, escondido
+		- en: to hide
+	- especializar (regular)
+		- especializo, especializas, especializa, especializamos, especializáis, especializan
+		- especializaba, especializabas, especializaba, especializábamos, especializabais, especializaban
+		- especialicé, especializaste, especializó, especializamos, especializasteis, especializaron
+		- especializaré, especializarás, especializará, especializaremos, especializaréis, especializarán
+		- especializaría, especializarías, especializaría, especializaríamos, especializaríais, especializarían
+		- especialice, especialices, especialice, especialicemos, especialicéis, especialicen
+		- especializara, especializaras, especializara, especializáramos, especializarais, especializaran
+		- *, especializa, especialice, especialicemos, especializad, especialicen
+		- especializando, especializado
+		- en: to specialize
+	- establecer (irregular)
+		- establezco, estableces, establece, establecemos, establecéis, establecen
+		- establecía, establecías, establecía, establecíamos, establecíais, establecían
+		- establecí, estableciste, estableció, establecimos, establecisteis, establecieron
+		- estableceré, establecerás, establecerá, estableceremos, estableceréis, establecerán
+		- establecería, establecerías, establecería, estableceríamos, estableceríais, establecerían
+		- establezca, establezcas, establezca, establezcamos, establezcáis, establezcan
+		- estableciera, establecieras, estableciera, estableciéramos, establecierais, establecieran
+		- *, establece, establezca, establezcamos, estableced, establezcan
+		- estableciendo, establecido
+		- en: to establish
+	- estacionar (regular)
+		- estaciono, estacionas, estaciona, estacionamos, estacionáis, estacionan
+		- estacionaba, estacionabas, estacionaba, estacionábamos, estacionabais, estacionaban
+		- estacioné, estacionaste, estacionó, estacionamos, estacionasteis, estacionaron
+		- estacionaré, estacionarás, estacionará, estacionaremos, estacionaréis, estacionarán
+		- estacionaría, estacionarías, estacionaría, estacionaríamos, estacionaríais, estacionarían
+		- estacione, estaciones, estacione, estacionemos, estacionéis, estacionen
+		- estacionara, estacionaras, estacionara, estacionáramos, estacionarais, estacionaran
+		- *, estaciona, estacione, estacionemos, estacionad, estacionen
+		- estacionando, estacionado
+		- en: to park
+	- estresar (regular)
+		- estreso, estresas, estresa, estresamos, estresáis, estresan
+		- estresaba, estresabas, estresaba, estresábamos, estresabais, estresaban
+		- estresé, estresaste, estresó, estresamos, estresasteis, estresaron
+		- estresaré, estresarás, estresará, estresaremos, estresaréis, estresarán
+		- estresaría, estresarías, estresaría, estresaríamos, estresaríais, estresarían
+		- estrese, estreses, estrese, estresemos, estreséis, estresen
+		- estresara, estresaras, estresara, estresáramos, estresarais, estresaran
+		- *, estresa, estrese, estresemos, estresad, estresen
+		- estresando, estresado
+		- en: to stress
+	- evitar (regular)
+		- evito, evitas, evita, evitamos, evitáis, evitan
+		- evitaba, evitabas, evitaba, evitábamos, evitabais, evitaban
+		- evité, evitaste, evitó, evitamos, evitasteis, evitaron
+		- evitaré, evitarás, evitará, evitaremos, evitaréis, evitarán
+		- evitaría, evitarías, evitaría, evitaríamos, evitaríais, evitarían
+		- evite, evites, evite, evitemos, evitéis, eviten
+		- evitara, evitaras, evitara, evitáramos, evitarais, evitaran
+		- *, evita, evite, evitemos, evitad, eviten
+		- evitando, evitado
+		- en: to avoid
+	- exagerar (regular)
+		- exagero, exageras, exagera, exageramos, exageráis, exageran
+		- exageraba, exagerabas, exageraba, exagerábamos, exagerabais, exageraban
+		- exageré, exageraste, exageró, exageramos, exagerasteis, exageraron
+		- exageraré, exagerarás, exagerará, exageraremos, exageraréis, exagerarán
+		- exageraría, exagerarías, exageraría, exageraríamos, exageraríais, exagerarían
+		- exagere, exageres, exagere, exageremos, exageréis, exageren
+		- exagerara, exageraras, exagerara, exageráramos, exagerarais, exageraran
+		- *, exagera, exagere, exageremos, exagerad, exageren
+		- exagerando, exagerado
+		- en: to exaggerate
+	- examinar (regular)
+		- examino, examinas, examina, examinamos, examináis, examinan
+		- examinaba, examinabas, examinaba, examinábamos, examinabais, examinaban
+		- examiné, examinaste, examinó, examinamos, examinasteis, examinaron
+		- examinaré, examinarás, examinará, examinaremos, examinaréis, examinarán
+		- examinaría, examinarías, examinaría, examinaríamos, examinaríais, examinarían
+		- examine, examines, examine, examinemos, examinéis, examinen
+		- examinara, examinaras, examinara, examináramos, examinarais, examinaran
+		- *, examina, examine, examinemos, examinad, examinen
+		- examinando, examinado
+		- en: to examine
+	- existir (regular)
+		- existo, existes, existe, existimos, existís, existen
+		- existía, existías, existía, existíamos, existíais, existían
+		- existí, exististe, existió, existimos, exististeis, existieron
+		- existiré, existirás, existirá, existiremos, existiréis, existirán
+		- existiría, existirías, existiría, existiríamos, existiríais, existirían
+		- exista, existas, exista, existamos, existáis, existan
+		- existiera, existieras, existiera, existiéramos, existierais, existieran
+		- *, existe, exista, existamos, existid, existan
+		- existiendo, existido
+		- en: to exist
+	- explotar (regular)
+		- exploto, explotas, explota, explotamos, explotáis, explotan
+		- explotaba, explotabas, explotaba, explotábamos, explotabais, explotaban
+		- exploté, explotaste, explotó, explotamos, explotasteis, explotaron
+		- explotaré, explotarás, explotará, explotaremos, explotaréis, explotarán
+		- explotaría, explotarías, explotaría, explotaríamos, explotaríais, explotarían
+		- explote, explotes, explote, explotemos, explotéis, exploten
+		- explotara, explotaras, explotara, explotáramos, explotarais, explotaran
+		- *, explota, explote, explotemos, explotad, exploten
+		- explotando, explotado
+		- en: to explode, to exploit
+	- expresar (regular)
+		- expreso, expresas, expresa, expresamos, expresáis, expresan
+		- expresaba, expresabas, expresaba, expresábamos, expresabais, expresaban
+		- expresé, expresaste, expresó, expresamos, expresasteis, expresaron
+		- expresaré, expresarás, expresará, expresaremos, expresaréis, expresarán
+		- expresaría, expresarías, expresaría, expresaríamos, expresaríais, expresarían
+		- exprese, expreses, exprese, expresemos, expreséis, expresen
+		- expresara, expresaras, expresara, expresáramos, expresarais, expresaran
+		- *, expresa, exprese, expresemos, expresad, expresen
+		- expresando, expresado
+		- en: to express
+	- extender (irregular)
+		- extiendo, extiendes, extiende, extendemos, extendéis, extienden
+		- extendía, extendías, extendía, extendíamos, extendíais, extendían
+		- extendí, extendiste, extendió, extendimos, extendisteis, extendieron
+		- extenderé, extenderás, extenderá, extenderemos, extenderéis, extenderán
+		- extendería, extenderías, extendería, extenderíamos, extenderíais, extenderían
+		- extienda, extiendas, extienda, extendamos, extendáis, extiendan
+		- extendiera, extendieras, extendiera, extendiéramos, extendierais, extendieran
+		- *, extiende, extienda, extendamos, extended, extiendan
+		- extendiendo, extendido
+		- en: to extend
+	- fabricar (regular)
+		- fabrico, fabricas, fabrica, fabricamos, fabricáis, fabrican
+		- fabricaba, fabricabas, fabricaba, fabricábamos, fabricabais, fabricaban
+		- fabriqué, fabricaste, fabricó, fabricamos, fabricasteis, fabricaron
+		- fabricaré, fabricarás, fabricará, fabricaremos, fabricaréis, fabricarán
+		- fabricaría, fabricarías, fabricaría, fabricaríamos, fabricaríais, fabricarían
+		- fabrique, fabriques, fabrique, fabriquemos, fabriquéis, fabriquen
+		- fabricara, fabricaras, fabricara, fabricáramos, fabricarais, fabricaran
+		- *, fabrica, fabrique, fabriquemos, fabricad, fabriquen
+		- fabricando, fabricado
+		- en: to manufacture
+	- facilitar (regular)
+		- facilito, facilitas, facilita, facilitamos, facilitáis, facilitan
+		- facilitaba, facilitabas, facilitaba, facilitábamos, facilitabais, facilitaban
+		- facilité, facilitaste, facilitó, facilitamos, facilitasteis, facilitaron
+		- facilitaré, facilitarás, facilitará, facilitaremos, facilitaréis, facilitarán
+		- facilitaría, facilitarías, facilitaría, facilitaríamos, facilitaríais, facilitarían
+		- facilite, facilites, facilite, facilitemos, facilitéis, faciliten
+		- facilitara, facilitaras, facilitara, facilitáramos, facilitarais, facilitaran
+		- *, facilita, facilite, facilitemos, facilitad, faciliten
+		- facilitando, facilitado
+		- en: to facilitate
+	- fallar (regular)
+		- fallo, fallas, falla, fallamos, falláis, fallan
+		- fallaba, fallabas, fallaba, fallábamos, fallabais, fallaban
+		- fallé, fallaste, falló, fallamos, fallasteis, fallaron
+		- fallaré, fallarás, fallará, fallaremos, fallaréis, fallarán
+		- fallaría, fallarías, fallaría, fallaríamos, fallaríais, fallarían
+		- falle, falles, falle, fallemos, falléis, fallen
+		- fallara, fallaras, fallara, falláramos, fallarais, fallaran
+		- *, falla, falle, fallemos, fallad, fallen
+		- fallando, fallado
+		- en: to fail
+	- faltar (regular)
+		- falto, faltas, falta, faltamos, faltáis, faltan
+		- faltaba, faltabas, faltaba, faltábamos, faltabais, faltaban
+		- falté, faltaste, faltó, faltamos, faltasteis, faltaron
+		- faltaré, faltarás, faltará, faltaremos, faltaréis, faltarán
+		- faltaría, faltarías, faltaría, faltaríamos, faltaríais, faltarían
+		- falte, faltes, falte, faltemos, faltéis, falten
+		- faltara, faltaras, faltara, faltáramos, faltarais, faltaran
+		- *, falta, falte, faltemos, faltad, falten
+		- faltando, faltado
+		- en: to lack, to be missing
+	- felicitar (regular)
+		- felicito, felicitas, felicita, felicitamos, felicitáis, felicitan
+		- felicitaba, felicitabas, felicitaba, felicitábamos, felicitabais, felicitaban
+		- felicité, felicitaste, felicitó, felicitamos, felicitasteis, felicitaron
+		- felicitaré, felicitarás, felicitará, felicitaremos, felicitaréis, felicitarán
+		- felicitaría, felicitarías, felicitaría, felicitaríamos, felicitaríais, felicitarían
+		- felicite, felicites, felicite, felicitemos, felicitéis, feliciten
+		- felicitara, felicitaras, felicitara, felicitáramos, felicitarais, felicitaran
+		- *, felicita, felicite, felicitemos, felicitad, feliciten
+		- felicitando, felicitado
+		- en: to congratulate
+	- fijar (regular)
+		- fijo, fijas, fija, fijamos, fijáis, fijan
+		- fijaba, fijabas, fijaba, fijábamos, fijabais, fijaban
+		- fijé, fijaste, fijó, fijamos, fijasteis, fijaron
+		- fijaré, fijarás, fijará, fijaremos, fijaréis, fijarán
+		- fijaría, fijarías, fijaría, fijaríamos, fijaríais, fijarían
+		- fije, fijes, fije, fijemos, fijéis, fijen
+		- fijara, fijaras, fijara, fijáramos, fijarais, fijaran
+		- *, fija, fije, fijemos, fijad, fijen
+		- fijando, fijado
+		- en: to fix, to set
+	- firmar (regular)
+		- firmo, firmas, firma, firmamos, firmáis, firman
+		- firmaba, firmabas, firmaba, firmábamos, firmabais, firmaban
+		- firmé, firmaste, firmó, firmamos, firmasteis, firmaron
+		- firmaré, firmarás, firmará, firmaremos, firmaréis, firmarán
+		- firmaría, firmarías, firmaría, firmaríamos, firmaríais, firmarían
+		- firme, firmes, firme, firmemos, firméis, firmen
+		- firmara, firmaras, firmara, firmáramos, firmarais, firmaran
+		- *, firma, firme, firmemos, firmad, firmen
+		- firmando, firmado
+		- en: to sign
+	- formar (regular)
+		- formo, formas, forma, formamos, formáis, forman
+		- formaba, formabas, formaba, formábamos, formabais, formaban
+		- formé, formaste, formó, formamos, formasteis, formaron
+		- formaré, formarás, formará, formaremos, formaréis, formarán
+		- formaría, formarías, formaría, formaríamos, formaríais, formarían
+		- forme, formes, forme, formemos, forméis, formen
+		- formara, formaras, formara, formáramos, formarais, formaran
+		- *, forma, forme, formemos, formad, formen
+		- formando, formado
+		- en: to form
+	- funcionar (regular)
+		- funciono, funcionas, funciona, funcionamos, funcionáis, funcionan
+		- funcionaba, funcionabas, funcionaba, funcionábamos, funcionabais, funcionaban
+		- funcioné, funcionaste, funcionó, funcionamos, funcionasteis, funcionaron
+		- funcionaré, funcionarás, funcionará, funcionaremos, funcionaréis, funcionarán
+		- funcionaría, funcionarías, funcionaría, funcionaríamos, funcionaríais, funcionarían
+		- funcione, funciones, funcione, funcionemos, funcionéis, funcionen
+		- funcionara, funcionaras, funcionara, funcionáramos, funcionarais, funcionaran
+		- *, funciona, funcione, funcionemos, funcionad, funcionen
+		- funcionando, funcionado
+		- en: to work, to function
+	- gastar (regular)
+		- gasto, gastas, gasta, gastamos, gastáis, gastan
+		- gastaba, gastabas, gastaba, gastábamos, gastabais, gastaban
+		- gasté, gastaste, gastó, gastamos, gastasteis, gastaron
+		- gastaré, gastarás, gastará, gastaremos, gastaréis, gastarán
+		- gastaría, gastarías, gastaría, gastaríamos, gastaríais, gastarían
+		- gaste, gastes, gaste, gastemos, gastéis, gasten
+		- gastara, gastaras, gastara, gastáramos, gastarais, gastaran
+		- *, gasta, gaste, gastemos, gastad, gasten
+		- gastando, gastado
+		- en: to spend (money)
+	- generar (regular)
+		- genero, generas, genera, generamos, generáis, generan
+		- generaba, generabas, generaba, generábamos, generabais, generaban
+		- generé, generaste, generó, generamos, generasteis, generaron
+		- generaré, generarás, generará, generaremos, generaréis, generarán
+		- generaría, generarías, generaría, generaríamos, generaríais, generarían
+		- genere, generes, genere, generemos, generéis, generen
+		- generara, generaras, generara, generáramos, generarais, generaran
+		- *, genera, genere, generemos, generad, generen
+		- generando, generado
+		- en: to generate
+	- girar (regular)
+		- giro, giras, gira, giramos, giráis, giran
+		- giraba, girabas, giraba, girábamos, girabais, giraban
+		- giré, giraste, giró, giramos, girasteis, giraron
+		- giraré, girarás, girará, giraremos, giraréis, girarán
+		- giraría, girarías, giraría, giraríamos, giraríais, girarían
+		- gire, gires, gire, giremos, giréis, giren
+		- girara, giraras, girara, giráramos, girarais, giraran
+		- *, gira, gire, giremos, girad, giren
+		- girando, girado
+		- en: to turn, to spin
+	- gobernar (irregular)
+		- gobierno, gobiernas, gobierna, gobernamos, gobernáis, gobiernan
+		- gobernaba, gobernabas, gobernaba, gobernábamos, gobernabais, gobernaban
+		- goberné, gobernaste, gobernó, gobernamos, gobernasteis, gobernaron
+		- gobernaré, gobernarás, gobernará, gobernaremos, gobernaréis, gobernarán
+		- gobernaría, gobernarías, gobernaría, gobernaríamos, gobernaríais, gobernarían
+		- gobierne, gobiernes, gobierne, gobernemos, gobernéis, gobiernen
+		- gobernara, gobernaras, gobernara, gobernáramos, gobernarais, gobernaran
+		- *, gobierna, gobierne, gobernemos, gobernad, gobiernen
+		- gobernando, gobernado
+		- en: to govern
+	- grabar (regular)
+		- grabo, grabas, graba, grabamos, grabáis, graban
+		- grababa, grababas, grababa, grabábamos, grababais, grababan
+		- grabé, grabaste, grabó, grabamos, grabasteis, grabaron
+		- grabaré, grabarás, grabará, grabaremos, grabaréis, grabarán
+		- grabaría, grabarías, grabaría, grabaríamos, grabaríais, grabarían
+		- grabe, grabes, grabe, grabemos, grabéis, graben
+		- grabara, grabaras, grabara, grabáramos, grabarais, grabaran
+		- *, graba, grabe, grabemos, grabad, graben
+		- grabando, grabado
+		- en: to record
+	- gritar (regular)
+		- grito, gritas, grita, gritamos, gritáis, gritan
+		- gritaba, gritabas, gritaba, gritábamos, gritabais, gritaban
+		- grité, gritaste, gritó, gritamos, gritasteis, gritaron
+		- gritaré, gritarás, gritará, gritaremos, gritaréis, gritarán
+		- gritaría, gritarías, gritaría, gritaríamos, gritaríais, gritarían
+		- grite, grites, grite, gritemos, gritéis, griten
+		- gritara, gritaras, gritara, gritáramos, gritarais, gritaran
+		- *, grita, grite, gritemos, gritad, griten
+		- gritando, gritado
+		- en: to shout, to scream
+	- guardar (regular)
+		- guardo, guardas, guarda, guardamos, guardáis, guardan
+		- guardaba, guardabas, guardaba, guardábamos, guardabais, guardaban
+		- guardé, guardaste, guardó, guardamos, guardasteis, guardaron
+		- guardaré, guardarás, guardará, guardaremos, guardaréis, guardarán
+		- guardaría, guardarías, guardaría, guardaríamos, guardaríais, guardarían
+		- guarde, guardes, guarde, guardemos, guardéis, guarden
+		- guardara, guardaras, guardara, guardáramos, guardarais, guardaran
+		- *, guarda, guarde, guardemos, guardad, guarden
+		- guardando, guardado
+		- en: to keep, to save
+	- heredar (regular)
+		- heredo, heredas, hereda, heredamos, heredáis, heredan
+		- heredaba, heredabas, heredaba, heredábamos, heredabais, heredaban
+		- heredé, heredaste, heredó, heredamos, heredasteis, heredaron
+		- heredaré, heredarás, heredará, heredaremos, heredaréis, heredarán
+		- heredaría, heredarías, heredaría, heredaríamos, heredaríais, heredarían
+		- herede, heredes, herede, heredemos, heredéis, hereden
+		- heredara, heredaras, heredara, heredáramos, heredarais, heredaran
+		- *, hereda, herede, heredemos, heredad, hereden
+		- heredando, heredado
+		- en: to inherit
+	- herir (irregular)
+		- hiero, hieres, hiere, herimos, herís, hieren
+		- hería, herías, hería, heríamos, heríais, herían
+		- herí, heriste, hirió, herimos, heristeis, hirieron
+		- heriré, herirás, herirá, heriremos, heriréis, herirán
+		- heriría, herirías, heriría, heriríamos, heriríais, herirían
+		- hiera, hieras, hiera, hiramos, hiráis, hieran
+		- hiriera, hirieras, hiriera, hiriéramos, hirierais, hirieran
+		- *, hiere, hiera, hiramos, herid, hieran
+		- hiriendo, herido
+		- en: to injure, to hurt
+	- identificar (regular)
+		- identifico, identificas, identifica, identificamos, identificáis, identifican
+		- identificaba, identificabas, identificaba, identificábamos, identificabais, identificaban
+		- identifiqué, identificaste, identificó, identificamos, identificasteis, identificaron
+		- identificaré, identificarás, identificará, identificaremos, identificaréis, identificarán
+		- identificaría, identificarías, identificaría, identificaríamos, identificaríais, identificarían
+		- identifique, identifiques, identifique, identifiquemos, identifiquéis, identifiquen
+		- identificara, identificaras, identificara, identificáramos, identificarais, identificaran
+		- *, identifica, identifique, identifiquemos, identificad, identifiquen
+		- identificando, identificado
+		- en: to identify
+	- ignorar (regular)
+		- ignoro, ignoras, ignora, ignoramos, ignoráis, ignoran
+		- ignoraba, ignorabas, ignoraba, ignorábamos, ignorabais, ignoraban
+		- ignoré, ignoraste, ignoró, ignoramos, ignorasteis, ignoraron
+		- ignoraré, ignorarás, ignorará, ignoraremos, ignoraréis, ignorarán
+		- ignoraría, ignorarías, ignoraría, ignoraríamos, ignoraríais, ignorarían
+		- ignore, ignores, ignore, ignoremos, ignoréis, ignoren
+		- ignorara, ignoraras, ignorara, ignoráramos, ignorarais, ignoraran
+		- *, ignora, ignore, ignoremos, ignorad, ignoren
+		- ignorando, ignorado
+		- en: to ignore
+	- imaginar (regular)
+		- imagino, imaginas, imagina, imaginamos, imagináis, imaginan
+		- imaginaba, imaginabas, imaginaba, imaginábamos, imaginabais, imaginaban
+		- imaginé, imaginaste, imaginó, imaginamos, imaginasteis, imaginaron
+		- imaginaré, imaginarás, imaginará, imaginaremos, imaginaréis, imaginarán
+		- imaginaría, imaginarías, imaginaría, imaginaríamos, imaginaríais, imaginarían
+		- imagine, imagines, imagine, imaginemos, imaginéis, imaginen
+		- imaginara, imaginaras, imaginara, imagináramos, imaginarais, imaginaran
+		- *, imagina, imagine, imaginemos, imaginad, imaginen
+		- imaginando, imaginado
+		- en: to imagine
+	- imitar (regular)
+		- imito, imitas, imita, imitamos, imitáis, imitan
+		- imitaba, imitabas, imitaba, imitábamos, imitabais, imitaban
+		- imité, imitaste, imitó, imitamos, imitasteis, imitaron
+		- imitaré, imitarás, imitará, imitaremos, imitaréis, imitarán
+		- imitaría, imitarías, imitaría, imitaríamos, imitaríais, imitarían
+		- imite, imites, imite, imitemos, imitéis, imiten
+		- imitara, imitaras, imitara, imitáramos, imitarais, imitaran
+		- *, imita, imite, imitemos, imitad, imiten
+		- imitando, imitado
+		- en: to imitate
+	- impedir (irregular)
+		- impido, impides, impide, impedimos, impedís, impiden
+		- impedía, impedías, impedía, impedíamos, impedíais, impedían
+		- impedí, impediste, impidió, impedimos, impedisteis, impidieron
+		- impediré, impedirás, impedirá, impediremos, impediréis, impedirán
+		- impediría, impedirías, impediría, impediríamos, impediríais, impedirían
+		- impida, impidas, impida, impidamos, impidáis, impidan
+		- impidiera, impidieras, impidiera, impidiéramos, impidierais, impidieran
+		- *, impide, impida, impidamos, impedid, impidan
+		- impidiendo, impedido
+		- en: to prevent
+	- importar (regular)
+		- importo, importas, importa, importamos, importáis, importan
+		- importaba, importabas, importaba, importábamos, importabais, importaban
+		- importé, importaste, importó, importamos, importasteis, importaron
+		- importaré, importarás, importará, importaremos, importaréis, importarán
+		- importaría, importarías, importaría, importaríamos, importaríais, importarían
+		- importe, importes, importe, importemos, importéis, importen
+		- importara, importaras, importara, importáramos, importarais, importaran
+		- *, importa, importe, importemos, importad, importen
+		- importando, importado
+		- en: to matter, to import
+	- impresionar (regular)
+		- impresiono, impresionas, impresiona, impresionamos, impresionáis, impresionan
+		- impresionaba, impresionabas, impresionaba, impresionábamos, impresionabais, impresionaban
+		- impresioné, impresionaste, impresionó, impresionamos, impresionasteis, impresionaron
+		- impresionaré, impresionarás, impresionará, impresionaremos, impresionaréis, impresionarán
+		- impresionaría, impresionarías, impresionaría, impresionaríamos, impresionaríais, impresionarían
+		- impresione, impresiones, impresione, impresionemos, impresionéis, impresionen
+		- impresionara, impresionaras, impresionara, impresionáramos, impresionarais, impresionaran
+		- *, impresiona, impresione, impresionemos, impresionad, impresionen
+		- impresionando, impresionado
+		- en: to impress
+	- indicar (regular)
+		- indico, indicas, indica, indicamos, indicáis, indican
+		- indicaba, indicabas, indicaba, indicábamos, indicabais, indicaban
+		- indiqué, indicaste, indicó, indicamos, indicasteis, indicaron
+		- indicaré, indicarás, indicará, indicaremos, indicaréis, indicarán
+		- indicaría, indicarías, indicaría, indicaríamos, indicaríais, indicarían
+		- indique, indiques, indique, indiquemos, indiquéis, indiquen
+		- indicara, indicaras, indicara, indicáramos, indicarais, indicaran
+		- *, indica, indique, indiquemos, indicad, indiquen
+		- indicando, indicado
+		- en: to indicate
+	- informar (regular)
+		- informo, informas, informa, informamos, informáis, informan
+		- informaba, informabas, informaba, informábamos, informabais, informaban
+		- informé, informaste, informó, informamos, informasteis, informaron
+		- informaré, informarás, informará, informaremos, informaréis, informarán
+		- informaría, informarías, informaría, informaríamos, informaríais, informarían
+		- informe, informes, informe, informemos, informéis, informen
+		- informara, informaras, informara, informáramos, informarais, informaran
+		- *, informa, informe, informemos, informad, informen
+		- informando, informado
+		- en: to inform
+	- iniciar (regular)
+		- inicio, inicias, inicia, iniciamos, iniciáis, inician
+		- iniciaba, iniciabas, iniciaba, iniciábamos, iniciabais, iniciaban
+		- inicié, iniciaste, inició, iniciamos, iniciasteis, iniciaron
+		- iniciaré, iniciarás, iniciará, iniciaremos, iniciaréis, iniciarán
+		- iniciaría, iniciarías, iniciaría, iniciaríamos, iniciaríais, iniciarían
+		- inicie, inicies, inicie, iniciemos, iniciéis, inicien
+		- iniciara, iniciaras, iniciara, iniciáramos, iniciarais, iniciaran
+		- *, inicia, inicie, iniciemos, iniciad, inicien
+		- iniciando, iniciado
+		- en: to initiate, to start
+	- insistir (regular)
+		- insisto, insistes, insiste, insistimos, insistís, insisten
+		- insistía, insistías, insistía, insistíamos, insistíais, insistían
+		- insistí, insististe, insistió, insistimos, insististeis, insistieron
+		- insistiré, insistirás, insistirá, insistiremos, insistiréis, insistirán
+		- insistiría, insistirías, insistiría, insistiríamos, insistiríais, insistirían
+		- insista, insistas, insista, insistamos, insistáis, insistan
+		- insistiera, insistieras, insistiera, insistiéramos, insistierais, insistieran
+		- *, insiste, insista, insistamos, insistid, insistan
+		- insistiendo, insistido
+		- en: to insist
+	- instalar (regular)
+		- instalo, instalas, instala, instalamos, instaláis, instalan
+		- instalaba, instalabas, instalaba, instalábamos, instalabais, instalaban
+		- instalé, instalaste, instaló, instalamos, instalasteis, instalaron
+		- instalaré, instalarás, instalará, instalaremos, instalaréis, instalarán
+		- instalaría, instalarías, instalaría, instalaríamos, instalaríais, instalarían
+		- instale, instales, instale, instalemos, instaléis, instalen
+		- instalara, instalaras, instalara, instaláramos, instalarais, instalaran
+		- *, instala, instale, instalemos, instalad, instalen
+		- instalando, instalado
+		- en: to install
+	- intentar (regular)
+		- intento, intentas, intenta, intentamos, intentáis, intentan
+		- intentaba, intentabas, intentaba, intentábamos, intentabais, intentaban
+		- intenté, intentaste, intentó, intentamos, intentasteis, intentaron
+		- intentaré, intentarás, intentará, intentaremos, intentaréis, intentarán
+		- intentaría, intentarías, intentaría, intentaríamos, intentaríais, intentarían
+		- intente, intentes, intente, intentemos, intentéis, intenten
+		- intentara, intentaras, intentara, intentáramos, intentarais, intentaran
+		- *, intenta, intente, intentemos, intentad, intenten
+		- intentando, intentado
+		- en: to try, to attempt
+	- interesar (regular)
+		- intereso, interesas, interesa, interesamos, interesáis, interesan
+		- interesaba, interesabas, interesaba, interesábamos, interesabais, interesaban
+		- interesé, interesaste, interesó, interesamos, interesasteis, interesaron
+		- interesaré, interesarás, interesará, interesaremos, interesaréis, interesarán
+		- interesaría, interesarías, interesaría, interesaríamos, interesaríais, interesarían
+		- interese, intereses, interese, interesemos, intereséis, interesen
+		- interesara, interesaras, interesara, interesáramos, interesarais, interesaran
+		- *, interesa, interese, interesemos, interesad, interesen
+		- interesando, interesado
+		- en: to interest
+	- interpretar (regular)
+		- interpreto, interpretas, interpreta, interpretamos, interpretáis, interpretan
+		- interpretaba, interpretabas, interpretaba, interpretábamos, interpretabais, interpretaban
+		- interpreté, interpretaste, interpretó, interpretamos, interpretasteis, interpretaron
+		- interpretaré, interpretarás, interpretará, interpretaremos, interpretaréis, interpretarán
+		- interpretaría, interpretarías, interpretaría, interpretaríamos, interpretaríais, interpretarían
+		- interprete, interpretes, interprete, interpretemos, interpretéis, interpreten
+		- interpretara, interpretaras, interpretara, interpretáramos, interpretarais, interpretaran
+		- *, interpreta, interprete, interpretemos, interpretad, interpreten
+		- interpretando, interpretado
+		- en: to interpret
+	- interrumpir (regular)
+		- interrumpo, interrumpes, interrumpe, interrumpimos, interrumpís, interrumpen
+		- interrumpía, interrumpías, interrumpía, interrumpíamos, interrumpíais, interrumpían
+		- interrumpí, interrumpiste, interrumpió, interrumpimos, interrumpisteis, interrumpieron
+		- interrumpiré, interrumpirás, interrumpirá, interrumpiremos, interrumpiréis, interrumpirán
+		- interrumpiría, interrumpirías, interrumpiría, interrumpiríamos, interrumpiríais, interrumpirían
+		- interrumpa, interrumpas, interrumpa, interrumpamos, interrumpáis, interrumpan
+		- interrumpiera, interrumpieras, interrumpiera, interrumpiéramos, interrumpierais, interrumpieran
+		- *, interrumpe, interrumpa, interrumpamos, interrumpid, interrumpan
+		- interrumpiendo, interrumpido
+		- en: to interrupt
+	- inventar (regular)
+		- invento, inventas, inventa, inventamos, inventáis, inventan
+		- inventaba, inventabas, inventaba, inventábamos, inventabais, inventaban
+		- inventé, inventaste, inventó, inventamos, inventasteis, inventaron
+		- inventaré, inventarás, inventará, inventaremos, inventaréis, inventarán
+		- inventaría, inventarías, inventaría, inventaríamos, inventaríais, inventarían
+		- invente, inventes, invente, inventemos, inventéis, inventen
+		- inventara, inventaras, inventara, inventáramos, inventarais, inventaran
+		- *, inventa, invente, inventemos, inventad, inventen
+		- inventando, inventado
+		- en: to invent
+	- investigar (regular)
+		- investigo, investigas, investiga, investigamos, investigáis, investigan
+		- investigaba, investigabas, investigaba, investigábamos, investigabais, investigaban
+		- investigué, investigaste, investigó, investigamos, investigasteis, investigaron
+		- investigaré, investigarás, investigará, investigaremos, investigaréis, investigarán
+		- investigaría, investigarías, investigaría, investigaríamos, investigaríais, investigarían
+		- investigue, investigues, investigue, investiguemos, investiguéis, investiguen
+		- investigara, investigaras, investigara, investigáramos, investigarais, investigaran
+		- *, investiga, investigue, investiguemos, investigad, investiguen
+		- investigando, investigado
+		- en: to investigate, to research
+	- juntar (regular)
+		- junto, juntas, junta, juntamos, juntáis, juntan
+		- juntaba, juntabas, juntaba, juntábamos, juntabais, juntaban
+		- junté, juntaste, juntó, juntamos, juntasteis, juntaron
+		- juntaré, juntarás, juntará, juntaremos, juntaréis, juntarán
+		- juntaría, juntarías, juntaría, juntaríamos, juntaríais, juntarían
+		- junte, juntes, junte, juntemos, juntéis, junten
+		- juntara, juntaras, juntara, juntáramos, juntarais, juntaran
+		- *, junta, junte, juntemos, juntad, junten
+		- juntando, juntado
+		- en: to gather, to join
+	- jurar (regular)
+		- juro, juras, jura, juramos, juráis, juran
+		- juraba, jurabas, juraba, jurábamos, jurabais, juraban
+		- juré, juraste, juró, juramos, jurasteis, juraron
+		- juraré, jurarás, jurará, juraremos, juraréis, jurarán
+		- juraría, jurarías, juraría, juraríamos, juraríais, jurarían
+		- jure, jures, jure, juremos, juréis, juren
+		- jurara, juraras, jurara, juráramos, jurarais, juraran
+		- *, jura, jure, juremos, jurad, juren
+		- jurando, jurado
+		- en: to swear
+	- justificar (regular)
+		- justifico, justificas, justifica, justificamos, justificáis, justifican
+		- justificaba, justificabas, justificaba, justificábamos, justificabais, justificaban
+		- justifiqué, justificaste, justificó, justificamos, justificasteis, justificaron
+		- justificaré, justificarás, justificará, justificaremos, justificaréis, justificarán
+		- justificaría, justificarías, justificaría, justificaríamos, justificaríais, justificarían
+		- justifique, justifiques, justifique, justifiquemos, justifiquéis, justifiquen
+		- justificara, justificaras, justificara, justificáramos, justificarais, justificaran
+		- *, justifica, justifique, justifiquemos, justificad, justifiquen
+		- justificando, justificado
+		- en: to justify
+	- lanzar (regular)
+		- lanzo, lanzas, lanza, lanzamos, lanzáis, lanzan
+		- lanzaba, lanzabas, lanzaba, lanzábamos, lanzabais, lanzaban
+		- lancé, lanzaste, lanzó, lanzamos, lanzasteis, lanzaron
+		- lanzaré, lanzarás, lanzará, lanzaremos, lanzaréis, lanzarán
+		- lanzaría, lanzarías, lanzaría, lanzaríamos, lanzaríais, lanzarían
+		- lance, lances, lance, lancemos, lancéis, lancen
+		- lanzara, lanzaras, lanzara, lanzáramos, lanzarais, lanzaran
+		- *, lanza, lance, lancemos, lanzad, lancen
+		- lanzando, lanzado
+		- en: to throw, to launch

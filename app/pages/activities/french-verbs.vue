@@ -563,9 +563,19 @@ const displayedPronouns = computed(() => {
   return PRONOUNS
 })
 
+function selectSingleVerbFromSearch(verbName: string) {
+  selectedVerbs.value = [verbName]
+  searchQuery.value = ''
+  activeStudyVerb.value = verbName
+  lastFocusedVerb.value = verbName
+}
+
 function handleVerbCardClick(verbName: string) {
   activeStudyVerb.value = verbName
   lastFocusedVerb.value = verbName
+  if (isSearching.value && searchMatchingVerbs.value.length >= 1) {
+    selectSingleVerbFromSearch(verbName)
+  }
 }
 
 // Verb Groups
@@ -728,13 +738,13 @@ function highlightWordMatches(word: string, normQuery: string): string {
     if (unmatchedBefore) {
       res += isCompleteWord
         ? escapeHtml(unmatchedBefore)
-        : `<span class="text-gray-400 dark:text-gray-300/75">${escapeHtml(unmatchedBefore)}</span>`
+        : `<span class="text-gray-900 dark:text-white">${escapeHtml(unmatchedBefore)}</span>`
     }
     const matchSlice = word.slice(searchPos, searchPos + normQuery.length)
     if (isCompleteWord) {
       res += escapeHtml(matchSlice)
     } else {
-      res += `<span class="text-[#333388] dark:text-[#818cf8] font-bold">${escapeHtml(matchSlice)}</span>`
+      res += `<span class="bg-[#333388]/20 dark:bg-[#818cf8]/30 text-gray-900 dark:text-white rounded-[2px]">${escapeHtml(matchSlice)}</span>`
     }
     lastIdx = searchPos + normQuery.length
   }
@@ -742,7 +752,7 @@ function highlightWordMatches(word: string, normQuery: string): string {
   if (unmatchedAfter) {
     res += isCompleteWord
       ? escapeHtml(unmatchedAfter)
-      : `<span class="text-gray-400 dark:text-gray-300/75">${escapeHtml(unmatchedAfter)}</span>`
+      : `<span class="text-gray-900 dark:text-white">${escapeHtml(unmatchedAfter)}</span>`
   }
   return res
 }
@@ -779,6 +789,7 @@ function highlightText(text: string): string {
 
 function verbMatchesSearch(v: FrenchVerb, normQuery: string): boolean {
   if (normalizeForSearch(v.verb).includes(normQuery)) return true
+  if (v.english && normalizeForSearch(v.english).includes(normQuery)) return true
   if (v.gerund && normalizeForSearch(v.gerund).includes(normQuery)) return true
   if (v.pastParticiple && normalizeForSearch(v.pastParticiple).includes(normQuery)) return true
   for (const tense of FINITE_TENSES) {
@@ -807,12 +818,7 @@ function isExactSearchMatch(text?: string | null): boolean {
   const normQueries = normalizedSearchTokens.value
   if (normQueries.length === 0) return false
   const normTrimmed = normalizeForSearch(text.trim())
-  if (normQueries.some(q => normTrimmed === q)) return true
-  const tokens = text.split(/([^\p{L}\p{M}]+)/u).filter(t => /[\p{L}\p{M}]/u.test(t))
-  return tokens.some(t => {
-    const normT = normalizeForSearch(t)
-    return normQueries.some(q => normT === q)
-  })
+  return normQueries.some(q => normTrimmed === q)
 }
 
 function getSearchCellClass(text?: string | null): string {
@@ -825,7 +831,7 @@ function getSearchCellClass(text?: string | null): string {
   if (isExactSearchMatch(text)) {
     return 'bg-gray-100 dark:bg-gray-800 text-[#333388] dark:text-[#818cf8] !border-[#333388] dark:!border-[#818cf8] shadow-[0_0_10px_rgba(255,255,255,0.4)] animate-pulse-bright relative z-10'
   }
-  return 'bg-gray-100 dark:bg-gray-800 text-gray-500 dark:text-gray-300/75 !border-[#333388]/50 dark:!border-[#818cf8]/50'
+  return 'bg-gray-100 dark:bg-gray-800 text-gray-500 dark:text-gray-300 !border-[#333388]/50 dark:!border-[#818cf8]/50'
 }
 
 const showStudyTenseSwitcher = computed(() => isSearching.value || (!isTestMode.value && !isRandomTestMode.value))
@@ -1498,11 +1504,50 @@ function buildRandomVerbExamplePrompt(word: string, context?: VerbExampleContext
   return templates[idx](target)
 }
 
+const STORAGE_EXAMPLE_MODE_KEY = 'langlearn_french_verb_example_mode'
+const exampleActionMode = ref<'site' | 'clipboard'>('site')
+const exampleCopiedFeedback = ref(false)
+let exampleCopiedTimer: ReturnType<typeof setTimeout> | null = null
+
+function loadExampleActionMode() {
+  if (!import.meta.client) return
+  try {
+    const saved = localStorage.getItem(STORAGE_EXAMPLE_MODE_KEY)
+    if (saved === 'site' || saved === 'clipboard') {
+      exampleActionMode.value = saved
+    }
+  } catch {
+    // Ignore storage errors
+  }
+}
+
+function setExampleActionMode(mode: 'site' | 'clipboard') {
+  exampleActionMode.value = mode
+  if (import.meta.client) {
+    try {
+      localStorage.setItem(STORAGE_EXAMPLE_MODE_KEY, mode)
+    } catch {
+      // Ignore storage errors
+    }
+  }
+}
+
 function openGoogleExamples(rawWord: string, context?: VerbExampleContext) {
   if (!rawWord || !import.meta.client) return
   const cleanWord = rawWord.split('/')[0].trim()
   if (!cleanWord || cleanWord === '—' || cleanWord === '---' || cleanWord === '-' || cleanWord === 'n/a') return
   const query = buildRandomVerbExamplePrompt(cleanWord, context)
+  if (exampleActionMode.value === 'clipboard') {
+    if (navigator.clipboard?.writeText) {
+      navigator.clipboard.writeText(query).catch(() => {})
+    }
+    exampleCopiedFeedback.value = true
+    if (exampleCopiedTimer) clearTimeout(exampleCopiedTimer)
+    exampleCopiedTimer = setTimeout(() => {
+      exampleCopiedFeedback.value = false
+    }, 2200)
+    return
+  }
   const url = `https://www.google.com/search?q=${encodeURIComponent(query)}`
   window.open(url, '_blank')
 }
@@ -1703,6 +1748,61 @@ function validateRetestItem(item: DifficultWord) {
   }
 }
 
+const STORAGE_TEST_STATE_KEY = 'langlearn_french_verb_test_inputs'
+
+function loadTestInputsState() {
+  if (!import.meta.client) return
+  try {
+    const raw = localStorage.getItem(STORAGE_TEST_STATE_KEY)
+    if (!raw) return
+    const parsed = JSON.parse(raw)
+    if (parsed && typeof parsed === 'object') {
+      if (parsed.userAnswers && typeof parsed.userAnswers === 'object') userAnswers.value = parsed.userAnswers
+      if (parsed.answerStatuses && typeof parsed.answerStatuses === 'object') answerStatuses.value = parsed.answerStatuses
+      if (parsed.mobileRevealedCells && typeof parsed.mobileRevealedCells === 'object') mobileRevealedCells.value = parsed.mobileRevealedCells
+    }
+  } catch {
+    // Ignore malformed storage
+  }
+}
+
+function saveTestInputsState() {
+  if (!import.meta.client) return
+  try {
+    localStorage.setItem(STORAGE_TEST_STATE_KEY, JSON.stringify({
+      userAnswers: userAnswers.value,
+      answerStatuses: answerStatuses.value,
+      mobileRevealedCells: mobileRevealedCells.value
+    }))
+  } catch {
+    // Ignore storage errors
+  }
+}
+
+watch([userAnswers, answerStatuses, mobileRevealedCells], () => {
+  saveTestInputsState()
+}, { deep: true })
+
+function resetVerbTestInputs(verbName: string) {
+  const prefix = `${verbName}-`
+  const nextAnswers: Record<string, string> = {}
+  for (const [k, v] of Object.entries(userAnswers.value)) {
+    if (!k.startsWith(prefix)) nextAnswers[k] = v
+  }
+  const nextStatuses: Record<string, 'correct' | 'incorrect' | null> = {}
+  for (const [k, v] of Object.entries(answerStatuses.value)) {
+    if (!k.startsWith(prefix)) nextStatuses[k] = v
+  }
+  const nextRevealed: Record<string, boolean> = {}
+  for (const [k, v] of Object.entries(mobileRevealedCells.value)) {
+    if (!k.startsWith(prefix)) nextRevealed[k] = v
+  }
+  userAnswers.value = nextAnswers
+  answerStatuses.value = nextStatuses
+  mobileRevealedCells.value = nextRevealed
+  saveTestInputsState()
+}
+
 function resetTestInputs() {
   if (hintState.value?.timer) clearTimeout(hintState.value.timer)
   hintState.value = null
@@ -1712,6 +1812,7 @@ function resetTestInputs() {
   activeFocusedVerb.value = null
   activeFocusedTenseKey.value = null
   activeFocusedPronounIdx.value = null
+  saveTestInputsState()
 }
 
 function selectAllVerbs() {
@@ -2312,7 +2413,6 @@ function enableStudyMode() {
   pausedFullTest.value = false
   currentMobilePronounIdx.value = 0
   verbMobilePronounIdx.value = Object.fromEntries(verbs.map(v => [v.verb, 0]))
-  resetTestInputs()
 }
 
 watch(
@@ -2340,7 +2440,6 @@ function toggleFullTest() {
   }
   isTestMode.value = !isTestMode.value
   pausedFullTest.value = false
-  resetTestInputs()
   if (isTestMode.value && !isMobile.value) {
     nextTick(() => {
       if (isSearchActiveOrFocused.value || isSearching.value || (typeof document !== 'undefined' && document.activeElement?.id?.startsWith('verb-search-input'))) {
@@ -2654,6 +2753,8 @@ onMounted(() => {
     isPageLoading.value = false
   }, 200)
   if (import.meta.client) {
+    loadExampleActionMode()
+    loadTestInputsState()
     window.addEventListener('resize', checkMobile)
     window.addEventListener('keydown', handleGlobalKeyDown)
   }
@@ -3407,6 +3508,24 @@ onUnmounted(() => {
       class="space-y-4 transition-all duration-200"
       :class="!hasLoadedState ? 'blur-[3px] opacity-40 pointer-events-none select-none' : ''"
     >
+      <!-- Clickable Matching Verbs List when searching returns 1+ verbs -->
+      <div
+        v-if="isSearching && displayedVerbList.length >= 1"
+        class="flex flex-wrap items-center justify-center gap-1.5 px-1"
+      >
+        <span class="text-[11px] font-semibold text-gray-500 dark:text-gray-400 mr-1">Matches:</span>
+        <button
+          v-for="mVerb in displayedVerbList"
+          :key="`match-chip-${mVerb.verb}`"
+          type="button"
+          @click="selectSingleVerbFromSearch(mVerb.verb)"
+          class="px-2 py-0.5 rounded-lg text-xs font-bold border border-gray-300 dark:border-gray-600 bg-gray-100 dark:bg-gray-800 text-gray-900 dark:text-white hover:border-[#333388] hover:text-[#333388] dark:hover:border-[#818cf8] dark:hover:text-[#818cf8] transition-colors cursor-pointer"
+          :title="`Select ${mVerb.verb}`"
+        >
+          {{ mVerb.verb }}
+        </button>
+      </div>
+
       <!-- Active Words Title when 2+ words selected (hidden if all words are selected) -->
       <div
         v-if="!isSearching && selectedVerbs.length > 1 && selectedVerbs.length < verbs.length"
@@ -3954,6 +4073,15 @@ onUnmounted(() => {
           >
             Verb Groups ↗
           </a>
+          <button
+            v-if="isTestMode"
+            type="button"
+            @click.stop="resetVerbTestInputs(verb.verb)"
+            class="ml-auto px-2 py-0.5 rounded-lg text-[11px] font-bold border border-gray-300 dark:border-gray-600 bg-gray-100 dark:bg-gray-800 text-gray-600 dark:text-gray-300 hover:text-gray-900 dark:hover:text-white hover:bg-gray-200 dark:hover:bg-gray-700 transition-colors cursor-pointer"
+            title="Reset all test cells for this verb to blank"
+          >
+            Reset
+          </button>
         </div>
       </div>
     </div>
@@ -4015,17 +4143,25 @@ onUnmounted(() => {
         </div>
       </div>
 
-      <div>
+      <div v-if="isSearching" class="flex flex-wrap items-center justify-center gap-2">
+        <a
+          :href="`https://conjugator.reverso.net/conjugation-french-verb-${encodeURIComponent(searchQuery.trim())}.html`"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="px-3.5 py-2 rounded-xl text-xs font-bold border transition-colors bg-[#333388]/15 text-[#333388] dark:text-[#818cf8] border-[#333388]/40 hover:bg-[#333388]/25"
+        >
+          Lookup at Reverso ↗
+        </a>
         <button
-          v-if="isSearching"
           type="button"
           @click="clearSearch(true)"
           class="px-3.5 py-2 rounded-xl text-xs font-bold border transition-colors bg-gray-100 dark:bg-gray-800 hover:bg-gray-200 dark:hover:bg-gray-700 text-gray-900 dark:text-white border-gray-300 dark:border-gray-600 cursor-pointer"
         >
           Clear Search
         </button>
+      </div>
+      <div v-else>
         <button
-          v-else
           type="button"
           @click="selectedVerbs = verbs.map(v => v.verb)"
           class="text-xs font-bold text-[#333388] dark:text-[#818cf8] underline cursor-pointer"
@@ -4082,6 +4218,24 @@ onUnmounted(() => {
             {{ verbRequestErrors[getVerbRequestKey(token)] || 'Request failed' }}
           </span>
         </template>
+      </div>
+
+      <!-- Clickable Matching Verbs List when searching returns 1+ verbs -->
+      <div
+        v-if="isSearching && displayedVerbList.length >= 1"
+        class="flex flex-wrap items-center justify-center gap-1.5 px-1"
+      >
+        <span class="text-[11px] font-semibold text-gray-500 dark:text-gray-400 mr-1">Matches:</span>
+        <button
+          v-for="mVerb in displayedVerbList"
+          :key="`match-chip-${mVerb.verb}`"
+          type="button"
+          @click="selectSingleVerbFromSearch(mVerb.verb)"
+          class="px-2 py-0.5 rounded-lg text-xs font-bold border border-gray-300 dark:border-gray-600 bg-gray-100 dark:bg-gray-800 text-gray-900 dark:text-white hover:border-[#333388] hover:text-[#333388] dark:hover:border-[#818cf8] dark:hover:text-[#818cf8] transition-colors cursor-pointer"
+          :title="`Select ${mVerb.verb}`"
+        >
+          {{ mVerb.verb }}
+        </button>
       </div>
 
       <!-- Active Words Title when 2+ words selected (hidden if all words are selected) -->
@@ -4278,7 +4432,7 @@ onUnmounted(() => {
                 <span
                   v-else
                   @click.stop="openGoogleExamples(verb.gerund, { verb: verb.verb, tenseKey: 'gerund', tenseLabel: 'Part. prés.' })"
-                  class="px-1.5 pt-[1px] pb-[3px] rounded-md text-[11px] font-bold border min-w-[50px] text-center cursor-pointer"
+                  class="px-1.5 pt-[2px] pb-[2px] rounded-md text-[11px] font-bold border min-w-[50px] text-center cursor-pointer"
                   :class="[getSearchCellClass(verb.gerund), getIrregularCellHighlightClass(verb, 'gerund')]"
                   v-html="highlightText(verb.gerund)"
                 >
@@ -4339,7 +4493,7 @@ onUnmounted(() => {
                 <span
                   v-else
                   @click.stop="openGoogleExamples(verb.pastParticiple, { verb: verb.verb, tenseKey: 'pastParticiple', tenseLabel: 'Part. passé' })"
-                  class="px-1.5 pt-[1px] pb-[3px] rounded-md text-[11px] font-bold border min-w-[50px] text-center cursor-pointer"
+                  class="px-1.5 pt-[2px] pb-[2px] rounded-md text-[11px] font-bold border min-w-[50px] text-center cursor-pointer"
                   :class="[getSearchCellClass(verb.pastParticiple), getIrregularCellHighlightClass(verb, 'pastParticiple')]"
                   v-html="highlightText(verb.pastParticiple)"
                 >
@@ -4469,7 +4623,7 @@ onUnmounted(() => {
                         <span
                           v-else
                           @click.stop="openGoogleExamples(verb.gerund, { verb: verb.verb, tenseKey: 'gerund', tenseLabel: 'Part. prés.' })"
-                          class="px-1.5 pt-[1px] pb-[3px] rounded-md text-[11px] font-bold border min-w-[54px] text-center cursor-pointer"
+                          class="px-1.5 pt-[2px] pb-[2px] rounded-md text-[11px] font-bold border min-w-[54px] text-center cursor-pointer"
                           :class="[getSearchCellClass(verb.gerund), getIrregularCellHighlightClass(verb, 'gerund')]"
                           v-html="highlightText(verb.gerund)"
                         >
@@ -4534,7 +4688,7 @@ onUnmounted(() => {
                         <span
                           v-else
                           @click.stop="openGoogleExamples(verb.pastParticiple, { verb: verb.verb, tenseKey: 'pastParticiple', tenseLabel: 'Part. passé' })"
-                          class="px-1.5 pt-[1px] pb-[3px] rounded-md text-[11px] font-bold border min-w-[54px] text-center cursor-pointer"
+                          class="px-1.5 pt-[2px] pb-[2px] rounded-md text-[11px] font-bold border min-w-[54px] text-center cursor-pointer"
                           :class="[getSearchCellClass(verb.pastParticiple), getIrregularCellHighlightClass(verb, 'pastParticiple')]"
                           v-html="highlightText(verb.pastParticiple)"
                         >
@@ -4704,7 +4858,7 @@ onUnmounted(() => {
                     <span
                       v-else
                       @click.stop="openGoogleExamples(tense.forms[p.idx], { verb: verb.verb, tenseKey: tense.key, tenseLabel: tense.label, pronounLabel: p.label })"
-                      class="inline-flex items-center justify-center w-full min-h-[28px] px-1.5 py-1 sm:px-2 sm:py-1.5 leading-tight rounded-md sm:rounded-xl text-[11px] sm:text-xs font-bold border text-center cursor-pointer"
+                      class="inline-flex items-center justify-center w-full min-h-[28px] px-1.5 pt-[3px] pb-[5px] sm:px-2 sm:pt-[5px] sm:pb-[7px] leading-tight rounded-md sm:rounded-xl text-[11px] sm:text-xs font-bold border text-center cursor-pointer"
                       :class="[getSearchCellClass(tense.forms[p.idx]), getIrregularCellHighlightClass(verb, tense.key, p.idx)]"
                       v-html="highlightText(tense.forms[p.idx] || '—')"
                     >
@@ -4746,6 +4900,15 @@ onUnmounted(() => {
           >
             Verb Groups ↗
           </a>
+          <button
+            v-if="isTestMode"
+            type="button"
+            @click.stop="resetVerbTestInputs(verb.verb)"
+            class="ml-auto px-2 py-0.5 rounded-lg text-[11px] font-bold border border-gray-300 dark:border-gray-600 bg-gray-100 dark:bg-gray-800 text-gray-600 dark:text-gray-300 hover:text-gray-900 dark:hover:text-white hover:bg-gray-200 dark:hover:bg-gray-700 transition-colors cursor-pointer"
+            title="Reset all test cells for this verb to blank"
+          >
+            Reset
+          </button>
         </div>
       </div>
     </div>
@@ -4887,6 +5050,35 @@ onUnmounted(() => {
           </button>
         </div>
       </div>
+    </div>
+
+    <!-- Generate Examples Switch -->
+    <div class="pt-4 pb-2 flex flex-col items-center gap-1.5 text-xs text-gray-500 dark:text-gray-400">
+      <div class="inline-flex items-center gap-2 flex-wrap justify-center">
+        <span class="font-semibold text-gray-700 dark:text-gray-300">Example generation mode:</span>
+        <div class="inline-flex items-center rounded-xl bg-gray-100 dark:bg-gray-800 border border-gray-300 dark:border-gray-700 p-0.5">
+          <button
+            type="button"
+            @click="setExampleActionMode('site')"
+            class="px-2.5 py-1 rounded-lg text-xs font-bold transition-colors cursor-pointer"
+            :class="exampleActionMode === 'site' ? 'bg-white dark:bg-[#182030] text-gray-900 dark:text-white shadow-xs' : 'text-gray-500 dark:text-gray-400 hover:text-gray-700 dark:hover:text-gray-200'"
+          >
+            search in new tab at Google
+          </button>
+          <button
+            type="button"
+            @click="setExampleActionMode('clipboard')"
+            class="px-2.5 py-1 rounded-lg text-xs font-bold transition-colors cursor-pointer"
+            :class="exampleActionMode === 'clipboard' ? 'bg-white dark:bg-[#182030] text-gray-900 dark:text-white shadow-xs' : 'text-gray-500 dark:text-gray-400 hover:text-gray-700 dark:hover:text-gray-200'"
+          >
+            copy to clipboard
+          </button>
+        </div>
+        <span v-if="exampleCopiedFeedback" class="text-emerald-500 font-bold">Copied!</span>
+      </div>
+      <p class="text-[11px] text-gray-400 dark:text-gray-500 text-center max-w-md">
+        Purpose of this switch: If Google is temporarily not showing AI generation, switch to copy-clipboard mode and paste into an AI chatbot.
+      </p>
     </div>
 
     <!-- Subtle Desktop Keyboard Shortcuts Note -->

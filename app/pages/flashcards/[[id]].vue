@@ -1762,7 +1762,21 @@ async function fetchUserSettings() {
     if (!route.params.id && !fromPronunciation.value) {
       if (data?.lastFlashcardStrategy) {
         if (data.lastFlashcardStrategy.startsWith('tag:')) {
-          selectedTag.value = data.lastFlashcardStrategy.slice(4)
+          const rest = data.lastFlashcardStrategy.slice(4)
+          const parts = rest.split(':').filter(Boolean)
+          if (parts.length > 0) {
+            const last = parts[parts.length - 1]
+            if (last === 'unlearned' || last === 'all') {
+              tagFilter.value = last
+              // Strip all trailing repeated :unlearned / :all suffixes caused by the old bug
+              while (parts.length > 1 && (parts[parts.length - 1] === 'unlearned' || parts[parts.length - 1] === 'all')) {
+                parts.pop()
+              }
+            }
+            selectedTag.value = parts.join(':') || null
+          } else {
+            selectedTag.value = null
+          }
         } else if (['last_imported', 'most_important', 'review_learned'].includes(data.lastFlashcardStrategy)) {
           selectedTag.value = null
           selectedStrategy.value = data.lastFlashcardStrategy as StrategyId

@@ -106,9 +106,79 @@ function setSortMode(mode: 'best_first' | 'untested_first') {
   }
 }
 
+const LEARNED_COOLDOWN_MS = 5 * 60 * 1000
+const LEARNED_COOLDOWN_STORAGE_KEY = 'langlearn_tags_learned_cooldowns'
+
+// Per-card cooldown expiry timestamp (ms) when flipped in testing mode
+const learnedCooldowns = ref<Record<string, number>>({})
+const cooldownNowMs = ref<number>(Date.now())
+let cooldownInterval: ReturnType<typeof setInterval> | null = null
+
+function loadLearnedCooldowns() {
+  if (!import.meta.client) return
+  try {
+    const raw = localStorage.getItem(LEARNED_COOLDOWN_STORAGE_KEY)
+    if (!raw) return
+    const parsed = JSON.parse(raw)
+    if (parsed && typeof parsed === 'object') {
+      const now = Date.now()
+      const cleaned: Record<string, number> = {}
+      for (const [id, exp] of Object.entries(parsed)) {
+        if (typeof exp === 'number' && exp > now) {
+          cleaned[id] = exp
+        }
+      }
+      learnedCooldowns.value = cleaned
+    }
+  } catch {
+    // Ignore malformed storage
+  }
+}
+
+function saveLearnedCooldowns() {
+  if (!import.meta.client) return
+  try {
+    const now = Date.now()
+    const pruned: Record<string, number> = {}
+    for (const [id, exp] of Object.entries(learnedCooldowns.value)) {
+      if (exp > now) pruned[id] = exp
+    }
+    localStorage.setItem(LEARNED_COOLDOWN_STORAGE_KEY, JSON.stringify(pruned))
+  } catch {
+    // Ignore storage errors
+  }
+}
+
+function startLearnedCooldown(cardId: string) {
+  const now = Date.now()
+  const existing = learnedCooldowns.value[cardId]
+  // Only start on first flip; do not reset an already-running countdown
+  if (typeof existing === 'number' && existing > now) return
+  learnedCooldowns.value = {
+    ...learnedCooldowns.value,
+    [cardId]: now + LEARNED_COOLDOWN_MS
+  }
+  cooldownNowMs.value = now
+  saveLearnedCooldowns()
+}
+
+function getLearnedCooldownRemainingMs(cardId: string): number {
+  const exp = learnedCooldowns.value[cardId]
+  if (typeof exp !== 'number') return 0
+  return Math.max(0, exp - cooldownNowMs.value)
+}
+
+function formatCooldownMMSS(ms: number): string {
+  const totalSeconds = Math.ceil(ms / 1000)
+  const mins = Math.floor(totalSeconds / 60)
+  const secs = totalSeconds % 60
+  return `${mins}:${String(secs).padStart(2, '0')}`
+}
+
 async function setCardStudyState(card: Flashcard, nextState: CardStudyState) {
   const currentState = getCardStudyState(card)
   if (currentState === nextState) return
+  if (nextState === 'learned' && getLearnedCooldownRemainingMs(card.id) > 0) return
 
   const prevStatus = card.status
   const prevNextTestTime = card.nextTestTime ?? null
@@ -423,9 +493,14 @@ function isCardRevealed(cardId: string): boolean {
 
 function toggleReveal(cardId: string) {
   if (isSearchActive.value || viewMode.value !== 'test') return
+  if (import.meta.client) {
+    const selection = window.getSelection()?.toString().trim()
+    if (selection) return
+  }
   const next = new Set(revealedIds.value)
   if (next.has(cardId)) {
     next.delete(cardId)
+    startLearnedCooldown(cardId)
   } else {
     next.add(cardId)
     const card = tagCards.value.find(c => c.id === cardId)
@@ -633,6 +708,13 @@ onMounted(async () => {
   }
 
   viewMode.value = savedMode
+  loadLearnedCooldowns()
+  if (import.meta.client) {
+    cooldownNowMs.value = Date.now()
+    cooldownInterval = setInterval(() => {
+      cooldownNowMs.value = Date.now()
+    }, 1000)
+  }
 
   const urlTag = typeof route.query.tag === 'string' && route.query.tag.trim() ? route.query.tag.trim() : null
   const urlLang = typeof route.query.lang === 'string' && route.query.lang.trim() ? route.query.lang.trim().toLowerCase() : null
@@ -650,6 +732,7 @@ onMounted(async () => {
 onBeforeUnmount(() => {
   if (permalinkCopyTimer) clearTimeout(permalinkCopyTimer)
   if (pulseTimer) clearTimeout(pulseTimer)
+  if (cooldownInterval) clearInterval(cooldownInterval)
 })
 </script>
 
@@ -979,7 +1062,7 @@ onBeforeUnmount(() => {
                   />
 
                   <!-- Source (Left/Top) & Target (Right/Bottom) -->
-                  <div class="flex-1 min-w-0 px-2 py-1 sm:px-3.5 sm:py-2.5 grid grid-cols-1 sm:grid-cols-2 gap-0 sm:gap-4 items-center">
+                  <div class="flex-1 min-w-0 px-2 py-1 sm:px-3.5 sm:py-2.5 grid grid-cols-1 sm:grid-cols-2 gap-0 sm:gap-4 items-center select-text">
                     <div class="text-xs sm:text-sm text-gray-300/75 italic leading-snug break-words flex items-center gap-1.5">
                       <span><template v-for="(part, pIdx) in getHighlightedParts(card.front)" :key="pIdx"><span v-if="part.match" class="bg-white/20 rounded-[2px]">{{ part.text }}</span><template v-else>{{ part.text }}</template></template></span>
                       <span
@@ -1026,11 +1109,23 @@ onBeforeUnmount(() => {
                         </button>
                         <button
                           type="button"
+                          :disabled="getLearnedCooldownRemainingMs(card.id) > 0 && getCardStudyState(card) !== 'learned'"
                           @click="setCardStudyState(card, 'learned')"
-                          class="px-1.5 py-0.5 rounded transition-colors cursor-pointer"
-                          :class="getCardStudyState(card) === 'learned' ? 'bg-emerald-500/30 text-emerald-200' : 'text-gray-400 hover:text-gray-200'"
+                          class="relative px-1.5 py-0.5 rounded transition-colors"
+                          :class="[
+                            getCardStudyState(card) === 'learned' ? 'bg-emerald-500/30 text-emerald-200 cursor-pointer' :
+                            getLearnedCooldownRemainingMs(card.id) > 0 ? 'text-gray-500 cursor-not-allowed' :
+                            'text-gray-400 hover:text-gray-200 cursor-pointer'
+                          ]"
+                          :title="getLearnedCooldownRemainingMs(card.id) > 0 ? `Available in ${formatCooldownMMSS(getLearnedCooldownRemainingMs(card.id))}` : 'Mark as learned'"
                         >
-                          learned
+                          <span :class="getLearnedCooldownRemainingMs(card.id) > 0 && getCardStudyState(card) !== 'learned' ? 'opacity-30' : ''">learned</span>
+                          <span
+                            v-if="getLearnedCooldownRemainingMs(card.id) > 0 && getCardStudyState(card) !== 'learned'"
+                            class="absolute inset-0 flex items-center justify-center font-mono text-[9px] font-bold text-amber-300 tabular-nums pointer-events-none"
+                          >
+                            {{ formatCooldownMMSS(getLearnedCooldownRemainingMs(card.id)) }}
+                          </span>
                         </button>
                       </div>
                     </div>

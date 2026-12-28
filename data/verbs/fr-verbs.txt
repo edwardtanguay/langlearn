@@ -1143,3 +1143,2203 @@
 		- !continsse, !continsses, !contînt, !continssions, !continssiez, !continssent
 		- *, !contiens, *, !contenons, !contenez, *
 		- !contenant, !contenu
+	- apercevoir (irregular) = to notice, to glimpse, to perceive
+		- aperçois, aperçois, aperçoit, apercevons, apercevez, aperçoivent
+		- apercevais, apercevais, apercevait, apercevions, aperceviez, apercevaient
+		- ai aperçu, as aperçu, a aperçu, avons aperçu, avez aperçu, ont aperçu
+		- aperçus, aperçus, aperçut, aperçûmes, aperçûtes, aperçurent
+		- apercevrai, apercevras, apercevra, apercevrons, apercevrez, apercevront
+		- apercevrais, apercevrais, apercevrait, apercevrions, apercevriez, apercevraient
+		- aperçoive, aperçoives, aperçoive, apercevions, aperceviez, aperçoivent
+		- aperçusse, aperçusses, aperçût, aperçussions, aperçussiez, aperçussent
+		- *, aperçois, *, apercevons, apercevez, *
+		- apercevant, aperçu
+	- accepter (regular) = to accept
+		- accepte, acceptes, accepte, acceptons, acceptez, acceptent
+		- acceptais, acceptais, acceptait, acceptions, acceptiez, acceptaient
+		- ai accepté, as accepté, a accepté, avons accepté, avez accepté, ont accepté
+		- acceptai, acceptas, accepta, acceptâmes, acceptâtes, acceptèrent
+		- accepterai, accepteras, acceptera, accepterons, accepterez, accepteront
+		- accepterais, accepterais, accepterait, accepterions, accepteriez, accepteraient
+		- accepte, acceptes, accepte, acceptions, acceptiez, acceptent
+		- acceptasse, acceptasses, acceptât, acceptassions, acceptassiez, acceptassent
+		- *, accepte, *, acceptons, acceptez, *
+		- acceptant, accepté
+	- accompagner (regular) = to accompany
+		- accompagne, accompagnes, accompagne, accompagnons, accompagnez, accompagnent
+		- accompagnais, accompagnais, accompagnait, accompagnions, accompagniez, accompagnaient
+		- ai accompagné, as accompagné, a accompagné, avons accompagné, avez accompagné, ont accompagné
+		- accompagnai, accompagnas, accompagna, accompagnâmes, accompagnâtes, accompagnèrent
+		- accompagnerai, accompagneras, accompagnera, accompagnerons, accompagnerez, accompagneront
+		- accompagnerais, accompagnerais, accompagnerait, accompagnerions, accompagneriez, accompagneraient
+		- accompagne, accompagnes, accompagne, accompagnions, accompagniez, accompagnent
+		- accompagnasse, accompagnasses, accompagnât, accompagnassions, accompagnassiez, accompagnassent
+		- *, accompagne, *, accompagnons, accompagnez, *
+		- accompagnant, accompagné
+	- accorder (regular) = to grant, to tune
+		- accorde, accordes, accorde, accordons, accordez, accordent
+		- accordais, accordais, accordait, accordions, accordiez, accordaient
+		- ai accordé, as accordé, a accordé, avons accordé, avez accordé, ont accordé
+		- accordai, accordas, accorda, accordâmes, accordâtes, accordèrent
+		- accorderai, accorderas, accordera, accorderons, accorderez, accorderont
+		- accorderais, accorderais, accorderait, accorderions, accorderiez, accorderaient
+		- accorde, accordes, accorde, accordions, accordiez, accordent
+		- accordasse, accordasses, accordât, accordassions, accordassiez, accordassent
+		- *, accorde, *, accordons, accordez, *
+		- accordant, accordé
+	- accrocher (regular) = to hang up
+		- accroche, accroches, accroche, accrochons, accrochez, accrochent
+		- accrochais, accrochais, accrochait, accrochions, accrochiez, accrochaient
+		- ai accroché, as accroché, a accroché, avons accroché, avez accroché, ont accroché
+		- accrochai, accrochas, accrocha, accrochâmes, accrochâtes, accrochèrent
+		- accrocherai, accrocheras, accrochera, accrocherons, accrocherez, accrocheront
+		- accrocherais, accrocherais, accrocherait, accrocherions, accrocheriez, accrocheraient
+		- accroche, accroches, accroche, accrochions, accrochiez, accrochent
+		- accrochasse, accrochasses, accrochât, accrochassions, accrochassiez, accrochassent
+		- *, accroche, *, accrochons, accrochez, *
+		- accrochant, accroché
+	- accuser (regular) = to accuse
+		- accuse, accuses, accuse, accusons, accusez, accusent
+		- accusais, accusais, accusait, accusions, accusiez, accusaient
+		- ai accusé, as accusé, a accusé, avons accusé, avez accusé, ont accusé
+		- accusai, accusas, accusa, accusâmes, accusâtes, accusèrent
+		- accuserai, accuseras, accusera, accuserons, accuserez, accuseront
+		- accuserais, accuserais, accuserait, accuserions, accuseriez, accuseraient
+		- accuse, accuses, accuse, accusions, accusiez, accusent
+		- accusasse, accusasses, accusât, accusassions, accusassiez, accusassent
+		- *, accuse, *, accusons, accusez, *
+		- accusant, accusé
+	- adapter (regular) = to adapt
+		- adapte, adaptes, adapte, adaptons, adaptez, adaptent
+		- adaptais, adaptais, adaptait, adaptions, adaptiez, adaptaient
+		- ai adapté, as adapté, a adapté, avons adapté, avez adapté, ont adapté
+		- adaptai, adaptas, adapta, adaptâmes, adaptâtes, adaptèrent
+		- adapterai, adapteras, adaptera, adapterons, adapterez, adapteront
+		- adapterais, adapterais, adapterait, adapterions, adapteriez, adapteraient
+		- adapte, adaptes, adapte, adaptions, adaptiez, adaptent
+		- adaptasse, adaptasses, adaptât, adaptassions, adaptassiez, adaptassent
+		- *, adapte, *, adaptons, adaptez, *
+		- adaptant, adapté
+	- admirer (regular) = to admire
+		- admire, admires, admire, admirons, admirez, admirent
+		- admirais, admirais, admirait, admirions, admiriez, admiraient
+		- ai admiré, as admiré, a admiré, avons admiré, avez admiré, ont admiré
+		- admirai, admiras, admira, admirâmes, admirâtes, admirèrent
+		- admirerai, admireras, admirera, admirerons, admirerez, admireront
+		- admirerais, admirerais, admirerait, admirerions, admireriez, admireraient
+		- admire, admires, admire, admirions, admiriez, admirent
+		- admirasse, admirasses, admirât, admirassions, admirassiez, admirassent
+		- *, admire, *, admirons, admirez, *
+		- admirant, admiré
+	- adorer (regular) = to adore
+		- adore, adores, adore, adorons, adorez, adorent
+		- adorais, adorais, adorait, adorions, adoriez, adoraient
+		- ai adoré, as adoré, a adoré, avons adoré, avez adoré, ont adoré
+		- adorai, adoras, adora, adorâmes, adorâtes, adorèrent
+		- adorerai, adoreras, adorera, adorerons, adorerez, adoreront
+		- adorerais, adorerais, adorerait, adorerions, adoreriez, adoreraient
+		- adore, adores, adore, adorions, adoriez, adorent
+		- adorasse, adorasses, adorât, adorassions, adorassiez, adorassent
+		- *, adore, *, adorons, adorez, *
+		- adorant, adoré
+	- adresser (regular) = to address
+		- adresse, adresses, adresse, adressons, adressez, adressent
+		- adressais, adressais, adressait, adressions, adressiez, adressaient
+		- ai adressé, as adressé, a adressé, avons adressé, avez adressé, ont adressé
+		- adressai, adressas, adressa, adressâmes, adressâtes, adressèrent
+		- adresserai, adresseras, adressera, adresserons, adresserez, adresseront
+		- adresserais, adresserais, adresserait, adresserions, adresseriez, adresseraient
+		- adresse, adresses, adresse, adressions, adressiez, adressent
+		- adressasse, adressasses, adressât, adressassions, adressassiez, adressassent
+		- *, adresse, *, adressons, adressez, *
+		- adressant, adressé
+	- affirmer (regular) = to assert
+		- affirme, affirmes, affirme, affirmons, affirmez, affirment
+		- affirmais, affirmais, affirmait, affirmions, affirmiez, affirmaient
+		- ai affirmé, as affirmé, a affirmé, avons affirmé, avez affirmé, ont affirmé
+		- affirmai, affirmas, affirma, affirmâmes, affirmâtes, affirmèrent
+		- affirmerai, affirmeras, affirmera, affirmerons, affirmerez, affirmeront
+		- affirmerais, affirmerais, affirmerait, affirmerions, affirmeriez, affirmeraient
+		- affirme, affirmes, affirme, affirmions, affirmiez, affirment
+		- affirmasse, affirmasses, affirmât, affirmassions, affirmassiez, affirmassent
+		- *, affirme, *, affirmons, affirmez, *
+		- affirmant, affirmé
+	- agiter (regular) = to shake
+		- agite, agites, agite, agitons, agitez, agitent
+		- agitais, agitais, agitait, agitions, agitiez, agitaient
+		- ai agité, as agité, a agité, avons agité, avez agité, ont agité
+		- agitai, agitas, agita, agitâmes, agitâtes, agitèrent
+		- agiterai, agiteras, agitera, agiterons, agiterez, agiteront
+		- agiterais, agiterais, agiterait, agiterions, agiteriez, agiteraient
+		- agite, agites, agite, agitions, agitiez, agitent
+		- agitasse, agitasses, agitât, agitassions, agitassiez, agitassent
+		- *, agite, *, agitons, agitez, *
+		- agitant, agité
+	- aider (regular) = to help
+		- aide, aides, aide, aidons, aidez, aident
+		- aidais, aidais, aidait, aidions, aidiez, aidaient
+		- ai aidé, as aidé, a aidé, avons aidé, avez aidé, ont aidé
+		- aidai, aidas, aida, aidâmes, aidâtes, aidèrent
+		- aiderai, aideras, aidera, aiderons, aiderez, aideront
+		- aiderais, aiderais, aiderait, aiderions, aideriez, aideraient
+		- aide, aides, aide, aidions, aidiez, aident
+		- aidasse, aidasses, aidât, aidassions, aidassiez, aidassent
+		- *, aide, *, aidons, aidez, *
+		- aidant, aidé
+	- ajouter (regular) = to add
+		- ajoute, ajoutes, ajoute, ajoutons, ajoutez, ajoutent
+		- ajoutais, ajoutais, ajoutait, ajoutions, ajoutiez, ajoutaient
+		- ai ajouté, as ajouté, a ajouté, avons ajouté, avez ajouté, ont ajouté
+		- ajoutai, ajoutas, ajouta, ajoutâmes, ajoutâtes, ajoutèrent
+		- ajouterai, ajouteras, ajoutera, ajouterons, ajouterez, ajouteront
+		- ajouterais, ajouterais, ajouterait, ajouterions, ajouteriez, ajouteraient
+		- ajoute, ajoutes, ajoute, ajoutions, ajoutiez, ajoutent
+		- ajoutasse, ajoutasses, ajoutât, ajoutassions, ajoutassiez, ajoutassent
+		- *, ajoute, *, ajoutons, ajoutez, *
+		- ajoutant, ajouté
+	- allumer (regular) = to turn on, to light
+		- allume, allumes, allume, allumons, allumez, allument
+		- allumais, allumais, allumait, allumions, allumiez, allumaient
+		- ai allumé, as allumé, a allumé, avons allumé, avez allumé, ont allumé
+		- allumai, allumas, alluma, allumâmes, allumâtes, allumèrent
+		- allumerai, allumeras, allumera, allumerons, allumerez, allumeront
+		- allumerais, allumerais, allumerait, allumerions, allumeriez, allumeraient
+		- allume, allumes, allume, allumions, allumiez, allument
+		- allumasse, allumasses, allumât, allumassions, allumassiez, allumassent
+		- *, allume, *, allumons, allumez, *
+		- allumant, allumé
+	- amuser (regular) = to amuse
+		- amuse, amuses, amuse, amusons, amusez, amusent
+		- amusais, amusais, amusait, amusions, amusiez, amusaient
+		- ai amusé, as amusé, a amusé, avons amusé, avez amusé, ont amusé
+		- amusai, amusas, amusa, amusâmes, amusâtes, amusèrent
+		- amuserai, amuseras, amusera, amuserons, amuserez, amuseront
+		- amuserais, amuserais, amuserait, amuserions, amuseriez, amuseraient
+		- amuse, amuses, amuse, amusions, amusiez, amusent
+		- amusasse, amusasses, amusât, amusassions, amusassiez, amusassent
+		- *, amuse, *, amusons, amusez, *
+		- amusant, amusé
+	- analyser (regular) = to analyze
+		- analyse, analyses, analyse, analysons, analysez, analysent
+		- analysais, analysais, analysait, analysions, analysiez, analysaient
+		- ai analysé, as analysé, a analysé, avons analysé, avez analysé, ont analysé
+		- analysai, analysas, analysa, analysâmes, analysâtes, analysèrent
+		- analyserai, analyseras, analysera, analyserons, analyserez, analyseront
+		- analyserais, analyserais, analyserait, analyserions, analyseriez, analyseraient
+		- analyse, analyses, analyse, analysions, analysiez, analysent
+		- analysasse, analysasses, analysât, analysassions, analysassiez, analysassent
+		- *, analyse, *, analysons, analysez, *
+		- analysant, analysé
+	- animer (regular) = to animate, to host
+		- anime, animes, anime, animons, animez, animent
+		- animais, animais, animait, animions, animiez, animaient
+		- ai animé, as animé, a animé, avons animé, avez animé, ont animé
+		- animai, animas, anima, animâmes, animâtes, animèrent
+		- animerai, animeras, animera, animerons, animerez, animeront
+		- animerais, animerais, animerait, animerions, animeriez, animeraient
+		- anime, animes, anime, animions, animiez, animent
+		- animasse, animasses, animât, animassions, animassiez, animassent
+		- *, anime, *, animons, animez, *
+		- animant, animé
+	- annoncer (regular) = to announce
+		- annonce, annonces, annonce, annonçons, annoncez, annoncent
+		- annonçais, annonçais, annonçait, annoncions, annonciez, annonçaient
+		- ai annoncé, as annoncé, a annoncé, avons annoncé, avez annoncé, ont annoncé
+		- annonçai, annonças, annonça, annonçâmes, annonçâtes, annoncèrent
+		- annoncerai, annonceras, annoncera, annoncerons, annoncerez, annonceront
+		- annoncerais, annoncerais, annoncerait, annoncerions, annonceriez, annonceraient
+		- annonce, annonces, annonce, annoncions, annonciez, annoncent
+		- annonçasse, annonçasses, annonçât, annonçassions, annonçassiez, annonçassent
+		- *, annonce, *, annonçons, annoncez, *
+		- annonçant, annoncé
+	- annuler (regular) = to cancel
+		- annule, annules, annule, annulons, annulez, annulent
+		- annulais, annulais, annulait, annulions, annuliez, annulaient
+		- ai annulé, as annulé, a annulé, avons annulé, avez annulé, ont annulé
+		- annulai, annulas, annula, annulâmes, annulâtes, annulèrent
+		- annulerai, annuleras, annulera, annulerons, annulerez, annuleront
+		- annulerais, annulerais, annulerait, annulerions, annuleriez, annuleraient
+		- annule, annules, annule, annulions, annuliez, annulent
+		- annulasse, annulasses, annulât, annulassions, annulassiez, annulassent
+		- *, annule, *, annulons, annulez, *
+		- annulant, annulé
+	- apporter (regular) = to bring (something)
+		- apporte, apportes, apporte, apportons, apportez, apportent
+		- apportais, apportais, apportait, apportions, apportiez, apportaient
+		- ai apporté, as apporté, a apporté, avons apporté, avez apporté, ont apporté
+		- apportai, apportas, apporta, apportâmes, apportâtes, apportèrent
+		- apporterai, apporteras, apportera, apporterons, apporterez, apporteront
+		- apporterais, apporterais, apporterait, apporterions, apporteriez, apporteraient
+		- apporte, apportes, apporte, apportions, apportiez, apportent
+		- apportasse, apportasses, apportât, apportassions, apportassiez, apportassent
+		- *, apporte, *, apportons, apportez, *
+		- apportant, apporté
+	- apprécier (regular) = to appreciate
+		- apprécie, apprécies, apprécie, apprécions, appréciez, apprécient
+		- appréciais, appréciais, appréciait, appréciions, appréciiez, appréciaient
+		- ai apprécié, as apprécié, a apprécié, avons apprécié, avez apprécié, ont apprécié
+		- appréciai, apprécias, apprécia, appréciâmes, appréciâtes, apprécièrent
+		- apprécierai, apprécieras, appréciera, apprécierons, apprécierez, apprécieront
+		- apprécierais, apprécierais, apprécierait, apprécierions, apprécieriez, apprécieraient
+		- apprécie, apprécies, apprécie, appréciions, appréciiez, apprécient
+		- appréciasse, appréciasses, appréciât, appréciassions, appréciassiez, appréciassent
+		- *, apprécie, *, apprécions, appréciez, *
+		- appréciant, apprécié
+	- approcher (regular) = to approach
+		- approche, approches, approche, approchons, approchez, approchent
+		- approchais, approchais, approchait, approchions, approchiez, approchaient
+		- ai approché, as approché, a approché, avons approché, avez approché, ont approché
+		- approchai, approchas, approcha, approchâmes, approchâtes, approchèrent
+		- approcherai, approcheras, approchera, approcherons, approcherez, approcheront
+		- approcherais, approcherais, approcherait, approcherions, approcheriez, approcheraient
+		- approche, approches, approche, approchions, approchiez, approchent
+		- approchasse, approchasses, approchât, approchassions, approchassiez, approchassent
+		- *, approche, *, approchons, approchez, *
+		- approchant, approché
+	- arrêter (regular) = to stop
+		- arrête, arrêtes, arrête, arrêtons, arrêtez, arrêtent
+		- arrêtais, arrêtais, arrêtait, arrêtions, arrêtiez, arrêtaient
+		- ai arrêté, as arrêté, a arrêté, avons arrêté, avez arrêté, ont arrêté
+		- arrêtai, arrêtas, arrêta, arrêtâmes, arrêtâtes, arrêtèrent
+		- arrêterai, arrêteras, arrêtera, arrêterons, arrêterez, arrêteront
+		- arrêterais, arrêterais, arrêterait, arrêterions, arrêteriez, arrêteraient
+		- arrête, arrêtes, arrête, arrêtions, arrêtiez, arrêtent
+		- arrêtasse, arrêtasses, arrêtât, arrêtassions, arrêtassiez, arrêtassent
+		- *, arrête, *, arrêtons, arrêtez, *
+		- arrêtant, arrêté
+	- assurer (regular) = to assure, to insure
+		- assure, assures, assure, assurons, assurez, assurent
+		- assurais, assurais, assurait, assurions, assuriez, assuraient
+		- ai assuré, as assuré, a assuré, avons assuré, avez assuré, ont assuré
+		- assurai, assuras, assura, assurâmes, assurâtes, assurèrent
+		- assurerai, assureras, assurera, assurerons, assurerez, assureront
+		- assurerais, assurerais, assurerait, assurerions, assureriez, assureraient
+		- assure, assures, assure, assurions, assuriez, assurent
+		- assurasse, assurasses, assurât, assurassions, assurassiez, assurassent
+		- *, assure, *, assurons, assurez, *
+		- assurant, assuré
+	- attacher (regular) = to attach, to tie
+		- attache, attaches, attache, attachons, attachez, attachent
+		- attachais, attachais, attachait, attachions, attachiez, attachaient
+		- ai attaché, as attaché, a attaché, avons attaché, avez attaché, ont attaché
+		- attachai, attachas, attacha, attachâmes, attachâtes, attachèrent
+		- attacherai, attacheras, attachera, attacherons, attacherez, attacheront
+		- attacherais, attacherais, attacherait, attacherions, attacheriez, attacheraient
+		- attache, attaches, attache, attachions, attachiez, attachent
+		- attachasse, attachasses, attachât, attachassions, attachassiez, attachassent
+		- *, attache, *, attachons, attachez, *
+		- attachant, attaché
+	- attaquer (regular) = to attack
+		- attaque, attaques, attaque, attaquons, attaquez, attaquent
+		- attaquais, attaquais, attaquait, attaquions, attaquiez, attaquaient
+		- ai attaqué, as attaqué, a attaqué, avons attaqué, avez attaqué, ont attaqué
+		- attaquai, attaquas, attaqua, attaquâmes, attaquâtes, attaquèrent
+		- attaquerai, attaqueras, attaquera, attaquerons, attaquerez, attaqueront
+		- attaquerais, attaquerais, attaquerait, attaquerions, attaqueriez, attaqueraient
+		- attaque, attaques, attaque, attaquions, attaquiez, attaquent
+		- attaquasse, attaquasses, attaquât, attaquassions, attaquassiez, attaquassent
+		- *, attaque, *, attaquons, attaquez, *
+		- attaquant, attaqué
+	- attirer (regular) = to attract
+		- attire, attires, attire, attirons, attirez, attirent
+		- attirais, attirais, attirait, attirions, attiriez, attiraient
+		- ai attiré, as attiré, a attiré, avons attiré, avez attiré, ont attiré
+		- attirai, attiras, attira, attirâmes, attirâtes, attirèrent
+		- attirerai, attireras, attirera, attirerons, attirerez, attireront
+		- attirerais, attirerais, attirerait, attirerions, attireriez, attireraient
+		- attire, attires, attire, attirions, attiriez, attirent
+		- attirasse, attirasses, attirât, attirassions, attirassiez, attirassent
+		- *, attire, *, attirons, attirez, *
+		- attirant, attiré
+	- augmenter (regular) = to increase
+		- augmente, augmentes, augmente, augmentons, augmentez, augmentent
+		- augmentais, augmentais, augmentait, augmentions, augmentiez, augmentaient
+		- ai augmenté, as augmenté, a augmenté, avons augmenté, avez augmenté, ont augmenté
+		- augmentai, augmentas, augmenta, augmentâmes, augmentâtes, augmentèrent
+		- augmenterai, augmenteras, augmentera, augmenterons, augmenterez, augmenteront
+		- augmenterais, augmenterais, augmenterait, augmenterions, augmenteriez, augmenteraient
+		- augmente, augmentes, augmente, augmentions, augmentiez, augmentent
+		- augmentasse, augmentasses, augmentât, augmentassions, augmentassiez, augmentassent
+		- *, augmente, *, augmentons, augmentez, *
+		- augmentant, augmenté
+	- avancer (regular) = to advance
+		- avance, avances, avance, avançons, avancez, avancent
+		- avançais, avançais, avançait, avancions, avanciez, avançaient
+		- ai avancé, as avancé, a avancé, avons avancé, avez avancé, ont avancé
+		- avançai, avanças, avança, avançâmes, avançâtes, avancèrent
+		- avancerai, avanceras, avancera, avancerons, avancerez, avanceront
+		- avancerais, avancerais, avancerait, avancerions, avanceriez, avanceraient
+		- avance, avances, avance, avancions, avanciez, avancent
+		- avançasse, avançasses, avançât, avançassions, avançassiez, avançassent
+		- *, avance, *, avançons, avancez, *
+		- avançant, avancé
+	- avouer (regular) = to admit, to confess
+		- avoue, avoues, avoue, avouons, avouez, avouent
+		- avouais, avouais, avouait, avouions, avouiez, avouaient
+		- ai avoué, as avoué, a avoué, avons avoué, avez avoué, ont avoué
+		- avouai, avouas, avoua, avouâmes, avouâtes, avouèrent
+		- avouerai, avoueras, avouera, avouerons, avouerez, avoueront
+		- avouerais, avouerais, avouerait, avouerions, avoueriez, avoueraient
+		- avoue, avoues, avoue, avouions, avouiez, avouent
+		- avouasse, avouasses, avouât, avouassions, avouassiez, avouassent
+		- *, avoue, *, avouons, avouez, *
+		- avouant, avoué
+	- baisser (regular) = to lower
+		- baisse, baisses, baisse, baissons, baissez, baissent
+		- baissais, baissais, baissait, baissions, baissiez, baissaient
+		- ai baissé, as baissé, a baissé, avons baissé, avez baissé, ont baissé
+		- baissai, baissas, baissa, baissâmes, baissâtes, baissèrent
+		- baisserai, baisseras, baissera, baisserons, baisserez, baisseront
+		- baisserais, baisserais, baisserait, baisserions, baisseriez, baisseraient
+		- baisse, baisses, baisse, baissions, baissiez, baissent
+		- baissasse, baissasses, baissât, baissassions, baissassiez, baissassent
+		- *, baisse, *, baissons, baissez, *
+		- baissant, baissé
+	- blesser (regular) = to injure, to hurt
+		- blesse, blesses, blesse, blessons, blessez, blessent
+		- blessais, blessais, blessait, blessions, blessiez, blessaient
+		- ai blessé, as blessé, a blessé, avons blessé, avez blessé, ont blessé
+		- blessai, blessas, blessa, blessâmes, blessâtes, blessèrent
+		- blesserai, blesseras, blessera, blesserons, blesserez, blesseront
+		- blesserais, blesserais, blesserait, blesserions, blesseriez, blesseraient
+		- blesse, blesses, blesse, blessions, blessiez, blessent
+		- blessasse, blessasses, blessât, blessassions, blessassiez, blessassent
+		- *, blesse, *, blessons, blessez, *
+		- blessant, blessé
+	- bloquer (regular) = to block
+		- bloque, bloques, bloque, bloquons, bloquez, bloquent
+		- bloquais, bloquais, bloquait, bloquions, bloquiez, bloquaient
+		- ai bloqué, as bloqué, a bloqué, avons bloqué, avez bloqué, ont bloqué
+		- bloquai, bloquas, bloqua, bloquâmes, bloquâtes, bloquèrent
+		- bloquerai, bloqueras, bloquera, bloquerons, bloquerez, bloqueront
+		- bloquerais, bloquerais, bloquerait, bloquerions, bloqueriez, bloqueraient
+		- bloque, bloques, bloque, bloquions, bloquiez, bloquent
+		- bloquasse, bloquasses, bloquât, bloquassions, bloquassiez, bloquassent
+		- *, bloque, *, bloquons, bloquez, *
+		- bloquant, bloqué
+	- bouger (regular) = to move
+		- bouge, bouges, bouge, bougeons, bougez, bougent
+		- bougeais, bougeais, bougeait, bougions, bougiez, bougeaient
+		- ai bougé, as bougé, a bougé, avons bougé, avez bougé, ont bougé
+		- bougeai, bougeas, bougea, bougeâmes, bougeâtes, bougèrent
+		- bougerai, bougeras, bougera, bougerons, bougerez, bougeront
+		- bougerais, bougerais, bougerait, bougerions, bougeriez, bougeraient
+		- bouge, bouges, bouge, bougions, bougiez, bougent
+		- bougeasse, bougeasses, bougeât, bougeassions, bougeassiez, bougeassent
+		- *, bouge, *, bougeons, bougez, *
+		- bougeant, bougé
+	- briller (regular) = to shine
+		- brille, brilles, brille, brillons, brillez, brillent
+		- brillais, brillais, brillait, brillions, brilliez, brillaient
+		- ai brillé, as brillé, a brillé, avons brillé, avez brillé, ont brillé
+		- brillai, brillas, brilla, brillâmes, brillâtes, brillèrent
+		- brillerai, brilleras, brillera, brillerons, brillerez, brilleront
+		- brillerais, brillerais, brillerait, brillerions, brilleriez, brilleraient
+		- brille, brilles, brille, brillions, brilliez, brillent
+		- brillasse, brillasses, brillât, brillassions, brillassiez, brillassent
+		- *, brille, *, brillons, brillez, *
+		- brillant, brillé
+	- brûler (regular) = to burn
+		- brûle, brûles, brûle, brûlons, brûlez, brûlent
+		- brûlais, brûlais, brûlait, brûlions, brûliez, brûlaient
+		- ai brûlé, as brûlé, a brûlé, avons brûlé, avez brûlé, ont brûlé
+		- brûlai, brûlas, brûla, brûlâmes, brûlâtes, brûlèrent
+		- brûlerai, brûleras, brûlera, brûlerons, brûlerez, brûleront
+		- brûlerais, brûlerais, brûlerait, brûlerions, brûleriez, brûleraient
+		- brûle, brûles, brûle, brûlions, brûliez, brûlent
+		- brûlasse, brûlasses, brûlât, brûlassions, brûlassiez, brûlassent
+		- *, brûle, *, brûlons, brûlez, *
+		- brûlant, brûlé
+	- cacher (regular) = to hide
+		- cache, caches, cache, cachons, cachez, cachent
+		- cachais, cachais, cachait, cachions, cachiez, cachaient
+		- ai caché, as caché, a caché, avons caché, avez caché, ont caché
+		- cachai, cachas, cacha, cachâmes, cachâtes, cachèrent
+		- cacherai, cacheras, cachera, cacherons, cacherez, cacheront
+		- cacherais, cacherais, cacherait, cacherions, cacheriez, cacheraient
+		- cache, caches, cache, cachions, cachiez, cachent
+		- cachasse, cachasses, cachât, cachassions, cachassiez, cachassent
+		- *, cache, *, cachons, cachez, *
+		- cachant, caché
+	- calmer (regular) = to calm
+		- calme, calmes, calme, calmons, calmez, calment
+		- calmais, calmais, calmait, calmions, calmiez, calmaient
+		- ai calmé, as calmé, a calmé, avons calmé, avez calmé, ont calmé
+		- calmai, calmas, calma, calmâmes, calmâtes, calmèrent
+		- calmerai, calmeras, calmera, calmerons, calmerez, calmeront
+		- calmerais, calmerais, calmerait, calmerions, calmeriez, calmeraient
+		- calme, calmes, calme, calmions, calmiez, calment
+		- calmasse, calmasses, calmât, calmassions, calmassiez, calmassent
+		- *, calme, *, calmons, calmez, *
+		- calmant, calmé
+	- casser (regular) = to break
+		- casse, casses, casse, cassons, cassez, cassent
+		- cassais, cassais, cassait, cassions, cassiez, cassaient
+		- ai cassé, as cassé, a cassé, avons cassé, avez cassé, ont cassé
+		- cassai, cassas, cassa, cassâmes, cassâtes, cassèrent
+		- casserai, casseras, cassera, casserons, casserez, casseront
+		- casserais, casserais, casserait, casserions, casseriez, casseraient
+		- casse, casses, casse, cassions, cassiez, cassent
+		- cassasse, cassasses, cassât, cassassions, cassassiez, cassassent
+		- *, casse, *, cassons, cassez, *
+		- cassant, cassé
+	- causer (regular) = to cause, to chat
+		- cause, causes, cause, causons, causez, causent
+		- causais, causais, causait, causions, causiez, causaient
+		- ai causé, as causé, a causé, avons causé, avez causé, ont causé
+		- causai, causas, causa, causâmes, causâtes, causèrent
+		- causerai, causeras, causera, causerons, causerez, causeront
+		- causerais, causerais, causerait, causerions, causeriez, causeraient
+		- cause, causes, cause, causions, causiez, causent
+		- causasse, causasses, causât, causassions, causassiez, causassent
+		- *, cause, *, causons, causez, *
+		- causant, causé
+	- cesser (regular) = to cease, to stop
+		- cesse, cesses, cesse, cessons, cessez, cessent
+		- cessais, cessais, cessait, cessions, cessiez, cessaient
+		- ai cessé, as cessé, a cessé, avons cessé, avez cessé, ont cessé
+		- cessai, cessas, cessa, cessâmes, cessâtes, cessèrent
+		- cesserai, cesseras, cessera, cesserons, cesserez, cesseront
+		- cesserais, cesserais, cesserait, cesserions, cesseriez, cesseraient
+		- cesse, cesses, cesse, cessions, cessiez, cessent
+		- cessasse, cessasses, cessât, cessassions, cessassiez, cessassent
+		- *, cesse, *, cessons, cessez, *
+		- cessant, cessé
+	- changer (regular) = to change
+		- change, changes, change, changeons, changez, changent
+		- changeais, changeais, changeait, changions, changiez, changeaient
+		- ai changé, as changé, a changé, avons changé, avez changé, ont changé
+		- changeai, changeas, changea, changeâmes, changeâtes, changèrent
+		- changerai, changeras, changera, changerons, changerez, changeront
+		- changerais, changerais, changerait, changerions, changeriez, changeraient
+		- change, changes, change, changions, changiez, changent
+		- changeasse, changeasses, changeât, changeassions, changeassiez, changeassent
+		- *, change, *, changeons, changez, *
+		- changeant, changé
+	- chanter (regular) = to sing
+		- chante, chantes, chante, chantons, chantez, chantent
+		- chantais, chantais, chantait, chantions, chantiez, chantaient
+		- ai chanté, as chanté, a chanté, avons chanté, avez chanté, ont chanté
+		- chantai, chantas, chanta, chantâmes, chantâtes, chantèrent
+		- chanterai, chanteras, chantera, chanterons, chanterez, chanteront
+		- chanterais, chanterais, chanterait, chanterions, chanteriez, chanteraient
+		- chante, chantes, chante, chantions, chantiez, chantent
+		- chantasse, chantasses, chantât, chantassions, chantassiez, chantassent
+		- *, chante, *, chantons, chantez, *
+		- chantant, chanté
+	- charger (regular) = to load, to charge
+		- charge, charges, charge, chargeons, chargez, chargent
+		- chargeais, chargeais, chargeait, chargions, chargiez, chargeaient
+		- ai chargé, as chargé, a chargé, avons chargé, avez chargé, ont chargé
+		- chargeai, chargeas, chargea, chargeâmes, chargeâtes, chargèrent
+		- chargerai, chargeras, chargera, chargerons, chargerez, chargeront
+		- chargerais, chargerais, chargerait, chargerions, chargeriez, chargeraient
+		- charge, charges, charge, chargions, chargiez, chargent
+		- chargeasse, chargeasses, chargeât, chargeassions, chargeassiez, chargeassent
+		- *, charge, *, chargeons, chargez, *
+		- chargeant, chargé
+	- chasser (regular) = to hunt, to chase
+		- chasse, chasses, chasse, chassons, chassez, chassent
+		- chassais, chassais, chassait, chassions, chassiez, chassaient
+		- ai chassé, as chassé, a chassé, avons chassé, avez chassé, ont chassé
+		- chassai, chassas, chassa, chassâmes, chassâtes, chassèrent
+		- chasserai, chasseras, chassera, chasserons, chasserez, chasseront
+		- chasserais, chasserais, chasserait, chasserions, chasseriez, chasseraient
+		- chasse, chasses, chasse, chassions, chassiez, chassent
+		- chassasse, chassasses, chassât, chassassions, chassassiez, chassassent
+		- *, chasse, *, chassons, chassez, *
+		- chassant, chassé
+	- chauffer (regular) = to heat
+		- chauffe, chauffes, chauffe, chauffons, chauffez, chauffent
+		- chauffais, chauffais, chauffait, chauffions, chauffiez, chauffaient
+		- ai chauffé, as chauffé, a chauffé, avons chauffé, avez chauffé, ont chauffé
+		- chauffai, chauffas, chauffa, chauffâmes, chauffâtes, chauffèrent
+		- chaufferai, chaufferas, chauffera, chaufferons, chaufferez, chaufferont
+		- chaufferais, chaufferais, chaufferait, chaufferions, chaufferiez, chaufferaient
+		- chauffe, chauffes, chauffe, chauffions, chauffiez, chauffent
+		- chauffasse, chauffasses, chauffât, chauffassions, chauffassiez, chauffassent
+		- *, chauffe, *, chauffons, chauffez, *
+		- chauffant, chauffé
+	- circuler (regular) = to circulate, to drive
+		- circule, circules, circule, circulons, circulez, circulent
+		- circulais, circulais, circulait, circulions, circuliez, circulaient
+		- ai circulé, as circulé, a circulé, avons circulé, avez circulé, ont circulé
+		- circulai, circulas, circula, circulâmes, circulâtes, circulèrent
+		- circulerai, circuleras, circulera, circulerons, circulerez, circuleront
+		- circulerais, circulerais, circulerait, circulerions, circuleriez, circuleraient
+		- circule, circules, circule, circulions, circuliez, circulent
+		- circulasse, circulasses, circulât, circulassions, circulassiez, circulassent
+		- *, circule, *, circulons, circulez, *
+		- circulant, circulé
+	- citer (regular) = to quote, to mention
+		- cite, cites, cite, citons, citez, citent
+		- citais, citais, citait, citions, citiez, citaient
+		- ai cité, as cité, a cité, avons cité, avez cité, ont cité
+		- citai, citas, cita, citâmes, citâtes, citèrent
+		- citerai, citeras, citera, citerons, citerez, citeront
+		- citerais, citerais, citerait, citerions, citeriez, citeraient
+		- cite, cites, cite, citions, citiez, citent
+		- citasse, citasses, citât, citassions, citassiez, citassent
+		- *, cite, *, citons, citez, *
+		- citant, cité
+	- classer (regular) = to classify, to file
+		- classe, classes, classe, classons, classez, classent
+		- classais, classais, classait, classions, classiez, classaient
+		- ai classé, as classé, a classé, avons classé, avez classé, ont classé
+		- classai, classas, classa, classâmes, classâtes, classèrent
+		- classerai, classeras, classera, classerons, classerez, classeront
+		- classerais, classerais, classerait, classerions, classeriez, classeraient
+		- classe, classes, classe, classions, classiez, classent
+		- classasse, classasses, classât, classassions, classassiez, classassent
+		- *, classe, *, classons, classez, *
+		- classant, classé
+	- coller (regular) = to stick, to glue
+		- colle, colles, colle, collons, collez, collent
+		- collais, collais, collait, collions, colliez, collaient
+		- ai collé, as collé, a collé, avons collé, avez collé, ont collé
+		- collai, collas, colla, collâmes, collâtes, collèrent
+		- collerai, colleras, collera, collerons, collerez, colleront
+		- collerais, collerais, collerait, collerions, colleriez, colleraient
+		- colle, colles, colle, collions, colliez, collent
+		- collasse, collasses, collât, collassions, collassiez, collassent
+		- *, colle, *, collons, collez, *
+		- collant, collé
+	- commander (regular) = to order
+		- commande, commandes, commande, commandons, commandez, commandent
+		- commandais, commandais, commandait, commandions, commandiez, commandaient
+		- ai commandé, as commandé, a commandé, avons commandé, avez commandé, ont commandé
+		- commandai, commandas, commanda, commandâmes, commandâtes, commandèrent
+		- commanderai, commanderas, commandera, commanderons, commanderez, commanderont
+		- commanderais, commanderais, commanderait, commanderions, commanderiez, commanderaient
+		- commande, commandes, commande, commandions, commandiez, commandent
+		- commandasse, commandasses, commandât, commandassions, commandassiez, commandassent
+		- *, commande, *, commandons, commandez, *
+		- commandant, commandé
+	- commenter (regular) = to comment
+		- commente, commentes, commente, commentons, commentez, commentent
+		- commentais, commentais, commentait, commentions, commentiez, commentaient
+		- ai commenté, as commenté, a commenté, avons commenté, avez commenté, ont commenté
+		- commentai, commentas, commenta, commentâmes, commentâtes, commentèrent
+		- commenterai, commenteras, commentera, commenterons, commenterez, commenteront
+		- commenterais, commenterais, commenterait, commenterions, commenteriez, commenteraient
+		- commente, commentes, commente, commentions, commentiez, commentent
+		- commentasse, commentasses, commentât, commentassions, commentassiez, commentassent
+		- *, commente, *, commentons, commentez, *
+		- commentant, commenté
+	- communiquer (regular) = to communicate
+		- communique, communiques, communique, communiquons, communiquez, communiquent
+		- communiquais, communiquais, communiquait, communiquions, communiquiez, communiquaient
+		- ai communiqué, as communiqué, a communiqué, avons communiqué, avez communiqué, ont communiqué
+		- communiquai, communiquas, communiqua, communiquâmes, communiquâtes, communiquèrent
+		- communiquerai, communiqueras, communiquera, communiquerons, communiquerez, communiqueront
+		- communiquerais, communiquerais, communiquerait, communiquerions, communiqueriez, communiqueraient
+		- communique, communiques, communique, communiquions, communiquiez, communiquent
+		- communiquasse, communiquasses, communiquât, communiquassions, communiquassiez, communiquassent
+		- *, communique, *, communiquons, communiquez, *
+		- communiquant, communiqué
+	- comparer (regular) = to compare
+		- compare, compares, compare, comparons, comparez, comparent
+		- comparais, comparais, comparait, comparions, compariez, comparaient
+		- ai comparé, as comparé, a comparé, avons comparé, avez comparé, ont comparé
+		- comparai, comparas, compara, comparâmes, comparâtes, comparèrent
+		- comparerai, compareras, comparera, comparerons, comparerez, compareront
+		- comparerais, comparerais, comparerait, comparerions, compareriez, compareraient
+		- compare, compares, compare, comparions, compariez, comparent
+		- comparasse, comparasses, comparât, comparassions, comparassiez, comparassent
+		- *, compare, *, comparons, comparez, *
+		- comparant, comparé
+	- compter (regular) = to count, to intend
+		- compte, comptes, compte, comptons, comptez, comptent
+		- comptais, comptais, comptait, comptions, comptiez, comptaient
+		- ai compté, as compté, a compté, avons compté, avez compté, ont compté
+		- comptai, comptas, compta, comptâmes, comptâtes, comptèrent
+		- compterai, compteras, comptera, compterons, compterez, compteront
+		- compterais, compterais, compterait, compterions, compteriez, compteraient
+		- compte, comptes, compte, comptions, comptiez, comptent
+		- comptasse, comptasses, comptât, comptassions, comptassiez, comptassent
+		- *, compte, *, comptons, comptez, *
+		- comptant, compté
+	- concentrer (regular) = to concentrate
+		- concentre, concentres, concentre, concentrons, concentrez, concentrent
+		- concentrais, concentrais, concentrait, concentrions, concentriez, concentraient
+		- ai concentré, as concentré, a concentré, avons concentré, avez concentré, ont concentré
+		- concentrai, concentras, concentra, concentrâmes, concentrâtes, concentrèrent
+		- concentrerai, concentreras, concentrera, concentrerons, concentrerez, concentreront
+		- concentrerais, concentrerais, concentrerait, concentrerions, concentreriez, concentreraient
+		- concentre, concentres, concentre, concentrions, concentriez, concentrent
+		- concentrasse, concentrasses, concentrât, concentrassions, concentrassiez, concentrassent
+		- *, concentre, *, concentrons, concentrez, *
+		- concentrant, concentré
+	- concerner (regular) = to concern
+		- concerne, concernes, concerne, concernons, concernez, concernent
+		- concernais, concernais, concernait, concernions, concerniez, concernaient
+		- ai concerné, as concerné, a concerné, avons concerné, avez concerné, ont concerné
+		- concernai, concernas, concerna, concernâmes, concernâtes, concernèrent
+		- concernerai, concerneras, concernera, concernerons, concernerez, concerneront
+		- concernerais, concernerais, concernerait, concernerions, concerneriez, concerneraient
+		- concerne, concernes, concerne, concernions, concerniez, concernent
+		- concernasse, concernasses, concernât, concernassions, concernassiez, concernassent
+		- *, concerne, *, concernons, concernez, *
+		- concernant, concerné
+	- confier (regular) = to entrust
+		- confie, confies, confie, confions, confiez, confient
+		- confiais, confiais, confiait, confiions, confiiez, confiaient
+		- ai confié, as confié, a confié, avons confié, avez confié, ont confié
+		- confiai, confias, confia, confiâmes, confiâtes, confièrent
+		- confierai, confieras, confiera, confierons, confierez, confieront
+		- confierais, confierais, confierait, confierions, confieriez, confieraient
+		- confie, confies, confie, confiions, confiiez, confient
+		- confiasse, confiasses, confiât, confiassions, confiassiez, confiassent
+		- *, confie, *, confions, confiez, *
+		- confiant, confié
+	- confirmer (regular) = to confirm
+		- confirme, confirmes, confirme, confirmons, confirmez, confirment
+		- confirmais, confirmais, confirmait, confirmions, confirmiez, confirmaient
+		- ai confirmé, as confirmé, a confirmé, avons confirmé, avez confirmé, ont confirmé
+		- confirmai, confirmas, confirma, confirmâmes, confirmâtes, confirmèrent
+		- confirmerai, confirmeras, confirmera, confirmerons, confirmerez, confirmeront
+		- confirmerais, confirmerais, confirmerait, confirmerions, confirmeriez, confirmeraient
+		- confirme, confirmes, confirme, confirmions, confirmiez, confirment
+		- confirmasse, confirmasses, confirmât, confirmassions, confirmassiez, confirmassent
+		- *, confirme, *, confirmons, confirmez, *
+		- confirmant, confirmé
+	- confronter (regular) = to confront
+		- confronte, confrontes, confronte, confrontons, confrontez, confrontent
+		- confrontais, confrontais, confrontait, confrontions, confrontiez, confrontaient
+		- ai confronté, as confronté, a confronté, avons confronté, avez confronté, ont confronté
+		- confrontai, confrontas, confronta, confrontâmes, confrontâtes, confrontèrent
+		- confronterai, confronteras, confrontera, confronterons, confronterez, confronteront
+		- confronterais, confronterais, confronterait, confronterions, confronteriez, confronteraient
+		- confronte, confrontes, confronte, confrontions, confrontiez, confrontent
+		- confrontasse, confrontasses, confrontât, confrontassions, confrontassiez, confrontassent
+		- *, confronte, *, confrontons, confrontez, *
+		- confrontant, confronté
+	- conseiller (regular) = to advise
+		- conseille, conseilles, conseille, conseillons, conseillez, conseillent
+		- conseillais, conseillais, conseillait, conseillions, conseilliez, conseillaient
+		- ai conseillé, as conseillé, a conseillé, avons conseillé, avez conseillé, ont conseillé
+		- conseillai, conseillas, conseilla, conseillâmes, conseillâtes, conseillèrent
+		- conseillerai, conseilleras, conseillera, conseillerons, conseillerez, conseilleront
+		- conseillerais, conseillerais, conseillerait, conseillerions, conseilleriez, conseilleraient
+		- conseille, conseilles, conseille, conseillions, conseilliez, conseillent
+		- conseillasse, conseillasses, conseillât, conseillassions, conseillassiez, conseillassent
+		- *, conseille, *, conseillons, conseillez, *
+		- conseillant, conseillé
+	- conserver (regular) = to keep, to preserve
+		- conserve, conserves, conserve, conservons, conservez, conservent
+		- conservais, conservais, conservait, conservions, conserviez, conservaient
+		- ai conservé, as conservé, a conservé, avons conservé, avez conservé, ont conservé
+		- conservai, conservas, conserva, conservâmes, conservâtes, conservèrent
+		- conserverai, conserveras, conservera, conserverons, conserverez, conserveront
+		- conserverais, conserverais, conserverait, conserverions, conserveriez, conserveraient
+		- conserve, conserves, conserve, conservions, conserviez, conservent
+		- conservasse, conservasses, conservât, conservassions, conservassiez, conservassent
+		- *, conserve, *, conservons, conservez, *
+		- conservant, conservé
+	- consister (regular) = to consist
+		- consiste, consistes, consiste, consistons, consistez, consistent
+		- consistais, consistais, consistait, consistions, consistiez, consistaient
+		- ai consisté, as consisté, a consisté, avons consisté, avez consisté, ont consisté
+		- consistai, consistas, consista, consistâmes, consistâtes, consistèrent
+		- consisterai, consisteras, consistera, consisterons, consisterez, consisteront
+		- consisterais, consisterais, consisterait, consisterions, consisteriez, consisteraient
+		- consiste, consistes, consiste, consistions, consistiez, consistent
+		- consistasse, consistasses, consistât, consistassions, consistassiez, consistassent
+		- *, consiste, *, consistons, consistez, *
+		- consistant, consisté
+	- constater (regular) = to note, to observe
+		- constate, constates, constate, constatons, constatez, constatent
+		- constatais, constatais, constatait, constations, constatiez, constataient
+		- ai constaté, as constaté, a constaté, avons constaté, avez constaté, ont constaté
+		- constatai, constatas, constata, constatâmes, constatâtes, constatèrent
+		- constaterai, constateras, constatera, constaterons, constaterez, constateront
+		- constaterais, constaterais, constaterait, constaterions, constateriez, constateraient
+		- constate, constates, constate, constations, constatiez, constatent
+		- constatasse, constatasses, constatât, constatassions, constatassiez, constatassent
+		- *, constate, *, constatons, constatez, *
+		- constatant, constaté
+	- consulter (regular) = to consult
+		- consulte, consultes, consulte, consultons, consultez, consultent
+		- consultais, consultais, consultait, consultions, consultiez, consultaient
+		- ai consulté, as consulté, a consulté, avons consulté, avez consulté, ont consulté
+		- consultai, consultas, consulta, consultâmes, consultâtes, consultèrent
+		- consulterai, consulteras, consultera, consulterons, consulterez, consulteront
+		- consulterais, consulterais, consulterait, consulterions, consulteriez, consulteraient
+		- consulte, consultes, consulte, consultions, consultiez, consultent
+		- consultasse, consultasses, consultât, consultassions, consultassiez, consultassent
+		- *, consulte, *, consultons, consultez, *
+		- consultant, consulté
+	- contacter (regular) = to contact
+		- contacte, contactes, contacte, contactons, contactez, contactent
+		- contactais, contactais, contactait, contactions, contactiez, contactaient
+		- ai contacté, as contacté, a contacté, avons contacté, avez contacté, ont contacté
+		- contactai, contactas, contacta, contactâmes, contactâtes, contactèrent
+		- contacterai, contacteras, contactera, contacterons, contacterez, contacteront
+		- contacterais, contacterais, contacterait, contacterions, contacteriez, contacteraient
+		- contacte, contactes, contacte, contactions, contactiez, contactent
+		- contactasse, contactasses, contactât, contactassions, contactassiez, contactassent
+		- *, contacte, *, contactons, contactez, *
+		- contactant, contacté
+	- contenter (regular) = to satisfy
+		- contente, contentes, contente, contentons, contentez, contentent
+		- contentais, contentais, contentait, contentions, contentiez, contentaient
+		- ai contenté, as contenté, a contenté, avons contenté, avez contenté, ont contenté
+		- contentai, contentas, contenta, contentâmes, contentâtes, contentèrent
+		- contenterai, contenteras, contentera, contenterons, contenterez, contenteront
+		- contenterais, contenterais, contenterait, contenterions, contenteriez, contenteraient
+		- contente, contentes, contente, contentions, contentiez, contentent
+		- contentasse, contentasses, contentât, contentassions, contentassiez, contentassent
+		- *, contente, *, contentons, contentez, *
+		- contentant, contenté
+	- continuer (regular) = to continue
+		- continue, continues, continue, continuons, continuez, continuent
+		- continuais, continuais, continuait, continuions, continuiez, continuaient
+		- ai continué, as continué, a continué, avons continué, avez continué, ont continué
+		- continuai, continuas, continua, continuâmes, continuâtes, continuèrent
+		- continuerai, continueras, continuera, continuerons, continuerez, continueront
+		- continuerais, continuerais, continuerait, continuerions, continueriez, continueraient
+		- continue, continues, continue, continuions, continuiez, continuent
+		- continuasse, continuasses, continuât, continuassions, continuassiez, continuassent
+		- *, continue, *, continuons, continuez, *
+		- continuant, continué
+	- contrôler (regular) = to control, to check
+		- contrôle, contrôles, contrôle, contrôlons, contrôlez, contrôlent
+		- contrôlais, contrôlais, contrôlait, contrôlions, contrôliez, contrôlaient
+		- ai contrôlé, as contrôlé, a contrôlé, avons contrôlé, avez contrôlé, ont contrôlé
+		- contrôlai, contrôlas, contrôla, contrôlâmes, contrôlâtes, contrôlèrent
+		- contrôlerai, contrôleras, contrôlera, contrôlerons, contrôlerez, contrôleront
+		- contrôlerais, contrôlerais, contrôlerait, contrôlerions, contrôleriez, contrôleraient
+		- contrôle, contrôles, contrôle, contrôlions, contrôliez, contrôlent
+		- contrôlasse, contrôlasses, contrôlât, contrôlassions, contrôlassiez, contrôlassent
+		- *, contrôle, *, contrôlons, contrôlez, *
+		- contrôlant, contrôlé
+	- copier (regular) = to copy
+		- copie, copies, copie, copions, copiez, copient
+		- copiais, copiais, copiait, copiions, copiiez, copiaient
+		- ai copié, as copié, a copié, avons copié, avez copié, ont copié
+		- copiai, copias, copia, copiâmes, copiâtes, copièrent
+		- copierai, copieras, copiera, copierons, copierez, copieront
+		- copierais, copierais, copierait, copierions, copieriez, copieraient
+		- copie, copies, copie, copiions, copiiez, copient
+		- copiasse, copiasses, copiât, copiassions, copiassiez, copiassent
+		- *, copie, *, copions, copiez, *
+		- copiant, copié
+	- corriger (regular) = to correct
+		- corrige, corriges, corrige, corrigeons, corrigez, corrigent
+		- corrigeais, corrigeais, corrigeait, corrigions, corrigiez, corrigeaient
+		- ai corrigé, as corrigé, a corrigé, avons corrigé, avez corrigé, ont corrigé
+		- corrigeai, corrigeas, corrigea, corrigeâmes, corrigeâtes, corrigèrent
+		- corrigerai, corrigeras, corrigera, corrigerons, corrigerez, corrigeront
+		- corrigerais, corrigerais, corrigerait, corrigerions, corrigeriez, corrigeraient
+		- corrige, corriges, corrige, corrigions, corrigiez, corrigent
+		- corrigeasse, corrigeasses, corrigeât, corrigeassions, corrigeassiez, corrigeassent
+		- *, corrige, *, corrigeons, corrigez, *
+		- corrigeant, corrigé
+	- coucher (regular) = to put to bed, to lie down
+		- couche, couches, couche, couchons, couchez, couchent
+		- couchais, couchais, couchait, couchions, couchiez, couchaient
+		- ai couché, as couché, a couché, avons couché, avez couché, ont couché
+		- couchai, couchas, coucha, couchâmes, couchâtes, couchèrent
+		- coucherai, coucheras, couchera, coucherons, coucherez, coucheront
+		- coucherais, coucherais, coucherait, coucherions, coucheriez, coucheraient
+		- couche, couches, couche, couchions, couchiez, couchent
+		- couchasse, couchasses, couchât, couchassions, couchassiez, couchassent
+		- *, couche, *, couchons, couchez, *
+		- couchant, couché
+	- couper (regular) = to cut
+		- coupe, coupes, coupe, coupons, coupez, coupent
+		- coupais, coupais, coupait, coupions, coupiez, coupaient
+		- ai coupé, as coupé, a coupé, avons coupé, avez coupé, ont coupé
+		- coupai, coupas, coupa, coupâmes, coupâtes, coupèrent
+		- couperai, couperas, coupera, couperons, couperez, couperont
+		- couperais, couperais, couperait, couperions, couperiez, couperaient
+		- coupe, coupes, coupe, coupions, coupiez, coupent
+		- coupasse, coupasses, coupât, coupassions, coupassiez, coupassent
+		- *, coupe, *, coupons, coupez, *
+		- coupant, coupé
+	- coûter (regular) = to cost
+		- coûte, coûtes, coûte, coûtons, coûtez, coûtent
+		- coûtais, coûtais, coûtait, coûtions, coûtiez, coûtaient
+		- ai coûté, as coûté, a coûté, avons coûté, avez coûté, ont coûté
+		- coûtai, coûtas, coûta, coûtâmes, coûtâtes, coûtèrent
+		- coûterai, coûteras, coûtera, coûterons, coûterez, coûteront
+		- coûterais, coûterais, coûterait, coûterions, coûteriez, coûteraient
+		- coûte, coûtes, coûte, coûtions, coûtiez, coûtent
+		- coûtasse, coûtasses, coûtât, coûtassions, coûtassiez, coûtassent
+		- *, coûte, *, coûtons, coûtez, *
+		- coûtant, coûté
+	- créer (regular) = to create
+		- crée, crées, crée, créons, créez, créent
+		- créais, créais, créait, créions, créiez, créaient
+		- ai créé, as créé, a créé, avons créé, avez créé, ont créé
+		- créai, créas, créa, créâmes, créâtes, créèrent
+		- créerai, créeras, créera, créerons, créerez, créeront
+		- créerais, créerais, créerait, créerions, créeriez, créeraient
+		- crée, crées, crée, créions, créiez, créent
+		- créasse, créasses, créât, créassions, créassiez, créassent
+		- *, crée, *, créons, créez, *
+		- créant, créé
+	- crier (regular) = to shout
+		- crie, cries, crie, crions, criez, crient
+		- criais, criais, criait, criions, criiez, criaient
+		- ai crié, as crié, a crié, avons crié, avez crié, ont crié
+		- criai, crias, cria, criâmes, criâtes, crièrent
+		- crierai, crieras, criera, crierons, crierez, crieront
+		- crierais, crierais, crierait, crierions, crieriez, crieraient
+		- crie, cries, crie, criions, criiez, crient
+		- criasse, criasses, criât, criassions, criassiez, criassent
+		- *, crie, *, crions, criez, *
+		- criant, crié
+	- critiquer (regular) = to criticize
+		- critique, critiques, critique, critiquons, critiquez, critiquent
+		- critiquais, critiquais, critiquait, critiquions, critiquiez, critiquaient
+		- ai critiqué, as critiqué, a critiqué, avons critiqué, avez critiqué, ont critiqué
+		- critiquai, critiquas, critiqua, critiquâmes, critiquâtes, critiquèrent
+		- critiquerai, critiqueras, critiquera, critiquerons, critiquerez, critiqueront
+		- critiquerais, critiquerais, critiquerait, critiquerions, critiqueriez, critiqueraient
+		- critique, critiques, critique, critiquions, critiquiez, critiquent
+		- critiquasse, critiquasses, critiquât, critiquassions, critiquassiez, critiquassent
+		- *, critique, *, critiquons, critiquez, *
+		- critiquant, critiqué
+	- cuisiner (regular) = to cook
+		- cuisine, cuisines, cuisine, cuisinons, cuisinez, cuisinent
+		- cuisinais, cuisinais, cuisinait, cuisinions, cuisiniez, cuisinaient
+		- ai cuisiné, as cuisiné, a cuisiné, avons cuisiné, avez cuisiné, ont cuisiné
+		- cuisinai, cuisinas, cuisina, cuisinâmes, cuisinâtes, cuisinèrent
+		- cuisinerai, cuisineras, cuisinera, cuisinerons, cuisinerez, cuisineront
+		- cuisinerais, cuisinerais, cuisinerait, cuisinerions, cuisineriez, cuisineraient
+		- cuisine, cuisines, cuisine, cuisinions, cuisiniez, cuisinent
+		- cuisinasse, cuisinasses, cuisinât, cuisinassions, cuisinassiez, cuisinassent
+		- *, cuisine, *, cuisinons, cuisinez, *
+		- cuisinant, cuisiné
+	- cultiver (regular) = to cultivate
+		- cultive, cultives, cultive, cultivons, cultivez, cultivent
+		- cultivais, cultivais, cultivait, cultivions, cultiviez, cultivaient
+		- ai cultivé, as cultivé, a cultivé, avons cultivé, avez cultivé, ont cultivé
+		- cultivai, cultivas, cultiva, cultivâmes, cultivâtes, cultivèrent
+		- cultiverai, cultiveras, cultivera, cultiverons, cultiverez, cultiveront
+		- cultiverais, cultiverais, cultiverait, cultiverions, cultiveriez, cultiveraient
+		- cultive, cultives, cultive, cultivions, cultiviez, cultivent
+		- cultivasse, cultivasses, cultivât, cultivassions, cultivassiez, cultivassent
+		- *, cultive, *, cultivons, cultivez, *
+		- cultivant, cultivé
+	- danser (regular) = to dance
+		- danse, danses, danse, dansons, dansez, dansent
+		- dansais, dansais, dansait, dansions, dansiez, dansaient
+		- ai dansé, as dansé, a dansé, avons dansé, avez dansé, ont dansé
+		- dansai, dansas, dansa, dansâmes, dansâtes, dansèrent
+		- danserai, danseras, dansera, danserons, danserez, danseront
+		- danserais, danserais, danserait, danserions, danseriez, danseraient
+		- danse, danses, danse, dansions, dansiez, dansent
+		- dansasse, dansasses, dansât, dansassions, dansassiez, dansassent
+		- *, danse, *, dansons, dansez, *
+		- dansant, dansé
+	- décider (regular) = to decide
+		- décide, décides, décide, décidons, décidez, décident
+		- décidais, décidais, décidait, décidions, décidiez, décidaient
+		- ai décidé, as décidé, a décidé, avons décidé, avez décidé, ont décidé
+		- décidai, décidas, décida, décidâmes, décidâtes, décidèrent
+		- déciderai, décideras, décidera, déciderons, déciderez, décideront
+		- déciderais, déciderais, déciderait, déciderions, décideriez, décideraient
+		- décide, décides, décide, décidions, décidiez, décident
+		- décidasse, décidasses, décidât, décidassions, décidassiez, décidassent
+		- *, décide, *, décidons, décidez, *
+		- décidant, décidé
+	- déclarer (regular) = to declare
+		- déclare, déclares, déclare, déclarons, déclarez, déclarent
+		- déclarais, déclarais, déclarait, déclarions, déclariez, déclaraient
+		- ai déclaré, as déclaré, a déclaré, avons déclaré, avez déclaré, ont déclaré
+		- déclarai, déclaras, déclara, déclarâmes, déclarâtes, déclarèrent
+		- déclarerai, déclareras, déclarera, déclarerons, déclarerez, déclareront
+		- déclarerais, déclarerais, déclarerait, déclarerions, déclareriez, déclareraient
+		- déclare, déclares, déclare, déclarions, déclariez, déclarent
+		- déclarasse, déclarasses, déclarât, déclarassions, déclarassiez, déclarassent
+		- *, déclare, *, déclarons, déclarez, *
+		- déclarant, déclaré
+	- décorer (regular) = to decorate
+		- décore, décores, décore, décorons, décorez, décorent
+		- décorais, décorais, décorait, décorions, décoriez, décoraient
+		- ai décoré, as décoré, a décoré, avons décoré, avez décoré, ont décoré
+		- décorai, décoras, décora, décorâmes, décorâtes, décorèrent
+		- décorerai, décoreras, décorera, décorerons, décorerez, décoreront
+		- décorerais, décorerais, décorerait, décorerions, décoreriez, décoreraient
+		- décore, décores, décore, décorions, décoriez, décorent
+		- décorasse, décorasses, décorât, décorassions, décorassiez, décorassent
+		- *, décore, *, décorons, décorez, *
+		- décorant, décoré
+	- défendre (regular) = to defend, to forbid
+		- défends, défends, défend, défendons, défendez, défendent
+		- défendais, défendais, défendait, défendions, défendiez, défendaient
+		- ai défendu, as défendu, a défendu, avons défendu, avez défendu, ont défendu
+		- défendis, défendis, défendit, défendîmes, défendîtes, défendirent
+		- défendrai, défendras, défendra, défendrons, défendrez, défendront
+		- défendrais, défendrais, défendrait, défendrions, défendriez, défendraient
+		- défende, défendes, défende, défendions, défendiez, défendent
+		- défendisse, défendisses, défendît, défendissions, défendissiez, défendissent
+		- *, défends, *, défendons, défendez, *
+		- défendant, défendu
+	- dégager (regular) = to clear, to release
+		- dégage, dégages, dégage, dégageons, dégagez, dégagent
+		- dégageais, dégageais, dégageait, dégagions, dégagiez, dégageaient
+		- ai dégagé, as dégagé, a dégagé, avons dégagé, avez dégagé, ont dégagé
+		- dégageai, dégageas, dégagea, dégageâmes, dégageâtes, dégagèrent
+		- dégagerai, dégageras, dégagera, dégagerons, dégagerez, dégageront
+		- dégagerais, dégagerais, dégagerait, dégagerions, dégageriez, dégageraient
+		- dégage, dégages, dégage, dégagions, dégagiez, dégagent
+		- dégageasse, dégageasses, dégageât, dégageassions, dégageassiez, dégageassent
+		- *, dégage, *, dégageons, dégagez, *
+		- dégageant, dégagé
+	- déjeuner (regular) = to have lunch
+		- déjeune, déjeunes, déjeune, déjeunons, déjeunez, déjeunent
+		- déjeunais, déjeunais, déjeunait, déjeunions, déjeuniez, déjeunaient
+		- ai déjeuné, as déjeuné, a déjeuné, avons déjeuné, avez déjeuné, ont déjeuné
+		- déjeunai, déjeunas, déjeuna, déjeunâmes, déjeunâtes, déjeunèrent
+		- déjeunerai, déjeuneras, déjeunera, déjeunerons, déjeunerez, déjeuneront
+		- déjeunerais, déjeunerais, déjeunerait, déjeunerions, déjeuneriez, déjeuneraient
+		- déjeune, déjeunes, déjeune, déjeunions, déjeuniez, déjeunent
+		- déjeunasse, déjeunasses, déjeunât, déjeunassions, déjeunassiez, déjeunassent
+		- *, déjeune, *, déjeunons, déjeunez, *
+		- déjeunant, déjeuné
+	- déplacer (regular) = to move, to displace
+		- déplace, déplaces, déplace, déplaçons, déplacez, déplacent
+		- déplaçais, déplaçais, déplaçait, déplacions, déplaciez, déplaçaient
+		- ai déplacé, as déplacé, a déplacé, avons déplacé, avez déplacé, ont déplacé
+		- déplaçai, déplaças, déplaça, déplaçâmes, déplaçâtes, déplacèrent
+		- déplacerai, déplaceras, déplacera, déplacerons, déplacerez, déplaceront
+		- déplacerais, déplacerais, déplacerait, déplacerions, déplaceriez, déplaceraient
+		- déplace, déplaces, déplace, déplacions, déplaciez, déplacent
+		- déplaçasse, déplaçasses, déplaçât, déplaçassions, déplaçassiez, déplaçassent
+		- *, déplace, *, déplaçons, déplacez, *
+		- déplaçant, déplacé
+	- déposer (regular) = to drop off, to deposit
+		- dépose, déposes, dépose, déposons, déposez, déposent
+		- déposais, déposais, déposait, déposions, déposiez, déposaient
+		- ai déposé, as déposé, a déposé, avons déposé, avez déposé, ont déposé
+		- déposai, déposas, déposa, déposâmes, déposâtes, déposèrent
+		- déposerai, déposeras, déposera, déposerons, déposerez, déposeront
+		- déposerais, déposerais, déposerait, déposerions, déposeriez, déposeraient
+		- dépose, déposes, dépose, déposions, déposiez, déposent
+		- déposasse, déposasses, déposât, déposassions, déposassiez, déposassent
+		- *, dépose, *, déposons, déposez, *
+		- déposant, déposé
+	- déranger (regular) = to disturb, to bother
+		- dérange, déranges, dérange, dérangeons, dérangez, dérangent
+		- dérangeais, dérangeais, dérangeait, dérangions, dérangiez, dérangeaient
+		- ai dérangé, as dérangé, a dérangé, avons dérangé, avez dérangé, ont dérangé
+		- dérangeai, dérangeas, dérangea, dérangeâmes, dérangeâtes, dérangèrent
+		- dérangerai, dérangeras, dérangera, dérangerons, dérangerez, dérangeront
+		- dérangerais, dérangerais, dérangerait, dérangerions, dérangeriez, dérangeraient
+		- dérange, déranges, dérange, dérangions, dérangiez, dérangent
+		- dérangeasse, dérangeasses, dérangeât, dérangeassions, dérangeassiez, dérangeassent
+		- *, dérange, *, dérangeons, dérangez, *
+		- dérangeant, dérangé
+	- descendre (regular) = to go down, to descend
+		- descends, descends, descend, descendons, descendez, descendent
+		- descendais, descendais, descendait, descendions, descendiez, descendaient
+		- ai descendu, as descendu, a descendu, avons descendu, avez descendu, ont descendu
+		- descendis, descendis, descendit, descendîmes, descendîtes, descendirent
+		- descendrai, descendras, descendra, descendrons, descendrez, descendront
+		- descendrais, descendrais, descendrait, descendrions, descendriez, descendraient
+		- descende, descendes, descende, descendions, descendiez, descendent
+		- descendisse, descendisses, descendît, descendissions, descendissiez, descendissent
+		- *, descends, *, descendons, descendez, *
+		- descendant, descendu
+	- désirer (regular) = to desire, to wish
+		- désire, désires, désire, désirons, désirez, désirent
+		- désirais, désirais, désirait, désirions, désiriez, désiraient
+		- ai désiré, as désiré, a désiré, avons désiré, avez désiré, ont désiré
+		- désirai, désiras, désira, désirâmes, désirâtes, désirèrent
+		- désirerai, désireras, désirera, désirerons, désirerez, désireront
+		- désirerais, désirerais, désirerait, désirerions, désireriez, désireraient
+		- désire, désires, désire, désirions, désiriez, désirent
+		- désirasse, désirasses, désirât, désirassions, désirassiez, désirassent
+		- *, désire, *, désirons, désirez, *
+		- désirant, désiré
+	- dessiner (regular) = to draw
+		- dessine, dessines, dessine, dessinons, dessinez, dessinent
+		- dessinais, dessinais, dessinait, dessinions, dessiniez, dessinaient
+		- ai dessiné, as dessiné, a dessiné, avons dessiné, avez dessiné, ont dessiné
+		- dessinai, dessinas, dessina, dessinâmes, dessinâtes, dessinèrent
+		- dessinerai, dessineras, dessinera, dessinerons, dessinerez, dessineront
+		- dessinerais, dessinerais, dessinerait, dessinerions, dessineriez, dessineraient
+		- dessine, dessines, dessine, dessinions, dessiniez, dessinent
+		- dessinasse, dessinasses, dessinât, dessinassions, dessinassiez, dessinassent
+		- *, dessine, *, dessinons, dessinez, *
+		- dessinant, dessiné
+	- détacher (regular) = to detach
+		- détache, détaches, détache, détachons, détachez, détachent
+		- détachais, détachais, détachait, détachions, détachiez, détachaient
+		- ai détaché, as détaché, a détaché, avons détaché, avez détaché, ont détaché
+		- détachai, détachas, détacha, détachâmes, détachâtes, détachèrent
+		- détacherai, détacheras, détachera, détacherons, détacherez, détacheront
+		- détacherais, détacherais, détacherait, détacherions, détacheriez, détacheraient
+		- détache, détaches, détache, détachions, détachiez, détachent
+		- détachasse, détachasses, détachât, détachassions, détachassiez, détachassent
+		- *, détache, *, détachons, détachez, *
+		- détachant, détaché
+	- détendre (regular) = to relax
+		- détends, détends, détend, détendons, détendez, détendent
+		- détendais, détendais, détendait, détendions, détendiez, détendaient
+		- ai détendu, as détendu, a détendu, avons détendu, avez détendu, ont détendu
+		- détendis, détendis, détendit, détendîmes, détendîtes, détendirent
+		- détendrai, détendras, détendra, détendrons, détendrez, détendront
+		- détendrais, détendrais, détendrait, détendrions, détendriez, détendraient
+		- détende, détendes, détende, détendions, détendiez, détendent
+		- détendisse, détendisses, détendît, détendissions, détendissiez, détendissent
+		- *, détends, *, détendons, détendez, *
+		- détendant, détendu
+	- détester (regular) = to hate
+		- déteste, détestes, déteste, détestons, détestez, détestent
+		- détestais, détestais, détestait, détestions, détestiez, détestaient
+		- ai détesté, as détesté, a détesté, avons détesté, avez détesté, ont détesté
+		- détestai, détestas, détesta, détestâmes, détestâtes, détestèrent
+		- détesterai, détesteras, détestera, détesterons, détesterez, détesteront
+		- détesterais, détesterais, détesterait, détesterions, détesteriez, détesteraient
+		- déteste, détestes, déteste, détestions, détestiez, détestent
+		- détestasse, détestasses, détestât, détestassions, détestassiez, détestassent
+		- *, déteste, *, détestons, détestez, *
+		- détestant, détesté
+	- dévorer (regular) = to devour
+		- dévore, dévores, dévore, dévorons, dévorez, dévorent
+		- dévorais, dévorais, dévorait, dévorions, dévoriez, dévoraient
+		- ai dévoré, as dévoré, a dévoré, avons dévoré, avez dévoré, ont dévoré
+		- dévorai, dévoras, dévora, dévorâmes, dévorâtes, dévorèrent
+		- dévorerai, dévoreras, dévorera, dévorerons, dévorerez, dévoreront
+		- dévorerais, dévorerais, dévorerait, dévorerions, dévoreriez, dévoreraient
+		- dévore, dévores, dévore, dévorions, dévoriez, dévorent
+		- dévorasse, dévorasses, dévorât, dévorassions, dévorassiez, dévorassent
+		- *, dévore, *, dévorons, dévorez, *
+		- dévorant, dévoré
+	- dîner (regular) = to have dinner
+		- dîne, dînes, dîne, dînons, dînez, dînent
+		- dînais, dînais, dînait, dînions, dîniez, dînaient
+		- ai dîné, as dîné, a dîné, avons dîné, avez dîné, ont dîné
+		- dînai, dînas, dîna, dînâmes, dînâtes, dînèrent
+		- dînerai, dîneras, dînera, dînerons, dînerez, dîneront
+		- dînerais, dînerais, dînerait, dînerions, dîneriez, dîneraient
+		- dîne, dînes, dîne, dînions, dîniez, dînent
+		- dînasse, dînasses, dînât, dînassions, dînassiez, dînassent
+		- *, dîne, *, dînons, dînez, *
+		- dînant, dîné
+	- diriger (regular) = to direct, to lead
+		- dirige, diriges, dirige, dirigeons, dirigez, dirigent
+		- dirigeais, dirigeais, dirigeait, dirigions, dirigiez, dirigeaient
+		- ai dirigé, as dirigé, a dirigé, avons dirigé, avez dirigé, ont dirigé
+		- dirigeai, dirigeas, dirigea, dirigeâmes, dirigeâtes, dirigèrent
+		- dirigerai, dirigeras, dirigera, dirigerons, dirigerez, dirigeront
+		- dirigerais, dirigerais, dirigerait, dirigerions, dirigeriez, dirigeraient
+		- dirige, diriges, dirige, dirigions, dirigiez, dirigent
+		- dirigeasse, dirigeasses, dirigeât, dirigeassions, dirigeassiez, dirigeassent
+		- *, dirige, *, dirigeons, dirigez, *
+		- dirigeant, dirigé
+	- discuter (regular) = to discuss
+		- discute, discutes, discute, discutons, discutez, discutent
+		- discutais, discutais, discutait, discutions, discutiez, discutaient
+		- ai discuté, as discuté, a discuté, avons discuté, avez discuté, ont discuté
+		- discutai, discutas, discuta, discutâmes, discutâtes, discutèrent
+		- discuterai, discuteras, discutera, discuterons, discuterez, discuteront
+		- discuterais, discuterais, discuterait, discuterions, discuteriez, discuteraient
+		- discute, discutes, discute, discutions, discutiez, discutent
+		- discutasse, discutasses, discutât, discutassions, discutassiez, discutassent
+		- *, discute, *, discutons, discutez, *
+		- discutant, discuté
+	- disputer (regular) = to argue
+		- dispute, disputes, dispute, disputons, disputez, disputent
+		- disputais, disputais, disputait, disputions, disputiez, disputaient
+		- ai disputé, as disputé, a disputé, avons disputé, avez disputé, ont disputé
+		- disputai, disputas, disputa, disputâmes, disputâtes, disputèrent
+		- disputerai, disputeras, disputera, disputerons, disputerez, disputeront
+		- disputerais, disputerais, disputerait, disputerions, disputeriez, disputeraient
+		- dispute, disputes, dispute, disputions, disputiez, disputent
+		- disputasse, disputasses, disputât, disputassions, disputassiez, disputassent
+		- *, dispute, *, disputons, disputez, *
+		- disputant, disputé
+	- douter (regular) = to doubt
+		- doute, doutes, doute, doutons, doutez, doutent
+		- doutais, doutais, doutait, doutions, doutiez, doutaient
+		- ai douté, as douté, a douté, avons douté, avez douté, ont douté
+		- doutai, doutas, douta, doutâmes, doutâtes, doutèrent
+		- douterai, douteras, doutera, douterons, douterez, douteront
+		- douterais, douterais, douterait, douterions, douteriez, douteraient
+		- doute, doutes, doute, doutions, doutiez, doutent
+		- doutasse, doutasses, doutât, doutassions, doutassiez, doutassent
+		- *, doute, *, doutons, doutez, *
+		- doutant, douté
+	- durer (regular) = to last
+		- dure, dures, dure, durons, durez, durent
+		- durais, durais, durait, durions, duriez, duraient
+		- ai duré, as duré, a duré, avons duré, avez duré, ont duré
+		- durai, duras, dura, durâmes, durâtes, durèrent
+		- durerai, dureras, durera, durerons, durerez, dureront
+		- durerais, durerais, durerait, durerions, dureriez, dureraient
+		- dure, dures, dure, durions, duriez, durent
+		- durasse, durasses, durât, durassions, durassiez, durassent
+		- *, dure, *, durons, durez, *
+		- durant, duré
+	- échapper (regular) = to escape
+		- échappe, échappes, échappe, échappons, échappez, échappent
+		- échappais, échappais, échappait, échappions, échappiez, échappaient
+		- ai échappé, as échappé, a échappé, avons échappé, avez échappé, ont échappé
+		- échappai, échappas, échappa, échappâmes, échappâtes, échappèrent
+		- échapperai, échapperas, échappera, échapperons, échapperez, échapperont
+		- échapperais, échapperais, échapperait, échapperions, échapperiez, échapperaient
+		- échappe, échappes, échappe, échappions, échappiez, échappent
+		- échappasse, échappasses, échappât, échappassions, échappassiez, échappassent
+		- *, échappe, *, échappons, échappez, *
+		- échappant, échappé
+	- échouer (regular) = to fail
+		- échoue, échoues, échoue, échouons, échouez, échouent
+		- échouais, échouais, échouait, échouions, échouiez, échouaient
+		- ai échoué, as échoué, a échoué, avons échoué, avez échoué, ont échoué
+		- échouai, échouas, échoua, échouâmes, échouâtes, échouèrent
+		- échouerai, échoueras, échouera, échouerons, échouerez, échoueront
+		- échouerais, échouerais, échouerait, échouerions, échoueriez, échoueraient
+		- échoue, échoues, échoue, échouions, échouiez, échouent
+		- échouasse, échouasses, échouât, échouassions, échouassiez, échouassent
+		- *, échoue, *, échouons, échouez, *
+		- échouant, échoué
+	- éclairer (regular) = to light up
+		- éclaire, éclaires, éclaire, éclairons, éclairez, éclairent
+		- éclairais, éclairais, éclairait, éclairions, éclairiez, éclairaient
+		- ai éclairé, as éclairé, a éclairé, avons éclairé, avez éclairé, ont éclairé
+		- éclairai, éclairas, éclaira, éclairâmes, éclairâtes, éclairèrent
+		- éclairerai, éclaireras, éclairera, éclairerons, éclairerez, éclaireront
+		- éclairerais, éclairerais, éclairerait, éclairerions, éclaireriez, éclaireraient
+		- éclaire, éclaires, éclaire, éclairions, éclairiez, éclairent
+		- éclairasse, éclairasses, éclairât, éclairassions, éclairassiez, éclairassent
+		- *, éclaire, *, éclairons, éclairez, *
+		- éclairant, éclairé
+	- économiser (regular) = to save (money)
+		- économise, économises, économise, économisons, économisez, économisent
+		- économisais, économisais, économisait, économisions, économisiez, économisaient
+		- ai économisé, as économisé, a économisé, avons économisé, avez économisé, ont économisé
+		- économisai, économisas, économisa, économisâmes, économisâtes, économisèrent
+		- économiserai, économiseras, économisera, économiserons, économiserez, économiseront
+		- économiserais, économiserais, économiserait, économiserions, économiseriez, économiseraient
+		- économise, économises, économise, économisions, économisiez, économisent
+		- économisasse, économisasses, économisât, économisassions, économisassiez, économisassent
+		- *, économise, *, économisons, économisez, *
+		- économisant, économisé
+	- effacer (regular) = to erase, to delete
+		- efface, effaces, efface, effaçons, effacez, effacent
+		- effaçais, effaçais, effaçait, effacions, effaciez, effaçaient
+		- ai effacé, as effacé, a effacé, avons effacé, avez effacé, ont effacé
+		- effaçai, effaças, effaça, effaçâmes, effaçâtes, effacèrent
+		- effacerai, effaceras, effacera, effacerons, effacerez, effaceront
+		- effacerais, effacerais, effacerait, effacerions, effaceriez, effaceraient
+		- efface, effaces, efface, effacions, effaciez, effacent
+		- effaçasse, effaçasses, effaçât, effaçassions, effaçassiez, effaçassent
+		- *, efface, *, effaçons, effacez, *
+		- effaçant, effacé
+	- effectuer (regular) = to carry out
+		- effectue, effectues, effectue, effectuons, effectuez, effectuent
+		- effectuais, effectuais, effectuait, effectuions, effectuiez, effectuaient
+		- ai effectué, as effectué, a effectué, avons effectué, avez effectué, ont effectué
+		- effectuai, effectuas, effectua, effectuâmes, effectuâtes, effectuèrent
+		- effectuerai, effectueras, effectuera, effectuerons, effectuerez, effectueront
+		- effectuerais, effectuerais, effectuerait, effectuerions, effectueriez, effectueraient
+		- effectue, effectues, effectue, effectuions, effectuiez, effectuent
+		- effectuasse, effectuasses, effectuât, effectuassions, effectuassiez, effectuassent
+		- *, effectue, *, effectuons, effectuez, *
+		- effectuant, effectué
+	- embrasser (regular) = to kiss, to hug
+		- embrasse, embrasses, embrasse, embrassons, embrassez, embrassent
+		- embrassais, embrassais, embrassait, embrassions, embrassiez, embrassaient
+		- ai embrassé, as embrassé, a embrassé, avons embrassé, avez embrassé, ont embrassé
+		- embrassai, embrassas, embrassa, embrassâmes, embrassâtes, embrassèrent
+		- embrasserai, embrasseras, embrassera, embrasserons, embrasserez, embrasseront
+		- embrasserais, embrasserais, embrasserait, embrasserions, embrasseriez, embrasseraient
+		- embrasse, embrasses, embrasse, embrassions, embrassiez, embrassent
+		- embrassasse, embrassasses, embrassât, embrassassions, embrassassiez, embrassassent
+		- *, embrasse, *, embrassons, embrassez, *
+		- embrassant, embrassé
+	- empêcher (regular) = to prevent
+		- empêche, empêches, empêche, empêchons, empêchez, empêchent
+		- empêchais, empêchais, empêchait, empêchions, empêchiez, empêchaient
+		- ai empêché, as empêché, a empêché, avons empêché, avez empêché, ont empêché
+		- empêchai, empêchas, empêcha, empêchâmes, empêchâtes, empêchèrent
+		- empêcherai, empêcheras, empêchera, empêcherons, empêcherez, empêcheront
+		- empêcherais, empêcherais, empêcherait, empêcherions, empêcheriez, empêcheraient
+		- empêche, empêches, empêche, empêchions, empêchiez, empêchent
+		- empêchasse, empêchasses, empêchât, empêchassions, empêchassiez, empêchassent
+		- *, empêche, *, empêchons, empêchez, *
+		- empêchant, empêché
+	- emporter (regular) = to take away
+		- emporte, emportes, emporte, emportons, emportez, emportent
+		- emportais, emportais, emportait, emportions, emportiez, emportaient
+		- ai emporté, as emporté, a emporté, avons emporté, avez emporté, ont emporté
+		- emportai, emportas, emporta, emportâmes, emportâtes, emportèrent
+		- emporterai, emporteras, emportera, emporterons, emporterez, emporteront
+		- emporterais, emporterais, emporterait, emporterions, emporteriez, emporteraient
+		- emporte, emportes, emporte, emportions, emportiez, emportent
+		- emportasse, emportasses, emportât, emportassions, emportassiez, emportassent
+		- *, emporte, *, emportons, emportez, *
+		- emportant, emporté
+	- encourager (regular) = to encourage
+		- encourage, encourages, encourage, encourageons, encouragez, encouragent
+		- encourageais, encourageais, encourageait, encouragions, encouragiez, encourageaient
+		- ai encouragé, as encouragé, a encouragé, avons encouragé, avez encouragé, ont encouragé
+		- encourageai, encourageas, encouragea, encourageâmes, encourageâtes, encouragèrent
+		- encouragerai, encourageras, encouragera, encouragerons, encouragerez, encourageront
+		- encouragerais, encouragerais, encouragerait, encouragerions, encourageriez, encourageraient
+		- encourage, encourages, encourage, encouragions, encouragiez, encouragent
+		- encourageasse, encourageasses, encourageât, encourageassions, encourageassiez, encourageassent
+		- *, encourage, *, encourageons, encouragez, *
+		- encourageant, encouragé
+	- enfermer (regular) = to lock up
+		- enferme, enfermes, enferme, enfermons, enfermez, enferment
+		- enfermais, enfermais, enfermait, enfermions, enfermiez, enfermaient
+		- ai enfermé, as enfermé, a enfermé, avons enfermé, avez enfermé, ont enfermé
+		- enfermai, enfermas, enferma, enfermâmes, enfermâtes, enfermèrent
+		- enfermerai, enfermeras, enfermera, enfermerons, enfermerez, enfermeront
+		- enfermerais, enfermerais, enfermerait, enfermerions, enfermeriez, enfermeraient
+		- enferme, enfermes, enferme, enfermions, enfermiez, enferment
+		- enfermasse, enfermasses, enfermât, enfermassions, enfermassiez, enfermassent
+		- *, enferme, *, enfermons, enfermez, *
+		- enfermant, enfermé
+	- engager (regular) = to hire, to engage
+		- engage, engages, engage, engageons, engagez, engagent
+		- engageais, engageais, engageait, engagions, engagiez, engageaient
+		- ai engagé, as engagé, a engagé, avons engagé, avez engagé, ont engagé
+		- engageai, engageas, engagea, engageâmes, engageâtes, engagèrent
+		- engagerai, engageras, engagera, engagerons, engagerez, engageront
+		- engagerais, engagerais, engagerait, engagerions, engageriez, engageraient
+		- engage, engages, engage, engagions, engagiez, engagent
+		- engageasse, engageasses, engageât, engageassions, engageassiez, engageassent
+		- *, engage, *, engageons, engagez, *
+		- engageant, engagé
+	- enregistrer (regular) = to record, to save
+		- enregistre, enregistres, enregistre, enregistrons, enregistrez, enregistrent
+		- enregistrais, enregistrais, enregistrait, enregistrions, enregistriez, enregistraient
+		- ai enregistré, as enregistré, a enregistré, avons enregistré, avez enregistré, ont enregistré
+		- enregistrai, enregistras, enregistra, enregistrâmes, enregistrâtes, enregistrèrent
+		- enregistrerai, enregistreras, enregistrera, enregistrerons, enregistrerez, enregistreront
+		- enregistrerais, enregistrerais, enregistrerait, enregistrerions, enregistreriez, enregistreraient
+		- enregistre, enregistres, enregistre, enregistrions, enregistriez, enregistrent
+		- enregistrasse, enregistrasses, enregistrât, enregistrassions, enregistrassiez, enregistrassent
+		- *, enregistre, *, enregistrons, enregistrez, *
+		- enregistrant, enregistré
+	- enseigner (regular) = to teach
+		- enseigne, enseignes, enseigne, enseignons, enseignez, enseignent
+		- enseignais, enseignais, enseignait, enseignions, enseigniez, enseignaient
+		- ai enseigné, as enseigné, a enseigné, avons enseigné, avez enseigné, ont enseigné
+		- enseignai, enseignas, enseigna, enseignâmes, enseignâtes, enseignèrent
+		- enseignerai, enseigneras, enseignera, enseignerons, enseignerez, enseigneront
+		- enseignerais, enseignerais, enseignerait, enseignerions, enseigneriez, enseigneraient
+		- enseigne, enseignes, enseigne, enseignions, enseigniez, enseignent
+		- enseignasse, enseignasses, enseignât, enseignassions, enseignassiez, enseignassent
+		- *, enseigne, *, enseignons, enseignez, *
+		- enseignant, enseigné
+	- entraîner (regular) = to train, to cause
+		- entraîne, entraînes, entraîne, entraînons, entraînez, entraînent
+		- entraînais, entraînais, entraînait, entraînions, entraîniez, entraînaient
+		- ai entraîné, as entraîné, a entraîné, avons entraîné, avez entraîné, ont entraîné
+		- entraînai, entraînas, entraîna, entraînâmes, entraînâtes, entraînèrent
+		- entraînerai, entraîneras, entraînera, entraînerons, entraînerez, entraîneront
+		- entraînerais, entraînerais, entraînerait, entraînerions, entraîneriez, entraîneraient
+		- entraîne, entraînes, entraîne, entraînions, entraîniez, entraînent
+		- entraînasse, entraînasses, entraînât, entraînassions, entraînassiez, entraînassent
+		- *, entraîne, *, entraînons, entraînez, *
+		- entraînant, entraîné
+	- envier (regular) = to envy
+		- envie, envies, envie, envions, enviez, envient
+		- enviais, enviais, enviait, enviions, enviiez, enviaient
+		- ai envié, as envié, a envié, avons envié, avez envié, ont envié
+		- enviai, envias, envia, enviâmes, enviâtes, envièrent
+		- envierai, envieras, enviera, envierons, envierez, envieront
+		- envierais, envierais, envierait, envierions, envieriez, envieraient
+		- envie, envies, envie, enviions, enviiez, envient
+		- enviasse, enviasses, enviât, enviassions, enviassiez, enviassent
+		- *, envie, *, envions, enviez, *
+		- enviant, envié
+	- équiper (regular) = to equip
+		- équipe, équipes, équipe, équipons, équipez, équipent
+		- équipais, équipais, équipait, équipions, équipiez, équipaient
+		- ai équipé, as équipé, a équipé, avons équipé, avez équipé, ont équipé
+		- équipai, équipas, équipa, équipâmes, équipâtes, équipèrent
+		- équiperai, équiperas, équipera, équiperons, équiperez, équiperont
+		- équiperais, équiperais, équiperait, équiperions, équiperiez, équiperaient
+		- équipe, équipes, équipe, équipions, équipiez, équipent
+		- équipasse, équipasses, équipât, équipassions, équipassiez, équipassent
+		- *, équipe, *, équipons, équipez, *
+		- équipant, équipé
+	- estimer (regular) = to estimate, to respect
+		- estime, estimes, estime, estimons, estimez, estiment
+		- estimais, estimais, estimait, estimions, estimiez, estimaient
+		- ai estimé, as estimé, a estimé, avons estimé, avez estimé, ont estimé
+		- estimai, estimas, estima, estimâmes, estimâtes, estimèrent
+		- estimerai, estimeras, estimera, estimerons, estimerez, estimeront
+		- estimerais, estimerais, estimerait, estimerions, estimeriez, estimeraient
+		- estime, estimes, estime, estimions, estimiez, estiment
+		- estimasse, estimasses, estimât, estimassions, estimassiez, estimassent
+		- *, estime, *, estimons, estimez, *
+		- estimant, estimé
+	- étudier (regular) = to study
+		- étudie, étudies, étudie, étudions, étudiez, étudient
+		- étudiais, étudiais, étudiait, étudiions, étudiiez, étudiaient
+		- ai étudié, as étudié, a étudié, avons étudié, avez étudié, ont étudié
+		- étudiai, étudias, étudia, étudiâmes, étudiâtes, étudièrent
+		- étudierai, étudieras, étudiera, étudierons, étudierez, étudieront
+		- étudierais, étudierais, étudierait, étudierions, étudieriez, étudieraient
+		- étudie, étudies, étudie, étudiions, étudiiez, étudient
+		- étudiasse, étudiasses, étudiât, étudiassions, étudiassiez, étudiassent
+		- *, étudie, *, étudions, étudiez, *
+		- étudiant, étudié
+	- éviter (regular) = to avoid
+		- évite, évites, évite, évitons, évitez, évitent
+		- évitais, évitais, évitait, évitions, évitiez, évitaient
+		- ai évité, as évité, a évité, avons évité, avez évité, ont évité
+		- évitai, évitas, évita, évitâmes, évitâtes, évitèrent
+		- éviterai, éviteras, évitera, éviterons, éviterez, éviteront
+		- éviterais, éviterais, éviterait, éviterions, éviteriez, éviteraient
+		- évite, évites, évite, évitions, évitiez, évitent
+		- évitasse, évitasses, évitât, évitassions, évitassiez, évitassent
+		- *, évite, *, évitons, évitez, *
+		- évitant, évité
+	- examiner (regular) = to examine
+		- examine, examines, examine, examinons, examinez, examinent
+		- examinais, examinais, examinait, examinions, examiniez, examinaient
+		- ai examiné, as examiné, a examiné, avons examiné, avez examiné, ont examiné
+		- examinai, examinas, examina, examinâmes, examinâtes, examinèrent
+		- examinerai, examineras, examinera, examinerons, examinerez, examineront
+		- examinerais, examinerais, examinerait, examinerions, examineriez, examineraient
+		- examine, examines, examine, examinions, examiniez, examinent
+		- examinasse, examinasses, examinât, examinassions, examinassiez, examinassent
+		- *, examine, *, examinons, examinez, *
+		- examinant, examiné
+	- excuser (regular) = to excuse
+		- excuse, excuses, excuse, excusons, excusez, excusent
+		- excusais, excusais, excusait, excusions, excusiez, excusaient
+		- ai excusé, as excusé, a excusé, avons excusé, avez excusé, ont excusé
+		- excusai, excusas, excusa, excusâmes, excusâtes, excusèrent
+		- excuserai, excuseras, excusera, excuserons, excuserez, excuseront
+		- excuserais, excuserais, excuserait, excuserions, excuseriez, excuseraient
+		- excuse, excuses, excuse, excusions, excusiez, excusent
+		- excusasse, excusasses, excusât, excusassions, excusassiez, excusassent
+		- *, excuse, *, excusons, excusez, *
+		- excusant, excusé
+	- exister (regular) = to exist
+		- existe, existes, existe, existons, existez, existent
+		- existais, existais, existait, existions, existiez, existaient
+		- ai existé, as existé, a existé, avons existé, avez existé, ont existé
+		- existai, existas, exista, existâmes, existâtes, existèrent
+		- existerai, existeras, existera, existerons, existerez, existeront
+		- existerais, existerais, existerait, existerions, existeriez, existeraient
+		- existe, existes, existe, existions, existiez, existent
+		- existasse, existasses, existât, existassions, existassiez, existassent
+		- *, existe, *, existons, existez, *
+		- existant, existé
+	- expliquer (regular) = to explain
+		- explique, expliques, explique, expliquons, expliquez, expliquent
+		- expliquais, expliquais, expliquait, expliquions, expliquiez, expliquaient
+		- ai expliqué, as expliqué, a expliqué, avons expliqué, avez expliqué, ont expliqué
+		- expliquai, expliquas, expliqua, expliquâmes, expliquâtes, expliquèrent
+		- expliquerai, expliqueras, expliquera, expliquerons, expliquerez, expliqueront
+		- expliquerais, expliquerais, expliquerait, expliquerions, expliqueriez, expliqueraient
+		- explique, expliques, explique, expliquions, expliquiez, expliquent
+		- expliquasse, expliquasses, expliquât, expliquassions, expliquassiez, expliquassent
+		- *, explique, *, expliquons, expliquez, *
+		- expliquant, expliqué
+	- exposer (regular) = to expose, to exhibit
+		- expose, exposes, expose, exposons, exposez, exposent
+		- exposais, exposais, exposait, exposions, exposiez, exposaient
+		- ai exposé, as exposé, a exposé, avons exposé, avez exposé, ont exposé
+		- exposai, exposas, exposa, exposâmes, exposâtes, exposèrent
+		- exposerai, exposeras, exposera, exposerons, exposerez, exposeront
+		- exposerais, exposerais, exposerait, exposerions, exposeriez, exposeraient
+		- expose, exposes, expose, exposions, exposiez, exposent
+		- exposasse, exposasses, exposât, exposassions, exposassiez, exposassent
+		- *, expose, *, exposons, exposez, *
+		- exposant, exposé
+	- exprimer (regular) = to express
+		- exprime, exprimes, exprime, exprimons, exprimez, expriment
+		- exprimais, exprimais, exprimait, exprimions, exprimiez, exprimaient
+		- ai exprimé, as exprimé, a exprimé, avons exprimé, avez exprimé, ont exprimé
+		- exprimai, exprimas, exprima, exprimâmes, exprimâtes, exprimèrent
+		- exprimerai, exprimeras, exprimera, exprimerons, exprimerez, exprimeront
+		- exprimerais, exprimerais, exprimerait, exprimerions, exprimeriez, exprimeraient
+		- exprime, exprimes, exprime, exprimions, exprimiez, expriment
+		- exprimasse, exprimasses, exprimât, exprimassions, exprimassiez, exprimassent
+		- *, exprime, *, exprimons, exprimez, *
+		- exprimant, exprimé
+	- fabriquer (regular) = to manufacture
+		- fabrique, fabriques, fabrique, fabriquons, fabriquez, fabriquent
+		- fabriquais, fabriquais, fabriquait, fabriquions, fabriquiez, fabriquaient
+		- ai fabriqué, as fabriqué, a fabriqué, avons fabriqué, avez fabriqué, ont fabriqué
+		- fabriquai, fabriquas, fabriqua, fabriquâmes, fabriquâtes, fabriquèrent
+		- fabriquerai, fabriqueras, fabriquera, fabriquerons, fabriquerez, fabriqueront
+		- fabriquerais, fabriquerais, fabriquerait, fabriquerions, fabriqueriez, fabriqueraient
+		- fabrique, fabriques, fabrique, fabriquions, fabriquiez, fabriquent
+		- fabriquasse, fabriquasses, fabriquât, fabriquassions, fabriquassiez, fabriquassent
+		- *, fabrique, *, fabriquons, fabriquez, *
+		- fabriquant, fabriqué
+	- fâcher (regular) = to anger
+		- fâche, fâches, fâche, fâchons, fâchez, fâchent
+		- fâchais, fâchais, fâchait, fâchions, fâchiez, fâchaient
+		- ai fâché, as fâché, a fâché, avons fâché, avez fâché, ont fâché
+		- fâchai, fâchas, fâcha, fâchâmes, fâchâtes, fâchèrent
+		- fâcherai, fâcheras, fâchera, fâcherons, fâcherez, fâcheront
+		- fâcherais, fâcherais, fâcherait, fâcherions, fâcheriez, fâcheraient
+		- fâche, fâches, fâche, fâchions, fâchiez, fâchent
+		- fâchasse, fâchasses, fâchât, fâchassions, fâchassiez, fâchassent
+		- *, fâche, *, fâchons, fâchez, *
+		- fâchant, fâché
+	- féliciter (regular) = to congratulate
+		- félicite, félicites, félicite, félicitons, félicitez, félicitent
+		- félicitais, félicitais, félicitait, félicitions, félicitiez, félicitaient
+		- ai félicité, as félicité, a félicité, avons félicité, avez félicité, ont félicité
+		- félicitai, félicitas, félicita, félicitâmes, félicitâtes, félicitèrent
+		- féliciterai, féliciteras, félicitera, féliciterons, féliciterez, féliciteront
+		- féliciterais, féliciterais, féliciterait, féliciterions, féliciteriez, féliciteraient
+		- félicite, félicites, félicite, félicitions, félicitiez, félicitent
+		- félicitasse, félicitasses, félicitât, félicitassions, félicitassiez, félicitassent
+		- *, félicite, *, félicitons, félicitez, *
+		- félicitant, félicité
+	- fermer (regular) = to close
+		- ferme, fermes, ferme, fermons, fermez, ferment
+		- fermais, fermais, fermait, fermions, fermiez, fermaient
+		- ai fermé, as fermé, a fermé, avons fermé, avez fermé, ont fermé
+		- fermai, fermas, ferma, fermâmes, fermâtes, fermèrent
+		- fermerai, fermeras, fermera, fermerons, fermerez, fermeront
+		- fermerais, fermerais, fermerait, fermerions, fermeriez, fermeraient
+		- ferme, fermes, ferme, fermions, fermiez, ferment
+		- fermasse, fermasses, fermât, fermassions, fermassiez, fermassent
+		- *, ferme, *, fermons, fermez, *
+		- fermant, fermé
+	- fixer (regular) = to fix, to set
+		- fixe, fixes, fixe, fixons, fixez, fixent
+		- fixais, fixais, fixait, fixions, fixiez, fixaient
+		- ai fixé, as fixé, a fixé, avons fixé, avez fixé, ont fixé
+		- fixai, fixas, fixa, fixâmes, fixâtes, fixèrent
+		- fixerai, fixeras, fixera, fixerons, fixerez, fixeront
+		- fixerais, fixerais, fixerait, fixerions, fixeriez, fixeraient
+		- fixe, fixes, fixe, fixions, fixiez, fixent
+		- fixasse, fixasses, fixât, fixassions, fixassiez, fixassent
+		- *, fixe, *, fixons, fixez, *
+		- fixant, fixé
+	- fonctionner (regular) = to function, to work
+		- fonctionne, fonctionnes, fonctionne, fonctionnons, fonctionnez, fonctionnent
+		- fonctionnais, fonctionnais, fonctionnait, fonctionnions, fonctionniez, fonctionnaient
+		- ai fonctionné, as fonctionné, a fonctionné, avons fonctionné, avez fonctionné, ont fonctionné
+		- fonctionnai, fonctionnas, fonctionna, fonctionnâmes, fonctionnâtes, fonctionnèrent
+		- fonctionnerai, fonctionneras, fonctionnera, fonctionnerons, fonctionnerez, fonctionneront
+		- fonctionnerais, fonctionnerais, fonctionnerait, fonctionnerions, fonctionneriez, fonctionneraient
+		- fonctionne, fonctionnes, fonctionne, fonctionnions, fonctionniez, fonctionnent
+		- fonctionnasse, fonctionnasses, fonctionnât, fonctionnassions, fonctionnassiez, fonctionnassent
+		- *, fonctionne, *, fonctionnons, fonctionnez, *
+		- fonctionnant, fonctionné
+	- forcer (regular) = to force
+		- force, forces, force, forçons, forcez, forcent
+		- forçais, forçais, forçait, forcions, forciez, forçaient
+		- ai forcé, as forcé, a forcé, avons forcé, avez forcé, ont forcé
+		- forçai, forças, força, forçâmes, forçâtes, forcèrent
+		- forcerai, forceras, forcera, forcerons, forcerez, forceront
+		- forcerais, forcerais, forcerait, forcerions, forceriez, forceraient
+		- force, forces, force, forcions, forciez, forcent
+		- forçasse, forçasses, forçât, forçassions, forçassiez, forçassent
+		- *, force, *, forçons, forcez, *
+		- forçant, forcé
+	- former (regular) = to form, to train
+		- forme, formes, forme, formons, formez, forment
+		- formais, formais, formait, formions, formiez, formaient
+		- ai formé, as formé, a formé, avons formé, avez formé, ont formé
+		- formai, formas, forma, formâmes, formâtes, formèrent
+		- formerai, formeras, formera, formerons, formerez, formeront
+		- formerais, formerais, formerait, formerions, formeriez, formeraient
+		- forme, formes, forme, formions, formiez, forment
+		- formasse, formasses, formât, formassions, formassiez, formassent
+		- *, forme, *, formons, formez, *
+		- formant, formé
+	- frapper (regular) = to hit, to knock
+		- frappe, frappes, frappe, frappons, frappez, frappent
+		- frappais, frappais, frappait, frappions, frappiez, frappaient
+		- ai frappé, as frappé, a frappé, avons frappé, avez frappé, ont frappé
+		- frappai, frappas, frappa, frappâmes, frappâtes, frappèrent
+		- frapperai, frapperas, frappera, frapperons, frapperez, frapperont
+		- frapperais, frapperais, frapperait, frapperions, frapperiez, frapperaient
+		- frappe, frappes, frappe, frappions, frappiez, frappent
+		- frappasse, frappasses, frappât, frappassions, frappassiez, frappassent
+		- *, frappe, *, frappons, frappez, *
+		- frappant, frappé
+	- fumer (regular) = to smoke
+		- fume, fumes, fume, fumons, fumez, fument
+		- fumais, fumais, fumait, fumions, fumiez, fumaient
+		- ai fumé, as fumé, a fumé, avons fumé, avez fumé, ont fumé
+		- fumai, fumas, fuma, fumâmes, fumâtes, fumèrent
+		- fumerai, fumeras, fumera, fumerons, fumerez, fumeront
+		- fumerais, fumerais, fumerait, fumerions, fumeriez, fumeraient
+		- fume, fumes, fume, fumions, fumiez, fument
+		- fumasse, fumasses, fumât, fumassions, fumassiez, fumassent
+		- *, fume, *, fumons, fumez, *
+		- fumant, fumé
+	- gagner (regular) = to win, to earn
+		- gagne, gagnes, gagne, gagnons, gagnez, gagnent
+		- gagnais, gagnais, gagnait, gagnions, gagniez, gagnaient
+		- ai gagné, as gagné, a gagné, avons gagné, avez gagné, ont gagné
+		- gagnai, gagnas, gagna, gagnâmes, gagnâtes, gagnèrent
+		- gagnerai, gagneras, gagnera, gagnerons, gagnerez, gagneront
+		- gagnerais, gagnerais, gagnerait, gagnerions, gagneriez, gagneraient
+		- gagne, gagnes, gagne, gagnions, gagniez, gagnent
+		- gagnasse, gagnasses, gagnât, gagnassions, gagnassiez, gagnassent
+		- *, gagne, *, gagnons, gagnez, *
+		- gagnant, gagné
+	- garder (regular) = to keep
+		- garde, gardes, garde, gardons, gardez, gardent
+		- gardais, gardais, gardait, gardions, gardiez, gardaient
+		- ai gardé, as gardé, a gardé, avons gardé, avez gardé, ont gardé
+		- gardai, gardas, garda, gardâmes, gardâtes, gardèrent
+		- garderai, garderas, gardera, garderons, garderez, garderont
+		- garderais, garderais, garderait, garderions, garderiez, garderaient
+		- garde, gardes, garde, gardions, gardiez, gardent
+		- gardasse, gardasses, gardât, gardassions, gardassiez, gardassent
+		- *, garde, *, gardons, gardez, *
+		- gardant, gardé
+	- gâcher (regular) = to spoil, to waste
+		- gâche, gâches, gâche, gâchons, gâchez, gâchent
+		- gâchais, gâchais, gâchait, gâchions, gâchiez, gâchaient
+		- ai gâché, as gâché, a gâché, avons gâché, avez gâché, ont gâché
+		- gâchai, gâchas, gâcha, gâchâmes, gâchâtes, gâchèrent
+		- gâcherai, gâcheras, gâchera, gâcherons, gâcherez, gâcheront
+		- gâcherais, gâcherais, gâcherait, gâcherions, gâcheriez, gâcheraient
+		- gâche, gâches, gâche, gâchions, gâchiez, gâchent
+		- gâchasse, gâchasses, gâchât, gâchassions, gâchassiez, gâchassent
+		- *, gâche, *, gâchons, gâchez, *
+		- gâchant, gâché
+	- gêner (regular) = to bother, to embarrass
+		- gêne, gênes, gêne, gênons, gênez, gênent
+		- gênais, gênais, gênait, gênions, gêniez, gênaient
+		- ai gêné, as gêné, a gêné, avons gêné, avez gêné, ont gêné
+		- gênai, gênas, gêna, gênâmes, gênâtes, gênèrent
+		- gênerai, gêneras, gênera, gênerons, gênerez, gêneront
+		- gênerais, gênerais, gênerait, gênerions, gêneriez, gêneraient
+		- gêne, gênes, gêne, gênions, gêniez, gênent
+		- gênasse, gênasses, gênât, gênassions, gênassiez, gênassent
+		- *, gêne, *, gênons, gênez, *
+		- gênant, gêné
+	- glisser (regular) = to slide, to slip
+		- glisse, glisses, glisse, glissons, glissez, glissent
+		- glissais, glissais, glissait, glissions, glissiez, glissaient
+		- ai glissé, as glissé, a glissé, avons glissé, avez glissé, ont glissé
+		- glissai, glissas, glissa, glissâmes, glissâtes, glissèrent
+		- glisserai, glisseras, glissera, glisserons, glisserez, glisseront
+		- glisserais, glisserais, glisserait, glisserions, glisseriez, glisseraient
+		- glisse, glisses, glisse, glissions, glissiez, glissent
+		- glissasse, glissasses, glissât, glissassions, glissassiez, glissassent
+		- *, glisse, *, glissons, glissez, *
+		- glissant, glissé
+	- goûter (regular) = to taste
+		- goûte, goûtes, goûte, goûtons, goûtez, goûtent
+		- goûtais, goûtais, goûtait, goûtions, goûtiez, goûtaient
+		- ai goûté, as goûté, a goûté, avons goûté, avez goûté, ont goûté
+		- goûtai, goûtas, goûta, goûtâmes, goûtâtes, goûtèrent
+		- goûterai, goûteras, goûtera, goûterons, goûterez, goûteront
+		- goûterais, goûterais, goûterait, goûterions, goûteriez, goûteraient
+		- goûte, goûtes, goûte, goûtions, goûtiez, goûtent
+		- goûtasse, goûtasses, goûtât, goûtassions, goûtassiez, goûtassent
+		- *, goûte, *, goûtons, goûtez, *
+		- goûtant, goûté
+	- grandir (regular) = to grow up
+		- grandis, grandis, grandit, grandissons, grandissez, grandissent
+		- grandissais, grandissais, grandissait, grandissions, grandissiez, grandissaient
+		- ai grandi, as grandi, a grandi, avons grandi, avez grandi, ont grandi
+		- grandis, grandis, grandit, grandîmes, grandîtes, grandirent
+		- grandirai, grandiras, grandira, grandirons, grandirez, grandiront
+		- grandirais, grandirais, grandirait, grandirions, grandiriez, grandiraient
+		- grandisse, grandisses, grandisse, grandissions, grandissiez, grandissent
+		- grandisse, grandisses, grandît, grandissions, grandissiez, grandissent
+		- *, grandis, *, grandissons, grandissez, *
+		- grandissant, grandi
+	- grimper (regular) = to climb
+		- grimpe, grimpes, grimpe, grimpons, grimpez, grimpent
+		- grimpais, grimpais, grimpait, grimpions, grimpiez, grimpaient
+		- ai grimpé, as grimpé, a grimpé, avons grimpé, avez grimpé, ont grimpé
+		- grimpai, grimpas, grimpa, grimpâmes, grimpâtes, grimpèrent
+		- grimperai, grimperas, grimpera, grimperons, grimperez, grimperont
+		- grimperais, grimperais, grimperait, grimperions, grimperiez, grimperaient
+		- grimpe, grimpes, grimpe, grimpions, grimpiez, grimpent
+		- grimpasse, grimpasses, grimpât, grimpassions, grimpassiez, grimpassent
+		- *, grimpe, *, grimpons, grimpez, *
+		- grimpant, grimpé
+	- guider (regular) = to guide
+		- guide, guides, guide, guidons, guidez, guident
+		- guidais, guidais, guidait, guidions, guidiez, guidaient
+		- ai guidé, as guidé, a guidé, avons guidé, avez guidé, ont guidé
+		- guidai, guidas, guida, guidâmes, guidâtes, guidèrent
+		- guiderai, guideras, guidera, guiderons, guiderez, guideront
+		- guiderais, guiderais, guiderait, guiderions, guideriez, guideraient
+		- guide, guides, guide, guidions, guidiez, guident
+		- guidasse, guidasses, guidât, guidassions, guidassiez, guidassent
+		- *, guide, *, guidons, guidez, *
+		- guidant, guidé
+	- hésiter (regular) = to hesitate
+		- hésite, hésites, hésite, hésitons, hésitez, hésitent
+		- hésitais, hésitais, hésitait, hésitions, hésitiez, hésitaient
+		- ai hésité, as hésité, a hésité, avons hésité, avez hésité, ont hésité
+		- hésitai, hésitas, hésita, hésitâmes, hésitâtes, hésitèrent
+		- hésiterai, hésiteras, hésitera, hésiterons, hésiterez, hésiteront
+		- hésiterais, hésiterais, hésiterait, hésiterions, hésiteriez, hésiteraient
+		- hésite, hésites, hésite, hésitions, hésitiez, hésitent
+		- hésitasse, hésitasses, hésitât, hésitassions, hésitassiez, hésitassent
+		- *, hésite, *, hésitons, hésitez, *
+		- hésitant, hésité
+	- identifier (regular) = to identify
+		- identifie, identifies, identifie, identifions, identifiez, identifient
+		- identifiais, identifiais, identifiait, identifiions, identifiiez, identifiaient
+		- ai identifié, as identifié, a identifié, avons identifié, avez identifié, ont identifié
+		- identifiai, identifias, identifia, identifiâmes, identifiâtes, identifièrent
+		- identifierai, identifieras, identifiera, identifierons, identifierez, identifieront
+		- identifierais, identifierais, identifierait, identifierions, identifieriez, identifieraient
+		- identifie, identifies, identifie, identifiions, identifiiez, identifient
+		- identifiasse, identifiasses, identifiât, identifiassions, identifiassiez, identifiassent
+		- *, identifie, *, identifions, identifiez, *
+		- identifiant, identifié
+	- ignorer (regular) = to ignore, not know
+		- ignore, ignores, ignore, ignorons, ignorez, ignorent
+		- ignorais, ignorais, ignorait, ignorions, ignoriez, ignoraient
+		- ai ignoré, as ignoré, a ignoré, avons ignoré, avez ignoré, ont ignoré
+		- ignorai, ignoras, ignora, ignorâmes, ignorâtes, ignorèrent
+		- ignorerai, ignoreras, ignorera, ignorerons, ignorerez, ignoreront
+		- ignorerais, ignorerais, ignorerait, ignorerions, ignoreriez, ignoreraient
+		- ignore, ignores, ignore, ignorions, ignoriez, ignorent
+		- ignorasse, ignorasses, ignorât, ignorassions, ignorassiez, ignorassent
+		- *, ignore, *, ignorons, ignorez, *
+		- ignorant, ignoré
+	- imaginer (regular) = to imagine
+		- imagine, imagines, imagine, imaginons, imaginez, imaginent
+		- imaginais, imaginais, imaginait, imaginions, imaginiez, imaginaient
+		- ai imaginé, as imaginé, a imaginé, avons imaginé, avez imaginé, ont imaginé
+		- imaginai, imaginas, imagina, imaginâmes, imaginâtes, imaginèrent
+		- imaginerai, imagineras, imaginera, imaginerons, imaginerez, imagineront
+		- imaginerais, imaginerais, imaginerait, imaginerions, imagineriez, imagineraient
+		- imagine, imagines, imagine, imaginions, imaginiez, imaginent
+		- imaginasse, imaginasses, imaginât, imaginassions, imaginassiez, imaginassent
+		- *, imagine, *, imaginons, imaginez, *
+		- imaginant, imaginé
+	- imiter (regular) = to imitate
+		- imite, imites, imite, imitons, imitez, imitent
+		- imitais, imitais, imitait, imitions, imitiez, imitaient
+		- ai imité, as imité, a imité, avons imité, avez imité, ont imité
+		- imitai, imitas, imita, imitâmes, imitâtes, imitèrent
+		- imiterai, imiteras, imitera, imiterons, imiterez, imiteront
+		- imiterais, imiterais, imiterait, imiterions, imiteriez, imiteraient
+		- imite, imites, imite, imitions, imitiez, imitent
+		- imitasse, imitasses, imitât, imitassions, imitassiez, imitassent
+		- *, imite, *, imitons, imitez, *
+		- imitant, imité
+	- importer (regular) = to matter, to import
+		- importe, importes, importe, importons, importez, importent
+		- importais, importais, importait, importions, importiez, importaient
+		- ai importé, as importé, a importé, avons importé, avez importé, ont importé
+		- importai, importas, importa, importâmes, importâtes, importèrent
+		- importerai, importeras, importera, importerons, importerez, importeront
+		- importerais, importerais, importerait, importerions, importeriez, importeraient
+		- importe, importes, importe, importions, importiez, importent
+		- importasse, importasses, importât, importassions, importassiez, importassent
+		- *, importe, *, importons, importez, *
+		- important, importé
+	- imposer (regular) = to impose
+		- impose, imposes, impose, imposons, imposez, imposent
+		- imposais, imposais, imposait, imposions, imposiez, imposaient
+		- ai imposé, as imposé, a imposé, avons imposé, avez imposé, ont imposé
+		- imposai, imposas, imposa, imposâmes, imposâtes, imposèrent
+		- imposerai, imposeras, imposera, imposerons, imposerez, imposeront
+		- imposerais, imposerais, imposerait, imposerions, imposeriez, imposeraient
+		- impose, imposes, impose, imposions, imposiez, imposent
+		- imposasse, imposasses, imposât, imposassions, imposassiez, imposassent
+		- *, impose, *, imposons, imposez, *
+		- imposant, imposé
+	- indiquer (regular) = to indicate
+		- indique, indiques, indique, indiquons, indiquez, indiquent
+		- indiquais, indiquais, indiquait, indiquions, indiquiez, indiquaient
+		- ai indiqué, as indiqué, a indiqué, avons indiqué, avez indiqué, ont indiqué
+		- indiquai, indiquas, indiqua, indiquâmes, indiquâtes, indiquèrent
+		- indiquerai, indiqueras, indiquera, indiquerons, indiquerez, indiqueront
+		- indiquerais, indiquerais, indiquerait, indiquerions, indiqueriez, indiqueraient
+		- indique, indiques, indique, indiquions, indiquiez, indiquent
+		- indiquasse, indiquasses, indiquât, indiquassions, indiquassiez, indiquassent
+		- *, indique, *, indiquons, indiquez, *
+		- indiquant, indiqué
+	- informer (regular) = to inform
+		- informe, informes, informe, informons, informez, informent
+		- informais, informais, informait, informions, informiez, informaient
+		- ai informé, as informé, a informé, avons informé, avez informé, ont informé
+		- informai, informas, informa, informâmes, informâtes, informèrent
+		- informerai, informeras, informera, informerons, informerez, informeront
+		- informerais, informerais, informerait, informerions, informeriez, informeraient
+		- informe, informes, informe, informions, informiez, informent
+		- informasse, informasses, informât, informassions, informassiez, informassent
+		- *, informe, *, informons, informez, *
+		- informant, informé
+	- insister (regular) = to insist
+		- insiste, insistes, insiste, insistons, insistez, insistent
+		- insistais, insistais, insistait, insistions, insistiez, insistaient
+		- ai insisté, as insisté, a insisté, avons insisté, avez insisté, ont insisté
+		- insistai, insistas, insista, insistâmes, insistâtes, insistèrent
+		- insisterai, insisteras, insistera, insisterons, insisterez, insisteront
+		- insisterais, insisterais, insisterait, insisterions, insisteriez, insisteraient
+		- insiste, insistes, insiste, insistions, insistiez, insistent
+		- insistasse, insistasses, insistât, insistassions, insistassiez, insistassent
+		- *, insiste, *, insistons, insistez, *
+		- insistant, insisté
+	- installer (regular) = to install
+		- installe, installes, installe, installons, installez, installent
+		- installais, installais, installait, installions, installiez, installaient
+		- ai installé, as installé, a installé, avons installé, avez installé, ont installé
+		- installai, installas, installa, installâmes, installâtes, installèrent
+		- installerai, installeras, installera, installerons, installerez, installeront
+		- installerais, installerais, installerait, installerions, installeriez, installeraient
+		- installe, installes, installe, installions, installiez, installent
+		- installasse, installasses, installât, installassions, installassiez, installassent
+		- *, installe, *, installons, installez, *
+		- installant, installé
+	- intéresser (regular) = to interest
+		- intéresse, intéresses, intéresse, intéressons, intéressez, intéressent
+		- intéressais, intéressais, intéressait, intéressions, intéressiez, intéressaient
+		- ai intéressé, as intéressé, a intéressé, avons intéressé, avez intéressé, ont intéressé
+		- intéressai, intéressas, intéressa, intéressâmes, intéressâtes, intéressèrent
+		- intéresserai, intéresseras, intéressera, intéresserons, intéresserez, intéresseront
+		- intéresserais, intéresserais, intéresserait, intéresserions, intéresseriez, intéresseraient
+		- intéresse, intéresses, intéresse, intéressions, intéressiez, intéressent
+		- intéressasse, intéressasses, intéressât, intéressassions, intéressassiez, intéressassent
+		- *, intéresse, *, intéressons, intéressez, *
+		- intéressant, intéressé
+	- interroger (regular) = to question
+		- interroge, interroges, interroge, interrogeons, interrogez, interrogent
+		- interrogeais, interrogeais, interrogeait, interrogions, interrogiez, interrogeaient
+		- ai interrogé, as interrogé, a interrogé, avons interrogé, avez interrogé, ont interrogé
+		- interrogeai, interrogeas, interrogea, interrogeâmes, interrogeâtes, interrogèrent
+		- interrogerai, interrogeras, interrogera, interrogerons, interrogerez, interrogeront
+		- interrogerais, interrogerais, interrogerait, interrogerions, interrogeriez, interrogeraient
+		- interroge, interroges, interroge, interrogions, interrogiez, interrogent
+		- interrogeasse, interrogeasses, interrogeât, interrogeassions, interrogeassiez, interrogeassent
+		- *, interroge, *, interrogeons, interrogez, *
+		- interrogeant, interrogé
+	- inventer (regular) = to invent
+		- invente, inventes, invente, inventons, inventez, inventent
+		- inventais, inventais, inventait, inventions, inventiez, inventaient
+		- ai inventé, as inventé, a inventé, avons inventé, avez inventé, ont inventé
+		- inventai, inventas, inventa, inventâmes, inventâtes, inventèrent
+		- inventerai, inventeras, inventera, inventerons, inventerez, inventeront
+		- inventerais, inventerais, inventerait, inventerions, inventeriez, inventeraient
+		- invente, inventes, invente, inventions, inventiez, inventent
+		- inventasse, inventasses, inventât, inventassions, inventassiez, inventassent
+		- *, invente, *, inventons, inventez, *
+		- inventant, inventé
+	- inviter (regular) = to invite
+		- invite, invites, invite, invitons, invitez, invitent
+		- invitais, invitais, invitait, invitions, invitiez, invitaient
+		- ai invité, as invité, a invité, avons invité, avez invité, ont invité
+		- invitai, invitas, invita, invitâmes, invitâtes, invitèrent
+		- inviterai, inviteras, invitera, inviterons, inviterez, inviteront
+		- inviterais, inviterais, inviterait, inviterions, inviteriez, inviteraient
+		- invite, invites, invite, invitions, invitiez, invitent
+		- invitasse, invitasses, invitât, invitassions, invitassiez, invitassent
+		- *, invite, *, invitons, invitez, *
+		- invitant, invité
+	- juger (regular) = to judge
+		- juge, juges, juge, jugeons, jugez, jugent
+		- jugeais, jugeais, jugeait, jugions, jugiez, jugeaient
+		- ai jugé, as jugé, a jugé, avons jugé, avez jugé, ont jugé
+		- jugeai, jugeas, jugea, jugeâmes, jugeâtes, jugèrent
+		- jugerai, jugeras, jugera, jugerons, jugerez, jugeront
+		- jugerais, jugerais, jugerait, jugerions, jugeriez, jugeraient
+		- juge, juges, juge, jugions, jugiez, jugent
+		- jugeasse, jugeasses, jugeât, jugeassions, jugeassiez, jugeassent
+		- *, juge, *, jugeons, jugez, *
+		- jugeant, jugé
+	- jurer (regular) = to swear
+		- jure, jures, jure, jurons, jurez, jurent
+		- jurais, jurais, jurait, jurions, juriez, juraient
+		- ai juré, as juré, a juré, avons juré, avez juré, ont juré
+		- jurai, juras, jura, jurâmes, jurâtes, jurèrent
+		- jurerai, jureras, jurera, jurerons, jurerez, jureront
+		- jurerais, jurerais, jurerait, jurerions, jureriez, jureraient
+		- jure, jures, jure, jurions, juriez, jurent
+		- jurasse, jurasses, jurât, jurassions, jurassiez, jurassent
+		- *, jure, *, jurons, jurez, *
+		- jurant, juré
+	- laisser (regular) = to leave, to let
+		- laisse, laisses, laisse, laissons, laissez, laissent
+		- laissais, laissais, laissait, laissions, laissiez, laissaient
+		- ai laissé, as laissé, a laissé, avons laissé, avez laissé, ont laissé
+		- laissai, laissas, laissa, laissâmes, laissâtes, laissèrent
+		- laisserai, laisseras, laissera, laisserons, laisserez, laisseront
+		- laisserais, laisserais, laisserait, laisserions, laisseriez, laisseraient
+		- laisse, laisses, laisse, laissions, laissiez, laissent
+		- laissasse, laissasses, laissât, laissassions, laissassiez, laissassent
+		- *, laisse, *, laissons, laissez, *
+		- laissant, laissé
+	- lancer (regular) = to throw, to launch
+		- lance, lances, lance, lançons, lancez, lancent
+		- lançais, lançais, lançait, lancions, lanciez, lançaient
+		- ai lancé, as lancé, a lancé, avons lancé, avez lancé, ont lancé
+		- lançai, lanças, lança, lançâmes, lançâtes, lancèrent
+		- lancerai, lanceras, lancera, lancerons, lancerez, lanceront
+		- lancerais, lancerais, lancerait, lancerions, lanceriez, lanceraient
+		- lance, lances, lance, lancions, lanciez, lancent
+		- lançasse, lançasses, lançât, lançassions, lançassiez, lançassent
+		- *, lance, *, lançons, lancez, *
+		- lançant, lancé
+	- laver (regular) = to wash
+		- lave, laves, lave, lavons, lavez, lavent
+		- lavais, lavais, lavait, lavions, laviez, lavaient
+		- ai lavé, as lavé, a lavé, avons lavé, avez lavé, ont lavé
+		- lavai, lavas, lava, lavâmes, lavâtes, lavèrent
+		- laverai, laveras, lavera, laverons, laverez, laveront
+		- laverais, laverais, laverait, laverions, laveriez, laveraient
+		- lave, laves, lave, lavions, laviez, lavent
+		- lavasse, lavasses, lavât, lavassions, lavassiez, lavassent
+		- *, lave, *, lavons, lavez, *
+		- lavant, lavé
+	- livrer (regular) = to deliver
+		- livre, livres, livre, livrons, livrez, livrent
+		- livrais, livrais, livrait, livrions, livriez, livraient
+		- ai livré, as livré, a livré, avons livré, avez livré, ont livré
+		- livrai, livras, livra, livrâmes, livrâtes, livrèrent
+		- livrerai, livreras, livrera, livrerons, livrerez, livreront
+		- livrerais, livrerais, livrerait, livrerions, livreriez, livreraient
+		- livre, livres, livre, livrions, livriez, livrent
+		- livrasse, livrasses, livrât, livrassions, livrassiez, livrassent
+		- *, livre, *, livrons, livrez, *
+		- livrant, livré
+	- louer (regular) = to rent, to praise
+		- loue, loues, loue, louons, louez, louent
+		- louais, louais, louait, louions, louiez, louaient
+		- ai loué, as loué, a loué, avons loué, avez loué, ont loué
+		- louai, louas, loua, louâmes, louâtes, louèrent
+		- louerai, loueras, louera, louerons, louerez, loueront
+		- louerais, louerais, louerait, louerions, loueriez, loueraient
+		- loue, loues, loue, louions, louiez, louent
+		- louasse, louasses, louât, louassions, louassiez, louassent
+		- *, loue, *, louons, louez, *
+		- louant, loué
+	- manquer (regular) = to miss, to lack
+		- manque, manques, manque, manquons, manquez, manquent
+		- manquais, manquais, manquait, manquions, manquiez, manquaient
+		- ai manqué, as manqué, a manqué, avons manqué, avez manqué, ont manqué
+		- manquai, manquas, manqua, manquâmes, manquâtes, manquèrent
+		- manquerai, manqueras, manquera, manquerons, manquerez, manqueront
+		- manquerais, manquerais, manquerait, manquerions, manqueriez, manqueraient
+		- manque, manques, manque, manquions, manquiez, manquent
+		- manquasse, manquasses, manquât, manquassions, manquassiez, manquassent
+		- *, manque, *, manquons, manquez, *
+		- manquant, manqué
+	- marier (regular) = to marry
+		- marie, maries, marie, marions, mariez, marient
+		- mariais, mariais, mariait, mariions, mariiez, mariaient
+		- ai marié, as marié, a marié, avons marié, avez marié, ont marié
+		- mariai, marias, maria, mariâmes, mariâtes, marièrent
+		- marierai, marieras, mariera, marierons, marierez, marieront
+		- marierais, marierais, marierait, marierions, marieriez, marieraient
+		- marie, maries, marie, mariions, mariiez, marient
+		- mariasse, mariasses, mariât, mariassions, mariassiez, mariassent
+		- *, marie, *, marions, mariez, *
+		- mariant, marié
+	- marquer (regular) = to mark, to score
+		- marque, marques, marque, marquons, marquez, marquent
+		- marquais, marquais, marquait, marquions, marquiez, marquaient
+		- ai marqué, as marqué, a marqué, avons marqué, avez marqué, ont marqué
+		- marquai, marquas, marqua, marquâmes, marquâtes, marquèrent
+		- marquerai, marqueras, marquera, marquerons, marquerez, marqueront
+		- marquerais, marquerais, marquerait, marquerions, marqueriez, marqueraient
+		- marque, marques, marque, marquions, marquiez, marquent
+		- marquasse, marquasses, marquât, marquassions, marquassiez, marquassent
+		- *, marque, *, marquons, marquez, *
+		- marquant, marqué
+	- mélanger (regular) = to mix
+		- mélange, mélanges, mélange, mélangeons, mélangez, mélangent
+		- mélangeais, mélangeais, mélangeait, mélangions, mélangiez, mélangeaient
+		- ai mélangé, as mélangé, a mélangé, avons mélangé, avez mélangé, ont mélangé
+		- mélangeai, mélangeas, mélangea, mélangeâmes, mélangeâtes, mélangèrent
+		- mélangerai, mélangeras, mélangera, mélangerons, mélangerez, mélangeront
+		- mélangerais, mélangerais, mélangerait, mélangerions, mélangeriez, mélangeraient
+		- mélange, mélanges, mélange, mélangions, mélangiez, mélangent
+		- mélangeasse, mélangeasses, mélangeât, mélangeassions, mélangeassiez, mélangeassent
+		- *, mélange, *, mélangeons, mélangez, *
+		- mélangeant, mélangé
+	- menacer (regular) = to threaten
+		- menace, menaces, menace, menaçons, menacez, menacent
+		- menaçais, menaçais, menaçait, menacions, menaciez, menaçaient
+		- ai menacé, as menacé, a menacé, avons menacé, avez menacé, ont menacé
+		- menaçai, menaças, menaça, menaçâmes, menaçâtes, menacèrent
+		- menacerai, menaceras, menacera, menacerons, menacerez, menaceront
+		- menacerais, menacerais, menacerait, menacerions, menaceriez, menaceraient
+		- menace, menaces, menace, menacions, menaciez, menacent
+		- menaçasse, menaçasses, menaçât, menaçassions, menaçassiez, menaçassent
+		- *, menace, *, menaçons, menacez, *
+		- menaçant, menacé
+	- mériter (regular) = to deserve
+		- mérite, mérites, mérite, méritons, méritez, méritent
+		- méritais, méritais, méritait, méritions, méritiez, méritaient
+		- ai mérité, as mérité, a mérité, avons mérité, avez mérité, ont mérité
+		- méritai, méritas, mérita, méritâmes, méritâtes, méritèrent
+		- mériterai, mériteras, méritera, mériterons, mériterez, mériteront
+		- mériterais, mériterais, mériterait, mériterions, mériteriez, mériteraient
+		- mérite, mérites, mérite, méritions, méritiez, méritent
+		- méritasse, méritasses, méritât, méritassions, méritassiez, méritassent
+		- *, mérite, *, méritons, méritez, *
+		- méritant, mérité
+	- mesurer (regular) = to measure
+		- mesure, mesures, mesure, mesurons, mesurez, mesurent
+		- mesurais, mesurais, mesurait, mesurions, mesuriez, mesuraient
+		- ai mesuré, as mesuré, a mesuré, avons mesuré, avez mesuré, ont mesuré
+		- mesurai, mesuras, mesura, mesurâmes, mesurâtes, mesurèrent
+		- mesurerai, mesureras, mesurera, mesurerons, mesurerez, mesureront
+		- mesurerais, mesurerais, mesurerait, mesurerions, mesureriez, mesureraient
+		- mesure, mesures, mesure, mesurions, mesuriez, mesurent
+		- mesurasse, mesurasses, mesurât, mesurassions, mesurassiez, mesurassent
+		- *, mesure, *, mesurons, mesurez, *
+		- mesurant, mesuré
+	- modifier (regular) = to modify
+		- modifie, modifies, modifie, modifions, modifiez, modifient
+		- modifiais, modifiais, modifiait, modifiions, modifiiez, modifiaient
+		- ai modifié, as modifié, a modifié, avons modifié, avez modifié, ont modifié
+		- modifiai, modifias, modifia, modifiâmes, modifiâtes, modifièrent
+		- modifierai, modifieras, modifiera, modifierons, modifierez, modifieront
+		- modifierais, modifierais, modifierait, modifierions, modifieriez, modifieraient
+		- modifie, modifies, modifie, modifiions, modifiiez, modifient
+		- modifiasse, modifiasses, modifiât, modifiassions, modifiassiez, modifiassent
+		- *, modifie, *, modifions, modifiez, *
+		- modifiant, modifié
+	- monter (regular) = to go up, to climb
+		- monte, montes, monte, montons, montez, montent
+		- montais, montais, montait, montions, montiez, montaient
+		- ai monté, as monté, a monté, avons monté, avez monté, ont monté
+		- montai, montas, monta, montâmes, montâtes, montèrent
+		- monterai, monteras, montera, monterons, monterez, monteront
+		- monterais, monterais, monterait, monterions, monteriez, monteraient
+		- monte, montes, monte, montions, montiez, montent
+		- montasse, montasses, montât, montassions, montassiez, montassent
+		- *, monte, *, montons, montez, *
+		- montant, monté
+	- moquer (regular) = to mock
+		- moque, moques, moque, moquons, moquez, moquent
+		- moquais, moquais, moquait, moquions, moquiez, moquaient
+		- ai moqué, as moqué, a moqué, avons moqué, avez moqué, ont moqué
+		- moquai, moquas, moqua, moquâmes, moquâtes, moquèrent
+		- moquerai, moqueras, moquera, moquerons, moquerez, moqueront
+		- moquerais, moquerais, moquerait, moquerions, moqueriez, moqueraient
+		- moque, moques, moque, moquions, moquiez, moquent
+		- moquasse, moquasses, moquât, moquassions, moquassiez, moquassent
+		- *, moque, *, moquons, moquez, *
+		- moquant, moqué
+	- nager (regular) = to swim
+		- nage, nages, nage, nageons, nagez, nagent
+		- nageais, nageais, nageait, nagions, nagiez, nageaient
+		- ai nagé, as nagé, a nagé, avons nagé, avez nagé, ont nagé
+		- nageai, nageas, nagea, nageâmes, nageâtes, nagèrent
+		- nagerai, nageras, nagera, nagerons, nagerez, nageront
+		- nagerais, nagerais, nagerait, nagerions, nageriez, nageraient
+		- nage, nages, nage, nagions, nagiez, nagent
+		- nageasse, nageasses, nageât, nageassions, nageassiez, nageassent
+		- *, nage, *, nageons, nagez, *
+		- nageant, nagé
+	- noter (regular) = to note down
+		- note, notes, note, notons, notez, notent
+		- notais, notais, notait, notions, notiez, notaient
+		- ai noté, as noté, a noté, avons noté, avez noté, ont noté
+		- notai, notas, nota, notâmes, notâtes, notèrent
+		- noterai, noteras, notera, noterons, noterez, noteront
+		- noterais, noterais, noterait, noterions, noteriez, noteraient
+		- note, notes, note, notions, notiez, notent
+		- notasse, notasses, notât, notassions, notassiez, notassent
+		- *, note, *, notons, notez, *
+		- notant, noté
+	- nourrir (regular) = to feed
+		- nourris, nourris, nourrit, nourrissons, nourrissez, nourrissent
+		- nourrissais, nourrissais, nourrissait, nourrissions, nourrissiez, nourrissaient
+		- ai nourri, as nourri, a nourri, avons nourri, avez nourri, ont nourri
+		- nourris, nourris, nourrit, nourrîmes, nourrîtes, nourrirent
+		- nourrirai, nourriras, nourrira, nourrirons, nourrirez, nourriront
+		- nourrirais, nourrirais, nourrirait, nourririons, nourririez, nourriraient
+		- nourrisse, nourrisses, nourrisse, nourrissions, nourrissiez, nourrissent
+		- nourrisse, nourrisses, nourrît, nourrissions, nourrissiez, nourrissent
+		- *, nourris, *, nourrissons, nourrissez, *
+		- nourrissant, nourri
+	- obliger (regular) = to oblige, to force
+		- oblige, obliges, oblige, obligeons, obligez, obligent
+		- obligeais, obligeais, obligeait, obligions, obligiez, obligeaient
+		- ai obligé, as obligé, a obligé, avons obligé, avez obligé, ont obligé
+		- obligeai, obligeas, obligea, obligeâmes, obligeâtes, obligèrent
+		- obligerai, obligeras, obligera, obligerons, obligerez, obligeront
+		- obligerais, obligerais, obligerait, obligerions, obligeriez, obligeraient
+		- oblige, obliges, oblige, obligions, obligiez, obligent
+		- obligeasse, obligeasses, obligeât, obligeassions, obligeassiez, obligeassent
+		- *, oblige, *, obligeons, obligez, *
+		- obligeant, obligé
+	- observer (regular) = to observe
+		- observe, observes, observe, observons, observez, observent
+		- observais, observais, observait, observions, observiez, observaient
+		- ai observé, as observé, a observé, avons observé, avez observé, ont observé
+		- observai, observas, observa, observâmes, observâtes, observèrent
+		- observerai, observeras, observera, observerons, observerez, observeront
+		- observerais, observerais, observerait, observerions, observeriez, observeraient
+		- observe, observes, observe, observions, observiez, observent
+		- observasse, observasses, observât, observassions, observassiez, observassent
+		- *, observe, *, observons, observez, *
+		- observant, observé
+	- occuper (regular) = to occupy
+		- occupe, occupes, occupe, occupons, occupez, occupent
+		- occupais, occupais, occupait, occupions, occupiez, occupaient
+		- ai occupé, as occupé, a occupé, avons occupé, avez occupé, ont occupé
+		- occupai, occupas, occupa, occupâmes, occupâtes, occupèrent
+		- occuperai, occuperas, occupera, occuperons, occuperez, occuperont
+		- occuperais, occuperais, occuperait, occuperions, occuperiez, occuperaient
+		- occupe, occupes, occupe, occupions, occupiez, occupent
+		- occupasse, occupasses, occupât, occupassions, occupassiez, occupassent
+		- *, occupe, *, occupons, occupez, *
+		- occupant, occupé
+	- organiser (regular) = to organize
+		- organise, organises, organise, organisons, organisez, organisent
+		- organisais, organisais, organisait, organisions, organisiez, organisaient
+		- ai organisé, as organisé, a organisé, avons organisé, avez organisé, ont organisé
+		- organisai, organisas, organisa, organisâmes, organisâtes, organisèrent
+		- organiserai, organiseras, organisera, organiserons, organiserez, organiseront
+		- organiserais, organiserais, organiserait, organiserions, organiseriez, organiseraient
+		- organise, organises, organise, organisions, organisiez, organisent
+		- organisasse, organisasses, organisât, organisassions, organisassiez, organisassent
+		- *, organise, *, organisons, organisez, *
+		- organisant, organisé
+	- oser (regular) = to dare
+		- ose, oses, ose, osons, osez, osent
+		- osais, osais, osait, osions, osiez, osaient
+		- ai osé, as osé, a osé, avons osé, avez osé, ont osé
+		- osai, osas, osa, osâmes, osâtes, osèrent
+		- oserai, oseras, osera, oserons, oserez, oseront
+		- oserais, oserais, oserait, oserions, oseriez, oseraient
+		- ose, oses, ose, osions, osiez, osent
+		- osasse, osasses, osât, osassions, osassiez, osassent
+		- *, ose, *, osons, osez, *
+		- osant, osé
+	- oublier (regular) = to forget
+		- oublie, oublies, oublie, oublions, oubliez, oublient
+		- oubliais, oubliais, oubliait, oubliions, oubliiez, oubliaient
+		- ai oublié, as oublié, a oublié, avons oublié, avez oublié, ont oublié
+		- oubliai, oublias, oublia, oubliâmes, oubliâtes, oublièrent
+		- oublierai, oublieras, oubliera, oublierons, oublierez, oublieront
+		- oublierais, oublierais, oublierait, oublierions, oublieriez, oublieraient
+		- oublie, oublies, oublie, oubliions, oubliiez, oublient
+		- oubliasse, oubliasses, oubliât, oubliassions, oubliassiez, oubliassent
+		- *, oublie, *, oublions, oubliez, *
+		- oubliant, oublié
+	- pardonner (regular) = to forgive
+		- pardonne, pardonnes, pardonne, pardonnons, pardonnez, pardonnent
+		- pardonnais, pardonnais, pardonnait, pardonnions, pardonniez, pardonnaient
+		- ai pardonné, as pardonné, a pardonné, avons pardonné, avez pardonné, ont pardonné
+		- pardonnai, pardonnas, pardonna, pardonnâmes, pardonnâtes, pardonnèrent
+		- pardonnerai, pardonneras, pardonnera, pardonnerons, pardonnerez, pardonneront
+		- pardonnerais, pardonnerais, pardonnerait, pardonnerions, pardonneriez, pardonneraient
+		- pardonne, pardonnes, pardonne, pardonnions, pardonniez, pardonnent
+		- pardonnasse, pardonnasses, pardonnât, pardonnassions, pardonnassiez, pardonnassent
+		- *, pardonne, *, pardonnons, pardonnez, *
+		- pardonnant, pardonné
+	- partager (regular) = to share
+		- partage, partages, partage, partageons, partagez, partagent
+		- partageais, partageais, partageait, partagions, partagiez, partageaient
+		- ai partagé, as partagé, a partagé, avons partagé, avez partagé, ont partagé
+		- partageai, partageas, partagea, partageâmes, partageâtes, partagèrent
+		- partagerai, partageras, partagera, partagerons, partagerez, partageront
+		- partagerais, partagerais, partagerait, partagerions, partageriez, partageraient
+		- partage, partages, partage, partagions, partagiez, partagent
+		- partageasse, partageasses, partageât, partageassions, partageassiez, partageassent
+		- *, partage, *, partageons, partagez, *
+		- partageant, partagé
+	- participer (regular) = to participate
+		- participe, participes, participe, participons, participez, participent
+		- participais, participais, participait, participions, participiez, participaient
+		- ai participé, as participé, a participé, avons participé, avez participé, ont participé
+		- participai, participas, participa, participâmes, participâtes, participèrent
+		- participerai, participeras, participera, participerons, participerez, participeront
+		- participerais, participerais, participerait, participerions, participeriez, participeraient
+		- participe, participes, participe, participions, participiez, participent
+		- participasse, participasses, participât, participassions, participassiez, participassent
+		- *, participe, *, participons, participez, *
+		- participant, participé
+	- pencher (regular) = to lean
+		- penche, penches, penche, penchons, penchez, penchent
+		- penchais, penchais, penchait, penchions, penchiez, penchaient
+		- ai penché, as penché, a penché, avons penché, avez penché, ont penché
+		- penchai, penchas, pencha, penchâmes, penchâtes, penchèrent
+		- pencherai, pencheras, penchera, pencherons, pencherez, pencheront
+		- pencherais, pencherais, pencherait, pencherions, pencheriez, pencheraient
+		- penche, penches, penche, penchions, penchiez, penchent
+		- penchasse, penchasses, penchât, penchassions, penchassiez, penchassent
+		- *, penche, *, penchons, penchez, *
+		- penchant, penché
+	- persuader (regular) = to persuade
+		- persuade, persuades, persuade, persuadons, persuadez, persuadent
+		- persuadais, persuadais, persuadait, persuadions, persuadiez, persuadaient
+		- ai persuadé, as persuadé, a persuadé, avons persuadé, avez persuadé, ont persuadé
+		- persuadai, persuadas, persuada, persuadâmes, persuadâtes, persuadèrent
+		- persuaderai, persuaderas, persuadera, persuaderons, persuaderez, persuaderont
+		- persuaderais, persuaderais, persuaderait, persuaderions, persuaderiez, persuaderaient
+		- persuade, persuades, persuade, persuadions, persuadiez, persuadent
+		- persuadasse, persuadasses, persuadât, persuadassions, persuadassiez, persuadassent
+		- *, persuade, *, persuadons, persuadez, *
+		- persuadant, persuadé
+	- placer (regular) = to place
+		- place, places, place, plaçons, placez, placent
+		- plaçais, plaçais, plaçait, placions, placiez, plaçaient
+		- ai placé, as placé, a placé, avons placé, avez placé, ont placé
+		- plaçai, plaças, plaça, plaçâmes, plaçâtes, placèrent
+		- placerai, placeras, placera, placerons, placerez, placeront
+		- placerais, placerais, placerait, placerions, placeriez, placeraient
+		- place, places, place, placions, placiez, placent
+		- plaçasse, plaçasses, plaçât, plaçassions, plaçassiez, plaçassent
+		- *, place, *, plaçons, placez, *
+		- plaçant, placé
+	- planter (regular) = to plant
+		- plante, plantes, plante, plantons, plantez, plantent
+		- plantais, plantais, plantait, plantions, plantiez, plantaient
+		- ai planté, as planté, a planté, avons planté, avez planté, ont planté
+		- plantai, plantas, planta, plantâmes, plantâtes, plantèrent
+		- planterai, planteras, plantera, planterons, planterez, planteront
+		- planterais, planterais, planterait, planterions, planteriez, planteraient
+		- plante, plantes, plante, plantions, plantiez, plantent
+		- plantasse, plantasses, plantât, plantassions, plantassiez, plantassent
+		- *, plante, *, plantons, plantez, *
+		- plantant, planté
+	- pleurer (regular) = to cry
+		- pleure, pleures, pleure, pleurons, pleurez, pleurent
+		- pleurais, pleurais, pleurait, pleurions, pleuriez, pleuraient
+		- ai pleuré, as pleuré, a pleuré, avons pleuré, avez pleuré, ont pleuré
+		- pleurai, pleuras, pleura, pleurâmes, pleurâtes, pleurèrent
+		- pleurerai, pleureras, pleurera, pleurerons, pleurerez, pleureront
+		- pleurerais, pleurerais, pleurerait, pleurerions, pleureriez, pleureraient
+		- pleure, pleures, pleure, pleurions, pleuriez, pleurent
+		- pleurasse, pleurasses, pleurât, pleurassions, pleurassiez, pleurassent
+		- *, pleure, *, pleurons, pleurez, *
+		- pleurant, pleuré
+	- plier (regular) = to fold
+		- plie, plies, plie, plions, pliez, plient
+		- pliais, pliais, pliait, pliions, pliiez, pliaient
+		- ai plié, as plié, a plié, avons plié, avez plié, ont plié
+		- pliai, plias, plia, pliâmes, pliâtes, plièrent
+		- plierai, plieras, pliera, plierons, plierez, plieront
+		- plierais, plierais, plierait, plierions, plieriez, plieraient
+		- plie, plies, plie, pliions, pliiez, plient
+		- pliasse, pliasses, pliât, pliassions, pliassiez, pliassent
+		- *, plie, *, plions, pliez, *
+		- pliant, plié
+	- poser (regular) = to put down, to ask
+		- pose, poses, pose, posons, posez, posent
+		- posais, posais, posait, posions, posiez, posaient
+		- ai posé, as posé, a posé, avons posé, avez posé, ont posé
+		- posai, posas, posa, posâmes, posâtes, posèrent
+		- poserai, poseras, posera, poserons, poserez, poseront
+		- poserais, poserais, poserait, poserions, poseriez, poseraient
+		- pose, poses, pose, posions, posiez, posent
+		- posasse, posasses, posât, posassions, posassiez, posassent
+		- *, pose, *, posons, posez, *
+		- posant, posé
+	- pousser (regular) = to push
+		- pousse, pousses, pousse, poussons, poussez, poussent
+		- poussais, poussais, poussait, poussions, poussiez, poussaient
+		- ai poussé, as poussé, a poussé, avons poussé, avez poussé, ont poussé
+		- poussai, poussas, poussa, poussâmes, poussâtes, poussèrent
+		- pousserai, pousseras, poussera, pousserons, pousserez, pousseront
+		- pousserais, pousserais, pousserait, pousserions, pousseriez, pousseraient
+		- pousse, pousses, pousse, poussions, poussiez, poussent
+		- poussasse, poussasses, poussât, poussassions, poussassiez, poussassent
+		- *, pousse, *, poussons, poussez, *
+		- poussant, poussé

@@ -8,7 +8,7 @@
 		- hablaba, hablabas, hablaba, hablábamos, hablabais, hablaban
 		- hablé, hablaste, habló, hablamos, hablasteis, hablaron
 		- hablaré, hablarás, hablará, hablaremos, hablaréis, hablarán
-		- hablaría, hablarías, hablaría, hablaríamos, hablarías, hablarían
+		- hablaría, hablarías, hablaría, hablaríamos, hablaríais, hablarían
 		- hable, hables, hable, hablemos, habléis, hablen
 		- hablara, hablaras, hablara, habláramos, hablarais, hablaran
 		- hablando, hablado
