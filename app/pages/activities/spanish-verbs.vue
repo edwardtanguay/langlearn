@@ -4345,7 +4345,7 @@ onUnmounted(() => {
                 <span
                   v-else
                   @click.stop="openGoogleExamples(verb.gerund, { verb: verb.verb, tenseKey: 'gerund', tenseLabel: 'Gerundio' })"
-                  class="px-1.5 pt-[1px] pb-[3px] rounded-md text-[11px] font-bold border min-w-[50px] text-center cursor-pointer"
+                  class="px-1.5 pt-[2px] pb-[2px] rounded-md text-[11px] font-bold border min-w-[50px] text-center cursor-pointer"
                   :class="[getSearchCellClass(verb.gerund), getIrregularCellHighlightClass(verb, 'gerund')]"
                   v-html="highlightText(verb.gerund)"
                 >
@@ -4406,7 +4406,7 @@ onUnmounted(() => {
                 <span
                   v-else
                   @click.stop="openGoogleExamples(verb.pastParticiple, { verb: verb.verb, tenseKey: 'pastParticiple', tenseLabel: 'Participio' })"
-                  class="px-1.5 pt-[1px] pb-[3px] rounded-md text-[11px] font-bold border min-w-[50px] text-center cursor-pointer"
+                  class="px-1.5 pt-[2px] pb-[2px] rounded-md text-[11px] font-bold border min-w-[50px] text-center cursor-pointer"
                   :class="[getSearchCellClass(verb.pastParticiple), getIrregularCellHighlightClass(verb, 'pastParticiple')]"
                   v-html="highlightText(verb.pastParticiple)"
                 >
@@ -4542,7 +4542,7 @@ onUnmounted(() => {
                         <span
                           v-else
                           @click.stop="openGoogleExamples(verb.gerund, { verb: verb.verb, tenseKey: 'gerund', tenseLabel: 'Gerundio' })"
-                          class="px-1.5 pt-[1px] pb-[3px] rounded-md text-[11px] font-bold border min-w-[54px] text-center cursor-pointer"
+                          class="px-1.5 pt-[2px] pb-[2px] rounded-md text-[11px] font-bold border min-w-[54px] text-center cursor-pointer"
                           :class="[getSearchCellClass(verb.gerund), getIrregularCellHighlightClass(verb, 'gerund')]"
                           v-html="highlightText(verb.gerund)"
                         >
@@ -4607,7 +4607,7 @@ onUnmounted(() => {
                         <span
                           v-else
                           @click.stop="openGoogleExamples(verb.pastParticiple, { verb: verb.verb, tenseKey: 'pastParticiple', tenseLabel: 'Participio' })"
-                          class="px-1.5 pt-[1px] pb-[3px] rounded-md text-[11px] font-bold border min-w-[54px] text-center cursor-pointer"
+                          class="px-1.5 pt-[2px] pb-[2px] rounded-md text-[11px] font-bold border min-w-[54px] text-center cursor-pointer"
                           :class="[getSearchCellClass(verb.pastParticiple), getIrregularCellHighlightClass(verb, 'pastParticiple')]"
                           v-html="highlightText(verb.pastParticiple)"
                         >
@@ -4775,7 +4775,7 @@ onUnmounted(() => {
                       <span
                         v-else
                         @click.stop="openGoogleExamples(tense.forms[p.idx], { verb: verb.verb, tenseKey: tense.key, tenseLabel: tense.label, pronounLabel: p.label })"
-                        class="inline-flex items-center justify-center w-full min-h-[28px] px-1.5 py-1 sm:px-2 sm:py-1.5 leading-tight rounded-md sm:rounded-xl text-[11px] sm:text-xs font-bold border text-center cursor-pointer"
+                        class="inline-flex items-center justify-center w-full min-h-[28px] px-1.5 pt-[3px] pb-[5px] sm:px-2 sm:pt-[5px] sm:pb-[7px] leading-tight rounded-md sm:rounded-xl text-[11px] sm:text-xs font-bold border text-center cursor-pointer"
                         :class="[
                           getSearchCellClass(tense.forms[p.idx]),
                           getIrregularCellHighlightClass(verb, tense.key, p.idx),
