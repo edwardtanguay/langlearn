@@ -500,9 +500,9 @@ function toggleReveal(cardId: string) {
   const next = new Set(revealedIds.value)
   if (next.has(cardId)) {
     next.delete(cardId)
+    startLearnedCooldown(cardId)
   } else {
     next.add(cardId)
-    startLearnedCooldown(cardId)
     const card = tagCards.value.find(c => c.id === cardId)
     if (card && getCardStudyState(card) === 'new') {
       setCardStudyState(card, 'testing')
