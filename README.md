@@ -86,6 +86,7 @@ NUXT_PUBLIC_BYPASS_AUTH=false
     - `git switch main`
     - `git merge <version-v000> --squash`
         - rename e.g. "Version 0.5.0: Grouped Flashcard Testing"
+    - `git push`
 - ssh into Hetzner machine
 	- C:\edward\projects\ssharea
 	- open hyper
@@ -97,9 +98,10 @@ NUXT_PUBLIC_BYPASS_AUTH=false
 		- (if in editor, CTRL-x)
 	- nvm install 22
 	- npm i
+	- rm -rf .output .nuxt
 	- NODE_OPTIONS="--max-old-space-size=4096" npm run build
 	- pm2 restart langlearn
-		- (or try: `npm2 start ecosystem.config.cjs`)
+		- (or try: `pm2 start ecosystem.config.cjs`)
 
 ## Keyboard shortcuts
 
