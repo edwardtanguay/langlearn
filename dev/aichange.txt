@@ -7,12 +7,18 @@
 		----------------------------------
 		
 		
+		
+		
 - %%language-learning-activities
-	- B1 Spanish, a story about 5 marathons in Spain, but not Madrid, Balboa, Barcelona or Sevilla; base it on real news and real events; for the grammar topic focus on "qué vs cuál" and other similar words like these that are difficult for learners
-	- B2 English, a story about a German teenager who finds out that his uncle moved to Jamaica, but he has no contact information, so he flies to Jamaica and visits people who might know him; make the story realistic; I'll leave the ending up to you; for grammar, make the story focus on words that help a Jamaican practice his American pronunciation, so include words that might be difficult for him to pronounce so he can practice them
+	- .. changes001
+		----------------------------------
+		## all three-stacked-lines icons
+		
+		- instead of simple sending 'give me 3 example sentences with "edition" in English', tell it also to show translations into the user's source language 
+		----------------------------------
+
 
 	
-			
 - %%langlearn
 
 		

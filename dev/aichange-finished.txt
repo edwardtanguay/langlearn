@@ -2041,3 +2041,99 @@ trenostoricovaldorcia-
 
 
 REFACTOR: Code is centralized for all activities		
+
+
+	- .. refactor-notes-files
+		----------------------------------
+		## npm run pd
+		
+		- create tickets for this refactor in /dev/tickets first
+		- refactor the code to remove the inefficiency when creating the files that are responsible for the notes exercises
+			- it looks like when we have a new file in /data/notes, for every day a new file is created e.g. notes\edwardit\2026-12-29\index.html which is just repeated code, i.e. each day has the same file in it
+			- the new data from the .txt file e.g. data\notes\edwardit-2026-12-29.dpod.spc.txt seems to put in e.g. notes\edwardit\index.html
+			- refactor it so that we have ONE file of code for all users that is responsible for the interactivity of the notes exercise (with all the flashcards and sections vocabulary, corrections, pronunciation)
+			- and then the only thing that should be created when there is a new file e.g. data\notes\edwardit-2026-12-29.dpod.spc.txt is a FILE e.g. notes\edwardit\2026-12-30.js which contains a JavaScript object which the main notes.js file (or whatever you call it) uses for that user
+			
+		----------------------------------
+	- x changes001
+		----------------------------------
+		## general
+		
+		- replace all "Ex" icons with three stacked lines
+		
+		## main menu
+		
+		- clicking on "activities" at the the top, or on the main "Language Learning Activities" resets the page to "all languages"
+		
+		## notes
+		
+		- instead of showing percentage completed, show how more flashcards need to be completed
+			- for user page
+				- top and most recent notes card
+					- e.g. instead of "31%" show "4 to go"
+					- e.g. instead of "31% completed" show "4 to go"
+				- for small notes cards of past days
+					- put yellow number to right of hammer, e.g. (hammer)4
+					- also put green number after medal in these
+			- notes date page
+				- computer
+					- instead of "31%" show "4 to go"
+				- mobile
+					- put yellow number to right of hammer, e.g. (hammer)4
+		
+		- user page
+			- on "most recent notes" card, on mobile, abbreviate day, e.g. Wed Dec 30
+		
+		## user notes page "reinforce section"
+		
+		- on mobile, change "Reinforce learned phrases" to "Reinforce"
+		- at a "reload" button to the left of "best" which keeps what is showing below, but changes the word that is hidden
+		- add buttons to each phrase: 3 phrases (stacked three-line icon), google translate, delete
+		
+		----------------------------------
+
+	- .. changes001
+		----------------------------------
+		## npm run pd
+		
+		- x for all notes files
+			- convert all "’" to "'"
+			- right-trim all lines
+			
+		## notes
+		
+		- user page
+			- if there are no flashcards ready to mark as learned at the moment and at least one day is on "wait" status
+				- on bread crumb bar on right
+					- show the countdown when they can be tested
+					- dim the other yellow text
+			- change "show all" to e.g. "show 1 more" or "show 4 more"
+				
+		- day page
+			- if there are no flashcards ready to mark as learned at the moment and at least one category is on "wait" status
+				- on bread crumb bar on right
+					- show the countdown when they can be tested
+					- dim the other yellow text
+			- pronunciation
+				- show the answer in courier green
+				- if there are no "[]" signed, then surround the text with []
+				- make all [ and ] in the text a bit dimmer
+				- convert the following and show as italic
+					- (in) --> in
+					- (en) --> en
+					- (an) --> an
+					- (on) --> on
+		- activity
+			- on the vocabulary cards modal, put the "three examples" icon to the left of the "google translate" icon
+		
+		----------------------------------		
+		
+
+		## vocabulary modals
+		
+		- when vocabulary modal pops up, in front of the meaning, write e.g. n., v. or adj. in front of the meaning (which then starts with a lowercase letter) so that the user knows what part of speech it is
+		
+		## images
+		
+		- enable user to select and copy text of image title before and after zooming, without triggering a click
+				
